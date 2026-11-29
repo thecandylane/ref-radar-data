@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a9635a566f8b205487d67f695bc57654507f41ab"
+  },
+  "id": "gh:synchopate/llama-modchip",
+  "kind": "repo",
+  "url": "https://github.com/synchopate/llama-modchip",
+  "title": "llama-modchip",
+  "why": "Runs 284B DeepSeek-V4-Flash on a 64GB CPU in under 59GiB RAM at 256K context, with 13ms Claude Code session restores.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon",
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/synchopate/llama-modchip",
+    "sha": "a9635a566f8b205487d67f695bc57654507f41ab",
+    "file_url": "https://cdn.jsdelivr.net/gh/synchopate/llama-modchip@a9635a566f8b205487d67f695bc57654507f41ab/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1438,
+    "size_mb": 9,
+    "created_at": "2026-10-29T10:17:33Z",
+    "last_commit_at": "2026-11-28T08:11:19Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.2",
+      "at": "2026-11-28T08:13:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a9635a566f8b205487d67f695bc57654507f41ab",
+    "v": 4
+  }
+}

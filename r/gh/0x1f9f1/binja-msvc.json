@@ -1,0 +1,59 @@
+{
+  "id": "gh:0x1f9f1/binja-msvc",
+  "kind": "repo",
+  "url": "https://github.com/0x1F9F1/binja-msvc",
+  "title": "binja-msvc",
+  "why": "Plugin that recovers MSVC RTTI vtables, unwind info and TLS data, and loads map and IDC symbol files.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0x1F9F1/binja-msvc",
+    "sha": "751ffc1450c569bad23ac67a761d0f1fbd4ca4c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/0x1F9F1/binja-msvc@751ffc1450c569bad23ac67a761d0f1fbd4ca4c4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 13,
+    "size_mb": 0,
+    "created_at": "2018-05-29T19:26:43Z",
+    "last_commit_at": "2022-05-31T00:10:24Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "1.0",
+      "at": "2019-07-12T11:11:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

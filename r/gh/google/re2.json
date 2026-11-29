@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2da0056814cf180480a19f5cf811e7e1c054bf6d"
+  },
+  "id": "gh:google/re2",
+  "kind": "repo",
+  "url": "https://github.com/google/re2",
+  "title": "re2",
+  "why": "Matches regular expressions from untrusted users safely, since match time stays linear in input length and memory stays within a budget.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/re2",
+    "sha": "2da0056814cf180480a19f5cf811e7e1c054bf6d",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/re2@2da0056814cf180480a19f5cf811e7e1c054bf6d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 9856,
+    "size_mb": 10,
+    "created_at": "2014-08-18T21:21:26Z",
+    "last_commit_at": "2026-10-02T18:28:04Z",
+    "releases": 67,
+    "tags": 87,
+    "archived": false,
+    "release": {
+      "tag": "2025-11-05",
+      "at": "2025-11-05T14:47:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2da0056814cf180480a19f5cf811e7e1c054bf6d",
+    "v": 4
+  },
+  "pinned_at": "2026-10-02T18:28:04Z"
+}

@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c487a29895dcfcb5b672247e646426a56e2051c1"
+  },
+  "id": "gh:idosal/git-mcp",
+  "kind": "repo",
+  "url": "https://github.com/idosal/git-mcp",
+  "title": "git-mcp",
+  "why": "Gives Cursor or Claude a fetch and search tool over a repo's llms.txt or README, so answers track the latest docs.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/code-intel/codebase-docs",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/idosal/git-mcp",
+    "sha": "c487a29895dcfcb5b672247e646426a56e2051c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/idosal/git-mcp@c487a29895dcfcb5b672247e646426a56e2051c1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 8543,
+    "size_mb": 30,
+    "created_at": "2025-03-29T00:44:19Z",
+    "last_commit_at": "2026-05-08T14:21:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c487a29895dcfcb5b672247e646426a56e2051c1",
+    "v": 4
+  },
+  "pinned_at": "2026-05-08T14:21:22Z"
+}

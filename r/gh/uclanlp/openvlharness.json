@@ -1,0 +1,64 @@
+{
+  "id": "gh:uclanlp/openvlharness",
+  "kind": "repo",
+  "url": "https://github.com/uclanlp/OpenVLHarness",
+  "title": "OpenVLHarness",
+  "why": "Runs image benchmarks through a model, scoring COCO-style boxes and judge-graded answers, and resumes runs that were interrupted.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "ml/vision"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/uclanlp/OpenVLHarness",
+    "sha": "443e722d9933fd586bddac3d23894de319c8d347",
+    "file_url": "https://cdn.jsdelivr.net/gh/uclanlp/OpenVLHarness@443e722d9933fd586bddac3d23894de319c8d347/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 707,
+    "size_mb": 23,
+    "created_at": "2026-10-15T06:01:30Z",
+    "last_commit_at": "2026-11-24T11:45:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.31198",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

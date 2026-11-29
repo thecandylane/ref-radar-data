@@ -1,0 +1,59 @@
+{
+  "id": "gh:cobusgreyling/loop-engineering",
+  "kind": "repo",
+  "url": "https://github.com/cobusgreyling/loop-engineering",
+  "title": "loop-engineering",
+  "why": "Audits a coding agent's loop for budgets and guardrails, then drills the gates with mutation canaries to test them.",
+  "keys": {
+    "races": [
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/long-running"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cobusgreyling/loop-engineering",
+    "sha": "e2ed4bddaa25397fa9395e6c35f83bccc84cd489",
+    "file_url": "https://cdn.jsdelivr.net/gh/cobusgreyling/loop-engineering@e2ed4bddaa25397fa9395e6c35f83bccc84cd489/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 11849,
+    "size_mb": 7,
+    "created_at": "2026-06-09T06:28:20Z",
+    "last_commit_at": "2026-11-28T02:24:12Z",
+    "releases": 2,
+    "tags": 57,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2026-07-20T18:42:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

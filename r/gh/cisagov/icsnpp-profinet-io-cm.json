@@ -1,0 +1,56 @@
+{
+  "id": "gh:cisagov/icsnpp-profinet-io-cm",
+  "kind": "repo",
+  "url": "https://github.com/cisagov/icsnpp-profinet-io-cm",
+  "title": "icsnpp-profinet-io-cm",
+  "why": "Zeek analyzer that decodes PROFINET IO connection setup from captured traffic, giving industrial network logs MAC and UUID fields.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cisagov/icsnpp-profinet-io-cm",
+    "sha": "4fa4d446efff2f01d8921c7455fb6e1298856041",
+    "file_url": "https://cdn.jsdelivr.net/gh/cisagov/icsnpp-profinet-io-cm@4fa4d446efff2f01d8921c7455fb6e1298856041/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-3-Clause",
+    "stars": 14,
+    "size_mb": 0,
+    "created_at": "2024-02-20T16:55:28Z",
+    "last_commit_at": "2026-10-20T14:54:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:mixelpixx/konnect",
+  "kind": "repo",
+  "url": "https://github.com/mixelpixx/Konnect",
+  "title": "Konnect",
+  "why": "Lets an agent route KiCad boards through Freerouting over MCP, with a local bridge that exports Specctra files and imports routed tracks.",
+  "keys": {
+    "races": [
+      "engineering/eda",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "engineering/eda",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mixelpixx/Konnect",
+    "sha": "676efce43c9779f9f9e59a9181cb0746c6452650",
+    "file_url": "https://cdn.jsdelivr.net/gh/mixelpixx/Konnect@676efce43c9779f9f9e59a9181cb0746c6452650/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 1466,
+    "size_mb": 6,
+    "created_at": "2026-07-05T21:47:46Z",
+    "last_commit_at": "2026-11-02T01:11:18Z",
+    "releases": 26,
+    "tags": 26,
+    "archived": true,
+    "release": {
+      "tag": "v0.13.0",
+      "at": "2026-10-02T06:05:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:tanweai/pua",
+  "kind": "repo",
+  "url": "https://github.com/tanweai/pua",
+  "title": "pua",
+  "why": "Hooks into coding agent runs to count failed attempts and raise a pressure level, then checks the behavior with eval scripts.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs",
+      "agents/coding/plugin-architectures"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tanweai/pua",
+    "sha": "e6e6cd237ad17750d179674bff52f8184abea8fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/tanweai/pua@e6e6cd237ad17750d179674bff52f8184abea8fd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 19906,
+    "size_mb": 6,
+    "created_at": "2026-03-08T16:55:16Z",
+    "last_commit_at": "2026-09-09T10:27:33Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v3.5.1",
+      "at": "2026-09-09T10:28:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

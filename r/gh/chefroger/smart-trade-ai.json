@@ -1,0 +1,63 @@
+{
+  "id": "gh:chefroger/smart-trade-ai",
+  "kind": "repo",
+  "url": "https://github.com/chefroger/smart-trade-ai",
+  "title": "smart-trade-ai",
+  "why": "Stores customer, contact and inquiry records and caches parsed documents so the model is not called again for them.",
+  "keys": {
+    "races": [
+      "sales/crm",
+      "agents/assistants",
+      "agents/skills",
+      "business-apps/document-management"
+    ],
+    "lanes": [
+      "sales/crm",
+      "agents/assistants",
+      "agents/skills",
+      "business-apps/document-management"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chefroger/smart-trade-ai",
+    "sha": "6861e3849fd1497d23b26f35c9da69540f95272d",
+    "file_url": "https://cdn.jsdelivr.net/gh/chefroger/smart-trade-ai@6861e3849fd1497d23b26f35c9da69540f95272d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 112,
+    "size_mb": 49,
+    "created_at": "2026-05-13T00:29:49Z",
+    "last_commit_at": "2026-11-28T12:51:57Z",
+    "releases": 3,
+    "tags": 66,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.62",
+      "at": "2026-11-27T00:47:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

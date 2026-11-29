@@ -1,0 +1,60 @@
+{
+  "id": "gh:rust-fuzz/arbitrary",
+  "kind": "repo",
+  "url": "https://github.com/rust-fuzz/arbitrary",
+  "title": "arbitrary",
+  "why": "Turns raw fuzzer bytes into typed Rust values through a derive macro, so harnesses can fuzz structured inputs without custom parsers.",
+  "keys": {
+    "races": [
+      "exploit/fuzzing",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "exploit/fuzzing",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rust-fuzz/arbitrary",
+    "sha": "9807b599146c301a67e20692635352c9db70bff2",
+    "file_url": "https://cdn.jsdelivr.net/gh/rust-fuzz/arbitrary@9807b599146c301a67e20692635352c9db70bff2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 889,
+    "size_mb": 0,
+    "created_at": "2017-05-08T05:51:27Z",
+    "last_commit_at": "2026-10-06T23:00:23Z",
+    "releases": 0,
+    "tags": 38,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

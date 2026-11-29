@@ -1,0 +1,57 @@
+{
+  "id": "gh:rustls/pki-types",
+  "kind": "repo",
+  "url": "https://github.com/rustls/pki-types",
+  "title": "pki-types",
+  "why": "Rust types for DER certificates, private keys and server names, with PEM parsing to load them from slices, files or readers.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rustls/pki-types",
+    "sha": "26de75cf1eab9143c5a97faa1effca237b401b86",
+    "file_url": "https://cdn.jsdelivr.net/gh/rustls/pki-types@26de75cf1eab9143c5a97faa1effca237b401b86/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 42,
+    "size_mb": 0,
+    "created_at": "2023-08-05T19:31:11Z",
+    "last_commit_at": "2026-11-10T17:25:23Z",
+    "releases": 26,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v/1.16.0",
+      "at": "2026-11-10T17:38:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

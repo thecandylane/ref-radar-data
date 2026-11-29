@@ -1,0 +1,60 @@
+{
+  "id": "gh:slai-aitp/ascendgym",
+  "kind": "repo",
+  "url": "https://github.com/SLAI-AITP/AscendGYM",
+  "title": "AscendGYM",
+  "why": "Drives Claude agent runs over operator tasks, then profiles each NPU run and scores it with sandbox evaluation scripts.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/coding"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SLAI-AITP/AscendGYM",
+    "sha": "11bd1166dc337a6dc01d807675b505a21c4d8643",
+    "file_url": "https://raw.githubusercontent.com/SLAI-AITP/AscendGYM/11bd1166dc337a6dc01d807675b505a21c4d8643/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 35,
+    "size_mb": 298,
+    "created_at": "2026-10-29T12:10:56Z",
+    "last_commit_at": "2026-11-24T03:40:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "11bd1166dc337a6dc01d807675b505a21c4d8643",
+    "v": 4
+  }
+}

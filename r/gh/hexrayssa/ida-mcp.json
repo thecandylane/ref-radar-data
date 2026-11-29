@@ -1,0 +1,63 @@
+{
+  "id": "gh:hexrayssa/ida-mcp",
+  "kind": "repo",
+  "url": "https://github.com/HexRaysSA/ida-mcp",
+  "title": "HexRaysSA/ida-mcp",
+  "why": "Runs IDA as an MCP server through a plugin, so agents can query disassembly and log their sessions to a dashboard.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers",
+      "cyber/reversing/agentic-re",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HexRaysSA/ida-mcp",
+    "sha": "391c2f0606a773050fbafcd3ff62942688a0713b",
+    "file_url": "https://cdn.jsdelivr.net/gh/HexRaysSA/ida-mcp@391c2f0606a773050fbafcd3ff62942688a0713b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1698,
+    "size_mb": 0,
+    "created_at": "2026-08-27T12:44:28Z",
+    "last_commit_at": "2026-10-28T16:59:38Z",
+    "releases": 31,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "v20261028.0.3",
+      "at": "2026-10-28T17:00:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

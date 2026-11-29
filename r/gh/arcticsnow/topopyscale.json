@@ -1,0 +1,59 @@
+{
+  "id": "gh:arcticsnow/topopyscale",
+  "kind": "repo",
+  "url": "https://github.com/ArcticSnow/TopoPyScale",
+  "title": "TopoPyScale",
+  "why": "Downscales ERA5 forcing to mountain points using terrain horizons and solar geometry, then exports files for snow models.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ArcticSnow/TopoPyScale",
+    "sha": "1bb106f3de82a982cc54af8a2768a5c9bfbc2fd5",
+    "file_url": "https://cdn.jsdelivr.net/gh/ArcticSnow/TopoPyScale@1bb106f3de82a982cc54af8a2768a5c9bfbc2fd5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 68,
+    "size_mb": 18,
+    "created_at": "2021-09-28T11:13:15Z",
+    "last_commit_at": "2026-11-27T16:00:03Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2025-09-26T13:18:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

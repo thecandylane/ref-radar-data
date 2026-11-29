@@ -1,0 +1,65 @@
+{
+  "id": "gh:cosyte/deid",
+  "kind": "repo",
+  "url": "https://github.com/cosyte/deid",
+  "title": "deid",
+  "why": "Strips identifiers from HL7, FHIR, CCDA and DICOM records under a Safe Harbor policy, with a manifest of each change.",
+  "keys": {
+    "races": [
+      "medicine/interoperability",
+      "medicine/medical-imaging",
+      "medicine/ehr"
+    ],
+    "lanes": [
+      "medicine/interoperability",
+      "medicine/medical-imaging",
+      "medicine/ehr"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cosyte/deid",
+    "sha": "2b749dae3c7d6218d9e7ea557cd0178d492d6a92",
+    "file_url": "https://cdn.jsdelivr.net/gh/cosyte/deid@2b749dae3c7d6218d9e7ea557cd0178d492d6a92/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 7,
+    "created_at": "2026-07-21T02:10:41Z",
+    "last_commit_at": "2026-11-28T11:01:13Z",
+    "releases": 29,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.14",
+      "at": "2026-11-28T11:06:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

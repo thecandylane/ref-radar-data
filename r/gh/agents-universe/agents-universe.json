@@ -1,0 +1,66 @@
+{
+  "id": "gh:agents-universe/agents-universe",
+  "kind": "repo",
+  "url": "https://github.com/agents-universe/agents-universe",
+  "title": "agents-universe",
+  "why": "Runs a web-hosted team of agents with delegation between them, a sandboxed shell, and token estimates that trim oversized tool output.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/orchestration",
+      "agents/sandboxes",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/orchestration",
+      "agents/sandboxes",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agents-universe/agents-universe",
+    "sha": "01bc739fecce738f5dec5e401453e08500b0dd32",
+    "file_url": "https://cdn.jsdelivr.net/gh/agents-universe/agents-universe@01bc739fecce738f5dec5e401453e08500b0dd32/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1029,
+    "size_mb": 8,
+    "created_at": "2026-09-10T12:45:40Z",
+    "last_commit_at": "2026-11-27T13:02:35Z",
+    "releases": 0,
+    "tags": 8,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

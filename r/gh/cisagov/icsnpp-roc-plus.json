@@ -1,0 +1,56 @@
+{
+  "id": "gh:cisagov/icsnpp-roc-plus",
+  "kind": "repo",
+  "url": "https://github.com/cisagov/icsnpp-roc-plus",
+  "title": "icsnpp-roc-plus",
+  "why": "Generates pcap files of ROC Plus packets over TCP and UDP, with CRC values and ASCII field checks for test traffic.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cisagov/icsnpp-roc-plus",
+    "sha": "d1adecb17d808e43bd6c20ef9417b3b41362af71",
+    "file_url": "https://cdn.jsdelivr.net/gh/cisagov/icsnpp-roc-plus@d1adecb17d808e43bd6c20ef9417b3b41362af71/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 3,
+    "size_mb": 5,
+    "created_at": "2025-04-29T18:26:39Z",
+    "last_commit_at": "2026-10-17T18:28:43Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

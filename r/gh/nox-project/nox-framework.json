@@ -1,0 +1,59 @@
+{
+  "id": "gh:nox-project/nox-framework",
+  "kind": "repo",
+  "url": "https://github.com/nox-project/nox-framework",
+  "title": "nox-framework",
+  "why": "Collects breach records, dork searches and stealer hits for a target, scores them and writes HTML and PDF reports.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nox-project/nox-framework",
+    "sha": "0814bfed2e291f3f2d12fb14a21ed39215605ea4",
+    "file_url": "https://cdn.jsdelivr.net/gh/nox-project/nox-framework@0814bfed2e291f3f2d12fb14a21ed39215605ea4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 343,
+    "size_mb": 0,
+    "created_at": "2026-04-07T08:17:10Z",
+    "last_commit_at": "2026-05-06T12:49:45Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.5",
+      "at": "2026-05-06T12:51:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

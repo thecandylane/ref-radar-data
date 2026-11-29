@@ -1,0 +1,63 @@
+{
+  "id": "gh:vortex-exoplanet/vip",
+  "kind": "repo",
+  "url": "https://github.com/vortex-exoplanet/VIP",
+  "title": "VIP",
+  "why": "Fits planet brightness and position around a star from image cubes, with MCMC and nested sampling over fake companion injections.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vortex-exoplanet/VIP",
+    "sha": "e6aca4100b132a199586bc90766e18db773dcba2",
+    "file_url": "https://cdn.jsdelivr.net/gh/vortex-exoplanet/VIP@e6aca4100b132a199586bc90766e18db773dcba2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 79,
+    "size_mb": 384,
+    "created_at": "2015-05-24T22:25:13Z",
+    "last_commit_at": "2026-11-18T17:17:37Z",
+    "releases": 63,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.2",
+      "at": "2026-11-08T09:28:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:gogrlx/grlx",
+  "kind": "repo",
+  "url": "https://github.com/gogrlx/grlx",
+  "title": "grlx",
+  "why": "Controller and agents push recipe steps to managed hosts over NATS, tracking each job and its cohort.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "data/queues"
+    ],
+    "lanes": [
+      "infra/iac",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gogrlx/grlx",
+    "sha": "998f63bd9dc89869d798eae932c53afdb139be05",
+    "file_url": "https://cdn.jsdelivr.net/gh/gogrlx/grlx@998f63bd9dc89869d798eae932c53afdb139be05/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "0BSD",
+    "stars": 227,
+    "size_mb": 3,
+    "created_at": "2021-06-17T19:20:49Z",
+    "last_commit_at": "2026-11-03T04:27:18Z",
+    "releases": 8,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.5",
+      "at": "2024-09-10T20:30:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

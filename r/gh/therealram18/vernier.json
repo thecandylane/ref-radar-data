@@ -1,0 +1,72 @@
+{
+  "id": "gh:therealram18/vernier",
+  "kind": "repo",
+  "url": "https://github.com/therealram18/vernier",
+  "title": "vernier",
+  "why": "Builds ranked boards from benchmark results and runs sign-flip, Holm and Satterthwaite tests on the gaps.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "data/statistics"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/therealram18/vernier",
+    "sha": "4d4e583425f30edfa28804e6b4e45ffa6ff94f4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/therealram18/vernier@4d4e583425f30edfa28804e6b4e45ffa6ff94f4a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 11,
+    "size_mb": 10,
+    "created_at": "2026-09-16T08:52:53Z",
+    "last_commit_at": "2026-11-27T07:23:09Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.3",
+      "at": "2026-11-27T07:23:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.31619",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ]
+}

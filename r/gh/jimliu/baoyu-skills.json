@@ -1,0 +1,70 @@
+{
+  "id": "gh:jimliu/baoyu-skills",
+  "kind": "repo",
+  "url": "https://github.com/JimLiu/baoyu-skills",
+  "title": "baoyu-skills",
+  "why": "Skill pack that pulls X posts and web pages into Markdown, then renders it to themed HTML with Mermaid blocks.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools",
+      "media/typesetting",
+      "dev-tools/diagrams"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools",
+      "media/typesetting",
+      "dev-tools/diagrams"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "dev-tools/diagrams/mermaid-rendering"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JimLiu/baoyu-skills",
+    "sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+    "file_url": "https://cdn.jsdelivr.net/gh/JimLiu/baoyu-skills@bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 27964,
+    "size_mb": 36,
+    "created_at": "2026-01-13T03:04:56Z",
+    "last_commit_at": "2026-11-20T05:47:05Z",
+    "releases": 26,
+    "tags": 239,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.2",
+      "at": "2026-06-18T19:16:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:buildpacks/pack",
+  "kind": "repo",
+  "url": "https://github.com/buildpacks/pack",
+  "title": "pack",
+  "why": "Command line tool that builds app source into images with buildpacks, driven by builder config files.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "infra/containers",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/buildpacks/pack",
+    "sha": "0d45cad6fcd5f4438d37adaad065653ee1b7d241",
+    "file_url": "https://cdn.jsdelivr.net/gh/buildpacks/pack@0d45cad6fcd5f4438d37adaad065653ee1b7d241/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3032,
+    "size_mb": 65,
+    "created_at": "2018-06-25T04:41:23Z",
+    "last_commit_at": "2026-11-27T15:09:57Z",
+    "releases": 124,
+    "tags": 126,
+    "archived": false,
+    "release": {
+      "tag": "v0.40.11",
+      "at": "2026-11-13T01:15:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
