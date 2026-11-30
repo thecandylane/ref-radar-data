@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0f73323bc7a50cb379ed9236b275b9a4d7b19146"
+  },
+  "id": "gh:pndurette/gtts",
+  "kind": "repo",
+  "url": "https://github.com/pndurette/gTTS",
+  "title": "gTTS",
+  "why": "Sends text to Google Translate's speech endpoint and saves the result as mp3, with a sentence tokenizer for long passages.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pndurette/gTTS",
+    "sha": "0f73323bc7a50cb379ed9236b275b9a4d7b19146",
+    "file_url": "https://cdn.jsdelivr.net/gh/pndurette/gTTS@0f73323bc7a50cb379ed9236b275b9a4d7b19146/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2640,
+    "size_mb": 1,
+    "created_at": "2014-05-15T02:52:58Z",
+    "last_commit_at": "2025-05-11T13:03:37Z",
+    "releases": 23,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.4",
+      "at": "2024-11-10T21:57:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0f73323bc7a50cb379ed9236b275b9a4d7b19146",
+    "v": 4
+  },
+  "pinned_at": "2025-05-11T13:03:37Z"
+}

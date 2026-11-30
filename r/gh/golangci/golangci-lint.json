@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cfaa38e432762a1f3a067c7a5cb92237fce614bf"
+  },
+  "id": "gh:golangci/golangci-lint",
+  "kind": "repo",
+  "url": "https://github.com/golangci/golangci-lint",
+  "title": "golangci-lint",
+  "why": "Runs over a hundred Go linters in parallel with caching and YAML configuration, and plugs into IDEs and CI.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golangci/golangci-lint",
+    "sha": "cfaa38e432762a1f3a067c7a5cb92237fce614bf",
+    "file_url": "https://cdn.jsdelivr.net/gh/golangci/golangci-lint@cfaa38e432762a1f3a067c7a5cb92237fce614bf/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 19561,
+    "size_mb": 52,
+    "created_at": "2018-05-04T13:41:15Z",
+    "last_commit_at": "2026-11-29T12:00:52Z",
+    "releases": 194,
+    "tags": 207,
+    "archived": false,
+    "release": {
+      "tag": "v2.15.0",
+      "at": "2026-10-16T11:33:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cfaa38e432762a1f3a067c7a5cb92237fce614bf",
+    "v": 4
+  }
+}

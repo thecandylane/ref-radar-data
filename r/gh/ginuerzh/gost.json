@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a33fdbf4c98034f4bfeeaea9868909822b9c526d"
+  },
+  "id": "gh:ginuerzh/gost",
+  "kind": "repo",
+  "url": "https://github.com/ginuerzh/gost",
+  "title": "gost",
+  "why": "Chains proxies across QUIC, KCP, SSH, obfs4 and Shadowsocks tunnels, with one Go program on each hop.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ginuerzh/gost",
+    "sha": "a33fdbf4c98034f4bfeeaea9868909822b9c526d",
+    "file_url": "https://cdn.jsdelivr.net/gh/ginuerzh/gost@a33fdbf4c98034f4bfeeaea9868909822b9c526d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 18280,
+    "size_mb": 21,
+    "created_at": "2015-03-20T09:45:08Z",
+    "last_commit_at": "2026-08-30T10:02:40Z",
+    "releases": 42,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v2.12.0",
+      "at": "2024-10-10T17:00:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a33fdbf4c98034f4bfeeaea9868909822b9c526d",
+    "v": 4
+  },
+  "pinned_at": "2026-08-30T10:02:40Z"
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:45bb1e4bc30fc62fce549e5464060d294efe793c"
+  },
+  "id": "gh:mpokorny/vysmaw",
+  "kind": "repo",
+  "url": "https://github.com/mpokorny/vysmaw",
+  "title": "vysmaw",
+  "why": "Receives the VLA's fast visibility stream over InfiniBand, with a predicate callback that picks the spectra each client gets.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "infra/networking"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mpokorny/vysmaw",
+    "sha": "45bb1e4bc30fc62fce549e5464060d294efe793c",
+    "file_url": "https://cdn.jsdelivr.net/gh/mpokorny/vysmaw@45bb1e4bc30fc62fce549e5464060d294efe793c/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2016-11-29T21:41:14Z",
+    "last_commit_at": "2019-04-22T19:05:12Z",
+    "releases": 10,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.5",
+      "at": "2018-03-28T20:56:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "45bb1e4bc30fc62fce549e5464060d294efe793c",
+    "v": 4
+  },
+  "pinned_at": "2019-04-22T19:05:12Z"
+}

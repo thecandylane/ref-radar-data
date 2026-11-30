@@ -1,0 +1,63 @@
+{
+  "id": "gh:snarktank/ralph",
+  "kind": "repo",
+  "url": "https://github.com/snarktank/ralph",
+  "title": "ralph",
+  "why": "Loops Amp or Claude Code, starting each pass with a fresh context and marking PRD stories done in prd.json.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/coding/long-running"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/snarktank/ralph",
+    "sha": "6c53cb0b831ebe8739c6a003e22af14902d8b0b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/snarktank/ralph@6c53cb0b831ebe8739c6a003e22af14902d8b0b5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 22378,
+    "size_mb": 5,
+    "created_at": "2026-01-07T14:45:10Z",
+    "last_commit_at": "2026-02-02T01:46:21Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6c53cb0b831ebe8739c6a003e22af14902d8b0b5",
+    "v": 4
+  },
+  "pinned_at": "2026-02-02T01:46:21Z"
+}

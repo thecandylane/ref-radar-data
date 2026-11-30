@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fd3f02d23e6cdef6ee87f54db3146b4fa94123ca"
+  },
+  "id": "gh:duffell/disco",
+  "kind": "repo",
+  "url": "https://github.com/duffell/Disco",
+  "title": "Disco",
+  "why": "Simulates magnetized gas in astrophysical disks on a moving mesh, run in parallel over MPI with HDF5 output or plain ASCII.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/duffell/Disco",
+    "sha": "fd3f02d23e6cdef6ee87f54db3146b4fa94123ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/duffell/Disco@fd3f02d23e6cdef6ee87f54db3146b4fa94123ca/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "size_mb": 0,
+    "created_at": "2016-04-26T15:45:51Z",
+    "last_commit_at": "2023-08-06T16:01:08Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2016-06-10T21:14:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fd3f02d23e6cdef6ee87f54db3146b4fa94123ca",
+    "v": 4
+  },
+  "pinned_at": "2023-08-06T16:01:08Z"
+}

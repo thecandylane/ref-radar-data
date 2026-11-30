@@ -1,0 +1,68 @@
+{
+  "id": "gh:tremor-rs/tremor-runtime",
+  "kind": "repo",
+  "url": "https://github.com/tremor-rs/tremor-runtime",
+  "title": "tremor-runtime",
+  "why": "Processes high-volume event streams from Kafka, syslog and HTTP with traffic-shaping and routing, configured in its Troy language.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tremor-rs/tremor-runtime",
+    "sha": "bf4564193df81c01eab2b78bfed8a3e1c5765348",
+    "file_url": "https://cdn.jsdelivr.net/gh/tremor-rs/tremor-runtime@bf4564193df81c01eab2b78bfed8a3e1c5765348/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 930,
+    "size_mb": 24,
+    "created_at": "2019-09-30T07:13:12Z",
+    "last_commit_at": "2025-01-27T14:01:51Z",
+    "releases": 70,
+    "tags": 107,
+    "archived": false,
+    "release": {
+      "tag": "v0.13.0-rc.33",
+      "at": "2024-10-23T19:53:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "bf4564193df81c01eab2b78bfed8a3e1c5765348",
+    "v": 4
+  },
+  "pinned_at": "2025-01-27T14:01:51Z"
+}

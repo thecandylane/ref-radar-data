@@ -1,0 +1,105 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7b214ab1de6cd9982194735af3bc27319d25087e"
+  },
+  "id": "gh:oscaribv/pyaneti",
+  "kind": "repo",
+  "url": "https://github.com/oscaribv/pyaneti",
+  "title": "pyaneti",
+  "why": "Fits radial velocity and transit data for several planets at once, using independent Markov chains and a single input_fit.py file.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oscaribv/pyaneti",
+    "sha": "7b214ab1de6cd9982194735af3bc27319d25087e",
+    "file_url": "https://cdn.jsdelivr.net/gh/oscaribv/pyaneti@7b214ab1de6cd9982194735af3bc27319d25087e/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "GPL-3.0",
+    "stars": 54,
+    "size_mb": 10,
+    "created_at": "2017-02-10T15:41:49Z",
+    "last_commit_at": "2026-06-03T19:44:12Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2019-09-30T07:25:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7b214ab1de6cd9982194735af3bc27319d25087e",
+    "v": 4
+  },
+  "pinned_at": "2026-06-03T19:44:12Z",
+  "papers": [
+    {
+      "id": "arxiv:2109.14086",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:1809.04609",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:1809.07573",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1802.09557",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1705.04163",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

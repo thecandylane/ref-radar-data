@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:662bd8892476b41d9084417a569cc84013354674"
+  },
+  "id": "gh:n8n-io/self-hosted-ai-starter-kit",
+  "kind": "repo",
+  "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+  "title": "self-hosted-ai-starter-kit",
+  "why": "Docker Compose stack that pairs n8n workflows with local Ollama models and a Qdrant vector store, so the whole AI pipeline stays on your own machine.",
+  "keys": {
+    "races": [
+      "business-apps/low-code",
+      "llm-infra/inference",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "business-apps/low-code",
+      "llm-infra/inference",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+    "sha": "662bd8892476b41d9084417a569cc84013354674",
+    "file_url": "https://cdn.jsdelivr.net/gh/n8n-io/self-hosted-ai-starter-kit@662bd8892476b41d9084417a569cc84013354674/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 15409,
+    "size_mb": 5,
+    "created_at": "2024-02-23T13:56:32Z",
+    "last_commit_at": "2026-07-23T11:28:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "662bd8892476b41d9084417a569cc84013354674",
+    "v": 4
+  },
+  "pinned_at": "2026-07-23T11:28:09Z"
+}

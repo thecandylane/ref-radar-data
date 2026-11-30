@@ -1,0 +1,68 @@
+{
+  "id": "gh:r-lidar/lidr",
+  "kind": "repo",
+  "url": "https://github.com/r-lidar/lidR",
+  "title": "lidR",
+  "why": "R toolkit for point clouds, with C++ kernels for rasterizing, tree segmentation, Delaunay interpolation and the LAS format.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/r-lidar/lidR",
+    "sha": "f40d4688ec926588e58f21db55d081525174159c",
+    "file_url": "https://cdn.jsdelivr.net/gh/r-lidar/lidR@f40d4688ec926588e58f21db55d081525174159c/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "GPL-3.0",
+    "stars": 718,
+    "size_mb": 38,
+    "created_at": "2016-02-17T11:47:38Z",
+    "last_commit_at": "2026-11-18T01:54:34Z",
+    "releases": 40,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.3",
+      "at": "2023-03-16T13:06:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f40d4688ec926588e58f21db55d081525174159c",
+    "v": 4
+  },
+  "pinned_at": "2026-11-18T01:54:34Z"
+}

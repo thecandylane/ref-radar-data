@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c0eb21b1ad1696a23929d4dcba33c6ac651984c7"
+  },
+  "id": "gh:microsoft/vfsforgit",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/VFSForGit",
+  "title": "VFSForGit",
+  "why": "Virtualizes the file system under a Git repo so Windows downloads objects only when accessed, keeping status and checkout quick.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/VFSForGit",
+    "sha": "c0eb21b1ad1696a23929d4dcba33c6ac651984c7",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/VFSForGit@c0eb21b1ad1696a23929d4dcba33c6ac651984c7/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 6150,
+    "size_mb": 11,
+    "created_at": "2017-01-25T21:10:29Z",
+    "last_commit_at": "2026-11-20T01:23:34Z",
+    "releases": 61,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.26281.1",
+      "at": "2026-10-08T23:22:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c0eb21b1ad1696a23929d4dcba33c6ac651984c7",
+    "v": 4
+  },
+  "pinned_at": "2026-11-20T01:23:34Z"
+}

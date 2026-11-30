@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:280962eee67ac3c57458608bca20abc90dddc4d7"
+  },
+  "id": "gh:acannistra/planet-snowcover",
+  "kind": "repo",
+  "url": "https://github.com/acannistra/planet-snowcover",
+  "title": "planet-snowcover",
+  "why": "Trains a machine learning snow classifier on Planet satellite imagery, using airborne lidar snow depth as the reference labels.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "ml/vision"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/acannistra/planet-snowcover",
+    "sha": "280962eee67ac3c57458608bca20abc90dddc4d7",
+    "file_url": "https://raw.githubusercontent.com/acannistra/planet-snowcover/280962eee67ac3c57458608bca20abc90dddc4d7/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 21,
+    "size_mb": 275,
+    "created_at": "2018-01-25T00:11:48Z",
+    "last_commit_at": "2021-03-11T17:32:03Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "280962eee67ac3c57458608bca20abc90dddc4d7",
+    "v": 4
+  },
+  "pinned_at": "2021-03-11T17:32:03Z"
+}

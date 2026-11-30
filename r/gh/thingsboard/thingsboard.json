@@ -1,0 +1,64 @@
+{
+  "id": "gh:thingsboard/thingsboard",
+  "kind": "repo",
+  "url": "https://github.com/thingsboard/thingsboard",
+  "title": "thingsboard",
+  "why": "Turns raw device telemetry into calculated fields and rule chains that raise alarms, with dashboards for SCADA control on top.",
+  "keys": {
+    "races": [
+      "industrial/scada",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "industrial/scada",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thingsboard/thingsboard",
+    "sha": "43adee4989940b39fe78d45081d0e75c5be79371",
+    "file_url": "https://raw.githubusercontent.com/thingsboard/thingsboard/43adee4989940b39fe78d45081d0e75c5be79371/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 22745,
+    "size_mb": 421,
+    "created_at": "2016-12-01T09:33:30Z",
+    "last_commit_at": "2026-11-27T10:23:46Z",
+    "releases": 99,
+    "tags": 99,
+    "archived": false,
+    "release": {
+      "tag": "v4.4.1",
+      "at": "2026-11-24T18:34:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "43adee4989940b39fe78d45081d0e75c5be79371",
+    "v": 4
+  },
+  "pinned_at": "2026-11-27T10:23:46Z"
+}

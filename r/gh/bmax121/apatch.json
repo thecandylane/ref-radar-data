@@ -1,0 +1,68 @@
+{
+  "id": "gh:bmax121/apatch",
+  "kind": "repo",
+  "url": "https://github.com/bmax121/APatch",
+  "title": "APatch",
+  "why": "Gives Android devices kernel-level root, with KPM modules that inject code through inline-hook and syscall-table-hook.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "systems/os"
+    ],
+    "lanes": [
+      "mobile/android",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bmax121/APatch",
+    "sha": "e5b8618de9679b98cdac2d8cc6778badf3371d4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/bmax121/APatch@e5b8618de9679b98cdac2d8cc6778badf3371d4a/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 8259,
+    "size_mb": 24,
+    "created_at": "2023-08-21T14:20:01Z",
+    "last_commit_at": "2026-11-29T09:49:46Z",
+    "releases": 49,
+    "tags": 57,
+    "archived": false,
+    "release": {
+      "tag": "11289",
+      "at": "2026-11-30T08:06:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e5b8618de9679b98cdac2d8cc6778badf3371d4a",
+    "v": 4
+  },
+  "pinned_at": "2026-11-29T09:49:46Z"
+}

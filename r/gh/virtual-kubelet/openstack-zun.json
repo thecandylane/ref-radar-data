@@ -1,0 +1,65 @@
+{
+  "id": "gh:virtual-kubelet/openstack-zun",
+  "kind": "repo",
+  "url": "https://github.com/virtual-kubelet/openstack-zun",
+  "title": "openstack-zun",
+  "why": "Runs Kubernetes pods as Zun containers on an OpenStack cloud, with Neutron ports so pods reach tenant networks.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/virtual-kubelet/openstack-zun",
+    "sha": "1d9e83b9f74f696c5cdaf20d7329155bd99902f9",
+    "file_url": "https://cdn.jsdelivr.net/gh/virtual-kubelet/openstack-zun@1d9e83b9f74f696c5cdaf20d7329155bd99902f9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 17,
+    "size_mb": 0,
+    "created_at": "2019-06-17T21:01:48Z",
+    "last_commit_at": "2025-12-18T06:47:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1d9e83b9f74f696c5cdaf20d7329155bd99902f9",
+    "v": 4
+  },
+  "pinned_at": "2025-12-18T06:47:55Z"
+}

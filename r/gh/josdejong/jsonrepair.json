@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4a80ed87fb1155db064945bc2aa4f6b4f4e89c27"
+  },
+  "id": "gh:josdejong/jsonrepair",
+  "kind": "repo",
+  "url": "https://github.com/josdejong/jsonrepair",
+  "title": "jsonrepair",
+  "why": "Repairs broken JSON such as missing quotes, trailing commas or truncated text, and its streaming API handles infinitely large documents.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/josdejong/jsonrepair",
+    "sha": "4a80ed87fb1155db064945bc2aa4f6b4f4e89c27",
+    "file_url": "https://cdn.jsdelivr.net/gh/josdejong/jsonrepair@4a80ed87fb1155db064945bc2aa4f6b4f4e89c27/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 2417,
+    "size_mb": 2,
+    "created_at": "2020-11-02T16:05:02Z",
+    "last_commit_at": "2026-07-03T17:43:47Z",
+    "releases": 0,
+    "tags": 43,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4a80ed87fb1155db064945bc2aa4f6b4f4e89c27",
+    "v": 4
+  },
+  "pinned_at": "2026-07-03T17:43:47Z"
+}

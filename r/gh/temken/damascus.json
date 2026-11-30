@@ -1,0 +1,83 @@
+{
+  "id": "gh:temken/damascus",
+  "kind": "repo",
+  "url": "https://github.com/temken/DaMaSCUS",
+  "title": "DaMaSCUS",
+  "why": "MC simulator of dark matter particles scattering off Earth nuclei, giving time-dependent rates for direct detection experiments.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/temken/DaMaSCUS",
+    "sha": "14be6907230e5ef1b93809a6fb5842330497a7a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/temken/DaMaSCUS@14be6907230e5ef1b93809a6fb5842330497a7a6/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 9,
+    "size_mb": 29,
+    "created_at": "2017-06-06T10:16:31Z",
+    "last_commit_at": "2021-07-01T14:07:04Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.1",
+      "at": "2020-03-25T13:26:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "14be6907230e5ef1b93809a6fb5842330497a7a6",
+    "v": 4
+  },
+  "pinned_at": "2021-07-01T14:07:04Z",
+  "papers": [
+    {
+      "id": "arxiv:1706.02249",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2004.01621",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

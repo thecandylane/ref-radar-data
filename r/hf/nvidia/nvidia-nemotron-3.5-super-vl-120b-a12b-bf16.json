@@ -1,0 +1,58 @@
+{
+  "id": "hf:nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-bf16",
+  "kind": "model",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+  "title": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+  "why": "Full-precision BF16 vision-language model, 120B total and 12B active parameters, meant for customization and domain adaptation.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "sha": "fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe",
+    "file_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/raw/fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 248932,
+    "created_at": "2026-10-12T15:32:06.000Z",
+    "last_commit_at": "2026-10-22T17:24:14.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 147,
+    "downloads_30d": 75706
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-22T17:24:14.000Z"
+}

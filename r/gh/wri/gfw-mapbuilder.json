@@ -1,0 +1,68 @@
+{
+  "id": "gh:wri/gfw-mapbuilder",
+  "kind": "repo",
+  "url": "https://github.com/wri/gfw-mapbuilder",
+  "title": "gfw-mapbuilder",
+  "why": "Assembles ArcGIS map layers for forest carbon and GLAD data, with legends, measuring and print or share options.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wri/gfw-mapbuilder",
+    "sha": "eb9554acceade7923352e8dfa692e15111085d80",
+    "file_url": "https://cdn.jsdelivr.net/gh/wri/gfw-mapbuilder@eb9554acceade7923352e8dfa692e15111085d80/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 36,
+    "size_mb": 63,
+    "created_at": "2016-03-04T20:08:54Z",
+    "last_commit_at": "2026-10-22T23:20:57Z",
+    "releases": 27,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.4",
+      "at": "2019-04-26T17:49:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "eb9554acceade7923352e8dfa692e15111085d80",
+    "v": 4
+  },
+  "pinned_at": "2026-10-22T23:20:57Z"
+}

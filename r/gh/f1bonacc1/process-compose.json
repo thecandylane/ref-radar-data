@@ -1,0 +1,70 @@
+{
+  "id": "gh:f1bonacc1/process-compose",
+  "kind": "repo",
+  "url": "https://github.com/F1bonacc1/process-compose",
+  "title": "process-compose",
+  "why": "Starts a set of local processes in dependency order, with restart rules, a terminal view and an API for controlling them.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/F1bonacc1/process-compose",
+    "sha": "190d0262d156e3727206cbacce38c03adf409450",
+    "file_url": "https://cdn.jsdelivr.net/gh/F1bonacc1/process-compose@190d0262d156e3727206cbacce38c03adf409450/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2966,
+    "size_mb": 10,
+    "created_at": "2022-04-05T20:40:27Z",
+    "last_commit_at": "2026-11-17T22:55:42Z",
+    "releases": 73,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v1.124.0",
+      "at": "2026-10-26T23:45:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "190d0262d156e3727206cbacce38c03adf409450",
+    "v": 4
+  },
+  "pinned_at": "2026-11-17T22:55:42Z"
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7862effd3a96b58b0ed59e3ccfc2d585f1acc173"
+  },
+  "id": "gh:lhear/simplexray",
+  "kind": "repo",
+  "url": "https://github.com/lhear/SimpleXray",
+  "title": "SimpleXray",
+  "why": "Android client for Xray proxy cores that runs a VPN service, imports configs from the clipboard and VLESS links, and shows traffic stats.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "mobile/android"
+    ],
+    "lanes": [
+      "infra/networking",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lhear/SimpleXray",
+    "sha": "7862effd3a96b58b0ed59e3ccfc2d585f1acc173",
+    "file_url": "https://cdn.jsdelivr.net/gh/lhear/SimpleXray@7862effd3a96b58b0ed59e3ccfc2d585f1acc173/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "MPL-2.0",
+    "stars": 351,
+    "size_mb": 7,
+    "created_at": "2025-05-20T17:02:19Z",
+    "last_commit_at": "2026-11-10T04:29:00Z",
+    "releases": 42,
+    "tags": 42,
+    "archived": false,
+    "release": {
+      "tag": "v1.10.21",
+      "at": "2026-11-10T04:29:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7862effd3a96b58b0ed59e3ccfc2d585f1acc173",
+    "v": 4
+  },
+  "pinned_at": "2026-11-10T04:29:00Z"
+}

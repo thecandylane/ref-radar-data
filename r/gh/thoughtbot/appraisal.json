@@ -1,0 +1,66 @@
+{
+  "id": "gh:thoughtbot/appraisal",
+  "kind": "repo",
+  "url": "https://github.com/thoughtbot/appraisal",
+  "title": "appraisal",
+  "why": "Runs a Ruby gem's test suite against several sets of dependency versions, each defined in an Appraisals file beside the Gemfile.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thoughtbot/appraisal",
+    "sha": "602cdd9b5f8cb8f36992733422f69312b172f427",
+    "file_url": "https://cdn.jsdelivr.net/gh/thoughtbot/appraisal@602cdd9b5f8cb8f36992733422f69312b172f427/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1324,
+    "size_mb": 0,
+    "created_at": "2010-11-11T20:50:44Z",
+    "last_commit_at": "2024-10-25T18:17:39Z",
+    "releases": 13,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2023-07-14T13:07:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "602cdd9b5f8cb8f36992733422f69312b172f427",
+    "v": 4
+  },
+  "pinned_at": "2024-10-25T18:17:39Z"
+}

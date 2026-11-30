@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:02f736983de79c1a0a9b4ce2c5521d3bcbc03ee9"
+  },
+  "id": "gh:abs2k12/cocoa",
+  "kind": "repo",
+  "url": "https://github.com/abs2k12/COCOA",
+  "title": "abs2k12/COCOA",
+  "why": "Turns MOCCA cluster snapshots into synthetic FITS images, then runs PSF photometry on them to recover star magnitudes.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/abs2k12/COCOA",
+    "sha": "02f736983de79c1a0a9b4ce2c5521d3bcbc03ee9",
+    "file_url": "https://cdn.jsdelivr.net/gh/abs2k12/COCOA@02f736983de79c1a0a9b4ce2c5521d3bcbc03ee9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 8,
+    "size_mb": 1,
+    "created_at": "2017-03-27T10:21:18Z",
+    "last_commit_at": "2018-03-09T11:50:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "02f736983de79c1a0a9b4ce2c5521d3bcbc03ee9",
+    "v": 4
+  },
+  "pinned_at": "2018-03-09T11:50:27Z",
+  "papers": [
+    {
+      "id": "arxiv:1703.09160",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

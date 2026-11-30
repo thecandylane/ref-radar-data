@@ -1,0 +1,80 @@
+{
+  "id": "gh:sthemonica/mum-xai",
+  "kind": "repo",
+  "url": "https://github.com/sthemonica/mum-xai",
+  "title": "mum-xai",
+  "why": "Runs Cellpose segmentation and ResNet50 or Swin classifiers on each cell, then draws Grad-CAM, Integrated Gradients or Occlusion heatmaps per cell.",
+  "keys": {
+    "races": [
+      "medicine/medical-imaging",
+      "ml/vision",
+      "medicine/clinical-ml"
+    ],
+    "lanes": [
+      "medicine/medical-imaging",
+      "ml/vision",
+      "medicine/clinical-ml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sthemonica/mum-xai",
+    "sha": "11cc2e00e0a4c7db6c289737b021458b8365ffeb",
+    "file_url": "https://cdn.jsdelivr.net/gh/sthemonica/mum-xai@11cc2e00e0a4c7db6c289737b021458b8365ffeb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2025-11-23T05:40:48Z",
+    "last_commit_at": "2025-11-23T14:39:11Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2025-11-23T14:43:13.000Z"
+    },
+    "doi": "10.5281/zenodo.17689404",
+    "citations": {
+      "count": 2,
+      "by": "DataCite",
+      "at": "2026-11-30"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "11cc2e00e0a4c7db6c289737b021458b8365ffeb",
+    "v": 4
+  },
+  "pinned_at": "2025-11-23T14:39:11Z"
+}

@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:896ec7c47f5e5d1e5aa1e4b260c4405328bf009d"
+  },
+  "id": "gh:facebookresearch/audiocraft",
+  "kind": "repo",
+  "url": "https://github.com/facebookresearch/audiocraft",
+  "title": "audiocraft",
+  "why": "Generates music and sound from text with MusicGen and AudioGen, and ships the training code for the EnCodec codec.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/facebookresearch/audiocraft",
+    "sha": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+    "file_url": "https://cdn.jsdelivr.net/gh/facebookresearch/audiocraft@896ec7c47f5e5d1e5aa1e4b260c4405328bf009d/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 23990,
+    "size_mb": 24,
+    "created_at": "2023-06-08T06:41:36Z",
+    "last_commit_at": "2025-03-13T16:01:11Z",
+    "releases": 0,
+    "tags": 6,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+    "v": 4
+  },
+  "pinned_at": "2025-03-13T16:01:11Z",
+  "papers": [
+    {
+      "id": "arxiv:2306.05284",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2301.11325",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

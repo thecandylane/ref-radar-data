@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:05612e87e6e92910d40d7214b70952b8434fef9b"
+  },
+  "id": "gh:burntsushi/rust-csv",
+  "kind": "repo",
+  "url": "https://github.com/BurntSushi/rust-csv",
+  "title": "rust-csv",
+  "why": "Reads and writes CSV rows in Rust and maps each record onto a Serde struct, so typed fields come straight from the header row.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BurntSushi/rust-csv",
+    "sha": "05612e87e6e92910d40d7214b70952b8434fef9b",
+    "file_url": "https://cdn.jsdelivr.net/gh/BurntSushi/rust-csv@05612e87e6e92910d40d7214b70952b8434fef9b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Unlicense",
+    "stars": 1968,
+    "size_mb": 3,
+    "created_at": "2014-03-22T06:58:51Z",
+    "last_commit_at": "2026-08-04T10:45:21Z",
+    "releases": 0,
+    "tags": 100,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "05612e87e6e92910d40d7214b70952b8434fef9b",
+    "v": 4
+  },
+  "pinned_at": "2026-08-04T10:45:21Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:fluent/fluentd",
+  "kind": "repo",
+  "url": "https://github.com/fluent/fluentd",
+  "title": "fluentd",
+  "why": "Collects events from various data sources and writes them to files, RDBMS, NoSQL, IaaS or SaaS targets.",
+  "keys": {
+    "races": [
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fluent/fluentd",
+    "sha": "ff61ae2ad39682de5dad5aa182c4ecea2987293d",
+    "file_url": "https://cdn.jsdelivr.net/gh/fluent/fluentd@ff61ae2ad39682de5dad5aa182c4ecea2987293d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "Apache-2.0",
+    "stars": 13630,
+    "size_mb": 21,
+    "created_at": "2011-06-19T08:41:40Z",
+    "last_commit_at": "2026-11-27T09:40:59Z",
+    "releases": 28,
+    "tags": 270,
+    "archived": false,
+    "release": {
+      "tag": "v1.20.1",
+      "at": "2026-10-26T04:56:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ff61ae2ad39682de5dad5aa182c4ecea2987293d",
+    "v": 4
+  },
+  "pinned_at": "2026-11-27T09:40:59Z"
+}

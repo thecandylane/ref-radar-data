@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ec855323df48712c71a01a7593da15fd1f0c89f3"
+  },
+  "id": "gh:automq/automq",
+  "kind": "repo",
+  "url": "https://github.com/AutoMQ/automq",
+  "title": "automq",
+  "why": "Kafka-compatible broker that keeps its log on S3, so brokers hold no state and can scale in seconds.",
+  "keys": {
+    "races": [
+      "data/queues",
+      "data/storage"
+    ],
+    "lanes": [
+      "data/queues",
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AutoMQ/automq",
+    "sha": "ec855323df48712c71a01a7593da15fd1f0c89f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/AutoMQ/automq@ec855323df48712c71a01a7593da15fd1f0c89f3/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 10938,
+    "size_mb": 170,
+    "created_at": "2023-08-17T07:50:13Z",
+    "last_commit_at": "2026-11-25T06:44:33Z",
+    "releases": 96,
+    "tags": 107,
+    "archived": false,
+    "release": {
+      "tag": "1.7.6-rc0",
+      "at": "2026-11-27T03:06:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ec855323df48712c71a01a7593da15fd1f0c89f3",
+    "v": 4
+  },
+  "pinned_at": "2026-11-25T06:44:33Z"
+}

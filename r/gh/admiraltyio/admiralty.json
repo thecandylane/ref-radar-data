@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0dd77710a4b7daecf4e3dd4e01357ffc632f8565"
+  },
+  "id": "gh:admiraltyio/admiralty",
+  "kind": "repo",
+  "url": "https://github.com/admiraltyio/admiralty",
+  "title": "admiralty",
+  "why": "Schedules Kubernetes workloads across several clusters with a set of controllers, formerly known as multicluster-scheduler.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/admiraltyio/admiralty",
+    "sha": "0dd77710a4b7daecf4e3dd4e01357ffc632f8565",
+    "file_url": "https://cdn.jsdelivr.net/gh/admiraltyio/admiralty@0dd77710a4b7daecf4e3dd4e01357ffc632f8565/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 737,
+    "size_mb": 29,
+    "created_at": "2018-12-10T06:18:42Z",
+    "last_commit_at": "2024-11-12T14:38:22Z",
+    "releases": 29,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2024-11-12T14:47:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0dd77710a4b7daecf4e3dd4e01357ffc632f8565",
+    "v": 4
+  },
+  "pinned_at": "2024-11-12T14:38:22Z"
+}

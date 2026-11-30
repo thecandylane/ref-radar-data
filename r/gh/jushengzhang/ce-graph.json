@@ -1,0 +1,62 @@
+{
+  "id": "gh:jushengzhang/ce-graph",
+  "kind": "repo",
+  "url": "https://github.com/jushengzhang/CE-Graph",
+  "title": "CE-Graph",
+  "why": "Refines an LLM workflow graph by clustering its failures, then grades each candidate with runners for GSM8K, MATH and HumanEval.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/optimization/harness-optimization"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jushengzhang/CE-Graph",
+    "sha": "2e48112f955b286c487ec7d772fff80dc5800c35",
+    "file_url": "https://cdn.jsdelivr.net/gh/jushengzhang/CE-Graph@2e48112f955b286c487ec7d772fff80dc5800c35/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 511,
+    "size_mb": 1,
+    "created_at": "2026-11-03T11:51:11Z",
+    "last_commit_at": "2026-11-03T12:06:41Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-11-03T11:53:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

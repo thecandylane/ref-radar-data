@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7411ef243490412f06b4c08148b80e410c4ef7bc"
+  },
+  "id": "gh:climateimpactlab/downscalecmip6",
+  "kind": "repo",
+  "url": "https://github.com/ClimateImpactLab/downscaleCMIP6",
+  "title": "downscaleCMIP6",
+  "why": "Argo workflows and validation notebooks behind daily 1/4-degree grids, built with quantile delta mapping and QPLAD downscaling.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ClimateImpactLab/downscaleCMIP6",
+    "sha": "7411ef243490412f06b4c08148b80e410c4ef7bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/ClimateImpactLab/downscaleCMIP6@7411ef243490412f06b4c08148b80e410c4ef7bc/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 154,
+    "size_mb": 87,
+    "created_at": "2017-08-11T22:28:22Z",
+    "last_commit_at": "2024-04-16T18:39:05Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2022-04-01T00:34:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7411ef243490412f06b4c08148b80e410c4ef7bc",
+    "v": 4
+  },
+  "pinned_at": "2024-04-16T18:39:05Z"
+}

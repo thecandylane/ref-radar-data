@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cf26c72b932933f41bcb58eeb56e52d12f9e0d6e"
+  },
+  "id": "gh:sethhall/zeek-log-all-http-headers",
+  "kind": "repo",
+  "url": "https://github.com/sethhall/zeek-log-all-http-headers",
+  "title": "zeek-log-all-http-headers",
+  "why": "Extends Zeek's HTTP log so every request header and its value is recorded, which helps when reviewing an incident.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sethhall/zeek-log-all-http-headers",
+    "sha": "cf26c72b932933f41bcb58eeb56e52d12f9e0d6e",
+    "file_url": "https://cdn.jsdelivr.net/gh/sethhall/zeek-log-all-http-headers@cf26c72b932933f41bcb58eeb56e52d12f9e0d6e/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-2-Clause",
+    "stars": 4,
+    "size_mb": 0,
+    "created_at": "2020-08-04T20:38:28Z",
+    "last_commit_at": "2020-08-04T20:43:18Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cf26c72b932933f41bcb58eeb56e52d12f9e0d6e",
+    "v": 4
+  },
+  "pinned_at": "2020-08-04T20:43:18Z"
+}

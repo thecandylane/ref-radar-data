@@ -1,0 +1,72 @@
+{
+  "id": "gh:cloudreve/cloudreve",
+  "kind": "repo",
+  "url": "https://github.com/cloudreve/cloudreve",
+  "title": "cloudreve",
+  "why": "Self-hosted file manager that stores uploads on Local, OneDrive, S3 and Aliyun OSS, with share links and WebDAV access.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudreve/cloudreve",
+    "sha": "f64017ed1479c536216834a569960d1e879abbd5",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudreve/cloudreve@f64017ed1479c536216834a569960d1e879abbd5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 29025,
+    "size_mb": 9,
+    "created_at": "2018-02-04T04:56:38Z",
+    "last_commit_at": "2026-11-27T07:12:36Z",
+    "releases": 82,
+    "tags": 84,
+    "archived": false,
+    "release": {
+      "tag": "4.19.1",
+      "at": "2026-09-18T12:44:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f64017ed1479c536216834a569960d1e879abbd5",
+    "v": 4
+  },
+  "pinned_at": "2026-11-27T07:12:36Z"
+}

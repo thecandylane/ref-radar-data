@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:428c7533ad252d76a6bd992601cccf463e1a22c4"
+  },
+  "id": "gh:juliaclimate/climatesatellite.jl",
+  "kind": "repo",
+  "url": "https://github.com/JuliaClimate/ClimateSatellite.jl",
+  "title": "ClimateSatellite.jl",
+  "why": "Downloads GPM and MIMIC precipitation and water vapour products, then cuts them to a GeoRegion and computes mean, maximum and minimum.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JuliaClimate/ClimateSatellite.jl",
+    "sha": "428c7533ad252d76a6bd992601cccf463e1a22c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/JuliaClimate/ClimateSatellite.jl@428c7533ad252d76a6bd992601cccf463e1a22c4/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "MIT",
+    "stars": 46,
+    "size_mb": 0,
+    "created_at": "2019-10-03T16:20:17Z",
+    "last_commit_at": "2021-10-30T18:53:02Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.3",
+      "at": "2020-10-20T00:30:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "428c7533ad252d76a6bd992601cccf463e1a22c4",
+    "v": 4
+  },
+  "pinned_at": "2021-10-30T18:53:02Z"
+}

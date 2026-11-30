@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0f8a12e8a651062fdee9c33a894bdccd3a8513f1"
+  },
+  "id": "gh:fishaudio/fish-speech",
+  "kind": "repo",
+  "url": "https://github.com/fishaudio/fish-speech",
+  "title": "fish-speech",
+  "why": "Open source text to speech with voice cloning from short reference audio, inline tags like [whisper] for emotion, and multi-speaker scenes.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fishaudio/fish-speech",
+    "sha": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1",
+    "file_url": "https://cdn.jsdelivr.net/gh/fishaudio/fish-speech@0f8a12e8a651062fdee9c33a894bdccd3a8513f1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 33925,
+    "size_mb": 32,
+    "created_at": "2023-10-10T03:16:51Z",
+    "last_commit_at": "2026-10-29T17:05:07Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.1",
+      "at": "2025-05-31T12:15:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1",
+    "v": 4
+  },
+  "pinned_at": "2026-10-29T17:05:07Z",
+  "papers": [
+    {
+      "id": "arxiv:2411.01156",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

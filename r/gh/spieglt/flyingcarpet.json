@@ -1,0 +1,66 @@
+{
+  "id": "gh:spieglt/flyingcarpet",
+  "kind": "repo",
+  "url": "https://github.com/spieglt/FlyingCarpet",
+  "title": "FlyingCarpet",
+  "why": "Sends files between phones and computers over ad hoc WiFi or a shared network, with each transfer encrypted by a Noise handshake.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spieglt/FlyingCarpet",
+    "sha": "0db145d494c6cbb0dcfbd17215a9317bd41f39ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/spieglt/FlyingCarpet@0db145d494c6cbb0dcfbd17215a9317bd41f39ff/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 5396,
+    "size_mb": 66,
+    "created_at": "2017-07-30T23:59:30Z",
+    "last_commit_at": "2026-10-24T03:29:55Z",
+    "releases": 19,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v10.0.0",
+      "at": "2026-07-26T23:57:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0db145d494c6cbb0dcfbd17215a9317bd41f39ff",
+    "v": 4
+  },
+  "pinned_at": "2026-10-24T03:29:55Z"
+}

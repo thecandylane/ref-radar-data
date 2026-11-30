@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/qwen3.8-2.4t-a95b-nvfp4-reap-25",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Qwen3.8-2.4T-A95B-NVFP4-REAP-25",
+  "title": "Qwen3.8-2.4T-A95B-NVFP4-REAP-25",
+  "why": "Qwen3.8 with 25% of experts pruned by REAP and FP4 weights, scoring 91.5 on GPQA Diamond against 92.6 unquantized.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Qwen3.8-2.4T-A95B-NVFP4-REAP-25",
+    "sha": "ffd43216ec90d80997c23671d303f3c5991947eb",
+    "file_url": "https://huggingface.co/RedHatAI/Qwen3.8-2.4T-A95B-NVFP4-REAP-25/raw/ffd43216ec90d80997c23671d303f3c5991947eb/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "size_mb": 1144180,
+    "created_at": "2026-08-19T14:49:21.000Z",
+    "last_commit_at": "2026-09-16T03:26:53.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 11,
+    "downloads_30d": 318
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-16T03:26:53.000Z"
+}

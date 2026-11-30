@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:83a102cc68a09d890cce3b6c2e5c14c49e6373a0"
+  },
+  "id": "gh:docker-archive/libcontainer",
+  "kind": "repo",
+  "url": "https://github.com/docker-archive/libcontainer",
+  "title": "libcontainer",
+  "why": "Archived Go container library whose README now sends contributors to runc for the libcontainer code.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/docker-archive/libcontainer",
+    "sha": "83a102cc68a09d890cce3b6c2e5c14c49e6373a0",
+    "file_url": "https://cdn.jsdelivr.net/gh/docker-archive/libcontainer@83a102cc68a09d890cce3b6c2e5c14c49e6373a0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1191,
+    "size_mb": 8,
+    "created_at": "2014-01-07T03:05:05Z",
+    "last_commit_at": "2015-07-01T16:42:09Z",
+    "releases": 0,
+    "tags": 11,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "83a102cc68a09d890cce3b6c2e5c14c49e6373a0",
+    "v": 4
+  },
+  "pinned_at": "2015-07-01T16:42:09Z"
+}

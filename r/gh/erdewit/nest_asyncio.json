@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6fd4dfd1283434816f86549c09e005949c8bbd49"
+  },
+  "id": "gh:erdewit/nest_asyncio",
+  "kind": "repo",
+  "url": "https://github.com/erdewit/nest_asyncio",
+  "title": "nest_asyncio",
+  "why": "Patches asyncio so asyncio.run and run_until_complete can nest, which clears the RuntimeError in Jupyter and web servers.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/erdewit/nest_asyncio",
+    "sha": "6fd4dfd1283434816f86549c09e005949c8bbd49",
+    "file_url": "https://cdn.jsdelivr.net/gh/erdewit/nest_asyncio@6fd4dfd1283434816f86549c09e005949c8bbd49/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-2-Clause",
+    "stars": 754,
+    "size_mb": 0,
+    "created_at": "2018-09-07T09:02:24Z",
+    "last_commit_at": "2024-01-21T14:25:05Z",
+    "releases": 2,
+    "tags": 15,
+    "archived": true,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2024-01-21T14:26:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6fd4dfd1283434816f86549c09e005949c8bbd49",
+    "v": 4
+  },
+  "pinned_at": "2024-01-21T14:25:05Z"
+}

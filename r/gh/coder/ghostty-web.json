@@ -1,0 +1,66 @@
+{
+  "id": "gh:coder/ghostty-web",
+  "kind": "repo",
+  "url": "https://github.com/coder/ghostty-web",
+  "title": "ghostty-web",
+  "why": "Draws Ghostty's terminal core in the browser through wasm, with a canvas renderer, link detection and a fit addon for resizing.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coder/ghostty-web",
+    "sha": "835eb2749f640a139693bb64fd67de3c1b50a598",
+    "file_url": "https://cdn.jsdelivr.net/gh/coder/ghostty-web@835eb2749f640a139693bb64fd67de3c1b50a598/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3086,
+    "size_mb": 5,
+    "created_at": "2025-11-10T18:24:06Z",
+    "last_commit_at": "2026-11-18T22:44:08Z",
+    "releases": 1,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2025-12-09T03:11:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "835eb2749f640a139693bb64fd67de3c1b50a598",
+    "v": 4
+  },
+  "pinned_at": "2026-11-18T22:44:08Z"
+}

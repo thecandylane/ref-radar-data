@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:694f9403120e83f48aef52a3c9b06e6bc19be1cc"
+  },
+  "id": "gh:serilog/serilog-enrichers-environment",
+  "kind": "repo",
+  "url": "https://github.com/serilog/serilog-enrichers-environment",
+  "title": "serilog-enrichers-environment",
+  "why": "Adds machine name, user name, environment name and any chosen variable to every Serilog log event, so logs show where they came from.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/serilog/serilog-enrichers-environment",
+    "sha": "694f9403120e83f48aef52a3c9b06e6bc19be1cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/serilog/serilog-enrichers-environment@694f9403120e83f48aef52a3c9b06e6bc19be1cc/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "Apache-2.0",
+    "stars": 96,
+    "size_mb": 0,
+    "created_at": "2016-03-09T06:12:24Z",
+    "last_commit_at": "2024-11-12T20:34:55Z",
+    "releases": 10,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.1",
+      "at": "2024-06-20T05:42:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "694f9403120e83f48aef52a3c9b06e6bc19be1cc",
+    "v": 4
+  },
+  "pinned_at": "2024-11-12T20:34:55Z"
+}

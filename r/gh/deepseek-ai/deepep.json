@@ -1,0 +1,78 @@
+{
+  "id": "gh:deepseek-ai/deepep",
+  "kind": "repo",
+  "url": "https://github.com/deepseek-ai/DeepEP",
+  "title": "DeepEP",
+  "why": "Moves mixture-of-experts tokens between GPUs with all-to-all dispatch and combine kernels tuned for NVLink and RDMA links.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/deepseek-ai/DeepEP",
+    "sha": "091d508330867de3e77c00c2c1afda14bb6e1219",
+    "file_url": "https://cdn.jsdelivr.net/gh/deepseek-ai/DeepEP@091d508330867de3e77c00c2c1afda14bb6e1219/{path}"
+  },
+  "facts": {
+    "lang": "Cuda",
+    "license": "MIT",
+    "stars": 10487,
+    "size_mb": 4,
+    "created_at": "2025-02-17T01:33:04Z",
+    "last_commit_at": "2026-11-27T09:01:24Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.1",
+      "at": "2025-09-16T01:48:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "091d508330867de3e77c00c2c1afda14bb6e1219",
+    "v": 4
+  },
+  "pinned_at": "2026-11-27T09:01:24Z",
+  "papers": [
+    {
+      "id": "arxiv:2606.04101",
+      "via": [
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2503.07137",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:awslabs/aidlc-workflows",
+  "kind": "repo",
+  "url": "https://github.com/awslabs/aidlc-workflows",
+  "title": "aidlc-workflows",
+  "why": "Steers Claude Code, Codex CLI, Cursor and other coding agents through 5 phases and 33 stages, with approval gates before each next step.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/skills/engineering-skills"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/awslabs/aidlc-workflows",
+    "sha": "6a43379ee68b2942df67b20cdc5fe97cd52f3e07",
+    "file_url": "https://cdn.jsdelivr.net/gh/awslabs/aidlc-workflows@6a43379ee68b2942df67b20cdc5fe97cd52f3e07/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT-0",
+    "stars": 6321,
+    "size_mb": 194,
+    "created_at": "2025-11-13T22:05:08Z",
+    "last_commit_at": "2026-11-30T06:12:02Z",
+    "releases": 89,
+    "tags": 99,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.5",
+      "at": "2026-11-25T06:43:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6a43379ee68b2942df67b20cdc5fe97cd52f3e07",
+    "v": 4
+  },
+  "pins_before": [
+    "229c9e5872dfdf56e9a52d7d7d1bb1116bc63c73"
+  ],
+  "pinned_at": "2026-11-30T06:12:02Z"
+}

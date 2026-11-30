@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a4551f9442183bb572b23e9c2d362e2d34420d3a"
+  },
+  "id": "gh:geoschem/geos-chem",
+  "kind": "repo",
+  "url": "https://github.com/geoschem/geos-chem",
+  "title": "geos-chem",
+  "why": "Sets up and archives GEOS-Chem run directories, then reports CH4 lifetimes against OH from its metrics script, so a run's chemistry can be checked.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/geoschem/geos-chem",
+    "sha": "a4551f9442183bb572b23e9c2d362e2d34420d3a",
+    "file_url": "https://cdn.jsdelivr.net/gh/geoschem/geos-chem@a4551f9442183bb572b23e9c2d362e2d34420d3a/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 243,
+    "size_mb": 103,
+    "created_at": "2018-06-19T16:55:12Z",
+    "last_commit_at": "2026-09-15T14:24:57Z",
+    "releases": 69,
+    "tags": 561,
+    "archived": false,
+    "release": {
+      "tag": "14.8.0",
+      "at": "2026-09-15T15:08:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a4551f9442183bb572b23e9c2d362e2d34420d3a",
+    "v": 4
+  },
+  "pinned_at": "2026-09-15T14:24:57Z"
+}

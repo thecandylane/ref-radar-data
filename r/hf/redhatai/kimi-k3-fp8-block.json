@@ -1,0 +1,60 @@
+{
+  "id": "hf:redhatai/kimi-k3-fp8-block",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Kimi-K3-FP8-BLOCK",
+  "title": "Kimi-K3-FP8-BLOCK",
+  "why": "FP8 weights and activations for Kimi-K3, ready for vLLM, with the card's LLM Compressor script showing how it was quantized without calibration data.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Kimi-K3-FP8-BLOCK",
+    "sha": "6409c37cf440abeb76f0b44ab4fb7db8c8bccb4b",
+    "file_url": "https://huggingface.co/RedHatAI/Kimi-K3-FP8-BLOCK/raw/6409c37cf440abeb76f0b44ab4fb7db8c8bccb4b/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 2820005,
+    "created_at": "2026-07-27T23:42:03.000Z",
+    "last_commit_at": "2026-09-16T02:59:41.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 13,
+    "downloads_30d": 231
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-16T02:59:41.000Z"
+}

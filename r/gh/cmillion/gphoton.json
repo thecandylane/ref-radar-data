@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0471f608e19cd56efcd834478c62ef369a099d91"
+  },
+  "id": "gh:cmillion/gphoton",
+  "kind": "repo",
+  "url": "https://github.com/cmillion/gPhoton",
+  "title": "gPhoton",
+  "why": "Pulls GALEX photon events for short time-domain photometry, though its maintainers now point users to gPhoton2 instead.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/datasets"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cmillion/gPhoton",
+    "sha": "0471f608e19cd56efcd834478c62ef369a099d91",
+    "file_url": "https://cdn.jsdelivr.net/gh/cmillion/gPhoton@0471f608e19cd56efcd834478c62ef369a099d91/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "size_mb": 375,
+    "created_at": "2014-03-05T15:25:40Z",
+    "last_commit_at": "2025-02-13T07:21:59Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.28.4",
+      "at": "2017-03-20T16:46:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0471f608e19cd56efcd834478c62ef369a099d91",
+    "v": 4
+  },
+  "pinned_at": "2025-02-13T07:21:59Z",
+  "papers": [
+    {
+      "id": "arxiv:1609.09492",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

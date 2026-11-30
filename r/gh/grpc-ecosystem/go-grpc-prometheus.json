@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a5446fa2489078304671617eeebd4c5e457dcf07"
+  },
+  "id": "gh:grpc-ecosystem/go-grpc-prometheus",
+  "kind": "repo",
+  "url": "https://github.com/grpc-ecosystem/go-grpc-prometheus",
+  "title": "go-grpc-prometheus",
+  "why": "Archived Go interceptors that export gRPC server and client latency and status counts to Prometheus, superseded by go-grpc-middleware.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/grpc-ecosystem/go-grpc-prometheus",
+    "sha": "a5446fa2489078304671617eeebd4c5e457dcf07",
+    "file_url": "https://cdn.jsdelivr.net/gh/grpc-ecosystem/go-grpc-prometheus@a5446fa2489078304671617eeebd4c5e457dcf07/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1334,
+    "size_mb": 0,
+    "created_at": "2016-05-13T12:45:02Z",
+    "last_commit_at": "2023-04-05T09:31:42Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": true,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2018-06-04T12:33:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a5446fa2489078304671617eeebd4c5e457dcf07",
+    "v": 4
+  },
+  "pinned_at": "2023-04-05T09:31:42Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:nttcom/zeek-parser-cclinkienoip",
+  "kind": "repo",
+  "url": "https://github.com/nttcom/zeek-parser-CCLinkIENoIP",
+  "title": "zeek-parser-CCLinkIENoIP",
+  "why": "Zeek plugin that parses CC-Link IE Field, Control and TSN frames from pcap files into cclink-ie logs.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nttcom/zeek-parser-CCLinkIENoIP",
+    "sha": "e497ab9172ba563897d1873d095f4d5705b4a4a3",
+    "file_url": "https://cdn.jsdelivr.net/gh/nttcom/zeek-parser-CCLinkIENoIP@e497ab9172ba563897d1873d095f4d5705b4a4a3/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-2-Clause",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2023-11-06T08:03:25Z",
+    "last_commit_at": "2026-10-30T10:35:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e497ab9172ba563897d1873d095f4d5705b4a4a3",
+    "v": 4
+  },
+  "pinned_at": "2026-10-30T10:35:02Z"
+}

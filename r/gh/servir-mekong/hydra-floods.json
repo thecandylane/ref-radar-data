@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3e36c19b6c4ee6b0706e9901ada43e4319e33fa4"
+  },
+  "id": "gh:servir-mekong/hydra-floods",
+  "kind": "repo",
+  "url": "https://github.com/Servir-Mekong/hydra-floods",
+  "title": "hydra-floods",
+  "why": "Python package that maps surface water from Sentinel-1 radar with Edge Otsu thresholding, run on Earth Engine servers.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Servir-Mekong/hydra-floods",
+    "sha": "3e36c19b6c4ee6b0706e9901ada43e4319e33fa4",
+    "file_url": "https://cdn.jsdelivr.net/gh/Servir-Mekong/hydra-floods@3e36c19b6c4ee6b0706e9901ada43e4319e33fa4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 189,
+    "size_mb": 68,
+    "created_at": "2018-06-10T22:16:12Z",
+    "last_commit_at": "2025-07-18T18:11:15Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v2023.10.14",
+      "at": "2023-10-14T21:15:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "3e36c19b6c4ee6b0706e9901ada43e4319e33fa4",
+    "v": 4
+  },
+  "pinned_at": "2025-07-18T18:11:15Z"
+}

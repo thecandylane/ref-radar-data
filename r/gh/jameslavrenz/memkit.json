@@ -1,0 +1,68 @@
+{
+  "id": "gh:jameslavrenz/memkit",
+  "kind": "repo",
+  "url": "https://github.com/jameslavrenz/memkit",
+  "title": "memkit",
+  "why": "Arena and pool allocators with ring, queue and hash containers for microcontrollers, and a C API for C callers.",
+  "keys": {
+    "races": [
+      "systems/memory",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "systems/memory",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jameslavrenz/memkit",
+    "sha": "9318690cb0639c6c6d8485984c08a807f05b8af6",
+    "file_url": "https://cdn.jsdelivr.net/gh/jameslavrenz/memkit@9318690cb0639c6c6d8485984c08a807f05b8af6/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 56,
+    "size_mb": 0,
+    "created_at": "2026-06-27T15:47:14Z",
+    "last_commit_at": "2026-10-25T18:01:48Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.4",
+      "at": "2026-06-29T21:35:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9318690cb0639c6c6d8485984c08a807f05b8af6",
+    "v": 4
+  },
+  "pinned_at": "2026-10-25T18:01:48Z"
+}

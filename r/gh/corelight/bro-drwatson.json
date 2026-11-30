@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:aaaa331334ba60fcfdb61909a628ebea5fefd05e"
+  },
+  "id": "gh:corelight/bro-drwatson",
+  "kind": "repo",
+  "url": "https://github.com/corelight/bro-drwatson",
+  "title": "bro-drwatson",
+  "why": "Parses Watson StageOne messages sent unencrypted over HTTP into crash and platform logs for Bro.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/corelight/bro-drwatson",
+    "sha": "aaaa331334ba60fcfdb61909a628ebea5fefd05e",
+    "file_url": "https://cdn.jsdelivr.net/gh/corelight/bro-drwatson@aaaa331334ba60fcfdb61909a628ebea5fefd05e/{path}"
+  },
+  "facts": {
+    "lang": "Bro",
+    "license": "BSD-3-Clause",
+    "stars": 3,
+    "size_mb": 0,
+    "created_at": "2017-02-07T22:03:14Z",
+    "last_commit_at": "2017-07-15T07:48:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "aaaa331334ba60fcfdb61909a628ebea5fefd05e",
+    "v": 4
+  },
+  "pinned_at": "2017-07-15T07:48:59Z"
+}

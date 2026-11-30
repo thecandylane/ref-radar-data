@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0d20b91d124b5a9987d40392b5e3463d78f1f894"
+  },
+  "id": "gh:cloudtostreet/modis_globalflooddatabase",
+  "kind": "repo",
+  "url": "https://github.com/cloudtostreet/MODIS_GlobalFloodDatabase",
+  "title": "MODIS_GlobalFloodDatabase",
+  "why": "Maps flood events from Landsat imagery in Google Earth Engine, then estimates population exposed per country and event.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudtostreet/MODIS_GlobalFloodDatabase",
+    "sha": "0d20b91d124b5a9987d40392b5e3463d78f1f894",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudtostreet/MODIS_GlobalFloodDatabase@0d20b91d124b5a9987d40392b5e3463d78f1f894/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 122,
+    "size_mb": 7,
+    "created_at": "2021-04-23T18:06:02Z",
+    "last_commit_at": "2021-09-08T15:23:09Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2021-04-23T18:13:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0d20b91d124b5a9987d40392b5e3463d78f1f894",
+    "v": 4
+  },
+  "pinned_at": "2021-09-08T15:23:09Z"
+}

@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:258f692992dd8fb30509dab369176e1f4910cd05"
+  },
+  "id": "gh:astrostat/bascs",
+  "kind": "repo",
+  "url": "https://github.com/astrostat/BASCS",
+  "title": "BASCS",
+  "why": "Bayesian sampler that splits close astronomical sources apart by estimating how many there are along with their spatial and spectral traits.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/astrostat/BASCS",
+    "sha": "258f692992dd8fb30509dab369176e1f4910cd05",
+    "file_url": "https://cdn.jsdelivr.net/gh/astrostat/BASCS@258f692992dd8fb30509dab369176e1f4910cd05/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2015-05-13T20:33:15Z",
+    "last_commit_at": "2020-02-08T02:33:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "258f692992dd8fb30509dab369176e1f4910cd05",
+    "v": 4
+  },
+  "pinned_at": "2020-02-08T02:33:56Z",
+  "papers": [
+    {
+      "id": "arxiv:1411.7447",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

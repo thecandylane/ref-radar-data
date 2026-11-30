@@ -1,0 +1,66 @@
+{
+  "id": "gh:telegram-sms/telegram-sms",
+  "kind": "repo",
+  "url": "https://github.com/telegram-sms/telegram-sms",
+  "title": "telegram-sms",
+  "why": "Forwards incoming SMS and call notices from an Android phone to a Telegram bot, and takes remote commands back by chat.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/telegram-sms/telegram-sms",
+    "sha": "7e5fdc5437c0710c8376a367660398907885e87a",
+    "file_url": "https://cdn.jsdelivr.net/gh/telegram-sms/telegram-sms@7e5fdc5437c0710c8376a367660398907885e87a/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "BSD-3-Clause",
+    "stars": 1973,
+    "size_mb": 5,
+    "created_at": "2018-10-04T06:05:28Z",
+    "last_commit_at": "2026-08-12T08:47:55Z",
+    "releases": 29,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "master-44d30487-202101171529",
+      "at": "2021-01-17T15:30:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7e5fdc5437c0710c8376a367660398907885e87a",
+    "v": 4
+  },
+  "pinned_at": "2026-08-12T08:47:55Z"
+}

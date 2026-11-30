@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e6864c4a33a934bcef61308d0c47e4c76d98c7ca"
+  },
+  "id": "gh:krisrs1128/glacier_mapping",
+  "kind": "repo",
+  "url": "https://github.com/krisrs1128/glacier_mapping",
+  "title": "glacier_mapping",
+  "why": "Trains a U-Net with dropout to segment debris and ice glaciers from Landsat 7 tiles sliced into 512x512 patches.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "ml/vision",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/krisrs1128/glacier_mapping",
+    "sha": "e6864c4a33a934bcef61308d0c47e4c76d98c7ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/krisrs1128/glacier_mapping@e6864c4a33a934bcef61308d0c47e4c76d98c7ca/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 45,
+    "size_mb": 4,
+    "created_at": "2019-10-09T19:22:19Z",
+    "last_commit_at": "2023-05-27T14:33:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e6864c4a33a934bcef61308d0c47e4c76d98c7ca",
+    "v": 4
+  },
+  "pinned_at": "2023-05-27T14:33:23Z"
+}

@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d9e41aac89fd00b3d71497fddb287b7f24613712"
+  },
+  "id": "gh:index-tts/index-tts",
+  "kind": "repo",
+  "url": "https://github.com/index-tts/index-tts",
+  "title": "index-tts",
+  "why": "Clones a voice from one reference audio clip, then speaks text with emotion control, speaking speed control and pronunciation control set per call.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/index-tts/index-tts",
+    "sha": "d9e41aac89fd00b3d71497fddb287b7f24613712",
+    "file_url": "https://cdn.jsdelivr.net/gh/index-tts/index-tts@d9e41aac89fd00b3d71497fddb287b7f24613712/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 25356,
+    "size_mb": 37,
+    "created_at": "2025-02-06T04:08:05Z",
+    "last_commit_at": "2026-09-29T16:06:52Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2026-08-13T10:55:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d9e41aac89fd00b3d71497fddb287b7f24613712",
+    "v": 4
+  },
+  "pinned_at": "2026-09-29T16:06:52Z",
+  "papers": [
+    {
+      "id": "arxiv:2502.05512",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

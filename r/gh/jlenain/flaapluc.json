@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:281f31dfeba2fc6f772bf21791cc59b2d2190c65"
+  },
+  "id": "gh:jlenain/flaapluc",
+  "kind": "repo",
+  "url": "https://github.com/jlenain/flaapluc",
+  "title": "flaapluc",
+  "why": "Builds quick Fermi-LAT light curves over a 1 degree aperture and mails a plot when flux passes your trigger threshold.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jlenain/flaapluc",
+    "sha": "281f31dfeba2fc6f772bf21791cc59b2d2190c65",
+    "file_url": "https://cdn.jsdelivr.net/gh/jlenain/flaapluc@281f31dfeba2fc6f772bf21791cc59b2d2190c65/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 9,
+    "size_mb": 2,
+    "created_at": "2016-04-06T15:37:29Z",
+    "last_commit_at": "2026-05-04T09:06:56Z",
+    "releases": 9,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "2.0.1",
+      "at": "2022-09-23T11:33:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "281f31dfeba2fc6f772bf21791cc59b2d2190c65",
+    "v": 4
+  },
+  "pinned_at": "2026-05-04T09:06:56Z"
+}

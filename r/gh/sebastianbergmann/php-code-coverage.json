@@ -1,0 +1,65 @@
+{
+  "id": "gh:sebastianbergmann/php-code-coverage",
+  "kind": "repo",
+  "url": "https://github.com/sebastianbergmann/php-code-coverage",
+  "title": "php-code-coverage",
+  "why": "Collects PHP coverage data during a test run and renders it as OpenClover XML, from live runs or serialized files.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sebastianbergmann/php-code-coverage",
+    "sha": "d1932d4a2759690e88b4564317f5a8932ae1789c",
+    "file_url": "https://cdn.jsdelivr.net/gh/sebastianbergmann/php-code-coverage@d1932d4a2759690e88b4564317f5a8932ae1789c/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "BSD-3-Clause",
+    "stars": 8924,
+    "size_mb": 356,
+    "created_at": "2009-05-28T16:01:43Z",
+    "last_commit_at": "2026-11-29T23:04:08Z",
+    "releases": 75,
+    "tags": 290,
+    "archived": false,
+    "release": {
+      "tag": "14.5.2",
+      "at": "2026-11-09T05:25:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d1932d4a2759690e88b4564317f5a8932ae1789c",
+    "v": 4
+  }
+}

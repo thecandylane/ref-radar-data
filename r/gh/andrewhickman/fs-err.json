@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c1d41344bd76ff9465a50947dbdb852abb45de47"
+  },
+  "id": "gh:andrewhickman/fs-err",
+  "kind": "repo",
+  "url": "https://github.com/andrewhickman/fs-err",
+  "title": "fs-err",
+  "why": "Wraps the file system calls so each error names the path it failed on, with async tokio versions of the same operations.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/andrewhickman/fs-err",
+    "sha": "c1d41344bd76ff9465a50947dbdb852abb45de47",
+    "file_url": "https://cdn.jsdelivr.net/gh/andrewhickman/fs-err@c1d41344bd76ff9465a50947dbdb852abb45de47/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 177,
+    "size_mb": 0,
+    "created_at": "2020-02-02T22:11:23Z",
+    "last_commit_at": "2026-10-04T10:37:32Z",
+    "releases": 0,
+    "tags": 26,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c1d41344bd76ff9465a50947dbdb852abb45de47",
+    "v": 4
+  },
+  "pinned_at": "2026-10-04T10:37:32Z"
+}

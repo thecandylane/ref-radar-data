@@ -1,0 +1,59 @@
+{
+  "id": "hf:qwen/qwen3.8-flash-next",
+  "kind": "model",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+  "title": "Qwen3.8-Flash-Next",
+  "why": "Open-weight preview of Qwen Sparse Attention and n-gram embeddings, aimed at long-context and agentic workloads with a 1M-token extension.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+    "sha": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+    "file_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/812d96e10a0dd82b69d749e68693698cf6c36daa/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 360065,
+    "created_at": "2026-08-24T08:24:59.000Z",
+    "last_commit_at": "2026-11-07T04:42:40.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 7678,
+    "downloads_30d": 725546,
+    "gated": "auto"
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-07T04:42:40.000Z"
+}

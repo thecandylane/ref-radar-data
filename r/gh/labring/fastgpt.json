@@ -1,0 +1,78 @@
+{
+  "id": "gh:labring/fastgpt",
+  "kind": "repo",
+  "url": "https://github.com/labring/FastGPT",
+  "title": "FastGPT",
+  "why": "Knowledge base with chunk-level edits and an MCP-capable Flow editor, so agent apps chain retrieval and tools without custom glue code.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms",
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/labring/FastGPT",
+    "sha": "f1cd13682883f4f0d3d14d0d6b64e81c23273728",
+    "file_url": "https://raw.githubusercontent.com/labring/FastGPT/f1cd13682883f4f0d3d14d0d6b64e81c23273728/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 30123,
+    "size_mb": 551,
+    "created_at": "2023-02-23T16:53:25Z",
+    "last_commit_at": "2026-11-30T10:23:28Z",
+    "releases": 282,
+    "tags": 330,
+    "archived": false,
+    "release": {
+      "tag": "v4.17.6",
+      "at": "2026-11-26T13:02:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f1cd13682883f4f0d3d14d0d6b64e81c23273728",
+    "v": 4
+  },
+  "pins_before": [
+    "e5e0c34c85b925c9957773caa995ef690d6ee6b0"
+  ],
+  "pinned_at": "2026-11-30T10:23:28Z"
+}

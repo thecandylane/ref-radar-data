@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cc4694cf1a951df5d18814e5fde3fefddc9f4f7d"
+  },
+  "id": "gh:iancze/psoap",
+  "kind": "repo",
+  "url": "https://github.com/iancze/PSOAP",
+  "title": "PSOAP",
+  "why": "Infers stellar orbits and spectra together with Gaussian processes, giving template-free radial velocities for spectroscopic binaries.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iancze/PSOAP",
+    "sha": "cc4694cf1a951df5d18814e5fde3fefddc9f4f7d",
+    "file_url": "https://cdn.jsdelivr.net/gh/iancze/PSOAP@cc4694cf1a951df5d18814e5fde3fefddc9f4f7d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 33,
+    "size_mb": 55,
+    "created_at": "2016-10-08T04:37:44Z",
+    "last_commit_at": "2017-11-13T18:49:27Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cc4694cf1a951df5d18814e5fde3fefddc9f4f7d",
+    "v": 4
+  },
+  "pinned_at": "2017-11-13T18:49:27Z",
+  "papers": [
+    {
+      "id": "arxiv:1702.05652",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

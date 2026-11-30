@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e94a390f9f086aa3164b95f41037ab784501d093"
+  },
+  "id": "gh:pyronear/pyro-risks",
+  "kind": "repo",
+  "url": "https://github.com/pyronear/pyro-risks",
+  "title": "pyro-risks",
+  "why": "Pulls NASA FIRMS fire detections, GWIS FWI and ERA5 weather into local datasets for wildfire forecasting models.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pyronear/pyro-risks",
+    "sha": "e94a390f9f086aa3164b95f41037ab784501d093",
+    "file_url": "https://cdn.jsdelivr.net/gh/pyronear/pyro-risks@e94a390f9f086aa3164b95f41037ab784501d093/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "stars": 27,
+    "size_mb": 28,
+    "created_at": "2020-09-30T17:19:23Z",
+    "last_commit_at": "2024-08-19T16:19:27Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2020-12-24T16:05:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e94a390f9f086aa3164b95f41037ab784501d093",
+    "v": 4
+  },
+  "pinned_at": "2024-08-19T16:19:27Z"
+}

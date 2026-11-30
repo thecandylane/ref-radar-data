@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8c88b78817eb4442665f477efec9fe14ea9176bb"
+  },
+  "id": "gh:metal-sn/pymcz",
+  "kind": "repo",
+  "url": "https://github.com/metal-sn/pyMCZ",
+  "title": "pyMCZ",
+  "why": "Estimates metallicity from strong-line flux measurements with Monte Carlo samples, giving confidence regions for each object.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/metal-sn/pyMCZ",
+    "sha": "8c88b78817eb4442665f477efec9fe14ea9176bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/metal-sn/pyMCZ@8c88b78817eb4442665f477efec9fe14ea9176bb/{path}"
+  },
+  "facts": {
+    "lang": "TeX",
+    "license": "MIT",
+    "stars": 9,
+    "size_mb": 46,
+    "created_at": "2015-05-20T18:43:54Z",
+    "last_commit_at": "2018-07-18T16:03:45Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.5",
+      "at": "2017-01-26T18:19:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8c88b78817eb4442665f477efec9fe14ea9176bb",
+    "v": 4
+  },
+  "pinned_at": "2018-07-18T16:03:45Z",
+  "papers": [
+    {
+      "id": "arxiv:1505.06213",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

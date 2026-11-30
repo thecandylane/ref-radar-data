@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6cb51eb77730572ba610fcf1bf2f24a0f202d451"
+  },
+  "id": "gh:nlog/nlog.extensions.logging",
+  "kind": "repo",
+  "url": "https://github.com/NLog/NLog.Extensions.Logging",
+  "title": "NLog.Extensions.Logging",
+  "why": "Plugs NLog into the Microsoft logging and hosting APIs, adding JSON console layouts and span IDs.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NLog/NLog.Extensions.Logging",
+    "sha": "6cb51eb77730572ba610fcf1bf2f24a0f202d451",
+    "file_url": "https://cdn.jsdelivr.net/gh/NLog/NLog.Extensions.Logging@6cb51eb77730572ba610fcf1bf2f24a0f202d451/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "BSD-2-Clause",
+    "stars": 407,
+    "size_mb": 2,
+    "created_at": "2016-01-19T22:18:30Z",
+    "last_commit_at": "2026-11-14T00:15:30Z",
+    "releases": 86,
+    "tags": 90,
+    "archived": false,
+    "release": {
+      "tag": "v6.3.0",
+      "at": "2026-11-10T21:56:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6cb51eb77730572ba610fcf1bf2f24a0f202d451",
+    "v": 4
+  },
+  "pinned_at": "2026-11-14T00:15:30Z"
+}

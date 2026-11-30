@@ -1,0 +1,65 @@
+{
+  "id": "gh:zu1k/http-proxy-ipv6-pool",
+  "kind": "repo",
+  "url": "https://github.com/zu1k/http-proxy-ipv6-pool",
+  "title": "http-proxy-ipv6-pool",
+  "why": "Local HTTP proxy that gives each outgoing request its own IPv6 address from a routed subnet, with ndppd answering NDP for it.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zu1k/http-proxy-ipv6-pool",
+    "sha": "04e872d08e2d883670291a88a083b9ac27dd4eec",
+    "file_url": "https://cdn.jsdelivr.net/gh/zu1k/http-proxy-ipv6-pool@04e872d08e2d883670291a88a083b9ac27dd4eec/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 635,
+    "size_mb": 0,
+    "created_at": "2022-05-07T06:02:56Z",
+    "last_commit_at": "2024-01-04T11:47:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "04e872d08e2d883670291a88a083b9ac27dd4eec",
+    "v": 4
+  },
+  "pinned_at": "2024-01-04T11:47:49Z"
+}

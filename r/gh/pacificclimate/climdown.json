@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:385cecfea36ada09b7f3688678e6b2bd9663a5d1"
+  },
+  "id": "gh:pacificclimate/climdown",
+  "kind": "repo",
+  "url": "https://github.com/pacificclimate/ClimDown",
+  "title": "ClimDown",
+  "why": "Downscales coarse climate model output to a regional grid through the BCCAQ steps CA, CI, QDM and rerank.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pacificclimate/ClimDown",
+    "sha": "385cecfea36ada09b7f3688678e6b2bd9663a5d1",
+    "file_url": "https://cdn.jsdelivr.net/gh/pacificclimate/ClimDown@385cecfea36ada09b7f3688678e6b2bd9663a5d1/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 70,
+    "size_mb": 2,
+    "created_at": "2015-09-11T21:49:43Z",
+    "last_commit_at": "2025-12-12T16:36:36Z",
+    "releases": 5,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "2.0.0",
+      "at": "2025-12-12T16:48:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "385cecfea36ada09b7f3688678e6b2bd9663a5d1",
+    "v": 4
+  },
+  "pinned_at": "2025-12-12T16:36:36Z"
+}

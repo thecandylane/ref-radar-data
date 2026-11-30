@@ -1,0 +1,58 @@
+{
+  "id": "gh:hynek/argon2-cffi-bindings",
+  "kind": "repo",
+  "url": "https://github.com/hynek/argon2-cffi-bindings",
+  "title": "argon2-cffi-bindings",
+  "why": "Wraps Argon2 hashing in cffi bindings, so Python callers get native password hashing without writing C.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hynek/argon2-cffi-bindings",
+    "sha": "6a265b376d83f3af0f13a54f8f290456db8e74b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/hynek/argon2-cffi-bindings@6a265b376d83f3af0f13a54f8f290456db8e74b6/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 0,
+    "created_at": "2021-11-27T09:15:15Z",
+    "last_commit_at": "2026-11-13T07:24:29Z",
+    "releases": 3,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "26.2.0",
+      "at": "2026-11-13T07:49:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

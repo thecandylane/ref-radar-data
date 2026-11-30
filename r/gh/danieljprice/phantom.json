@@ -1,0 +1,127 @@
+{
+  "id": "gh:danieljprice/phantom",
+  "kind": "repo",
+  "url": "https://github.com/danieljprice/phantom",
+  "title": "phantom",
+  "why": "Runs astrophysics simulations written in Fortran, with Python readers for its dumps and plotting plus galaxy setup scripts.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/danieljprice/phantom",
+    "sha": "376b69b3830654506adc1d291e55f90719fb0a01",
+    "file_url": "https://cdn.jsdelivr.net/gh/danieljprice/phantom@376b69b3830654506adc1d291e55f90719fb0a01/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 170,
+    "size_mb": 62,
+    "created_at": "2020-05-31T23:30:43Z",
+    "last_commit_at": "2026-11-30T07:22:36Z",
+    "releases": 7,
+    "tags": 477,
+    "archived": false,
+    "release": {
+      "tag": "v2026.0.1",
+      "at": "2026-05-13T01:57:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "376b69b3830654506adc1d291e55f90719fb0a01",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2410.18521",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2311.06182",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2304.09786",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2302.03411",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2205.08784",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2111.13741",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2111.08065",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2108.00878",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2107.13566",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2103.16213",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

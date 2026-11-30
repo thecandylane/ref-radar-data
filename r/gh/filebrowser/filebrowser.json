@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:833d908884d5c801f30f5c098d7977177eb3a36b"
+  },
+  "id": "gh:filebrowser/filebrowser",
+  "kind": "repo",
+  "url": "https://github.com/filebrowser/filebrowser",
+  "title": "filebrowser",
+  "why": "Serves a directory for upload, delete and preview through a web UI, but it is archived with no security fixes, so read its exposure notes first.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/filebrowser/filebrowser",
+    "sha": "833d908884d5c801f30f5c098d7977177eb3a36b",
+    "file_url": "https://cdn.jsdelivr.net/gh/filebrowser/filebrowser@833d908884d5c801f30f5c098d7977177eb3a36b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 35824,
+    "size_mb": 24,
+    "created_at": "2015-09-11T21:21:58Z",
+    "last_commit_at": "2026-07-28T05:53:06Z",
+    "releases": 157,
+    "tags": 212,
+    "archived": true,
+    "release": {
+      "tag": "v2.63.23",
+      "at": "2026-07-27T20:03:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "833d908884d5c801f30f5c098d7977177eb3a36b",
+    "v": 4
+  },
+  "pinned_at": "2026-07-28T05:53:06Z"
+}

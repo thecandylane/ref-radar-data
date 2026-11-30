@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d84edf4a030e06f8e4aeb9a7a681e1b5b0f85e56"
+  },
+  "id": "gh:o2sh/onefetch",
+  "kind": "repo",
+  "url": "https://github.com/o2sh/onefetch",
+  "title": "onefetch",
+  "why": "Prints a repo summary in the terminal with language stats, authors and commit counts, and works fully offline.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/o2sh/onefetch",
+    "sha": "d84edf4a030e06f8e4aeb9a7a681e1b5b0f85e56",
+    "file_url": "https://cdn.jsdelivr.net/gh/o2sh/onefetch@d84edf4a030e06f8e4aeb9a7a681e1b5b0f85e56/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 12093,
+    "size_mb": 32,
+    "created_at": "2018-09-14T18:51:00Z",
+    "last_commit_at": "2026-11-29T19:51:10Z",
+    "releases": 62,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "3.3.0",
+      "at": "2026-11-21T20:03:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d84edf4a030e06f8e4aeb9a7a681e1b5b0f85e56",
+    "v": 4
+  }
+}

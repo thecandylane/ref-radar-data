@@ -1,0 +1,68 @@
+{
+  "id": "gh:traccar/traccar-manager",
+  "kind": "repo",
+  "url": "https://github.com/traccar/traccar-manager",
+  "title": "traccar-manager",
+  "why": "Mobile client for a Traccar tracking server, wrapping its web interface in a webview with saved tokens and notifications.",
+  "keys": {
+    "races": [
+      "logistics/fleet-freight",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "logistics/fleet-freight",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/traccar/traccar-manager",
+    "sha": "32bbc6b0d70b43d0f966ab1f3983a21366743331",
+    "file_url": "https://cdn.jsdelivr.net/gh/traccar/traccar-manager@32bbc6b0d70b43d0f966ab1f3983a21366743331/{path}"
+  },
+  "facts": {
+    "lang": "Dart",
+    "license": "Apache-2.0",
+    "stars": 115,
+    "size_mb": 1,
+    "created_at": "2025-05-20T13:49:04Z",
+    "last_commit_at": "2026-10-30T00:42:21Z",
+    "releases": 35,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v6.2.4",
+      "at": "2026-10-26T01:36:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "32bbc6b0d70b43d0f966ab1f3983a21366743331",
+    "v": 4
+  },
+  "pinned_at": "2026-10-30T00:42:21Z"
+}

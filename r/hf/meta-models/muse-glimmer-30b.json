@@ -1,0 +1,62 @@
+{
+  "id": "hf:meta-models/muse-glimmer-30b",
+  "kind": "model",
+  "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+  "title": "Muse-Glimmer-30B",
+  "why": "A 30B model tuned for local agent loops with tool calls and failure recovery, quantized to about 4-bit to fit a 24 GB device.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+    "sha": "1297fd7dfeac4598948a5d15886968435c81c2b7",
+    "file_url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/raw/1297fd7dfeac4598948a5d15886968435c81c2b7/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 59582,
+    "created_at": "2026-08-09T17:51:35.000Z",
+    "last_commit_at": "2026-11-18T23:58:48.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 2186,
+    "downloads_30d": 146719
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-18T23:58:48.000Z"
+}

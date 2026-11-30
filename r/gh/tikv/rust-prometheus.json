@@ -1,0 +1,63 @@
+{
+  "id": "gh:tikv/rust-prometheus",
+  "kind": "repo",
+  "url": "https://github.com/tikv/rust-prometheus",
+  "title": "rust-prometheus",
+  "why": "Rust client for Prometheus metrics, with optional features for process metrics, push metrics and protobuf, ported from the Go client.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tikv/rust-prometheus",
+    "sha": "81514180fc47ed387d20140119b97c33495f85fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/tikv/rust-prometheus@81514180fc47ed387d20140119b97c33495f85fe/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1181,
+    "size_mb": 1,
+    "created_at": "2016-08-11T02:06:25Z",
+    "last_commit_at": "2025-10-17T13:22:22Z",
+    "releases": 0,
+    "tags": 17,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "81514180fc47ed387d20140119b97c33495f85fe",
+    "v": 4
+  },
+  "pinned_at": "2025-10-17T13:22:22Z"
+}

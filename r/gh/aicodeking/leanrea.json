@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:09ba4aa0217f82cd880f855a60b877f59f39b22b"
+  },
+  "id": "gh:aicodeking/leanrea",
+  "kind": "repo",
+  "url": "https://github.com/aicodeking/leanrea",
+  "title": "leanrea",
+  "why": "Benchmark helpers that probe a context setup and list MCP servers by sending requests and reading replies.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aicodeking/leanrea",
+    "sha": "09ba4aa0217f82cd880f855a60b877f59f39b22b",
+    "file_url": "https://cdn.jsdelivr.net/gh/aicodeking/leanrea@09ba4aa0217f82cd880f855a60b877f59f39b22b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4632,
+    "size_mb": 0,
+    "created_at": "2026-10-17T02:53:24Z",
+    "last_commit_at": "2026-10-17T03:26:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "09ba4aa0217f82cd880f855a60b877f59f39b22b",
+    "v": 4
+  },
+  "pinned_at": "2026-10-17T03:26:06Z"
+}

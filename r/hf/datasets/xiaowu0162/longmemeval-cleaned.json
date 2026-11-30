@@ -1,0 +1,56 @@
+{
+  "id": "hf:datasets/xiaowu0162/longmemeval-cleaned",
+  "kind": "dataset",
+  "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+  "title": "longmemeval-cleaned",
+  "why": "Replaces LongMemEval with the noisy history sessions removed, so answer correctness is not interfered with by distractor history.",
+  "keys": {
+    "races": [
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "sha": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+    "file_url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/raw/98d7416c24c778c2fee6e6f3006e7a073259d48f/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 3030,
+    "created_at": "2025-09-19T23:03:26.000Z",
+    "last_commit_at": "2025-09-19T23:48:16.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 40,
+    "downloads_30d": 33543
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-09-19T23:48:16.000Z"
+}

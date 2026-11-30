@@ -1,0 +1,64 @@
+{
+  "id": "gh:volatilityfoundation/volatility3-test-data",
+  "kind": "repo",
+  "url": "https://github.com/volatilityfoundation/volatility3-test-data",
+  "title": "volatility3-test-data",
+  "why": "Memory images and symbol packs that regression-test volatility3, with digests to verify each one before a run.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/volatilityfoundation/volatility3-test-data",
+    "sha": "1cd2df00a1a286c0948e09b220dc8c550f057d27",
+    "file_url": "https://cdn.jsdelivr.net/gh/volatilityfoundation/volatility3-test-data@1cd2df00a1a286c0948e09b220dc8c550f057d27/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2024-12-18T20:34:29Z",
+    "last_commit_at": "2026-03-12T21:07:31Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.1",
+      "at": "2026-03-12T22:18:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1cd2df00a1a286c0948e09b220dc8c550f057d27",
+    "v": 4
+  },
+  "pinned_at": "2026-03-12T21:07:31Z"
+}

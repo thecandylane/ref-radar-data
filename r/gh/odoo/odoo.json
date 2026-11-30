@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:599423c9973e54c4403b4401a3f3048e09a6c00e"
+  },
+  "id": "gh:odoo/odoo",
+  "kind": "repo",
+  "url": "https://github.com/odoo/odoo",
+  "title": "odoo",
+  "why": "Open source business apps such as CRM, warehouse management and billing, which combine into one ERP when installed together.",
+  "keys": {
+    "races": [
+      "finance/accounting",
+      "sales/crm",
+      "logistics/warehouse",
+      "hr/hris"
+    ],
+    "lanes": [
+      "finance/accounting",
+      "sales/crm",
+      "logistics/warehouse",
+      "hr/hris"
+    ],
+    "capabilities": [
+      "finance/accounting/erp"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/odoo/odoo",
+    "sha": "599423c9973e54c4403b4401a3f3048e09a6c00e",
+    "file_url": "https://raw.githubusercontent.com/odoo/odoo/599423c9973e54c4403b4401a3f3048e09a6c00e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 56208,
+    "size_mb": 18245,
+    "created_at": "2014-05-13T15:38:58Z",
+    "last_commit_at": "2026-11-30T07:17:22Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "599423c9973e54c4403b4401a3f3048e09a6c00e",
+    "v": 4
+  },
+  "pins_before": [
+    "f4c36c3f59a31fa01e6bf6f47e479caec95f13d1"
+  ],
+  "pinned_at": "2026-11-30T07:17:22Z"
+}

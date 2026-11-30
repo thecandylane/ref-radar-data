@@ -1,0 +1,64 @@
+{
+  "id": "gh:abetlen/llama-cpp-python",
+  "kind": "repo",
+  "url": "https://github.com/abetlen/llama-cpp-python",
+  "title": "llama-cpp-python",
+  "why": "Runs gguf models from Python behind an OpenAI-style completion API, and can pull them straight from Hugging Face.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/abetlen/llama-cpp-python",
+    "sha": "77fbb5d7190149d20870cd8d73646a5df3e72b05",
+    "file_url": "https://cdn.jsdelivr.net/gh/abetlen/llama-cpp-python@77fbb5d7190149d20870cd8d73646a5df3e72b05/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 10702,
+    "size_mb": 4,
+    "created_at": "2023-03-23T09:30:33Z",
+    "last_commit_at": "2026-11-23T10:08:23Z",
+    "releases": 518,
+    "tags": 551,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.38-hip-radeon",
+      "at": "2026-11-23T12:28:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "77fbb5d7190149d20870cd8d73646a5df3e72b05",
+    "v": 4
+  },
+  "pinned_at": "2026-11-23T10:08:23Z"
+}

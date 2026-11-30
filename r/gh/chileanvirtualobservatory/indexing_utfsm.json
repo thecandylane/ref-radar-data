@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:750ef2e9e1a30661e0bf3117014073a8a7a385b4"
+  },
+  "id": "gh:chileanvirtualobservatory/indexing_utfsm",
+  "kind": "repo",
+  "url": "https://github.com/ChileanVirtualObservatory/indexing_utfsm",
+  "title": "indexing_utfsm",
+  "why": "Detects ROI regions in spectral cubes with Gaussian mix segmentation, then writes the objects to a PostgreSQL database.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/databases"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ChileanVirtualObservatory/indexing_utfsm",
+    "sha": "750ef2e9e1a30661e0bf3117014073a8a7a385b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/ChileanVirtualObservatory/indexing_utfsm@750ef2e9e1a30661e0bf3117014073a8a7a385b4/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2014-07-15T15:18:44Z",
+    "last_commit_at": "2015-04-21T17:15:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "750ef2e9e1a30661e0bf3117014073a8a7a385b4",
+    "v": 4
+  },
+  "pinned_at": "2015-04-21T17:15:11Z"
+}

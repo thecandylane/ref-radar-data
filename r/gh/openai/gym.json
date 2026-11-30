@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bc212954b6713d5db303b3ead124de6cba66063e"
+  },
+  "id": "gh:openai/gym",
+  "kind": "repo",
+  "url": "https://github.com/openai/gym",
+  "title": "gym",
+  "why": "Original Gym API for reinforcement learning environments; future updates moved to Gymnasium, a drop in replacement.",
+  "keys": {
+    "races": [
+      "agents/optimization"
+    ],
+    "lanes": [
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openai/gym",
+    "sha": "bc212954b6713d5db303b3ead124de6cba66063e",
+    "file_url": "https://cdn.jsdelivr.net/gh/openai/gym@bc212954b6713d5db303b3ead124de6cba66063e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 37236,
+    "size_mb": 7,
+    "created_at": "2016-04-27T14:59:16Z",
+    "last_commit_at": "2026-03-26T23:13:24Z",
+    "releases": 19,
+    "tags": 56,
+    "archived": true,
+    "release": {
+      "tag": "0.26.2",
+      "at": "2022-10-04T16:39:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "bc212954b6713d5db303b3ead124de6cba66063e",
+    "v": 4
+  },
+  "pinned_at": "2026-03-26T23:13:24Z",
+  "papers": [
+    {
+      "id": "arxiv:1606.01540",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

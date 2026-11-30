@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/kimi-k3-nvfp4",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Kimi-K3-NVFP4",
+  "title": "Kimi-K3-NVFP4",
+  "why": "NVFP4 MoE expert quantization of Kimi-K3 for vLLM, with GPQA Diamond recovery at 97.33% of the unquantized score.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Kimi-K3-NVFP4",
+    "sha": "13fd4e58db6abe84bd75aecd055b7e18057cf607",
+    "file_url": "https://huggingface.co/RedHatAI/Kimi-K3-NVFP4/raw/13fd4e58db6abe84bd75aecd055b7e18057cf607/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 1646198,
+    "created_at": "2026-07-30T13:31:14.000Z",
+    "last_commit_at": "2026-09-16T02:35:14.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 13,
+    "downloads_30d": 528
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-16T02:35:14.000Z"
+}

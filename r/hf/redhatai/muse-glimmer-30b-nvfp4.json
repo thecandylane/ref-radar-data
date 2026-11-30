@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/muse-glimmer-30b-nvfp4",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-NVFP4",
+  "title": "Muse-Glimmer-30B-NVFP4",
+  "why": "NVFP4 build of a 30B Muse-Glimmer model that keeps GPQA-Diamond and SWE-bench scores close to its BF16 base.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-NVFP4",
+    "sha": "403f780a4d35194b7230bc2d809effa3c147f407",
+    "file_url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-NVFP4/raw/403f780a4d35194b7230bc2d809effa3c147f407/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 23409,
+    "created_at": "2026-08-10T22:23:41.000Z",
+    "last_commit_at": "2026-11-19T10:14:50.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 20,
+    "downloads_30d": 1755
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T10:14:50.000Z"
+}

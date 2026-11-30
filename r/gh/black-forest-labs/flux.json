@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:802fb4713906133fcbd0d8dc5351620ca4773036"
+  },
+  "id": "gh:black-forest-labs/flux",
+  "kind": "repo",
+  "url": "https://github.com/black-forest-labs/flux",
+  "title": "flux",
+  "why": "Minimal inference code for running FLUX.1 open-weight models to generate and edit images, with a TensorRT install path.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/black-forest-labs/flux",
+    "sha": "802fb4713906133fcbd0d8dc5351620ca4773036",
+    "file_url": "https://cdn.jsdelivr.net/gh/black-forest-labs/flux@802fb4713906133fcbd0d8dc5351620ca4773036/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 26088,
+    "size_mb": 37,
+    "created_at": "2024-08-01T09:04:19Z",
+    "last_commit_at": "2025-07-31T13:29:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "802fb4713906133fcbd0d8dc5351620ca4773036",
+    "v": 4
+  },
+  "pinned_at": "2025-07-31T13:29:34Z",
+  "papers": [
+    {
+      "id": "arxiv:2506.15742",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2409.00587",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

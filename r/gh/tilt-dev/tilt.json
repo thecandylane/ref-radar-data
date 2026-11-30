@@ -1,0 +1,81 @@
+{
+  "id": "gh:tilt-dev/tilt",
+  "kind": "repo",
+  "url": "https://github.com/tilt-dev/tilt",
+  "title": "tilt",
+  "why": "Watches source files and rebuilds container images on each change, so a microservice cluster stays current while you edit.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "dev-tools/build",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "dev-tools/build",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tilt-dev/tilt",
+    "sha": "e7d7f750d71ae651f9969f0b8c4c6e5146ff20bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/tilt-dev/tilt@e7d7f750d71ae651f9969f0b8c4c6e5146ff20bd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 10149,
+    "size_mb": 114,
+    "created_at": "2018-08-07T16:00:26Z",
+    "last_commit_at": "2026-11-30T04:08:24Z",
+    "releases": 266,
+    "tags": 268,
+    "archived": false,
+    "release": {
+      "tag": "v0.37.9",
+      "at": "2026-11-14T01:42:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e7d7f750d71ae651f9969f0b8c4c6e5146ff20bd",
+    "v": 4
+  },
+  "pins_before": [
+    "5f4a7cba3dedf74ff26a79631cf9f380f12186c6"
+  ],
+  "pinned_at": "2026-11-30T04:08:24Z"
+}

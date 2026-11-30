@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/muse-glimmer-30b-fp8-block",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-FP8-block",
+  "title": "Muse-Glimmer-30B-FP8-block",
+  "why": "FP8 quantized Muse-Glimmer-30B checkpoint for vLLM, with tool calling enabled and about 50% less disk and GPU memory.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-FP8-block",
+    "sha": "024ba7df2e23285cdb72616eb624c5b514ebceb1",
+    "file_url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-FP8-block/raw/024ba7df2e23285cdb72616eb624c5b514ebceb1/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 34421,
+    "created_at": "2026-08-10T13:26:57.000Z",
+    "last_commit_at": "2026-11-19T10:14:45.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 13,
+    "downloads_30d": 10817
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T10:14:45.000Z"
+}

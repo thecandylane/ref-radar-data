@@ -1,0 +1,66 @@
+{
+  "id": "gh:microsoft/winget-cli",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/winget-cli",
+  "title": "winget-cli",
+  "why": "Installs and updates Windows apps from one command line, with PowerShell cmdlets and a COM API for scripts that manage packages.",
+  "keys": {
+    "races": [
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/winget-cli",
+    "sha": "79d6f1924963b3faf0360184a585c6db4b5d3492",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/winget-cli@79d6f1924963b3faf0360184a585c6db4b5d3492/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 26660,
+    "size_mb": 46,
+    "created_at": "2019-07-16T22:16:49Z",
+    "last_commit_at": "2026-11-26T01:06:00Z",
+    "releases": 139,
+    "tags": 144,
+    "archived": false,
+    "release": {
+      "tag": "v1.29.380",
+      "at": "2026-09-21T18:45:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "79d6f1924963b3faf0360184a585c6db4b5d3492",
+    "v": 4
+  },
+  "pinned_at": "2026-11-26T01:06:00Z"
+}

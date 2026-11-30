@@ -1,0 +1,62 @@
+{
+  "id": "gh:knurling-rs/defmt",
+  "kind": "repo",
+  "url": "https://github.com/knurling-rs/defmt",
+  "title": "defmt",
+  "why": "Logging for firmware where a decoder on the host formats each frame, so the device sends only compact encoded bytes.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/knurling-rs/defmt",
+    "sha": "f63c59985837f835a34ee4584398e4eafe63bd6f",
+    "file_url": "https://cdn.jsdelivr.net/gh/knurling-rs/defmt@f63c59985837f835a34ee4584398e4eafe63bd6f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1252,
+    "size_mb": 3,
+    "created_at": "2020-07-24T16:04:15Z",
+    "last_commit_at": "2026-11-23T18:08:32Z",
+    "releases": 24,
+    "tags": 161,
+    "archived": false,
+    "release": {
+      "tag": "defmt-v1.2.0",
+      "at": "2026-10-15T15:00:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f63c59985837f835a34ee4584398e4eafe63bd6f",
+    "v": 4
+  },
+  "pinned_at": "2026-11-23T18:08:32Z"
+}

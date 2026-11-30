@@ -1,0 +1,59 @@
+{
+  "id": "gh:memcached/memcached",
+  "kind": "repo",
+  "url": "https://github.com/memcached/memcached",
+  "title": "memcached",
+  "why": "Keeps key/value pairs in RAM across a distributed system, with non-blocking network I/O and no disk, so cache lookups stay quick.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/memcached/memcached",
+    "sha": "9169bcaacbb2a11859fe6a7fc3a370a1385bf9a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/memcached/memcached@9169bcaacbb2a11859fe6a7fc3a370a1385bf9a2/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-3-Clause",
+    "stars": 14316,
+    "size_mb": 6,
+    "created_at": "2009-04-24T23:34:25Z",
+    "last_commit_at": "2026-11-28T22:43:15Z",
+    "releases": 0,
+    "tags": 136,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9169bcaacbb2a11859fe6a7fc3a370a1385bf9a2",
+    "v": 4
+  },
+  "pinned_at": "2026-11-28T22:43:15Z"
+}

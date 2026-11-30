@@ -1,0 +1,61 @@
+{
+  "id": "gh:larhope/ollama-benchmark",
+  "kind": "repo",
+  "url": "https://github.com/LarHope/ollama-benchmark",
+  "title": "ollama-benchmark",
+  "why": "Measures prompt and generation tokens per second for each local Ollama model, then prints a comparison table side by side.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LarHope/ollama-benchmark",
+    "sha": "239f347a0fb6b2a4a9cfa8e9ccd80c387c5db8b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/LarHope/ollama-benchmark@239f347a0fb6b2a4a9cfa8e9ccd80c387c5db8b0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 175,
+    "size_mb": 0,
+    "created_at": "2025-02-16T03:00:51Z",
+    "last_commit_at": "2026-03-30T04:48:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "239f347a0fb6b2a4a9cfa8e9ccd80c387c5db8b0",
+    "v": 4
+  },
+  "pinned_at": "2026-03-30T04:48:01Z"
+}

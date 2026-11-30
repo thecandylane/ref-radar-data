@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ce7f52673f4b104fc5adb4037d12fd72057bf601"
+  },
+  "id": "gh:musevlt/zap",
+  "kind": "repo",
+  "url": "https://github.com/musevlt/zap",
+  "title": "zap",
+  "why": "Strips sky subtraction residuals from MUSE datacubes using PCA, and can also serve as a complete sky subtraction step.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/musevlt/zap",
+    "sha": "ce7f52673f4b104fc5adb4037d12fd72057bf601",
+    "file_url": "https://cdn.jsdelivr.net/gh/musevlt/zap@ce7f52673f4b104fc5adb4037d12fd72057bf601/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 10,
+    "size_mb": 4,
+    "created_at": "2017-08-31T15:42:10Z",
+    "last_commit_at": "2026-07-30T10:11:37Z",
+    "releases": 2,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "2.2",
+      "at": "2026-07-30T10:13:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ce7f52673f4b104fc5adb4037d12fd72057bf601",
+    "v": 4
+  },
+  "pinned_at": "2026-07-30T10:11:37Z"
+}

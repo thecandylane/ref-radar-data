@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:992309c0aa19845960228f880013d4685fde93b5"
+  },
+  "id": "gh:open-llm-vtuber/open-llm-vtuber",
+  "kind": "repo",
+  "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+  "title": "Open-LLM-VTuber",
+  "why": "Talks to any LLM by voice with interruption and a Live2D avatar, and runs as a transparent desktop pet on Windows, macOS or Linux.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents",
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+    "sha": "992309c0aa19845960228f880013d4685fde93b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/Open-LLM-VTuber/Open-LLM-VTuber@992309c0aa19845960228f880013d4685fde93b5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 15077,
+    "size_mb": 46,
+    "created_at": "2023-11-24T04:55:43Z",
+    "last_commit_at": "2026-05-15T07:18:03Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.1",
+      "at": "2025-08-26T08:47:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "992309c0aa19845960228f880013d4685fde93b5",
+    "v": 4
+  },
+  "pinned_at": "2026-05-15T07:18:03Z"
+}

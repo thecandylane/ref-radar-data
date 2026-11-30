@@ -1,0 +1,60 @@
+{
+  "id": "hf:redhatai/glm-5.3-mxfp4xfp8",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/GLM-5.3-MXFP4xFP8",
+  "title": "GLM-5.3-MXFP4xFP8",
+  "why": "Quantized GLM-5.3 mixing MXFP4 and FP8 weights to average ~4.5 bits per parameter, for serving with vLLM.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/GLM-5.3-MXFP4xFP8",
+    "sha": "a5cf19303e5c601a574a406e30eeba9edaf33863",
+    "file_url": "https://huggingface.co/RedHatAI/GLM-5.3-MXFP4xFP8/raw/a5cf19303e5c601a574a406e30eeba9edaf33863/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 415444,
+    "created_at": "2026-09-16T20:57:26.000Z",
+    "last_commit_at": "2026-10-22T14:05:18.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 4,
+    "downloads_30d": 340
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-22T14:05:18.000Z"
+}

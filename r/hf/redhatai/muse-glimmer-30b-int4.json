@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/muse-glimmer-30b-int4",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-INT4",
+  "title": "Muse-Glimmer-30B-INT4",
+  "why": "Weight-only INT4 Muse-Glimmer-30B for vLLM with activations left at original precision, about 75% smaller than BF16.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-INT4",
+    "sha": "5314cf0b8432743a749f7b56bc9a939167f9833f",
+    "file_url": "https://huggingface.co/RedHatAI/Muse-Glimmer-30B-INT4/raw/5314cf0b8432743a749f7b56bc9a939167f9833f/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 22229,
+    "created_at": "2026-08-11T18:38:23.000Z",
+    "last_commit_at": "2026-11-19T10:14:48.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 8,
+    "downloads_30d": 1446
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T10:14:48.000Z"
+}

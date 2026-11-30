@@ -1,0 +1,66 @@
+{
+  "id": "gh:secfoo-com/secfoo",
+  "kind": "repo",
+  "url": "https://github.com/secfoo-com/secfoo",
+  "title": "secfoo",
+  "why": "Runs coding agents over a repo and skills folder, then exports findings to SARIF with cost and token counts.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/agent-security/skill-scanning",
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/secfoo-com/secfoo",
+    "sha": "20544daa8dc5431b219f8cd7162e7e3dd5e243b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/secfoo-com/secfoo@20544daa8dc5431b219f8cd7162e7e3dd5e243b9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1080,
+    "size_mb": 6,
+    "created_at": "2026-08-23T16:15:08Z",
+    "last_commit_at": "2026-11-29T11:06:30Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.1",
+      "at": "2026-11-15T13:23:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

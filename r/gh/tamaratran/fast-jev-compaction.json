@@ -1,0 +1,68 @@
+{
+  "id": "gh:tamaratran/fast-jev-compaction",
+  "kind": "repo",
+  "url": "https://github.com/tamaratran/fast-jev-compaction",
+  "title": "fast-jev-compaction",
+  "why": "Batches questions about old tool calls to decide which results to keep or drop, so long sessions stay within the token budget.",
+  "keys": {
+    "races": [
+      "agents/context",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/context",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/context/context-compaction",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tamaratran/fast-jev-compaction",
+    "sha": "e3f262a7f4d42bd8dd32ced30d26176f7cb545b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/tamaratran/fast-jev-compaction@e3f262a7f4d42bd8dd32ced30d26176f7cb545b0/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 8033,
+    "size_mb": 0,
+    "created_at": "2026-09-17T05:57:20Z",
+    "last_commit_at": "2026-09-17T22:29:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e3f262a7f4d42bd8dd32ced30d26176f7cb545b0",
+    "v": 4
+  },
+  "pinned_at": "2026-09-17T22:29:18Z"
+}

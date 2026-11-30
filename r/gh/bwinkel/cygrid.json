@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f05bb6eb534819f58ede9194d7eb6c9785b096a1"
+  },
+  "id": "gh:bwinkel/cygrid",
+  "kind": "repo",
+  "url": "https://github.com/bwinkel/cygrid",
+  "title": "cygrid",
+  "why": "Resamples spectra onto a regular FITS data cube using Gaussian kernels, conserves flux, and keeps a low memory footprint.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bwinkel/cygrid",
+    "sha": "f05bb6eb534819f58ede9194d7eb6c9785b096a1",
+    "file_url": "https://cdn.jsdelivr.net/gh/bwinkel/cygrid@f05bb6eb534819f58ede9194d7eb6c9785b096a1/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "none",
+    "stars": 36,
+    "size_mb": 115,
+    "created_at": "2016-02-29T19:47:51Z",
+    "last_commit_at": "2024-10-15T07:29:35Z",
+    "releases": 0,
+    "tags": 16,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f05bb6eb534819f58ede9194d7eb6c9785b096a1",
+    "v": 4
+  },
+  "pinned_at": "2024-10-15T07:29:35Z",
+  "papers": [
+    {
+      "id": "arxiv:1604.06667",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

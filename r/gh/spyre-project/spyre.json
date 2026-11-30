@@ -1,0 +1,70 @@
+{
+  "id": "gh:spyre-project/spyre",
+  "kind": "repo",
+  "url": "https://github.com/spyre-project/spyre",
+  "title": "spyre",
+  "why": "Sweeps files, running processes and system state with YARA rules, and writes any hits to a report for an analyst to read.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spyre-project/spyre",
+    "sha": "e99f283ec2216069fa61c25c8d8c8af4ac90da3b",
+    "file_url": "https://cdn.jsdelivr.net/gh/spyre-project/spyre@e99f283ec2216069fa61c25c8d8c8af4ac90da3b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "LGPL-3.0",
+    "stars": 185,
+    "size_mb": 0,
+    "created_at": "2018-05-28T19:07:13Z",
+    "last_commit_at": "2026-10-25T13:21:29Z",
+    "releases": 9,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.4",
+      "at": "2021-10-25T15:08:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-11-29T12:53:00.367Z"
+  }
+}

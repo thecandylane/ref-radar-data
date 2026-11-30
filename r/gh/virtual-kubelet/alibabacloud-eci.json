@@ -1,0 +1,65 @@
+{
+  "id": "gh:virtual-kubelet/alibabacloud-eci",
+  "kind": "repo",
+  "url": "https://github.com/virtual-kubelet/alibabacloud-eci",
+  "title": "alibabacloud-eci",
+  "why": "Virtual-kubelet provider that schedules pods from a Kubernetes cluster onto Alibaba Cloud ECI, so containers run without managing servers.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/virtual-kubelet/alibabacloud-eci",
+    "sha": "633a6061f1f06fd4048876c9e279e81415b6fd59",
+    "file_url": "https://cdn.jsdelivr.net/gh/virtual-kubelet/alibabacloud-eci@633a6061f1f06fd4048876c9e279e81415b6fd59/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 60,
+    "size_mb": 0,
+    "created_at": "2019-06-14T19:51:06Z",
+    "last_commit_at": "2020-01-13T17:48:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "633a6061f1f06fd4048876c9e279e81415b6fd59",
+    "v": 4
+  },
+  "pinned_at": "2020-01-13T17:48:11Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "gh:j0lt-github/react2shell-burp",
+  "kind": "repo",
+  "url": "https://github.com/j0lt-github/react2shell-burp",
+  "title": "react2shell-burp",
+  "why": "Burp extension that passively and actively scans RSC requests for flagged issues, with an optional collaborator callback to confirm blind hits.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/j0lt-github/react2shell-burp",
+    "sha": "09f02fecf6449a42c5201e52ae576d71a3f969c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/j0lt-github/react2shell-burp@09f02fecf6449a42c5201e52ae576d71a3f969c1/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "none",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2025-12-11T22:05:27Z",
+    "last_commit_at": "2026-10-18T19:45:32Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.2",
+      "at": "2026-10-18T19:48:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-11-29T13:56:39.892Z"
+  }
+}

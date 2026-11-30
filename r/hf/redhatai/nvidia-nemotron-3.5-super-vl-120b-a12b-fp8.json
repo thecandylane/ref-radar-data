@@ -1,0 +1,58 @@
+{
+  "id": "hf:redhatai/nvidia-nemotron-3.5-super-vl-120b-a12b-fp8",
+  "kind": "model",
+  "url": "https://huggingface.co/RedHatAI/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-FP8",
+  "title": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-FP8",
+  "why": "FP8 build of the 120B vision model, prepared for vLLM serving with MTP decoding and an llm-compressor script that rebuilds it.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/RedHatAI/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-FP8",
+    "sha": "38effd54b334bfda8fce082f4290aa56d86b7533",
+    "file_url": "https://huggingface.co/RedHatAI/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-FP8/raw/38effd54b334bfda8fce082f4290aa56d86b7533/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 219525,
+    "created_at": "2026-10-08T18:57:51.000Z",
+    "last_commit_at": "2026-10-15T11:25:53.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 7,
+    "downloads_30d": 886
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-15T11:25:53.000Z"
+}

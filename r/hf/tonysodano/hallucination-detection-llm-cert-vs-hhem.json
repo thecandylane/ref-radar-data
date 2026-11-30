@@ -1,0 +1,60 @@
+{
+  "id": "hf:tonysodano/hallucination-detection-llm-cert-vs-hhem",
+  "kind": "model",
+  "url": "https://huggingface.co/tonysodano/Hallucination-Detection-LLM-CERT-vs-HHEM",
+  "title": "Hallucination-Detection-LLM-CERT-vs-HHEM",
+  "why": "Compares an embedding distance ratio against the HHEM classifier on legal responses, since the two catch different hallucinations.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "legal/legal-ai",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "legal/legal-ai",
+      "llm-infra/rag"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/tonysodano/Hallucination-Detection-LLM-CERT-vs-HHEM",
+    "sha": "e5d2482eef1653a99c5d6ee3ea2ce586685abc2d",
+    "file_url": "https://huggingface.co/tonysodano/Hallucination-Detection-LLM-CERT-vs-HHEM/raw/e5d2482eef1653a99c5d6ee3ea2ce586685abc2d/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-06-21T23:23:13.000Z",
+    "last_commit_at": "2026-06-21T23:42:33.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 12,
+    "downloads_30d": 0
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-21T23:42:33.000Z"
+}

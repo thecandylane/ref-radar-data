@@ -1,0 +1,65 @@
+{
+  "id": "gh:sebastianbergmann/environment",
+  "kind": "repo",
+  "url": "https://github.com/sebastianbergmann/environment",
+  "title": "environment",
+  "why": "Lets PHP code check at runtime whether it runs under PHP or HHVM, so each execution path can differ.",
+  "keys": {
+    "races": [
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sebastianbergmann/environment",
+    "sha": "7172c74011528c1b151c1f8cc6f6f5d50731406c",
+    "file_url": "https://cdn.jsdelivr.net/gh/sebastianbergmann/environment@7172c74011528c1b151c1f8cc6f6f5d50731406c/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "BSD-3-Clause",
+    "stars": 6763,
+    "size_mb": 310,
+    "created_at": "2014-02-10T15:39:28Z",
+    "last_commit_at": "2026-11-29T23:04:02Z",
+    "releases": 20,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "9.3.3",
+      "at": "2026-10-01T12:39:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7172c74011528c1b151c1f8cc6f6f5d50731406c",
+    "v": 4
+  }
+}

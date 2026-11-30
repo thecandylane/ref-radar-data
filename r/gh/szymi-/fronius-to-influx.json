@@ -1,0 +1,65 @@
+{
+  "id": "gh:szymi-/fronius-to-influx",
+  "kind": "repo",
+  "url": "https://github.com/szymi-/fronius-to-influx",
+  "title": "fronius-to-influx",
+  "why": "Polls one or many of the three Fronius solar API endpoints and saves the readings in InfluxDB for Grafana dashboards.",
+  "keys": {
+    "races": [
+      "energy/home-energy",
+      "energy/renewables"
+    ],
+    "lanes": [
+      "energy/home-energy",
+      "energy/renewables"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/szymi-/fronius-to-influx",
+    "sha": "c642cb1b878e0907f8204627b07463892169344a",
+    "file_url": "https://cdn.jsdelivr.net/gh/szymi-/fronius-to-influx@c642cb1b878e0907f8204627b07463892169344a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 58,
+    "size_mb": 1,
+    "created_at": "2019-10-10T17:19:44Z",
+    "last_commit_at": "2023-06-16T10:02:49Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c642cb1b878e0907f8204627b07463892169344a",
+    "v": 4
+  },
+  "pinned_at": "2023-06-16T10:02:49Z"
+}

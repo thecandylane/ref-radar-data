@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f5eeb3702e22f92fe6724f57f20c6e002d074ac4"
+  },
+  "id": "gh:nray-scanner/nray",
+  "kind": "repo",
+  "url": "https://github.com/nray-scanner/nray",
+  "title": "nray",
+  "why": "Scans ports and application layers from several nodes at once in pure Go, streaming event results you can pipe into jq.",
+  "keys": {
+    "races": [
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nray-scanner/nray",
+    "sha": "f5eeb3702e22f92fe6724f57f20c6e002d074ac4",
+    "file_url": "https://cdn.jsdelivr.net/gh/nray-scanner/nray@f5eeb3702e22f92fe6724f57f20c6e002d074ac4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 158,
+    "size_mb": 11,
+    "created_at": "2019-08-09T21:39:49Z",
+    "last_commit_at": "2025-07-04T14:19:58Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2020-03-07T21:58:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f5eeb3702e22f92fe6724f57f20c6e002d074ac4",
+    "v": 4
+  },
+  "pinned_at": "2025-07-04T14:19:58Z"
+}

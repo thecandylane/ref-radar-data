@@ -1,0 +1,70 @@
+{
+  "id": "gh:unakar/logic-rl",
+  "kind": "repo",
+  "url": "https://github.com/Unakar/Logic-RL",
+  "title": "Logic-RL",
+  "why": "Trains a Qwen model with rule-based reinforcement learning on logic puzzles, with a reward scorer and a kk.py script that builds the data.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Unakar/Logic-RL",
+    "sha": "9d2c457525ec14639e85afa12d49bb16efb053a4",
+    "file_url": "https://cdn.jsdelivr.net/gh/Unakar/Logic-RL@9d2c457525ec14639e85afa12d49bb16efb053a4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2452,
+    "size_mb": 6,
+    "created_at": "2025-02-02T10:22:34Z",
+    "last_commit_at": "2025-03-20T06:24:21Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9d2c457525ec14639e85afa12d49bb16efb053a4",
+    "v": 4
+  },
+  "pinned_at": "2025-03-20T06:24:21Z",
+  "papers": [
+    {
+      "id": "arxiv:2502.14768",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:soulteary/docker-flare",
+  "kind": "repo",
+  "url": "https://github.com/soulteary/docker-flare",
+  "title": "docker-flare",
+  "why": "Self-hosted start page for bookmarks and apps, shipped as a Docker image under 10M, with stated CPU use below 1%.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/soulteary/docker-flare",
+    "sha": "e179033411d827546639d98cefa5fa1c3aee40c7",
+    "file_url": "https://cdn.jsdelivr.net/gh/soulteary/docker-flare@e179033411d827546639d98cefa5fa1c3aee40c7/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "CC0-1.0",
+    "stars": 2147,
+    "size_mb": 2,
+    "created_at": "2022-01-19T05:42:58Z",
+    "last_commit_at": "2026-11-24T21:04:47Z",
+    "releases": 26,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.11",
+      "at": "2026-10-28T03:23:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e179033411d827546639d98cefa5fa1c3aee40c7",
+    "v": 4
+  },
+  "pinned_at": "2026-11-24T21:04:47Z"
+}

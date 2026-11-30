@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b156c06e5cbf1f11bba56802314a35ce0a6eb26a"
+  },
+  "id": "gh:adammoss/supernovae",
+  "kind": "repo",
+  "url": "https://github.com/adammoss/supernovae",
+  "title": "supernovae",
+  "why": "Classifies supernovae from their lightcurves with a 2 layer LSTM, filling gaps with random augmentations before training.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "ml/training"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/adammoss/supernovae",
+    "sha": "b156c06e5cbf1f11bba56802314a35ce0a6eb26a",
+    "file_url": "https://cdn.jsdelivr.net/gh/adammoss/supernovae@b156c06e5cbf1f11bba56802314a35ce0a6eb26a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 12,
+    "size_mb": 88,
+    "created_at": "2016-06-20T19:28:42Z",
+    "last_commit_at": "2016-10-31T14:19:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b156c06e5cbf1f11bba56802314a35ce0a6eb26a",
+    "v": 4
+  },
+  "pinned_at": "2016-10-31T14:19:32Z",
+  "papers": [
+    {
+      "id": "arxiv:1606.07442",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

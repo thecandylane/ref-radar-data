@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1011dd97474a1c8c2608f3466429e4df45b36b7c"
+  },
+  "id": "gh:doitsujin/dxvk",
+  "kind": "repo",
+  "url": "https://github.com/doitsujin/dxvk",
+  "title": "dxvk",
+  "why": "Translates Direct3D 8 to 11 calls into Vulkan so Windows games run under Wine, with a HUD to confirm it is active.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/doitsujin/dxvk",
+    "sha": "1011dd97474a1c8c2608f3466429e4df45b36b7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/doitsujin/dxvk@1011dd97474a1c8c2608f3466429e4df45b36b7c/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Zlib",
+    "stars": 18620,
+    "size_mb": 27,
+    "created_at": "2017-10-11T13:34:29Z",
+    "last_commit_at": "2026-11-30T09:14:37Z",
+    "releases": 96,
+    "tags": 96,
+    "archived": false,
+    "release": {
+      "tag": "v3.2",
+      "at": "2026-11-26T16:01:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1011dd97474a1c8c2608f3466429e4df45b36b7c",
+    "v": 4
+  }
+}

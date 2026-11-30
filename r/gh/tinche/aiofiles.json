@@ -1,0 +1,62 @@
+{
+  "id": "gh:tinche/aiofiles",
+  "kind": "repo",
+  "url": "https://github.com/Tinche/aiofiles",
+  "title": "aiofiles",
+  "why": "Wraps blocking file calls in a thread pool so asyncio code can open, read and write files without stalling the event loop.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Tinche/aiofiles",
+    "sha": "9d1acc1ebd5dc80bbf76f533d29c2f27f0fb54ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/Tinche/aiofiles@9d1acc1ebd5dc80bbf76f533d29c2f27f0fb54ff/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3271,
+    "size_mb": 0,
+    "created_at": "2015-03-29T20:28:14Z",
+    "last_commit_at": "2026-10-21T07:16:40Z",
+    "releases": 4,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v25.1.0",
+      "at": "2025-10-09T20:50:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9d1acc1ebd5dc80bbf76f533d29c2f27f0fb54ff",
+    "v": 4
+  },
+  "pinned_at": "2026-10-21T07:16:40Z"
+}

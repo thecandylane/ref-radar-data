@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b3087b3dbc341960db087a4608be54d5a65bfd7e"
+  },
+  "id": "gh:lostintangent/gistpad",
+  "kind": "repo",
+  "url": "https://github.com/lostintangent/gistpad",
+  "title": "gistpad",
+  "why": "Edits GitHub gists and repos in VS Code as local files, with edits committed behind the scenes, and an MCP server for Copilot chat.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "dev-tools/vcs",
+      "agents/tools"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "dev-tools/vcs",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lostintangent/gistpad",
+    "sha": "b3087b3dbc341960db087a4608be54d5a65bfd7e",
+    "file_url": "https://cdn.jsdelivr.net/gh/lostintangent/gistpad@b3087b3dbc341960db087a4608be54d5a65bfd7e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1061,
+    "size_mb": 9,
+    "created_at": "2019-11-24T06:03:36Z",
+    "last_commit_at": "2025-11-15T00:29:55Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2023-11-19T21:22:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b3087b3dbc341960db087a4608be54d5a65bfd7e",
+    "v": 4
+  },
+  "pinned_at": "2025-11-15T00:29:55Z"
+}

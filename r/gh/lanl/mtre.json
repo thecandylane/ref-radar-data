@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:233a940a219d3102997a1d1f7832e0c31b08f1ff"
+  },
+  "id": "gh:lanl/mtre",
+  "kind": "repo",
+  "url": "https://github.com/lanl/MTRE",
+  "title": "MTRE",
+  "why": "Flags hallucinated answers from vision-language models using log-likelihood ratios over the first 10 tokens, without requiring fine-tuning.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl/MTRE",
+    "sha": "233a940a219d3102997a1d1f7832e0c31b08f1ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanl/MTRE@233a940a219d3102997a1d1f7832e0c31b08f1ff/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 27,
+    "created_at": "2026-01-13T06:24:35Z",
+    "last_commit_at": "2026-01-20T18:30:43Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1",
+      "at": "2026-01-13T06:29:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "233a940a219d3102997a1d1f7832e0c31b08f1ff",
+    "v": 4
+  },
+  "pinned_at": "2026-01-20T18:30:43Z"
+}

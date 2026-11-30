@@ -1,0 +1,70 @@
+{
+  "id": "gh:zincsearch/zincsearch",
+  "kind": "repo",
+  "url": "https://github.com/zincsearch/zincsearch",
+  "title": "zincsearch",
+  "why": "Single Go binary for full text indexing that takes Elasticsearch bulk and single-record ingest, with fewer knobs to tune.",
+  "keys": {
+    "races": [
+      "data/search"
+    ],
+    "lanes": [
+      "data/search"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zincsearch/zincsearch",
+    "sha": "c72e6ee64229b45117dad52d9aa67cb5ff6a289f",
+    "file_url": "https://cdn.jsdelivr.net/gh/zincsearch/zincsearch@c72e6ee64229b45117dad52d9aa67cb5ff6a289f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 17929,
+    "size_mb": 12,
+    "created_at": "2021-12-02T12:49:41Z",
+    "last_commit_at": "2026-09-16T07:36:19Z",
+    "releases": 42,
+    "tags": 42,
+    "archived": true,
+    "release": {
+      "tag": "v1.0.0-beta3",
+      "at": "2026-09-16T11:13:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c72e6ee64229b45117dad52d9aa67cb5ff6a289f",
+    "v": 4
+  },
+  "pinned_at": "2026-09-16T07:36:19Z"
+}

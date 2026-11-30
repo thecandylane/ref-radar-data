@@ -1,0 +1,62 @@
+{
+  "id": "gh:stratosphereips/zeek-package-irc",
+  "kind": "repo",
+  "url": "https://github.com/stratosphereips/zeek-package-IRC",
+  "title": "zeek-package-IRC",
+  "why": "Pulls per-connection features from IRC traffic in a pcap, such as message periodicity and word entropy, to spot bot-like communication.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stratosphereips/zeek-package-IRC",
+    "sha": "7c24f59d47b90e3a7dfd2dcab24f367d7b3ae540",
+    "file_url": "https://cdn.jsdelivr.net/gh/stratosphereips/zeek-package-IRC@7c24f59d47b90e3a7dfd2dcab24f367d7b3ae540/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "MIT",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2019-11-29T13:24:29Z",
+    "last_commit_at": "2023-11-21T09:17:34Z",
+    "releases": 3,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.2",
+      "at": "2020-02-06T13:39:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7c24f59d47b90e3a7dfd2dcab24f367d7b3ae540",
+    "v": 4
+  },
+  "pinned_at": "2023-11-21T09:17:34Z"
+}

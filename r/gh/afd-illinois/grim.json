@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:586bec63a37e5e1a57d16ad07bd7c9e437b4a0d3"
+  },
+  "id": "gh:afd-illinois/grim",
+  "kind": "repo",
+  "url": "https://github.com/AFD-Illinois/grim",
+  "title": "grim",
+  "why": "Implicit magnetohydrodynamics for general relativity, with PETSc build flags tuned to a cluster's L1 cache sizes.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AFD-Illinois/grim",
+    "sha": "586bec63a37e5e1a57d16ad07bd7c9e437b4a0d3",
+    "file_url": "https://cdn.jsdelivr.net/gh/AFD-Illinois/grim@586bec63a37e5e1a57d16ad07bd7c9e437b4a0d3/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "size_mb": 11,
+    "created_at": "2013-09-15T06:00:11Z",
+    "last_commit_at": "2022-01-12T18:46:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "586bec63a37e5e1a57d16ad07bd7c9e437b4a0d3",
+    "v": 4
+  },
+  "pinned_at": "2022-01-12T18:46:11Z"
+}

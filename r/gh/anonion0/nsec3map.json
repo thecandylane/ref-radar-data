@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d145b134742e88dc74579e2252db827a321316c7"
+  },
+  "id": "gh:anonion0/nsec3map",
+  "kind": "repo",
+  "url": "https://github.com/anonion0/nsec3map",
+  "title": "nsec3map",
+  "why": "Walks a DNSSEC zone's NSEC or NSEC3 chain to list hosts with a minimum amount of queries, then converts hashes for John or hashcat.",
+  "keys": {
+    "races": [
+      "recon/domains",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "recon/domains",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anonion0/nsec3map",
+    "sha": "d145b134742e88dc74579e2252db827a321316c7",
+    "file_url": "https://cdn.jsdelivr.net/gh/anonion0/nsec3map@d145b134742e88dc74579e2252db827a321316c7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 222,
+    "size_mb": 0,
+    "created_at": "2015-04-08T22:56:58Z",
+    "last_commit_at": "2023-03-06T11:51:39Z",
+    "releases": 0,
+    "tags": 12,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d145b134742e88dc74579e2252db827a321316c7",
+    "v": 4
+  },
+  "pinned_at": "2023-03-06T11:51:39Z"
+}

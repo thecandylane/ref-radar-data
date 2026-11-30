@@ -1,0 +1,70 @@
+{
+  "id": "gh:chromedp/chromedp",
+  "kind": "repo",
+  "url": "https://github.com/chromedp/chromedp",
+  "title": "chromedp",
+  "why": "Pick it when a Go program must script Chrome itself without WebDriver, and page events arrive as iterators you can range over.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chromedp/chromedp",
+    "sha": "166af206b915d60dbe77ab32bb4ec74890ce077a",
+    "file_url": "https://cdn.jsdelivr.net/gh/chromedp/chromedp@166af206b915d60dbe77ab32bb4ec74890ce077a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 13390,
+    "size_mb": 4,
+    "created_at": "2017-01-24T14:54:30Z",
+    "last_commit_at": "2026-11-30T01:09:27Z",
+    "releases": 51,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v0.24.1",
+      "at": "2026-11-29T22:30:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "166af206b915d60dbe77ab32bb4ec74890ce077a",
+    "v": 4
+  }
+}

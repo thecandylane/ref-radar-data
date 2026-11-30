@@ -1,0 +1,68 @@
+{
+  "id": "gh:andrewyng/context-hub",
+  "kind": "repo",
+  "url": "https://github.com/andrewyng/context-hub",
+  "title": "context-hub",
+  "why": "Gives coding agents versioned API docs by language to fetch with search and get, and notes annotations that persist between sessions.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/skills",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/skills",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/code-intel/codebase-docs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/andrewyng/context-hub",
+    "sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
+    "file_url": "https://cdn.jsdelivr.net/gh/andrewyng/context-hub@67dcbeb2eb42c808549f08397920ad58be7c2206/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 13996,
+    "size_mb": 2,
+    "created_at": "2025-10-30T12:20:34Z",
+    "last_commit_at": "2026-05-31T18:39:40Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.4",
+      "at": "2026-04-27T22:10:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
+    "v": 4
+  },
+  "pinned_at": "2026-05-31T18:39:40Z"
+}

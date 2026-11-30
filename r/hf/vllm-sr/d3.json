@@ -1,0 +1,62 @@
+{
+  "id": "hf:vllm-sr/d3",
+  "kind": "model",
+  "url": "https://huggingface.co/vllm-sr/d3",
+  "title": "vllm-sr/d3",
+  "why": "Answers several choice, yes-no and score questions about text, images or video in one call, returning probabilities without generating text.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/structured-io"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/vllm-sr/d3",
+    "sha": "62f07e54c6c3a5ff5f695107377edc43e1a86ea8",
+    "file_url": "https://huggingface.co/vllm-sr/d3/raw/62f07e54c6c3a5ff5f695107377edc43e1a86ea8/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 208723,
+    "created_at": "2026-10-10T09:38:30.000Z",
+    "last_commit_at": "2026-11-02T08:46:03.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 305,
+    "downloads_30d": 5647
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-02T08:46:03.000Z"
+}

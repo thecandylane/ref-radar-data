@@ -1,0 +1,81 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:19372d14a1b944a1a1da3ba342981a6f52dde5e8"
+  },
+  "id": "gh:mathexlab/pyspod",
+  "kind": "repo",
+  "url": "https://github.com/MathEXLab/PySPOD",
+  "title": "PySPOD",
+  "why": "Runs batch or streaming spectral proper orthogonal decomposition in parallel with mpi4py, for data such as fluid flows.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "data/statistics"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MathEXLab/PySPOD",
+    "sha": "19372d14a1b944a1a1da3ba342981a6f52dde5e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/MathEXLab/PySPOD@19372d14a1b944a1a1da3ba342981a6f52dde5e8/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 130,
+    "size_mb": 155,
+    "created_at": "2020-10-27T08:39:37Z",
+    "last_commit_at": "2026-07-20T11:28:05Z",
+    "releases": 6,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2023-09-21T07:33:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "19372d14a1b944a1a1da3ba342981a6f52dde5e8",
+    "v": 4
+  },
+  "pinned_at": "2026-07-20T11:28:05Z",
+  "papers": [
+    {
+      "id": "arxiv:2309.11808",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2110.09218",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

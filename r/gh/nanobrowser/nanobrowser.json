@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f24c0cb72049b8ad476b6d6b0fc68501759af390"
+  },
+  "id": "gh:nanobrowser/nanobrowser",
+  "kind": "repo",
+  "url": "https://github.com/nanobrowser/nanobrowser",
+  "title": "nanobrowser",
+  "why": "Browser agent that works in your logged-in Chrome tab, asks before submitting or deleting, and keeps your keys in the browser.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nanobrowser/nanobrowser",
+    "sha": "f24c0cb72049b8ad476b6d6b0fc68501759af390",
+    "file_url": "https://cdn.jsdelivr.net/gh/nanobrowser/nanobrowser@f24c0cb72049b8ad476b6d6b0fc68501759af390/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 14437,
+    "size_mb": 2,
+    "created_at": "2024-12-31T08:11:27Z",
+    "last_commit_at": "2026-11-23T14:33:48Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-10-15T15:44:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f24c0cb72049b8ad476b6d6b0fc68501759af390",
+    "v": 4
+  },
+  "pinned_at": "2026-11-23T14:33:48Z"
+}

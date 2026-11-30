@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e1e216a366b80f98dc8f905d56b13f2d8aad052d"
+  },
+  "id": "gh:mikefarah/yq",
+  "kind": "repo",
+  "url": "https://github.com/mikefarah/yq",
+  "title": "yq",
+  "why": "Edits YAML, JSON, XML and TOML files from the shell with jq-style paths, including in-place updates that keep comments.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "infra/iac"
+    ],
+    "lanes": [
+      "data/serialization",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mikefarah/yq",
+    "sha": "e1e216a366b80f98dc8f905d56b13f2d8aad052d",
+    "file_url": "https://cdn.jsdelivr.net/gh/mikefarah/yq@e1e216a366b80f98dc8f905d56b13f2d8aad052d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 16401,
+    "size_mb": 12,
+    "created_at": "2015-09-26T22:14:44Z",
+    "last_commit_at": "2026-11-25T22:12:02Z",
+    "releases": 172,
+    "tags": 214,
+    "archived": false,
+    "release": {
+      "tag": "v4.54.3",
+      "at": "2026-11-09T04:51:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e1e216a366b80f98dc8f905d56b13f2d8aad052d",
+    "v": 4
+  },
+  "pinned_at": "2026-11-25T22:12:02Z"
+}

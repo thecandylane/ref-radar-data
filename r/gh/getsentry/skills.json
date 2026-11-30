@@ -1,0 +1,60 @@
+{
+  "id": "gh:getsentry/skills",
+  "kind": "repo",
+  "url": "https://github.com/getsentry/skills",
+  "title": "getsentry/skills",
+  "why": "Lets a coding agent pull PR checks, review threads and review requests through gh, and lint skill files before they are installed.",
+  "keys": {
+    "races": [
+      "dev-tools/code-review",
+      "agents/skills",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "dev-tools/code-review",
+      "agents/skills",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "cyber/agent-security/skill-scanning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getsentry/skills",
+    "sha": "a582c51ee29d0f35e6ac321340796f77d43da733",
+    "file_url": "https://cdn.jsdelivr.net/gh/getsentry/skills@a582c51ee29d0f35e6ac321340796f77d43da733/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1211,
+    "size_mb": 1,
+    "created_at": "2026-01-05T22:41:55Z",
+    "last_commit_at": "2026-11-14T19:38:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

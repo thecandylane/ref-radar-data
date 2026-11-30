@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b662f2cfcd8aa595c9884c004d51822447b59437"
+  },
+  "id": "gh:eco-hydro/phenofit",
+  "kind": "repo",
+  "url": "https://github.com/eco-hydro/phenofit",
+  "title": "phenofit",
+  "why": "Extracts vegetation phenology from remote sensing time series by fitting curves, with options for regions that have multiple growing seasons.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eco-hydro/phenofit",
+    "sha": "b662f2cfcd8aa595c9884c004d51822447b59437",
+    "file_url": "https://cdn.jsdelivr.net/gh/eco-hydro/phenofit@b662f2cfcd8aa595c9884c004d51822447b59437/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "GPL-2.0",
+    "stars": 96,
+    "size_mb": 107,
+    "created_at": "2018-04-23T08:40:14Z",
+    "last_commit_at": "2026-07-09T07:17:44Z",
+    "releases": 6,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.5",
+      "at": "2022-03-01T14:35:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b662f2cfcd8aa595c9884c004d51822447b59437",
+    "v": 4
+  },
+  "pinned_at": "2026-07-09T07:17:44Z"
+}

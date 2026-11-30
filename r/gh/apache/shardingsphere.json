@@ -1,0 +1,71 @@
+{
+  "id": "gh:apache/shardingsphere",
+  "kind": "repo",
+  "url": "https://github.com/apache/shardingsphere",
+  "title": "shardingsphere",
+  "why": "Offers data sharding and readwrite-splitting either as a JDBC jar inside the app or as a Proxy server speaking MySQL or PostgreSQL protocol.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/databases/distributed-sql"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/shardingsphere",
+    "sha": "63e0959e6a5e5cd00f71a93626cdfabccce04789",
+    "file_url": "https://raw.githubusercontent.com/apache/shardingsphere/63e0959e6a5e5cd00f71a93626cdfabccce04789/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 20843,
+    "size_mb": 693,
+    "created_at": "2016-01-18T12:49:26Z",
+    "last_commit_at": "2026-11-30T04:27:47Z",
+    "releases": 59,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "5.5.3",
+      "at": "2026-02-28T17:46:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "63e0959e6a5e5cd00f71a93626cdfabccce04789",
+    "v": 4
+  },
+  "pins_before": [
+    "0ba4dd20b6a49cd308962c49959648908611dc36"
+  ],
+  "pinned_at": "2026-11-30T04:27:47Z"
+}

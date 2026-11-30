@@ -1,0 +1,58 @@
+{
+  "id": "hf:nvidia/nvidia-nemotron-3.5-lightning-30b-a3b-bf16",
+  "kind": "model",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "title": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "why": "Full-precision reference weights of a 30B mixture-of-experts model with 3B active, meant as a base for your own post-training.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "sha": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
+    "file_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16/raw/a9904d24bcc1d289a1950fa9d2b978c47cf903b9/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 65845,
+    "created_at": "2026-08-01T06:55:21.000Z",
+    "last_commit_at": "2026-08-24T23:46:27.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 284,
+    "downloads_30d": 266777
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-24T23:46:27.000Z"
+}

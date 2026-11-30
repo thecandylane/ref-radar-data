@@ -1,0 +1,83 @@
+{
+  "id": "gh:vastsa/pi-desktop",
+  "kind": "repo",
+  "url": "https://github.com/vastsa/PI-Desktop",
+  "title": "PI-Desktop",
+  "why": "Keeps coding agent sessions in a local desktop app, with projects, pinned sessions and a permission layer that gates every privileged tool call.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "desktop/app-shells",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "desktop/app-shells",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vastsa/PI-Desktop",
+    "sha": "62532ce130a3b03329965ad72e01064b00031062",
+    "file_url": "https://cdn.jsdelivr.net/gh/vastsa/PI-Desktop@62532ce130a3b03329965ad72e01064b00031062/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "LGPL-3.0",
+    "stars": 8354,
+    "size_mb": 222,
+    "created_at": "2023-03-22T14:23:39Z",
+    "last_commit_at": "2026-11-30T00:52:16Z",
+    "releases": 120,
+    "tags": 161,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.0",
+      "at": "2026-11-19T15:38:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "62532ce130a3b03329965ad72e01064b00031062",
+    "v": 4
+  },
+  "pins_before": [
+    "f92b184304243ba2f558a108858768f87831830b"
+  ],
+  "pinned_at": "2026-11-30T00:52:16Z"
+}

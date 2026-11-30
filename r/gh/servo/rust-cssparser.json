@@ -1,0 +1,66 @@
+{
+  "id": "gh:servo/rust-cssparser",
+  "kind": "repo",
+  "url": "https://github.com/servo/rust-cssparser",
+  "title": "rust-cssparser",
+  "why": "Rust tokenizer and parser for CSS that also parses colour syntax and serializes values back to CSS text.",
+  "keys": {
+    "races": [
+      "web/css"
+    ],
+    "lanes": [
+      "web/css"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/servo/rust-cssparser",
+    "sha": "caa4d97c8bdc7b18974e8f389269d28bf1f74563",
+    "file_url": "https://cdn.jsdelivr.net/gh/servo/rust-cssparser@caa4d97c8bdc7b18974e8f389269d28bf1f74563/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MPL-2.0",
+    "stars": 876,
+    "size_mb": 3,
+    "created_at": "2013-07-10T16:15:12Z",
+    "last_commit_at": "2026-11-23T18:21:23Z",
+    "releases": 1,
+    "tags": 109,
+    "archived": false,
+    "release": {
+      "tag": "v0.35.0",
+      "at": "2025-03-20T18:22:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "caa4d97c8bdc7b18974e8f389269d28bf1f74563",
+    "v": 4
+  },
+  "pinned_at": "2026-11-23T18:21:23Z"
+}
