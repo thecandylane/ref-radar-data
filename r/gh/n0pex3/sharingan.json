@@ -1,0 +1,70 @@
+{
+  "id": "gh:n0pex3/sharingan",
+  "kind": "repo",
+  "url": "https://github.com/n0pex3/sharingan",
+  "title": "sharingan",
+  "why": "Finds encrypted strings and dead jumps in disassembly, then decrypts them using ingredients such as XOR, RC4 and AES.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/n0pex3/sharingan",
+    "sha": "3d5289dd3b19c4bc517ddc7b5f1cd52144d4228c",
+    "file_url": "https://cdn.jsdelivr.net/gh/n0pex3/sharingan@3d5289dd3b19c4bc517ddc7b5f1cd52144d4228c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 15,
+    "size_mb": 42,
+    "created_at": "2024-08-14T13:49:44Z",
+    "last_commit_at": "2026-05-12T02:49:56Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2026-05-11T16:28:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-11-30T16:21:44.740Z"
+  }
+}

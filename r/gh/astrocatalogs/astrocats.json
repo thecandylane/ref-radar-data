@@ -1,0 +1,67 @@
+{
+  "id": "gh:astrocatalogs/astrocats",
+  "kind": "repo",
+  "url": "https://github.com/astrocatalogs/astrocats",
+  "title": "astrocats",
+  "why": "Python pipeline that imports astronomical event data into a git-backed catalog, merging duplicate entries and sanitizing sources and photometry.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/datasets"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/astrocatalogs/astrocats",
+    "sha": "68f53b6b4dfbeac01af9506e5b1546d565a75973",
+    "file_url": "https://cdn.jsdelivr.net/gh/astrocatalogs/astrocats@68f53b6b4dfbeac01af9506e5b1546d565a75973/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 41,
+    "size_mb": 136,
+    "created_at": "2016-01-11T08:24:37Z",
+    "last_commit_at": "2026-11-13T17:23:55Z",
+    "releases": 1,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-09-05T18:42:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1605.01054",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

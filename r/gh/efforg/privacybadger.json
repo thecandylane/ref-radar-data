@@ -1,0 +1,63 @@
+{
+  "id": "gh:efforg/privacybadger",
+  "kind": "repo",
+  "url": "https://github.com/EFForg/privacybadger",
+  "title": "privacybadger",
+  "why": "Learning-based blocker that spots cookie tracking across domains, and swaps social widgets and fingerprinting scripts for stubs.",
+  "keys": {
+    "races": [
+      "privacy/anti-tracking",
+      "privacy/fingerprinting"
+    ],
+    "lanes": [
+      "privacy/anti-tracking",
+      "privacy/fingerprinting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EFForg/privacybadger",
+    "sha": "be95d259f0d7556bfa950666c11e58788a0eec03",
+    "file_url": "https://cdn.jsdelivr.net/gh/EFForg/privacybadger@be95d259f0d7556bfa950666c11e58788a0eec03/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 3901,
+    "size_mb": 62,
+    "created_at": "2013-07-10T18:59:11Z",
+    "last_commit_at": "2026-11-25T18:26:50Z",
+    "releases": 80,
+    "tags": 112,
+    "archived": false,
+    "release": {
+      "tag": "release-2026.9.15",
+      "at": "2026-09-15T18:13:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

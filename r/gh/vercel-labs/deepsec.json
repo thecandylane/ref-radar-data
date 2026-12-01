@@ -1,0 +1,60 @@
+{
+  "id": "gh:vercel-labs/deepsec",
+  "kind": "repo",
+  "url": "https://github.com/vercel-labs/deepsec",
+  "title": "deepsec",
+  "why": "Scans a repo with declarative matchers, then has AI agents triage and revalidate each finding before a report is written.",
+  "keys": {
+    "races": [
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vercel-labs/deepsec",
+    "sha": "9a75311a4e8bf8ac2ae6a6d0b88e387d72a4b003",
+    "file_url": "https://cdn.jsdelivr.net/gh/vercel-labs/deepsec@9a75311a4e8bf8ac2ae6a6d0b88e387d72a4b003/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 8649,
+    "size_mb": 2,
+    "created_at": "2026-04-30T16:16:11Z",
+    "last_commit_at": "2026-11-28T01:43:26Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

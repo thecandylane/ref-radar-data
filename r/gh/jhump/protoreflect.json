@@ -1,0 +1,63 @@
+{
+  "id": "gh:jhump/protoreflect",
+  "kind": "repo",
+  "url": "https://github.com/jhump/protoreflect",
+  "title": "protoreflect",
+  "why": "Constructs descriptors with protobuilder, prints .proto files with protoprint, and loads gRPC service descriptors by reflection.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jhump/protoreflect",
+    "sha": "edf3abb608e6efc4bab927d184956418cbe58eae",
+    "file_url": "https://cdn.jsdelivr.net/gh/jhump/protoreflect@edf3abb608e6efc4bab927d184956418cbe58eae/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1490,
+    "size_mb": 5,
+    "created_at": "2017-02-13T17:11:38Z",
+    "last_commit_at": "2026-11-14T00:59:40Z",
+    "releases": 44,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2026-11-14T01:02:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:kychee-com/kysigned",
+  "kind": "repo",
+  "url": "https://github.com/kychee-com/kysigned",
+  "title": "kysigned",
+  "why": "Lets agents create signing envelopes and verify signed bundles through MCP tools, with signers reached by email.",
+  "keys": {
+    "races": [
+      "legal/e-signature",
+      "agents/tools"
+    ],
+    "lanes": [
+      "legal/e-signature",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kychee-com/kysigned",
+    "sha": "e3858bf06733b27f9ee15f9c8d141c1b5fb39724",
+    "file_url": "https://cdn.jsdelivr.net/gh/kychee-com/kysigned@e3858bf06733b27f9ee15f9c8d141c1b5fb39724/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 37,
+    "size_mb": 5,
+    "created_at": "2026-07-07T08:05:02Z",
+    "last_commit_at": "2026-11-30T12:50:44Z",
+    "releases": 18,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "mcp-v0.7.3",
+      "at": "2026-11-28T10:29:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

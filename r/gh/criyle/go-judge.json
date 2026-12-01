@@ -1,0 +1,63 @@
+{
+  "id": "gh:criyle/go-judge",
+  "kind": "repo",
+  "url": "https://github.com/criyle/go-judge",
+  "title": "go-judge",
+  "why": "Judges submitted code in seccomp and cgroup sandboxes, reached over HTTP or gRPC, so an autograder can run untrusted programs safely.",
+  "keys": {
+    "races": [
+      "learning/autograding",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "learning/autograding",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/criyle/go-judge",
+    "sha": "cf54781172e1cade3982ff654784c5de259cfadd",
+    "file_url": "https://cdn.jsdelivr.net/gh/criyle/go-judge@cf54781172e1cade3982ff654784c5de259cfadd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 642,
+    "size_mb": 1,
+    "created_at": "2019-08-24T22:32:38Z",
+    "last_commit_at": "2026-11-26T04:26:03Z",
+    "releases": 131,
+    "tags": 173,
+    "archived": false,
+    "release": {
+      "tag": "v1.14.2",
+      "at": "2026-11-26T05:36:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

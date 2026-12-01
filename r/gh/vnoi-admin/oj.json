@@ -1,0 +1,54 @@
+{
+  "id": "gh:vnoi-admin/oj",
+  "kind": "repo",
+  "url": "https://github.com/VNOI-Admin/OJ",
+  "title": "OJ",
+  "why": "Judges submitted code, recalculates contest ratings, and pushes live results over websockets.",
+  "keys": {
+    "races": [
+      "learning/autograding"
+    ],
+    "lanes": [
+      "learning/autograding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/VNOI-Admin/OJ",
+    "sha": "3b4577391edb63ed3626e55459751b293203ea5a",
+    "file_url": "https://cdn.jsdelivr.net/gh/VNOI-Admin/OJ@3b4577391edb63ed3626e55459751b293203ea5a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 235,
+    "size_mb": 40,
+    "created_at": "2020-12-29T04:04:32Z",
+    "last_commit_at": "2026-11-25T10:48:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

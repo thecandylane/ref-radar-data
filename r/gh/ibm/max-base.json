@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a3ff2917163017d76f0afa216a70a3db353e3716"
+  },
+  "id": "gh:ibm/max-base",
+  "kind": "repo",
+  "url": "https://github.com/IBM/MAX-Base",
+  "title": "MAX-Base",
+  "why": "Base Docker image with shared requirements, so each MAX model container downloads fewer packages when built.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/IBM/MAX-Base",
+    "sha": "a3ff2917163017d76f0afa216a70a3db353e3716",
+    "file_url": "https://cdn.jsdelivr.net/gh/IBM/MAX-Base@a3ff2917163017d76f0afa216a70a3db353e3716/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "Apache-2.0",
+    "stars": 12,
+    "size_mb": 0,
+    "created_at": "2018-09-14T19:29:09Z",
+    "last_commit_at": "2021-09-21T22:22:49Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.2",
+      "at": "2021-09-23T18:05:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-09-21T22:22:49Z"
+}

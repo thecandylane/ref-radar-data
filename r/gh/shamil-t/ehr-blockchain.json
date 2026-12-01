@@ -1,0 +1,61 @@
+{
+  "id": "gh:shamil-t/ehr-blockchain",
+  "kind": "repo",
+  "url": "https://github.com/shamil-t/ehr-blockchain",
+  "title": "ehr-blockchain",
+  "why": "Stores patient records as IPFS files referenced from ethers-based contracts, with separate doctor, patient and admin wallet logins.",
+  "keys": {
+    "races": [
+      "medicine/ehr"
+    ],
+    "lanes": [
+      "medicine/ehr"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/shamil-t/ehr-blockchain",
+    "sha": "3c54790ed4e7b290d6b591ffdd186665f35bfd40",
+    "file_url": "https://cdn.jsdelivr.net/gh/shamil-t/ehr-blockchain@3c54790ed4e7b290d6b591ffdd186665f35bfd40/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 136,
+    "size_mb": 164,
+    "created_at": "2020-06-26T05:30:55Z",
+    "last_commit_at": "2026-10-06T22:09:37Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2026.10.07",
+      "at": "2026-10-06T22:00:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

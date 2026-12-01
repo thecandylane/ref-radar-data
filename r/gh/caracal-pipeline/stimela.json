@@ -1,0 +1,65 @@
+{
+  "id": "gh:caracal-pipeline/stimela",
+  "kind": "repo",
+  "url": "https://github.com/caracal-pipeline/stimela",
+  "title": "stimela",
+  "why": "Runs recipes of steps in Docker, Podman, Singularity or Slurm backends, and records log and task stats for each step.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "infra/containers",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "infra/containers",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/caracal-pipeline/stimela",
+    "sha": "3668a677ab29ee93a6ef80bf8b09addb20e71e03",
+    "file_url": "https://cdn.jsdelivr.net/gh/caracal-pipeline/stimela@3668a677ab29ee93a6ef80bf8b09addb20e71e03/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "size_mb": 2,
+    "created_at": "2021-07-28T09:13:22Z",
+    "last_commit_at": "2026-11-19T08:09:32Z",
+    "releases": 36,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.4",
+      "at": "2026-04-15T14:21:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

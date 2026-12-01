@@ -1,0 +1,67 @@
+{
+  "id": "gh:treflehq/trefle-api",
+  "kind": "repo",
+  "url": "https://github.com/treflehq/trefle-api",
+  "title": "trefle-api",
+  "why": "Serves plant species data with ecological indicators, growth habits and soil fields, plus a review flow for corrections.",
+  "keys": {
+    "races": [
+      "agriculture/farm-management",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "agriculture/farm-management",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/treflehq/trefle-api",
+    "sha": "2f93e59c903b6c66563a6203703dd17d49e75ef1",
+    "file_url": "https://cdn.jsdelivr.net/gh/treflehq/trefle-api@2f93e59c903b6c66563a6203703dd17d49e75ef1/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "AGPL-3.0",
+    "stars": 590,
+    "size_mb": 28,
+    "created_at": "2019-04-14T15:42:25Z",
+    "last_commit_at": "2026-10-31T09:53:37Z",
+    "releases": 5,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.0",
+      "at": "2026-09-05T13:58:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:zitadel/oidc",
+  "kind": "repo",
+  "url": "https://github.com/zitadel/oidc",
+  "title": "oidc",
+  "why": "Go oidc package with token, revoke and end session calls, plus DPoP proof checks and device authorization flows.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zitadel/oidc",
+    "sha": "2eda4bcc47a12aa0a01ca8dff844fc9ba6d4c0a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/zitadel/oidc@2eda4bcc47a12aa0a01ca8dff844fc9ba6d4c0a9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1929,
+    "size_mb": 3,
+    "created_at": "2019-11-15T12:13:21Z",
+    "last_commit_at": "2026-11-26T11:32:10Z",
+    "releases": 280,
+    "tags": 283,
+    "archived": false,
+    "release": {
+      "tag": "v3.53.0",
+      "at": "2026-11-23T09:58:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

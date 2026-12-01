@@ -1,0 +1,61 @@
+{
+  "id": "gh:getgauge/gauge",
+  "kind": "repo",
+  "url": "https://github.com/getgauge/gauge",
+  "title": "gauge",
+  "why": "Runs specs written as markdown scenarios and steps in parallel across runners, with tags and filters for listing and selecting them.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getgauge/gauge",
+    "sha": "ad3466c971a85e7ff628a1d632eb457c38da0821",
+    "file_url": "https://cdn.jsdelivr.net/gh/getgauge/gauge@ad3466c971a85e7ff628a1d632eb457c38da0821/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3202,
+    "size_mb": 15,
+    "created_at": "2014-03-24T08:06:58Z",
+    "last_commit_at": "2026-11-25T00:58:24Z",
+    "releases": 121,
+    "tags": 123,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.44",
+      "at": "2026-11-25T01:04:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

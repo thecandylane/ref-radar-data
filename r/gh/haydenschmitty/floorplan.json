@@ -1,0 +1,62 @@
+{
+  "id": "gh:haydenschmitty/floorplan",
+  "kind": "repo",
+  "url": "https://github.com/haydenschmitty/floorplan",
+  "title": "floorplan",
+  "why": "Maps a codebase into screens, routes and calls an agent can query, and lists health problems such as secrets found in code.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/code-intel/codebase-docs",
+      "agents/code-intel/code-graphs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/haydenschmitty/floorplan",
+    "sha": "94f81b463b7617e06d873ac71323ce71644c8399",
+    "file_url": "https://cdn.jsdelivr.net/gh/haydenschmitty/floorplan@94f81b463b7617e06d873ac71323ce71644c8399/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 7331,
+    "size_mb": 7,
+    "created_at": "2026-10-27T12:03:01Z",
+    "last_commit_at": "2026-11-16T16:56:24Z",
+    "releases": 25,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "floorplan--v0.11.0",
+      "at": "2026-11-18T04:37:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

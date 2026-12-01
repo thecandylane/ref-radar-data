@@ -1,0 +1,65 @@
+{
+  "id": "gh:claimed-framework/claimed",
+  "kind": "repo",
+  "url": "https://github.com/claimed-framework/claimed",
+  "title": "claimed",
+  "why": "Turns notebooks and scripts into Dockerfiles and Kubernetes jobs, and runs hyperparameter search with Optuna and Ray.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "ml/training",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "ml/training",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/claimed-framework/claimed",
+    "sha": "0e236817d917f4c7092f256f71e7b146d4f00948",
+    "file_url": "https://cdn.jsdelivr.net/gh/claimed-framework/claimed@0e236817d917f4c7092f256f71e7b146d4f00948/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "stars": 2302,
+    "size_mb": 316,
+    "created_at": "2018-05-21T17:13:20Z",
+    "last_commit_at": "2026-11-20T15:06:07Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-06-30T07:10:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

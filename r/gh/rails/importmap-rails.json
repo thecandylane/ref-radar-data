@@ -1,0 +1,67 @@
+{
+  "id": "gh:rails/importmap-rails",
+  "kind": "repo",
+  "url": "https://github.com/rails/importmap-rails",
+  "title": "importmap-rails",
+  "why": "Pins npm packages as ES modules in Rails through an import map, so you skip Webpack, Yarn and bundling.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rails/importmap-rails",
+    "sha": "f255e55482d9173d8f64db3bfa4317b64445eeb4",
+    "file_url": "https://cdn.jsdelivr.net/gh/rails/importmap-rails@f255e55482d9173d8f64db3bfa4317b64445eeb4/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1165,
+    "size_mb": 1,
+    "created_at": "2021-07-29T00:25:49Z",
+    "last_commit_at": "2026-10-09T18:02:38Z",
+    "releases": 29,
+    "tags": 69,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.3",
+      "at": "2026-01-07T20:27:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

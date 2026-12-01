@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c51055a32119ab806a5875aa57913cca74a8e0c5"
+  },
+  "id": "gh:vikwin/pcapfex",
+  "kind": "repo",
+  "url": "https://github.com/vikwin/pcapfex",
+  "title": "pcapfex",
+  "why": "Pulls files out of a pcap file even when they ride non-standard protocols, and python plugins add new file types.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vikwin/pcapfex",
+    "sha": "c51055a32119ab806a5875aa57913cca74a8e0c5",
+    "file_url": "https://cdn.jsdelivr.net/gh/vikwin/pcapfex@c51055a32119ab806a5875aa57913cca74a8e0c5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 231,
+    "size_mb": 8,
+    "created_at": "2015-11-05T13:47:57Z",
+    "last_commit_at": "2020-02-13T08:42:31Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "V1.0",
+      "at": "2016-03-02T17:12:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-02-13T08:42:31Z"
+}

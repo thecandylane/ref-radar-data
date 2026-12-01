@@ -1,0 +1,54 @@
+{
+  "id": "gh:sentinelabs/yara",
+  "kind": "repo",
+  "url": "https://github.com/SentineLabs/Yara",
+  "title": "SentineLabs/Yara",
+  "why": "Public YARA rule collection from the SentinelLabs team, a set to load into scanners and adapt to your own detections.",
+  "keys": {
+    "races": [
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SentineLabs/Yara",
+    "sha": "9013337243cf481ab98ee2d29c1bb0011719fe87",
+    "file_url": "https://cdn.jsdelivr.net/gh/SentineLabs/Yara@9013337243cf481ab98ee2d29c1bb0011719fe87/{path}"
+  },
+  "facts": {
+    "lang": "YARA",
+    "license": "none",
+    "stars": 5,
+    "size_mb": 0,
+    "created_at": "2022-02-24T22:44:50Z",
+    "last_commit_at": "2026-11-24T21:00:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

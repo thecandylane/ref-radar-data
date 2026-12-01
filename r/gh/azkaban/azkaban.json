@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6db750049f6fdf7842e18b8d533a3b736429bdf4"
+  },
+  "id": "gh:azkaban/azkaban",
+  "kind": "repo",
+  "url": "https://github.com/azkaban/azkaban",
+  "title": "azkaban",
+  "why": "A workflow manager for chaining jobs on a schedule, built with Gradle on Java 8 or higher.",
+  "keys": {
+    "races": [
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/azkaban/azkaban",
+    "sha": "6db750049f6fdf7842e18b8d533a3b736429bdf4",
+    "file_url": "https://cdn.jsdelivr.net/gh/azkaban/azkaban@6db750049f6fdf7842e18b8d533a3b736429bdf4/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4509,
+    "size_mb": 56,
+    "created_at": "2012-10-18T01:34:53Z",
+    "last_commit_at": "2023-08-29T17:23:15Z",
+    "releases": 48,
+    "tags": 168,
+    "archived": false,
+    "release": {
+      "tag": "4.0.0",
+      "at": "2021-03-17T20:26:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-08-29T17:23:15Z"
+}

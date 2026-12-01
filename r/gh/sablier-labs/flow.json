@@ -1,0 +1,63 @@
+{
+  "id": "gh:sablier-labs/flow",
+  "kind": "repo",
+  "url": "https://github.com/sablier-labs/flow",
+  "title": "sablier-labs/flow",
+  "why": "Solidity contracts that stream ERC-20 tokens at a fixed rate per second, with debt tracked open-endedly and no deposit up front.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "finance/billing"
+    ],
+    "lanes": [
+      "finance/payments",
+      "finance/billing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sablier-labs/flow",
+    "sha": "a0faf196c3ac684d69ba285f2abb14f4988b4732",
+    "file_url": "https://cdn.jsdelivr.net/gh/sablier-labs/flow@a0faf196c3ac684d69ba285f2abb14f4988b4732/{path}"
+  },
+  "facts": {
+    "lang": "Solidity",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "size_mb": 3,
+    "created_at": "2022-10-25T14:03:42Z",
+    "last_commit_at": "2026-10-09T11:32:25Z",
+    "releases": 5,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2025-10-22T15:04:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

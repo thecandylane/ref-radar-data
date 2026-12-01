@@ -1,0 +1,70 @@
+{
+  "id": "gh:shurco/gosign",
+  "kind": "repo",
+  "url": "https://github.com/shurco/goSign",
+  "title": "goSign",
+  "why": "Self-hosted Go e-signature backend where signing templates, submitters and certificate trust checks run from one service.",
+  "keys": {
+    "races": [
+      "legal/e-signature",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "legal/e-signature",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/shurco/goSign",
+    "sha": "0be7e3a0e7d77cb8f647ec2e109c775a880e7f11",
+    "file_url": "https://cdn.jsdelivr.net/gh/shurco/goSign@0be7e3a0e7d77cb8f647ec2e109c775a880e7f11/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "size_mb": 37,
+    "created_at": "2023-12-10T19:44:31Z",
+    "last_commit_at": "2026-09-02T07:56:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

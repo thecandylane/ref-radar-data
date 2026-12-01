@@ -1,0 +1,62 @@
+{
+  "id": "gh:recommand/recommand-peppol",
+  "kind": "repo",
+  "url": "https://github.com/recommand/recommand-peppol",
+  "title": "recommand-peppol",
+  "why": "Sends and receives Peppol documents through an access point, rejecting identifier schemes the provider does not support.",
+  "keys": {
+    "races": [
+      "finance/e-invoicing"
+    ],
+    "lanes": [
+      "finance/e-invoicing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/recommand/recommand-peppol",
+    "sha": "3da0b591f868f67b56a0d99a234a8c36afbbe798",
+    "file_url": "https://cdn.jsdelivr.net/gh/recommand/recommand-peppol@3da0b591f868f67b56a0d99a234a8c36afbbe798/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 44,
+    "size_mb": 4,
+    "created_at": "2025-03-29T17:17:01Z",
+    "last_commit_at": "2026-11-23T18:01:54Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

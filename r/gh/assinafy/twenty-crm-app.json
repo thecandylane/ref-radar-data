@@ -1,0 +1,63 @@
+{
+  "id": "gh:assinafy/twenty-crm-app",
+  "kind": "repo",
+  "url": "https://github.com/assinafy/twenty-crm-app",
+  "title": "twenty-crm-app",
+  "why": "Sends CRM records out for e-signature through Assinafy, syncing contracts, signers and webhook status back into the record.",
+  "keys": {
+    "races": [
+      "sales/crm",
+      "legal/e-signature"
+    ],
+    "lanes": [
+      "sales/crm",
+      "legal/e-signature"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/assinafy/twenty-crm-app",
+    "sha": "39b27dd57b6c39a999fdcfbc7cd4b5793f249645",
+    "file_url": "https://cdn.jsdelivr.net/gh/assinafy/twenty-crm-app@39b27dd57b6c39a999fdcfbc7cd4b5793f249645/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 2,
+    "created_at": "2026-09-28T18:11:58Z",
+    "last_commit_at": "2026-11-24T19:26:40Z",
+    "releases": 2,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.1",
+      "at": "2026-10-29T00:12:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

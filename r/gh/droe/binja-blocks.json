@@ -1,0 +1,59 @@
+{
+  "id": "gh:droe/binja-blocks",
+  "kind": "repo",
+  "url": "https://github.com/droe/binja-blocks",
+  "title": "binja-blocks",
+  "why": "Plugin that parses ObjC encoded types and libclosure layouts, generating struct types for blocks.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/droe/binja-blocks",
+    "sha": "75c8c29fcec719274ebf59cc1e29b2a759730805",
+    "file_url": "https://cdn.jsdelivr.net/gh/droe/binja-blocks@75c8c29fcec719274ebf59cc1e29b2a759730805/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 37,
+    "size_mb": 2,
+    "created_at": "2024-11-23T21:15:44Z",
+    "last_commit_at": "2026-08-30T18:57:08Z",
+    "releases": 16,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "0.4.5",
+      "at": "2026-08-30T19:04:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

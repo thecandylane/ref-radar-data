@@ -1,0 +1,57 @@
+{
+  "id": "gh:nowshad7/salarymanagementsystem",
+  "kind": "repo",
+  "url": "https://github.com/nowshad7/SalaryManagementSystem",
+  "title": "SalaryManagementSystem",
+  "why": "Runs payroll inside Oracle PL/SQL, with pay runs from draft to closed, and exposes it over REST through ORDS.",
+  "keys": {
+    "races": [
+      "hr/hris"
+    ],
+    "lanes": [
+      "hr/hris"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nowshad7/SalaryManagementSystem",
+    "sha": "1b5537691c195402c876149a68a07882fce12c6a",
+    "file_url": "https://cdn.jsdelivr.net/gh/nowshad7/SalaryManagementSystem@1b5537691c195402c876149a68a07882fce12c6a/{path}"
+  },
+  "facts": {
+    "lang": "PLSQL",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 1,
+    "created_at": "2019-10-09T08:30:08Z",
+    "last_commit_at": "2026-10-09T18:57:38Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-10-09T19:18:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

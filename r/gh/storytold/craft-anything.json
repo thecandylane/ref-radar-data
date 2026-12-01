@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:464935ef96d0e72d1d1752a58f8e27f57607edad"
+  },
+  "id": "gh:storytold/craft-anything",
+  "kind": "repo",
+  "url": "https://github.com/storytold/craft-anything",
+  "title": "craft-anything",
+  "why": "Inspects a site, app or game and has a coding agent rebuild it, comparing the result against the original in clean room or deep mode.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/storytold/craft-anything",
+    "sha": "464935ef96d0e72d1d1752a58f8e27f57607edad",
+    "file_url": "https://cdn.jsdelivr.net/gh/storytold/craft-anything@464935ef96d0e72d1d1752a58f8e27f57607edad/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 46635,
+    "size_mb": 29,
+    "created_at": "2026-10-31T14:50:00Z",
+    "last_commit_at": "2026-11-30T21:54:48Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.1",
+      "at": "2026-11-12T01:41:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "offensive or proof-of-concept code"
+    ],
+    "scanned_at": "2026-11-07T10:06:17.375Z"
+  }
+}

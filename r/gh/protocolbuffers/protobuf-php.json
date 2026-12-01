@@ -1,0 +1,60 @@
+{
+  "id": "gh:protocolbuffers/protobuf-php",
+  "kind": "repo",
+  "url": "https://github.com/protocolbuffers/protobuf-php",
+  "title": "protobuf-php",
+  "why": "PHP runtime for protobuf messages, shipping well-known types such as Timestamp, Struct and Any generated from the Google schema.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/protocolbuffers/protobuf-php",
+    "sha": "ebd32669d9c7d0bcf59c07670ee6197cc05173f7",
+    "file_url": "https://cdn.jsdelivr.net/gh/protocolbuffers/protobuf-php@ebd32669d9c7d0bcf59c07670ee6197cc05173f7/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "BSD-3-Clause",
+    "stars": 374,
+    "size_mb": 0,
+    "created_at": "2019-02-08T21:52:12Z",
+    "last_commit_at": "2026-11-12T20:31:49Z",
+    "releases": 0,
+    "tags": 223,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
