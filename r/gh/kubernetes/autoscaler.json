@@ -1,0 +1,61 @@
+{
+  "id": "gh:kubernetes/autoscaler",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes/autoscaler",
+  "title": "autoscaler",
+  "why": "Pick it when node counts must follow pending pods, or when a vertical pod autoscaler should resize CPU and memory requests.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes/autoscaler",
+    "sha": "f8e662cd8135f24c483ffbb632618e0a4c1750a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes/autoscaler@f8e662cd8135f24c483ffbb632618e0a4c1750a6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 9011,
+    "size_mb": 268,
+    "created_at": "2017-04-12T00:03:40Z",
+    "last_commit_at": "2026-12-01T18:47:01Z",
+    "releases": 402,
+    "tags": 436,
+    "archived": false,
+    "release": {
+      "tag": "cluster-autoscaler-chart-9.61.0",
+      "at": "2026-11-30T23:35:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "fd8ed3e1f45467b7707a59e81adc171f7b126f4c"
+  ],
+  "pinned_at": "2026-12-01T18:47:01Z"
+}

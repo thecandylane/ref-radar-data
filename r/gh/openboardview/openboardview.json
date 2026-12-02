@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cc76e697c85efd2285134dfe2df0b7809e4a49d0"
+  },
+  "id": "gh:openboardview/openboardview",
+  "kind": "repo",
+  "url": "https://github.com/OpenBoardView/OpenBoardView",
+  "title": "OpenBoardView",
+  "why": "Opens PCB boardview files from many board formats and searches parts and nets with fuzzy matching.",
+  "keys": {
+    "races": [
+      "engineering/eda",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "engineering/eda",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenBoardView/OpenBoardView",
+    "sha": "cc76e697c85efd2285134dfe2df0b7809e4a49d0",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenBoardView/OpenBoardView@cc76e697c85efd2285134dfe2df0b7809e4a49d0/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1960,
+    "size_mb": 18,
+    "created_at": "2016-05-17T17:01:25Z",
+    "last_commit_at": "2026-09-05T12:22:57Z",
+    "releases": 17,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "10.0.0",
+      "at": "2026-05-22T23:46:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-05T12:22:57Z"
+}

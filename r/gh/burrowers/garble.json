@@ -1,0 +1,64 @@
+{
+  "id": "gh:burrowers/garble",
+  "kind": "repo",
+  "url": "https://github.com/burrowers/garble",
+  "title": "garble",
+  "why": "Wraps the Go compiler and linker so built binaries keep fewer names and positions, and garble reverse maps stack traces back.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/burrowers/garble",
+    "sha": "90fa51b85f12221059fdb34a20e0c646a7dc39b8",
+    "file_url": "https://cdn.jsdelivr.net/gh/burrowers/garble@90fa51b85f12221059fdb34a20e0c646a7dc39b8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 5847,
+    "size_mb": 3,
+    "created_at": "2019-12-08T16:25:20Z",
+    "last_commit_at": "2026-11-30T12:41:31Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.0",
+      "at": "2026-09-19T15:01:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T12:41:31Z"
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9bb564a5a08fc16bad9597a4cdc1de817beaab34"
+  },
+  "id": "gh:dtolnay/rustversion",
+  "kind": "repo",
+  "url": "https://github.com/dtolnay/rustversion",
+  "title": "rustversion",
+  "why": "Gates Rust code on the rustc version, so a crate can add trait impls as new standard library types land without breaking older compilers.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dtolnay/rustversion",
+    "sha": "9bb564a5a08fc16bad9597a4cdc1de817beaab34",
+    "file_url": "https://cdn.jsdelivr.net/gh/dtolnay/rustversion@9bb564a5a08fc16bad9597a4cdc1de817beaab34/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 396,
+    "size_mb": 0,
+    "created_at": "2019-04-29T03:03:15Z",
+    "last_commit_at": "2026-08-03T05:07:02Z",
+    "releases": 29,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "1.0.23",
+      "at": "2026-07-07T02:11:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-03T05:07:02Z"
+}

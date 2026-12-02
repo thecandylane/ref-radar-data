@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d3f89dfe2ef6b01839201598e9be1590cba80322"
+  },
+  "id": "gh:next-flip/momentum-firmware",
+  "kind": "repo",
+  "url": "https://github.com/Next-Flip/Momentum-Firmware",
+  "title": "Momentum-Firmware",
+  "why": "Custom Flipper Zero firmware with asset packs for theming, a settings app and extra SubGhz and NFC apps built in.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "ReadMe.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Next-Flip/Momentum-Firmware",
+    "sha": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+    "file_url": "https://cdn.jsdelivr.net/gh/Next-Flip/Momentum-Firmware@d3f89dfe2ef6b01839201598e9be1590cba80322/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 9469,
+    "size_mb": 584,
+    "created_at": "2024-03-01T06:31:23Z",
+    "last_commit_at": "2026-08-18T20:42:07Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "mntm-012",
+      "at": "2025-12-31T23:35:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-18T20:42:07Z"
+}

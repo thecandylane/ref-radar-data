@@ -1,0 +1,71 @@
+{
+  "id": "gh:elastic/beats",
+  "kind": "repo",
+  "url": "https://github.com/elastic/beats",
+  "title": "beats",
+  "why": "Ships logs, metrics and packet data from servers to Elasticsearch or Logstash as small Go binaries with no runtime dependencies.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "infra/observability",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elastic/beats",
+    "sha": "73868868a3f95958424da1b6a7f33c2df7602d0c",
+    "file_url": "https://raw.githubusercontent.com/elastic/beats/73868868a3f95958424da1b6a7f33c2df7602d0c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 12658,
+    "size_mb": 539,
+    "created_at": "2014-02-05T19:01:02Z",
+    "last_commit_at": "2026-12-02T08:26:41Z",
+    "releases": 397,
+    "tags": 401,
+    "archived": false,
+    "release": {
+      "tag": "v9.5.7",
+      "at": "2026-11-23T13:21:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "cd0b687a2e2054fe2f273f2ced5e18c55ee1a48e"
+  ],
+  "pinned_at": "2026-12-02T08:26:41Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:quickwit-oss/quickwit",
+  "kind": "repo",
+  "url": "https://github.com/quickwit-oss/quickwit",
+  "title": "quickwit",
+  "why": "Searches logs and traces kept on cloud storage, and speaks the Elasticsearch API so existing clients keep working.",
+  "keys": {
+    "races": [
+      "data/search",
+      "infra/observability"
+    ],
+    "lanes": [
+      "data/search",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/quickwit-oss/quickwit",
+    "sha": "f9f04770898828728763c891775a07e0fc3d9a0b",
+    "file_url": "https://cdn.jsdelivr.net/gh/quickwit-oss/quickwit@f9f04770898828728763c891775a07e0fc3d9a0b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 11834,
+    "size_mb": 90,
+    "created_at": "2021-04-13T22:45:40Z",
+    "last_commit_at": "2026-12-01T20:53:38Z",
+    "releases": 33,
+    "tags": 237,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.3",
+      "at": "2026-10-22T19:13:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "d49a208b465807bf24e3b7c9bd4cb2aac61131db"
+  ],
+  "pinned_at": "2026-12-01T20:53:38Z"
+}

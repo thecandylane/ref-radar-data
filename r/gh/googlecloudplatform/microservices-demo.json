@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712"
+  },
+  "id": "gh:googlecloudplatform/microservices-demo",
+  "kind": "repo",
+  "url": "https://github.com/GoogleCloudPlatform/microservices-demo",
+  "title": "microservices-demo",
+  "why": "11 gRPC microservices make up a shop demo you deploy to GKE with kubectl, plus Terraform and Istio variants.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GoogleCloudPlatform/microservices-demo",
+    "sha": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+    "file_url": "https://cdn.jsdelivr.net/gh/GoogleCloudPlatform/microservices-demo@c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 21235,
+    "size_mb": 37,
+    "created_at": "2018-08-03T18:32:18Z",
+    "last_commit_at": "2026-10-27T20:18:40Z",
+    "releases": 33,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.7",
+      "at": "2026-09-18T15:39:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-27T20:18:40Z"
+}

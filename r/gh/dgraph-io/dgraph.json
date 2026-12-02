@@ -1,0 +1,57 @@
+{
+  "id": "gh:dgraph-io/dgraph",
+  "kind": "repo",
+  "url": "https://github.com/dgraph-io/dgraph",
+  "title": "dgraph",
+  "why": "Distributed graph database that takes GraphQL queries over GRPC and HTTP, with ACID transactions and consistent replication across a cluster.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dgraph-io/dgraph",
+    "sha": "e95fc26526adf3929315beba174d35f6a101003c",
+    "file_url": "https://cdn.jsdelivr.net/gh/dgraph-io/dgraph@e95fc26526adf3929315beba174d35f6a101003c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 21849,
+    "size_mb": 648,
+    "created_at": "2015-08-25T07:15:56Z",
+    "last_commit_at": "2026-12-02T07:10:29Z",
+    "releases": 154,
+    "tags": 249,
+    "archived": false,
+    "release": {
+      "tag": "v25.5.1",
+      "at": "2026-10-22T15:56:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

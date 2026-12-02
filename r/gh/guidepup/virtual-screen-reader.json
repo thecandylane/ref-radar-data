@@ -1,0 +1,64 @@
+{
+  "id": "gh:guidepup/virtual-screen-reader",
+  "kind": "repo",
+  "url": "https://github.com/guidepup/virtual-screen-reader",
+  "title": "virtual-screen-reader",
+  "why": "Moves a virtual screen reader through DOM nodes with next and previous, logging each spoken phrase for test assertions.",
+  "keys": {
+    "races": [
+      "design/accessibility",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "design/accessibility",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/guidepup/virtual-screen-reader",
+    "sha": "1a42deed00c3fedb51dfddd64e02e72c256e08eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/guidepup/virtual-screen-reader@1a42deed00c3fedb51dfddd64e02e72c256e08eb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 158,
+    "size_mb": 14,
+    "created_at": "2023-05-22T09:52:26Z",
+    "last_commit_at": "2026-10-22T11:51:49Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "0.33.0",
+      "at": "2026-09-20T19:39:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-22T11:51:49Z"
+}

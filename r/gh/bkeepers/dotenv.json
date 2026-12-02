@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:34156bf400cd67387fa6ed9f146778f6a2f5f743"
+  },
+  "id": "gh:bkeepers/dotenv",
+  "kind": "repo",
+  "url": "https://github.com/bkeepers/dotenv",
+  "title": "dotenv",
+  "why": "Loads .env files into ENV during development and restores it after each Rails test, so config stays out of the code.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bkeepers/dotenv",
+    "sha": "34156bf400cd67387fa6ed9f146778f6a2f5f743",
+    "file_url": "https://cdn.jsdelivr.net/gh/bkeepers/dotenv@34156bf400cd67387fa6ed9f146778f6a2f5f743/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 6769,
+    "size_mb": 1,
+    "created_at": "2012-07-24T03:38:51Z",
+    "last_commit_at": "2025-12-03T16:26:01Z",
+    "releases": 24,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2025-12-03T16:27:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-03T16:26:01Z"
+}

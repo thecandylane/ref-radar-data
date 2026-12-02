@@ -1,0 +1,64 @@
+{
+  "id": "gh:antonmedv/fx",
+  "kind": "repo",
+  "url": "https://github.com/antonmedv/fx",
+  "title": "fx",
+  "why": "Terminal JSON viewer and processor, with its full documentation online and a set of related terminal tools.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "data/serialization"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/antonmedv/fx",
+    "sha": "0cd57fae925d65f2f488b227d9c141316859e893",
+    "file_url": "https://cdn.jsdelivr.net/gh/antonmedv/fx@0cd57fae925d65f2f488b227d9c141316859e893/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 20727,
+    "size_mb": 8,
+    "created_at": "2018-01-25T17:29:43Z",
+    "last_commit_at": "2026-11-20T15:14:03Z",
+    "releases": 80,
+    "tags": 92,
+    "archived": false,
+    "release": {
+      "tag": "40.0.2",
+      "at": "2026-11-20T15:15:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-20T15:14:03Z"
+}

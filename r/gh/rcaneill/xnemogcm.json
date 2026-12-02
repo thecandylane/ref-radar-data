@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:50cd178f52d787cf12ce7fe5251865ff24536be4"
+  },
+  "id": "gh:rcaneill/xnemogcm",
+  "kind": "repo",
+  "url": "https://github.com/rcaneill/xnemogcm",
+  "title": "xnemogcm",
+  "why": "Opens NEMO ocean model output as an xarray dataset and builds an xgcm grid with the metrics the model needs.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rcaneill/xnemogcm",
+    "sha": "50cd178f52d787cf12ce7fe5251865ff24536be4",
+    "file_url": "https://cdn.jsdelivr.net/gh/rcaneill/xnemogcm@50cd178f52d787cf12ce7fe5251865ff24536be4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 24,
+    "size_mb": 2,
+    "created_at": "2020-01-24T15:43:20Z",
+    "last_commit_at": "2026-07-22T16:13:44Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2026-07-22T16:14:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-22T16:13:44Z"
+}

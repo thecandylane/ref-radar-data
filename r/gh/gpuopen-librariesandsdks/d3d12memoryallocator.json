@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:600949266be004553f74c9ef809384380a9d44cf"
+  },
+  "id": "gh:gpuopen-librariesandsdks/d3d12memoryallocator",
+  "kind": "repo",
+  "url": "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+  "title": "D3D12MemoryAllocator",
+  "why": "Gives D3D12 GPU resource allocation with budget and statistics queries, user-supplied allocation callbacks and defragmentation tests.",
+  "keys": {
+    "races": [
+      "games/graphics",
+      "systems/memory"
+    ],
+    "lanes": [
+      "games/graphics",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+    "sha": "600949266be004553f74c9ef809384380a9d44cf",
+    "file_url": "https://cdn.jsdelivr.net/gh/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator@600949266be004553f74c9ef809384380a9d44cf/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 1063,
+    "size_mb": 4,
+    "created_at": "2019-06-14T11:36:45Z",
+    "last_commit_at": "2026-11-09T06:34:17Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v3.3.0",
+      "at": "2026-11-09T06:36:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-09T06:34:17Z"
+}

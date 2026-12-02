@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:544aec0686f525158fff83833eb5f11d0111dade"
+  },
+  "id": "gh:ihesp/ipart",
+  "kind": "repo",
+  "url": "https://github.com/ihesp/IPART",
+  "title": "IPART",
+  "why": "Detects and tracks atmospheric rivers in gridded IVT data by image processing, with no magnitude thresholds needed.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ihesp/IPART",
+    "sha": "544aec0686f525158fff83833eb5f11d0111dade",
+    "file_url": "https://cdn.jsdelivr.net/gh/ihesp/IPART@544aec0686f525158fff83833eb5f11d0111dade/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "size_mb": 26,
+    "created_at": "2020-01-02T15:38:55Z",
+    "last_commit_at": "2023-07-12T06:42:36Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v3.6.1",
+      "at": "2023-07-13T06:59:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-07-12T06:42:36Z"
+}

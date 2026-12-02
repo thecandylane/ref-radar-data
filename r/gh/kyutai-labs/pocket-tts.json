@@ -1,0 +1,61 @@
+{
+  "id": "gh:kyutai-labs/pocket-tts",
+  "kind": "repo",
+  "url": "https://github.com/kyutai-labs/pocket-tts",
+  "title": "pocket-tts",
+  "why": "Runs a small local text-to-speech model with voice export and a serve command, shipped in both Python and Rust builds.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/speech",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kyutai-labs/pocket-tts",
+    "sha": "2da0861803db7b4ddced8ad08330ea98f3fdd4a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/kyutai-labs/pocket-tts@2da0861803db7b4ddced8ad08330ea98f3fdd4a7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 10477,
+    "size_mb": 2,
+    "created_at": "2026-01-07T17:33:32Z",
+    "last_commit_at": "2026-12-01T16:00:56Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.1",
+      "at": "2026-10-21T13:14:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

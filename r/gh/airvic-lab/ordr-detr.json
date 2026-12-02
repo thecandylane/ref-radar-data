@@ -1,0 +1,63 @@
+{
+  "id": "gh:airvic-lab/ordr-detr",
+  "kind": "repo",
+  "url": "https://github.com/AIRVIC-Lab/ORDR-DETR",
+  "title": "ORDR-DETR",
+  "why": "Detects rotated objects in aerial images with a DETR transformer, refining detail queries and ranking objectness, per FAIR1M and MAR20.",
+  "keys": {
+    "races": [
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AIRVIC-Lab/ORDR-DETR",
+    "sha": "84cf36848fcfd5fb034a0413c8e88a7f72fb151f",
+    "file_url": "https://cdn.jsdelivr.net/gh/AIRVIC-Lab/ORDR-DETR@84cf36848fcfd5fb034a0413c8e88a7f72fb151f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-04-22T07:30:10Z",
+    "last_commit_at": "2026-11-30T11:06:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T11:06:44Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.40976",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:306eb6e57558a5761f668b4d983086ce1253840c"
+  },
+  "id": "gh:grpc/grpc-web",
+  "kind": "repo",
+  "url": "https://github.com/grpc/grpc-web",
+  "title": "grpc-web",
+  "why": "Lets browser clients call gRPC services through an Envoy proxy, with stubs generated from protobuf definitions.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/grpc/grpc-web",
+    "sha": "306eb6e57558a5761f668b4d983086ce1253840c",
+    "file_url": "https://cdn.jsdelivr.net/gh/grpc/grpc-web@306eb6e57558a5761f668b4d983086ce1253840c/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 9263,
+    "size_mb": 2,
+    "created_at": "2016-06-20T17:34:33Z",
+    "last_commit_at": "2026-10-18T15:39:00Z",
+    "releases": 25,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "2.1.1",
+      "at": "2026-08-27T10:00:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-18T15:39:00Z"
+}

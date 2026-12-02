@@ -1,0 +1,71 @@
+{
+  "id": "gh:dragonflyoss/dragonfly",
+  "kind": "repo",
+  "url": "https://github.com/dragonflyoss/dragonfly",
+  "title": "dragonflyoss/dragonfly",
+  "why": "Spreads container images and files between peers via a scheduler and manager, with preheat jobs that warm caches before demand.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/containers",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dragonflyoss/dragonfly",
+    "sha": "6a55ed0f923d3952a89effeb66457fda99e208e6",
+    "file_url": "https://cdn.jsdelivr.net/gh/dragonflyoss/dragonfly@6a55ed0f923d3952a89effeb66457fda99e208e6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3372,
+    "size_mb": 21,
+    "created_at": "2020-11-04T03:37:33Z",
+    "last_commit_at": "2026-12-02T02:51:23Z",
+    "releases": 331,
+    "tags": 336,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.4",
+      "at": "2026-11-13T02:18:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

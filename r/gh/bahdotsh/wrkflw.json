@@ -1,0 +1,64 @@
+{
+  "id": "gh:bahdotsh/wrkflw",
+  "kind": "repo",
+  "url": "https://github.com/bahdotsh/wrkflw",
+  "title": "wrkflw",
+  "why": "Runs GitHub and GitLab workflow files locally in Docker, with a UI that tracks each job and step as it runs.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bahdotsh/wrkflw",
+    "sha": "7234f17348c43e4f3a228798fcb98f8637687000",
+    "file_url": "https://cdn.jsdelivr.net/gh/bahdotsh/wrkflw@7234f17348c43e4f3a228798fcb98f8637687000/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 3352,
+    "size_mb": 32,
+    "created_at": "2025-03-29T07:25:48Z",
+    "last_commit_at": "2026-11-26T09:42:52Z",
+    "releases": 11,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2026-11-26T10:46:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-26T09:42:52Z"
+}

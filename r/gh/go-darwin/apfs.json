@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f84b94dbf34818a1ecdc0836be075cf386a53198"
+  },
+  "id": "gh:go-darwin/apfs",
+  "kind": "repo",
+  "url": "https://github.com/go-darwin/apfs",
+  "title": "apfs",
+  "why": "Go package with bindings for the Apple File System, so Go programs on macOS can work with apfs volumes directly.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "systems/os"
+    ],
+    "lanes": [
+      "data/storage",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-darwin/apfs",
+    "sha": "f84b94dbf34818a1ecdc0836be075cf386a53198",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-darwin/apfs@f84b94dbf34818a1ecdc0836be075cf386a53198/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 41,
+    "size_mb": 0,
+    "created_at": "2017-03-19T10:05:54Z",
+    "last_commit_at": "2021-10-11T13:17:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-10-11T13:17:04Z"
+}

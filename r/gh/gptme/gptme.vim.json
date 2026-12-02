@@ -1,0 +1,59 @@
+{
+  "id": "gh:gptme/gptme.vim",
+  "kind": "repo",
+  "url": "https://github.com/gptme/gptme.vim",
+  "title": "gptme.vim",
+  "why": "Sends the lines around your cursor and the current file to gptme, then runs it interactively in a new Vim buffer.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "agents/clients"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gptme/gptme.vim",
+    "sha": "3715f607ee6e70031f6b4adbd157876fcf5044d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/gptme/gptme.vim@3715f607ee6e70031f6b4adbd157876fcf5044d2/{path}"
+  },
+  "facts": {
+    "lang": "Vim Script",
+    "license": "none",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2024-11-29T11:06:38Z",
+    "last_commit_at": "2025-06-26T09:11:15Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-06-26T09:11:15Z"
+}

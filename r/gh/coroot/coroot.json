@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6927e8f765cbb85132d1b7dc8f5de1f2965e06f4"
+  },
+  "id": "gh:coroot/coroot",
+  "kind": "repo",
+  "url": "https://github.com/coroot/coroot",
+  "title": "coroot",
+  "why": "Gathers metrics, logs, traces and profiles with eBPF, so legacy services need no code changes and each app gets built-in inspections.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "practice/reliability"
+    ],
+    "lanes": [
+      "infra/observability",
+      "practice/reliability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coroot/coroot",
+    "sha": "6927e8f765cbb85132d1b7dc8f5de1f2965e06f4",
+    "file_url": "https://cdn.jsdelivr.net/gh/coroot/coroot@6927e8f765cbb85132d1b7dc8f5de1f2965e06f4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 8042,
+    "size_mb": 85,
+    "created_at": "2022-08-22T14:59:07Z",
+    "last_commit_at": "2026-11-19T18:02:14Z",
+    "releases": 285,
+    "tags": 288,
+    "archived": false,
+    "release": {
+      "tag": "v1.29.4",
+      "at": "2026-11-18T17:14:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T18:02:14Z"
+}

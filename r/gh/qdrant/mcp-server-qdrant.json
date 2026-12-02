@@ -1,0 +1,67 @@
+{
+  "id": "gh:qdrant/mcp-server-qdrant",
+  "kind": "repo",
+  "url": "https://github.com/qdrant/mcp-server-qdrant",
+  "title": "mcp-server-qdrant",
+  "why": "Gives an agent store and search calls over Qdrant collections, with FastEmbed embeddings and filterable fields to narrow results.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "agents/tools",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qdrant/mcp-server-qdrant",
+    "sha": "39cba41ce11d9010be1c5f2017098c9dc18124e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/qdrant/mcp-server-qdrant@39cba41ce11d9010be1c5f2017098c9dc18124e0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1581,
+    "size_mb": 1,
+    "created_at": "2024-12-02T12:07:39Z",
+    "last_commit_at": "2026-11-30T11:35:06Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.1",
+      "at": "2025-12-10T10:35:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T11:35:06Z"
+}

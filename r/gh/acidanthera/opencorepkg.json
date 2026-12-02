@@ -1,0 +1,59 @@
+{
+  "id": "gh:acidanthera/opencorepkg",
+  "kind": "repo",
+  "url": "https://github.com/acidanthera/OpenCorePkg",
+  "title": "OpenCorePkg",
+  "why": "Bootloader and UEFI support libraries for Apple drivers, with overflow-checked arithmetic, plist parsing and PE signature checks.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "systems/os"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/acidanthera/OpenCorePkg",
+    "sha": "4bafe4d7eb8c7b8a6cb5a526c651b329fccf496e",
+    "file_url": "https://cdn.jsdelivr.net/gh/acidanthera/OpenCorePkg@4bafe4d7eb8c7b8a6cb5a526c651b329fccf496e/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-3-Clause",
+    "stars": 15716,
+    "size_mb": 242,
+    "created_at": "2019-04-03T19:14:29Z",
+    "last_commit_at": "2026-12-02T07:20:16Z",
+    "releases": 63,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "1.0.8",
+      "at": "2026-09-27T21:44:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f065ec02bb27a67c80466103e298bd6f37494048"
+  },
+  "id": "gh:elasticdeeplearning/edl",
+  "kind": "repo",
+  "url": "https://github.com/elasticdeeplearning/edl",
+  "title": "edl",
+  "why": "Elastic deep learning training on Kubernetes where nodes can join or leave, with teacher models served for distillation.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "ml/training",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elasticdeeplearning/edl",
+    "sha": "f065ec02bb27a67c80466103e298bd6f37494048",
+    "file_url": "https://cdn.jsdelivr.net/gh/elasticdeeplearning/edl@f065ec02bb27a67c80466103e298bd6f37494048/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 175,
+    "size_mb": 25,
+    "created_at": "2018-03-02T21:45:19Z",
+    "last_commit_at": "2021-06-28T08:06:12Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": true,
+    "release": {
+      "tag": "v0.3.1",
+      "at": "2020-08-06T07:18:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-06-28T08:06:12Z",
+  "papers": [
+    {
+      "id": "arxiv:2207.06667",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1812.01187",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1503.02531",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:santosh3743/stackhealth",
+  "kind": "repo",
+  "url": "https://github.com/santosh3743/stackhealth",
+  "title": "stackhealth",
+  "why": "Grades a GitHub repo from Semgrep, Trivy and lint results plus community signals, and an action posts the grade as a comment.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/santosh3743/stackhealth",
+    "sha": "d632ae21f7132a59534ff5d72f2f29a9f6df2cb6",
+    "file_url": "https://cdn.jsdelivr.net/gh/santosh3743/stackhealth@d632ae21f7132a59534ff5d72f2f29a9f6df2cb6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-05-28T14:34:09Z",
+    "last_commit_at": "2026-07-13T16:40:57Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-06-04T11:13:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

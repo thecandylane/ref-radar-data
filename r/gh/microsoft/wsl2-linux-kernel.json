@@ -1,0 +1,62 @@
+{
+  "id": "gh:microsoft/wsl2-linux-kernel",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/WSL2-Linux-Kernel",
+  "title": "WSL2-Linux-Kernel",
+  "why": "Gives the steps to build a custom WSL2 kernel, with modules, headers and perf tooling packed into a VHDX image.",
+  "keys": {
+    "races": [
+      "systems/os"
+    ],
+    "lanes": [
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/WSL2-Linux-Kernel",
+    "sha": "4ee82e228f384c4335f6b2048af72d6956f74c21",
+    "file_url": "https://raw.githubusercontent.com/microsoft/WSL2-Linux-Kernel/4ee82e228f384c4335f6b2048af72d6956f74c21/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 10621,
+    "size_mb": 3013,
+    "created_at": "2019-05-21T22:25:19Z",
+    "last_commit_at": "2026-11-23T23:13:26Z",
+    "releases": 47,
+    "tags": 3182,
+    "archived": false,
+    "release": {
+      "tag": "linux-msft-wsl-6.18.64.1",
+      "at": "2026-11-23T23:15:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-23T23:13:26Z"
+}

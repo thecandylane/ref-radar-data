@@ -1,0 +1,63 @@
+{
+  "id": "gh:secondnewtonlaw/binja_wasm",
+  "kind": "repo",
+  "url": "https://github.com/SecondNewtonLaw/binja_wasm",
+  "title": "binja_wasm",
+  "why": "Binja plugin for wasm files: it lifts each function into IL and infers pointers and stack pointer deltas.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SecondNewtonLaw/binja_wasm",
+    "sha": "ab4ac166dcbf0078158470e6382bf7e579bfbf4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/SecondNewtonLaw/binja_wasm@ab4ac166dcbf0078158470e6382bf7e579bfbf4a/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 11,
+    "created_at": "2026-10-29T05:21:50Z",
+    "last_commit_at": "2026-11-10T17:04:08Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.2",
+      "at": "2026-10-29T06:06:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

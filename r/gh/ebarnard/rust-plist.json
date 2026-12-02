@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b98a163129bbbbb428baf635fd5868fa9e3e6080"
+  },
+  "id": "gh:ebarnard/rust-plist",
+  "kind": "repo",
+  "url": "https://github.com/ebarnard/rust-plist",
+  "title": "rust-plist",
+  "why": "Reads and writes plist files in binary and XML form through serde, mapping dates, data blobs and UIDs to Rust types.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ebarnard/rust-plist",
+    "sha": "b98a163129bbbbb428baf635fd5868fa9e3e6080",
+    "file_url": "https://cdn.jsdelivr.net/gh/ebarnard/rust-plist@b98a163129bbbbb428baf635fd5868fa9e3e6080/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 94,
+    "size_mb": 1,
+    "created_at": "2015-08-04T14:43:48Z",
+    "last_commit_at": "2026-12-01T19:46:29Z",
+    "releases": 18,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v1.10.5",
+      "at": "2026-11-27T12:34:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

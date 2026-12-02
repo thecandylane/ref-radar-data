@@ -1,0 +1,64 @@
+{
+  "id": "gh:sqlitebrowser/sqlitebrowser",
+  "kind": "repo",
+  "url": "https://github.com/sqlitebrowser/sqlitebrowser",
+  "title": "sqlitebrowser",
+  "why": "Opens SQLite files in a spreadsheet-like grid to browse and edit records, and imports and exports CSV, so SQL is optional.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "data/databases",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sqlitebrowser/sqlitebrowser",
+    "sha": "cf35a2c74916bbcfe4735e510fe4c501ce1a869c",
+    "file_url": "https://cdn.jsdelivr.net/gh/sqlitebrowser/sqlitebrowser@cf35a2c74916bbcfe4735e510fe4c501ce1a869c/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 24856,
+    "size_mb": 36,
+    "created_at": "2014-05-04T01:54:44Z",
+    "last_commit_at": "2026-12-01T10:22:53Z",
+    "releases": 43,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v3.13.1",
+      "at": "2024-10-16T08:42:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T10:22:53Z"
+}

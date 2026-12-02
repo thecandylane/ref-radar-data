@@ -1,0 +1,64 @@
+{
+  "id": "gh:gptme/gptme-agent-template",
+  "kind": "repo",
+  "url": "https://github.com/gptme/gptme-agent-template",
+  "title": "gptme-agent-template",
+  "why": "Gives a gptme agent a starting workspace with autonomous run loops, post-session hooks and a memory repo that a fork script can copy.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/skills",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/skills",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs",
+      "agents/memory/project-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gptme/gptme-agent-template",
+    "sha": "7dc1067288c8b8348d8f6e8c03401bf18369083c",
+    "file_url": "https://cdn.jsdelivr.net/gh/gptme/gptme-agent-template@7dc1067288c8b8348d8f6e8c03401bf18369083c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 58,
+    "size_mb": 1,
+    "created_at": "2024-11-21T09:16:40Z",
+    "last_commit_at": "2026-12-01T18:39:33Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.4",
+      "at": "2026-01-23T09:49:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

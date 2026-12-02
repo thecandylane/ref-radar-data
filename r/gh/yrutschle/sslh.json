@@ -1,0 +1,55 @@
+{
+  "id": "gh:yrutschle/sslh",
+  "kind": "repo",
+  "url": "https://github.com/yrutschle/sslh",
+  "title": "sslh",
+  "why": "Shares port 443 between SSH, HTTPS and OpenVPN by probing the first data packet of each connection and forwarding it.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yrutschle/sslh",
+    "sha": "1175b7cae328fbe6245865e3db155f91b07bd96c",
+    "file_url": "https://cdn.jsdelivr.net/gh/yrutschle/sslh@1175b7cae328fbe6245865e3db155f91b07bd96c/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 5131,
+    "size_mb": 2,
+    "created_at": "2013-07-10T21:25:31Z",
+    "last_commit_at": "2026-11-22T20:22:42Z",
+    "releases": 0,
+    "tags": 47,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-22T20:22:42Z"
+}

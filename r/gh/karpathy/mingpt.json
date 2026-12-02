@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:37baab71b9abea1b76ab957409a1cc2fbfba8a26"
+  },
+  "id": "gh:karpathy/mingpt",
+  "kind": "repo",
+  "url": "https://github.com/karpathy/minGPT",
+  "title": "minGPT",
+  "why": "Reads as a reference: a GPT in about 300 lines of PyTorch, with the trainer and byte pair encoder in separate files.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/karpathy/minGPT",
+    "sha": "37baab71b9abea1b76ab957409a1cc2fbfba8a26",
+    "file_url": "https://cdn.jsdelivr.net/gh/karpathy/minGPT@37baab71b9abea1b76ab957409a1cc2fbfba8a26/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 25072,
+    "size_mb": 1,
+    "created_at": "2020-08-17T07:08:48Z",
+    "last_commit_at": "2023-01-08T16:50:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-01-08T16:50:20Z",
+  "papers": [
+    {
+      "id": "arxiv:1706.03762",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

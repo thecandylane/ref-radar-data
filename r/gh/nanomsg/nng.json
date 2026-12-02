@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:caf6f9f0b220a8e182875707db3fd05142d913ea"
+  },
+  "id": "gh:nanomsg/nng",
+  "kind": "repo",
+  "url": "https://github.com/nanomsg/nng",
+  "title": "nng",
+  "why": "C messaging library where sockets connect over inproc, path and TCP addresses, and an HTTP layer sits in its own header.",
+  "keys": {
+    "races": [
+      "data/queues",
+      "infra/networking"
+    ],
+    "lanes": [
+      "data/queues",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nanomsg/nng",
+    "sha": "caf6f9f0b220a8e182875707db3fd05142d913ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/nanomsg/nng@caf6f9f0b220a8e182875707db3fd05142d913ea/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 4711,
+    "size_mb": 36,
+    "created_at": "2016-12-11T06:14:28Z",
+    "last_commit_at": "2026-11-04T00:48:14Z",
+    "releases": 57,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2026-10-28T03:30:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T00:48:14Z"
+}

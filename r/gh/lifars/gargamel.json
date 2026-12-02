@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2f220e1fb1e25061f3f29db4860a4ab1df1058a3"
+  },
+  "id": "gh:lifars/gargamel",
+  "kind": "repo",
+  "url": "https://github.com/Lifars/gargamel",
+  "title": "gargamel",
+  "why": "Pulls event logs, registry and optional memory images from a remote machine over PsExec, WMI, RDP or SSH.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lifars/gargamel",
+    "sha": "2f220e1fb1e25061f3f29db4860a4ab1df1058a3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lifars/gargamel@2f220e1fb1e25061f3f29db4860a4ab1df1058a3/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 87,
+    "size_mb": 0,
+    "created_at": "2020-03-16T10:00:23Z",
+    "last_commit_at": "2021-04-13T11:28:03Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2021-04-12T13:13:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-04-13T11:28:03Z"
+}

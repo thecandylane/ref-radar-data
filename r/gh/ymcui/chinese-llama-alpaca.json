@@ -1,0 +1,70 @@
+{
+  "id": "gh:ymcui/chinese-llama-alpaca",
+  "kind": "repo",
+  "url": "https://github.com/ymcui/Chinese-LLaMA-Alpaca",
+  "title": "Chinese-LLaMA-Alpaca",
+  "why": "Chinese LLaMA and Alpaca LoRA weights, quantized for local CPU or GPU deployment, with a Chinese-extended vocabulary.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ymcui/Chinese-LLaMA-Alpaca",
+    "sha": "5b8bb552e8b738da0f19a8e2cedf6db6b5c3fd14",
+    "file_url": "https://cdn.jsdelivr.net/gh/ymcui/Chinese-LLaMA-Alpaca@5b8bb552e8b738da0f19a8e2cedf6db6b5c3fd14/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 18914,
+    "size_mb": 24,
+    "created_at": "2023-03-15T11:09:39Z",
+    "last_commit_at": "2026-04-19T00:58:02Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v5.0",
+      "at": "2023-07-19T08:21:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-19T00:58:02Z",
+  "papers": [
+    {
+      "id": "arxiv:2304.08177",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gh:iamcal/sqlparser",
+  "kind": "repo",
+  "url": "https://github.com/iamcal/SQLParser",
+  "title": "SQLParser",
+  "why": "Turns MySQL CREATE TABLE statements into PHP arrays of fields, indexes and props, so two schemas can be compared offline.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "data/databases",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iamcal/SQLParser",
+    "sha": "735f378e5ce96d0df6c351550f1fafbc68aaa60c",
+    "file_url": "https://cdn.jsdelivr.net/gh/iamcal/SQLParser@735f378e5ce96d0df6c351550f1fafbc68aaa60c/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 78,
+    "size_mb": 0,
+    "created_at": "2013-01-04T23:49:17Z",
+    "last_commit_at": "2026-11-30T23:46:05Z",
+    "releases": 2,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.7",
+      "at": "2026-01-28T22:23:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "c354c7f68f6092c9e049860f52c96f5ff47513a6"
+  ],
+  "pinned_at": "2026-11-30T23:46:05Z",
+  "scan_partial": true
+}

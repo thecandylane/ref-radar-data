@@ -1,0 +1,62 @@
+{
+  "id": "gh:ent/ent",
+  "kind": "repo",
+  "url": "https://github.com/ent/ent",
+  "title": "ent",
+  "why": "Go ORM that generates statically typed query code from schemas written in Go, with graph traversal across MySQL, PostgreSQL and SQLite.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ent/ent",
+    "sha": "45e5ec3dbb3cae573624114d1526891927f1c3b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ent/ent@45e5ec3dbb3cae573624114d1526891927f1c3b6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 17244,
+    "size_mb": 34,
+    "created_at": "2019-06-12T22:53:55Z",
+    "last_commit_at": "2026-12-01T08:22:23Z",
+    "releases": 34,
+    "tags": 57,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.6",
+      "at": "2026-03-23T19:56:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T08:22:23Z"
+}

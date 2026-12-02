@@ -1,0 +1,61 @@
+{
+  "id": "gh:avwo/whistle",
+  "kind": "repo",
+  "url": "https://github.com/avwo/whistle",
+  "title": "whistle",
+  "why": "Captures HTTP, HTTPS and WebSocket traffic and modifies requests with rules, so the app under test needs no changes.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/avwo/whistle",
+    "sha": "96b0f1f21780538d56608c44c5d8ef4bd0f4015e",
+    "file_url": "https://cdn.jsdelivr.net/gh/avwo/whistle@96b0f1f21780538d56608c44c5d8ef4bd0f4015e/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 15787,
+    "size_mb": 96,
+    "created_at": "2015-03-13T05:42:01Z",
+    "last_commit_at": "2026-12-01T10:12:36Z",
+    "releases": 0,
+    "tags": 476,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T10:12:36Z"
+}

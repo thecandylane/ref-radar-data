@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2eee38d5dd656daf19c64f04461edbadcae51d7d"
+  },
+  "id": "gh:maharmstone/btrfs",
+  "kind": "repo",
+  "url": "https://github.com/maharmstone/btrfs",
+  "title": "btrfs",
+  "why": "Reads and writes Btrfs volumes on Windows with RAID5, RAID6 and zlib or Zstd compression, so Linux disks show up in Explorer.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "data/storage",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/maharmstone/btrfs",
+    "sha": "2eee38d5dd656daf19c64f04461edbadcae51d7d",
+    "file_url": "https://cdn.jsdelivr.net/gh/maharmstone/btrfs@2eee38d5dd656daf19c64f04461edbadcae51d7d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-3.0",
+    "stars": 7947,
+    "size_mb": 61,
+    "created_at": "2016-02-21T22:03:25Z",
+    "last_commit_at": "2026-11-19T01:04:47Z",
+    "releases": 29,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v1.10",
+      "at": "2026-09-01T19:48:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T01:04:47Z"
+}

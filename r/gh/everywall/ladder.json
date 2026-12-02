@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d8f8ce46bee7a24adbe75b0ec97e60b1e44c09f7"
+  },
+  "id": "gh:everywall/ladder",
+  "kind": "repo",
+  "url": "https://github.com/everywall/ladder",
+  "title": "everywall/ladder",
+  "why": "A proxy that removes CORS headers and rewrites HTML through per-domain rules, and can present itself as Googlebot.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "seo/bot-traffic"
+    ],
+    "lanes": [
+      "infra/networking",
+      "seo/bot-traffic"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/everywall/ladder",
+    "sha": "d8f8ce46bee7a24adbe75b0ec97e60b1e44c09f7",
+    "file_url": "https://cdn.jsdelivr.net/gh/everywall/ladder@d8f8ce46bee7a24adbe75b0ec97e60b1e44c09f7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 9467,
+    "size_mb": 20,
+    "created_at": "2023-11-01T21:09:49Z",
+    "last_commit_at": "2026-10-13T08:32:35Z",
+    "releases": 21,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.23",
+      "at": "2026-05-04T21:09:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-13T08:32:35Z"
+}

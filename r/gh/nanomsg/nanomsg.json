@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:73e89d2ca28d11cbd39bb15e8d2e1edeb7eec68a"
+  },
+  "id": "gh:nanomsg/nanomsg",
+  "kind": "repo",
+  "url": "https://github.com/nanomsg/nanomsg",
+  "title": "nanomsg",
+  "why": "Messaging library in C for request/reply and publish/subscribe over TCP or UNIX sockets; now in sustaining mode, so NNG suits new projects.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nanomsg/nanomsg",
+    "sha": "73e89d2ca28d11cbd39bb15e8d2e1edeb7eec68a",
+    "file_url": "https://cdn.jsdelivr.net/gh/nanomsg/nanomsg@73e89d2ca28d11cbd39bb15e8d2e1edeb7eec68a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 6307,
+    "size_mb": 8,
+    "created_at": "2012-10-10T08:32:14Z",
+    "last_commit_at": "2026-10-04T20:33:39Z",
+    "releases": 21,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "1.3.0",
+      "at": "2026-10-06T13:26:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-04T20:33:39Z"
+}

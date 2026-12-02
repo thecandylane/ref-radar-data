@@ -1,0 +1,70 @@
+{
+  "id": "gh:wait4x/wait4x",
+  "kind": "repo",
+  "url": "https://github.com/wait4x/wait4x",
+  "title": "wait4x",
+  "why": "Holds a deploy script until a port, HTTP endpoint, DNS record or database answers, using exponential backoff between checks.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "data/databases",
+      "data/queues"
+    ],
+    "lanes": [
+      "infra/networking",
+      "data/databases",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wait4x/wait4x",
+    "sha": "7cd9e253145bbdb8a87665f83d12856c3f431319",
+    "file_url": "https://cdn.jsdelivr.net/gh/wait4x/wait4x@7cd9e253145bbdb8a87665f83d12856c3f431319/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1380,
+    "size_mb": 2,
+    "created_at": "2019-11-01T19:01:28Z",
+    "last_commit_at": "2026-11-05T10:58:41Z",
+    "releases": 46,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v3.7.3",
+      "at": "2026-10-23T19:18:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:975f595ae313dd08d674c0effde18b5e8155f997"
+  },
+  "id": "gh:badlands-model/badlands",
+  "kind": "repo",
+  "url": "https://github.com/badlands-model/badlands",
+  "title": "badlands",
+  "why": "Runs long-term landscape evolution in Python to show how eroded sediment fills sedimentary basins, from upland slopes down to marine shelves.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "engineering/subsurface"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "engineering/subsurface"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/badlands-model/badlands",
+    "sha": "975f595ae313dd08d674c0effde18b5e8155f997",
+    "file_url": "https://cdn.jsdelivr.net/gh/badlands-model/badlands@975f595ae313dd08d674c0effde18b5e8155f997/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "LGPL-3.0",
+    "stars": 202,
+    "size_mb": 304,
+    "created_at": "2016-02-08T08:45:11Z",
+    "last_commit_at": "2026-05-01T03:25:00Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.1",
+      "at": "2026-05-01T05:19:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-01T03:25:00Z"
+}

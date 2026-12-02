@@ -1,0 +1,62 @@
+{
+  "id": "gh:gptme/gptme-provider-template",
+  "kind": "repo",
+  "url": "https://github.com/gptme/gptme-provider-template",
+  "title": "gptme-provider-template",
+  "why": "Minimal three-file template that registers an OpenAI-compatible model provider with gptme through a Python entry point.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "agents/coding"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/plugin-architectures"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gptme/gptme-provider-template",
+    "sha": "ca3394ac13ee0beed017f7ada0b3cb68e04ab2dd",
+    "file_url": "https://cdn.jsdelivr.net/gh/gptme/gptme-provider-template@ca3394ac13ee0beed017f7ada0b3cb68e04ab2dd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-08-27T07:57:35Z",
+    "last_commit_at": "2026-12-01T17:12:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "f302f76edc38d973d9868b6b2c85ce8cc24e4148"
+  ],
+  "pinned_at": "2026-12-01T17:12:25Z"
+}

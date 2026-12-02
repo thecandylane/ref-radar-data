@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b79aa01afc280f4b377c36ad96527b8d063dbfb7"
+  },
+  "id": "gh:kubeshark/kubeshark",
+  "kind": "repo",
+  "url": "https://github.com/kubeshark/kubeshark",
+  "title": "kubeshark",
+  "why": "Captures cluster traffic with eBPF and decrypts TLS without keys, and exposes the data to AI agents over MCP.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "netsec/capture",
+      "infra/kubernetes",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "infra/observability",
+      "netsec/capture",
+      "infra/kubernetes",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubeshark/kubeshark",
+    "sha": "b79aa01afc280f4b377c36ad96527b8d063dbfb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubeshark/kubeshark@b79aa01afc280f4b377c36ad96527b8d063dbfb7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 12152,
+    "size_mb": 75,
+    "created_at": "2021-04-19T10:29:56Z",
+    "last_commit_at": "2026-10-21T07:55:49Z",
+    "releases": 469,
+    "tags": 969,
+    "archived": false,
+    "release": {
+      "tag": "v53.6.0",
+      "at": "2026-10-21T08:18:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-21T07:55:49Z"
+}

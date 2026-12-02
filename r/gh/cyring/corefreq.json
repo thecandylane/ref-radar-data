@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:94e1fb699b44a31a44a1cb480eaa5982c0e20d0a"
+  },
+  "id": "gh:cyring/corefreq",
+  "kind": "repo",
+  "url": "https://github.com/cyring/CoreFreq",
+  "title": "CoreFreq",
+  "why": "Kernel module and terminal UI for per-core frequency, thermal and voltage readings, with JSON output on aarch64, ppc64le and riscv64.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "infra/observability",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cyring/CoreFreq",
+    "sha": "94e1fb699b44a31a44a1cb480eaa5982c0e20d0a",
+    "file_url": "https://cdn.jsdelivr.net/gh/cyring/CoreFreq@94e1fb699b44a31a44a1cb480eaa5982c0e20d0a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 2254,
+    "size_mb": 14,
+    "created_at": "2015-06-21T01:22:28Z",
+    "last_commit_at": "2026-11-22T05:49:49Z",
+    "releases": 37,
+    "tags": 82,
+    "archived": false,
+    "release": {
+      "tag": "2.1.7",
+      "at": "2026-11-22T06:09:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-22T05:49:49Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:lsy-2003/sast",
+  "kind": "repo",
+  "url": "https://github.com/lsy-2003/SAST",
+  "title": "SAST",
+  "why": "Semi-supervised image classifier training that mixes labeled and unlabeled data, with CLIP text prototypes picking pseudo-labels.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lsy-2003/SAST",
+    "sha": "2c1233eb451198208e653fc688de4feeeb4a668b",
+    "file_url": "https://cdn.jsdelivr.net/gh/lsy-2003/SAST@2c1233eb451198208e653fc688de4feeeb4a668b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 3,
+    "created_at": "2026-09-25T08:39:56Z",
+    "last_commit_at": "2026-12-01T12:00:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T12:00:35Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.40942",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

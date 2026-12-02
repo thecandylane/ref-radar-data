@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2799d5c1bae04c1365e52ded602f7d5468b3a083"
+  },
+  "id": "gh:kubernetes-sigs/krew",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/krew",
+  "title": "krew",
+  "why": "Installs and upgrades kubectl plugins from a shared index on your machine, handling packages the way apt or brew does.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/krew",
+    "sha": "2799d5c1bae04c1365e52ded602f7d5468b3a083",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/krew@2799d5c1bae04c1365e52ded602f7d5468b3a083/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 7055,
+    "size_mb": 5,
+    "created_at": "2018-07-12T17:56:21Z",
+    "last_commit_at": "2026-10-27T17:03:08Z",
+    "releases": 16,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-02-26T02:31:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-27T17:03:08Z"
+}

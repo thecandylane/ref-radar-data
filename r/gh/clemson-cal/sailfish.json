@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9cc29dbf138da8620bf09f2e6ac5d5fd32d4a3ba"
+  },
+  "id": "gh:clemson-cal/sailfish",
+  "kind": "repo",
+  "url": "https://github.com/clemson-cal/sailfish",
+  "title": "clemson-cal/sailfish",
+  "why": "Pick it for astrophysical gas dynamics runs that need a GPU, since the solver is built to run there rather than on CPUs.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/clemson-cal/sailfish",
+    "sha": "9cc29dbf138da8620bf09f2e6ac5d5fd32d4a3ba",
+    "file_url": "https://cdn.jsdelivr.net/gh/clemson-cal/sailfish@9cc29dbf138da8620bf09f2e6ac5d5fd32d4a3ba/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 16,
+    "size_mb": 5,
+    "created_at": "2021-06-08T02:58:53Z",
+    "last_commit_at": "2023-01-07T00:44:02Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-01-07T00:44:02Z"
+}

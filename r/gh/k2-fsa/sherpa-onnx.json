@@ -1,0 +1,63 @@
+{
+  "id": "gh:k2-fsa/sherpa-onnx",
+  "kind": "repo",
+  "url": "https://github.com/k2-fsa/sherpa-onnx",
+  "title": "sherpa-onnx",
+  "why": "Runs speech recognition, synthesis and diarization fully offline on phones, Raspberry Pi and NPUs, with bindings for 12 languages.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/k2-fsa/sherpa-onnx",
+    "sha": "9be575feaa37b2a0f7104ad56229b268e22dd297",
+    "file_url": "https://cdn.jsdelivr.net/gh/k2-fsa/sherpa-onnx@9be575feaa37b2a0f7104ad56229b268e22dd297/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 16386,
+    "size_mb": 20,
+    "created_at": "2022-09-01T05:47:33Z",
+    "last_commit_at": "2026-12-02T07:21:11Z",
+    "releases": 199,
+    "tags": 202,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.3",
+      "at": "2026-11-22T10:53:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "97b519abf0695ce5a25720bdaa3373fe2d065fa3"
+  ],
+  "pinned_at": "2026-12-02T07:21:11Z"
+}

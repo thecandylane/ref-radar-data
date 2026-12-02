@@ -1,0 +1,78 @@
+{
+  "id": "gh:0xjacky/nginx-ui",
+  "kind": "repo",
+  "url": "https://github.com/0xJacky/nginx-ui",
+  "title": "nginx-ui",
+  "why": "Manages nginx sites, certificates and configs from a browser, and exposes MCP so an AI agent can handle configuration management and service control.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xJacky/nginx-ui",
+    "sha": "89d229ff6c7a601c73bad82ed53cd4f0276461c5",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xJacky/nginx-ui@89d229ff6c7a601c73bad82ed53cd4f0276461c5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 11935,
+    "size_mb": 156,
+    "created_at": "2021-02-19T10:51:04Z",
+    "last_commit_at": "2026-12-01T23:26:27Z",
+    "releases": 207,
+    "tags": 242,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.9",
+      "at": "2026-11-30T05:56:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "29c1e04ec5e02e13691b2dd55f6980cd8e80be42"
+  ],
+  "pinned_at": "2026-12-01T23:26:27Z"
+}

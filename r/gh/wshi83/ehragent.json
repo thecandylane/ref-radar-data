@@ -1,0 +1,65 @@
+{
+  "id": "gh:wshi83/ehragent",
+  "kind": "repo",
+  "url": "https://github.com/wshi83/EhrAgent",
+  "title": "EhrAgent",
+  "why": "Has an LLM write and run Python code against EHR tables, retrying from error messages to answer clinical questions.",
+  "keys": {
+    "races": [
+      "medicine/ehr",
+      "medicine/clinical-ml"
+    ],
+    "lanes": [
+      "medicine/ehr",
+      "medicine/clinical-ml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wshi83/EhrAgent",
+    "sha": "7dfcaf36c230d0b987a16aabe64b8d3024ccd8a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/wshi83/EhrAgent@7dfcaf36c230d0b987a16aabe64b8d3024ccd8a6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 145,
+    "size_mb": 0,
+    "created_at": "2024-01-07T06:53:31Z",
+    "last_commit_at": "2024-12-26T17:45:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-12-26T17:45:45Z",
+  "papers": [
+    {
+      "id": "arxiv:2401.07128",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

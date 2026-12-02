@@ -1,0 +1,63 @@
+{
+  "id": "gh:radres/call-me",
+  "kind": "repo",
+  "url": "https://github.com/radres/call-me",
+  "title": "radres/call-me",
+  "why": "Places a call for Claude Code and waits on the answer, through a channel pump and a listener.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/radres/call-me",
+    "sha": "1d315604a788d92cc80acea71236673aba167db1",
+    "file_url": "https://cdn.jsdelivr.net/gh/radres/call-me@1d315604a788d92cc80acea71236673aba167db1/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 46,
+    "size_mb": 2,
+    "created_at": "2026-07-10T13:02:09Z",
+    "last_commit_at": "2026-11-28T16:02:27Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "plugin-v1.0.1",
+      "at": "2026-10-09T15:18:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-28T16:02:27Z"
+}

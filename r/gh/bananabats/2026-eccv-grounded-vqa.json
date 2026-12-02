@@ -1,0 +1,65 @@
+{
+  "id": "gh:bananabats/2026-eccv-grounded-vqa",
+  "kind": "repo",
+  "url": "https://github.com/BananaBats/2026-ECCV-Grounded-VQA",
+  "title": "2026-ECCV-Grounded-VQA",
+  "why": "Reproduces video object tracking benchmarks by fusing sparse model queries with dense tracks, then scoring them with HOTA and viou.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BananaBats/2026-ECCV-Grounded-VQA",
+    "sha": "710b24848e8a8121e1116e81edc7b5b16497e5e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/BananaBats/2026-ECCV-Grounded-VQA@710b24848e8a8121e1116e81edc7b5b16497e5e5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 1,
+    "size_mb": 97,
+    "created_at": "2026-08-30T15:22:50Z",
+    "last_commit_at": "2026-11-25T08:39:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T08:39:06Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.40386",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

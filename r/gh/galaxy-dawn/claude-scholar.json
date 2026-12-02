@@ -1,0 +1,63 @@
+{
+  "id": "gh:galaxy-dawn/claude-scholar",
+  "kind": "repo",
+  "url": "https://github.com/Galaxy-Dawn/claude-scholar",
+  "title": "claude-scholar",
+  "why": "Gives Claude Code skills and hooks for paper research, from citation checks against CrossRef and arXiv to Obsidian literature notes.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs",
+      "agents/memory/knowledge-brains"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Galaxy-Dawn/claude-scholar",
+    "sha": "a37613ce49bd3e1fafce05cd47ac804bc9d5d04f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Galaxy-Dawn/claude-scholar@a37613ce49bd3e1fafce05cd47ac804bc9d5d04f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6137,
+    "size_mb": 10,
+    "created_at": "2026-01-27T10:32:17Z",
+    "last_commit_at": "2026-11-27T03:30:44Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-02-25T03:15:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-27T03:30:44Z"
+}

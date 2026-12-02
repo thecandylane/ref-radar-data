@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e039ad26c5bf5422eb57b89fc7e57c75055e631d"
+  },
+  "id": "gh:overleaf/overleaf",
+  "kind": "repo",
+  "url": "https://github.com/overleaf/overleaf",
+  "title": "overleaf",
+  "why": "Run your own real-time collaborative LaTeX editor, but only for trusted users unless Sandbox Compiles is configured.",
+  "keys": {
+    "races": [
+      "media/typesetting",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "media/typesetting",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/overleaf/overleaf",
+    "sha": "e039ad26c5bf5422eb57b89fc7e57c75055e631d",
+    "file_url": "https://cdn.jsdelivr.net/gh/overleaf/overleaf@e039ad26c5bf5422eb57b89fc7e57c75055e631d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "AGPL-3.0",
+    "stars": 18383,
+    "size_mb": 218,
+    "created_at": "2014-02-08T20:20:34Z",
+    "last_commit_at": "2026-09-17T12:08:31Z",
+    "releases": 4,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.3",
+      "at": "2015-02-26T12:00:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-17T12:08:31Z"
+}

@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b0617e21b6cabe8054cef0b898f9eb8d81de5c32"
+  },
+  "id": "gh:dopheide-esnet/zeek-known-outbound",
+  "kind": "repo",
+  "url": "https://github.com/dopheide-esnet/zeek-known-outbound",
+  "title": "zeek-known-outbound",
+  "why": "Zeek script that tags outbound connections to watched countries, adds country codes to conn.log, and alerts on that usage.",
+  "keys": {
+    "races": [
+      "netsec/ids"
+    ],
+    "lanes": [
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dopheide-esnet/zeek-known-outbound",
+    "sha": "b0617e21b6cabe8054cef0b898f9eb8d81de5c32",
+    "file_url": "https://cdn.jsdelivr.net/gh/dopheide-esnet/zeek-known-outbound@b0617e21b6cabe8054cef0b898f9eb8d81de5c32/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "size_mb": 0,
+    "created_at": "2020-05-09T00:00:22Z",
+    "last_commit_at": "2020-06-15T21:14:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-06-15T21:14:37Z"
+}

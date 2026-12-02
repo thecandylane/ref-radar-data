@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1b859486d7bb9dffd4505c6663da7e2afa78732a"
+  },
+  "id": "gh:rust-windowing/raw-window-handle",
+  "kind": "repo",
+  "url": "https://github.com/rust-windowing/raw-window-handle",
+  "title": "raw-window-handle",
+  "why": "Shared handle types that let a window library like Winit hand its window to a graphics library without depending on either.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "games/graphics"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rust-windowing/raw-window-handle",
+    "sha": "1b859486d7bb9dffd4505c6663da7e2afa78732a",
+    "file_url": "https://cdn.jsdelivr.net/gh/rust-windowing/raw-window-handle@1b859486d7bb9dffd4505c6663da7e2afa78732a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 444,
+    "size_mb": 0,
+    "created_at": "2019-07-25T14:42:55Z",
+    "last_commit_at": "2026-04-05T04:02:51Z",
+    "releases": 3,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.2",
+      "at": "2024-05-19T22:40:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-05T04:02:51Z"
+}

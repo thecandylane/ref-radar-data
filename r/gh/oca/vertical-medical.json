@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7fc9c710c07ad6e7da32429c197b88bbd2802a41"
+  },
+  "id": "gh:oca/vertical-medical",
+  "kind": "repo",
+  "url": "https://github.com/OCA/vertical-medical",
+  "title": "vertical-medical",
+  "why": "Odoo healthcare modules for an EMR, and each module can carry its own license, so check the manifest before reuse.",
+  "keys": {
+    "races": [
+      "medicine/ehr"
+    ],
+    "lanes": [
+      "medicine/ehr"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OCA/vertical-medical",
+    "sha": "7fc9c710c07ad6e7da32429c197b88bbd2802a41",
+    "file_url": "https://cdn.jsdelivr.net/gh/OCA/vertical-medical@7fc9c710c07ad6e7da32429c197b88bbd2802a41/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "AGPL-3.0",
+    "stars": 299,
+    "size_mb": 7,
+    "created_at": "2014-06-25T12:57:22Z",
+    "last_commit_at": "2025-09-30T14:32:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-09-30T14:32:01Z"
+}

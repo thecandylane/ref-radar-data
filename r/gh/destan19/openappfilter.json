@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0814b87f57181ef238b9a21604c999e98de73cf2"
+  },
+  "id": "gh:destan19/openappfilter",
+  "kind": "repo",
+  "url": "https://github.com/destan19/OpenAppFilter",
+  "title": "OpenAppFilter",
+  "why": "Matches traffic to apps by app ID and blocks clients by MAC through conntrack marks and procfs entries.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/destan19/OpenAppFilter",
+    "sha": "0814b87f57181ef238b9a21604c999e98de73cf2",
+    "file_url": "https://cdn.jsdelivr.net/gh/destan19/OpenAppFilter@0814b87f57181ef238b9a21604c999e98de73cf2/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 2983,
+    "size_mb": 3,
+    "created_at": "2018-12-13T10:31:33Z",
+    "last_commit_at": "2026-12-02T09:08:35Z",
+    "releases": 7,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.2",
+      "at": "2026-11-11T07:47:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

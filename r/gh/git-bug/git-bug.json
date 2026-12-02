@@ -1,0 +1,61 @@
+{
+  "id": "gh:git-bug/git-bug",
+  "kind": "repo",
+  "url": "https://github.com/git-bug/git-bug",
+  "title": "git-bug",
+  "why": "Keeps bugs inside the git repo itself, so they push and pull with your usual remote and work offline.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/git-bug/git-bug",
+    "sha": "2d57c9adfef974e9e7bee8427098f41f2c6ad03f",
+    "file_url": "https://cdn.jsdelivr.net/gh/git-bug/git-bug@2d57c9adfef974e9e7bee8427098f41f2c6ad03f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 10897,
+    "size_mb": 37,
+    "created_at": "2018-07-12T07:55:57Z",
+    "last_commit_at": "2026-12-01T19:45:28Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2026-11-07T10:05:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "77a7c182081e6e19198eb5bfa4ce449c694efa49"
+  ],
+  "pinned_at": "2026-12-01T19:45:28Z"
+}

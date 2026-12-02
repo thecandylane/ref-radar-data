@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6421542e836619c8aa281965bb094dfc6845e364"
+  },
+  "id": "gh:nvm-windows/nvm",
+  "kind": "repo",
+  "url": "https://github.com/nvm-windows/nvm",
+  "title": "nvm-windows/nvm",
+  "why": "Switches Node.js versions per directory with shim or junction links, and needs no administrator privileges.",
+  "keys": {
+    "races": [
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nvm-windows/nvm",
+    "sha": "6421542e836619c8aa281965bb094dfc6845e364",
+    "file_url": "https://cdn.jsdelivr.net/gh/nvm-windows/nvm@6421542e836619c8aa281965bb094dfc6845e364/{path}"
+  },
+  "facts": {
+    "lang": "Inno Setup",
+    "license": "MIT",
+    "stars": 48291,
+    "size_mb": 33,
+    "created_at": "2014-09-20T16:37:28Z",
+    "last_commit_at": "2026-12-02T01:13:47Z",
+    "releases": 55,
+    "tags": 55,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2026-10-02T20:34:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

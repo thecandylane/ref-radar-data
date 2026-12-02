@@ -1,0 +1,61 @@
+{
+  "id": "gh:retirejs/retire.js",
+  "kind": "repo",
+  "url": "https://github.com/RetireJS/retire.js",
+  "title": "retire.js",
+  "why": "Scans JavaScript and Bower projects for library versions with known vulnerabilities, from a CLI or a browser extension.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RetireJS/retire.js",
+    "sha": "da66c52a5a5a60f949d19adc04c0bd8ea38a24b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/RetireJS/retire.js@da66c52a5a5a60f949d19adc04c0bd8ea38a24b9/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 4218,
+    "size_mb": 13,
+    "created_at": "2013-08-30T21:43:44Z",
+    "last_commit_at": "2026-11-25T19:55:38Z",
+    "releases": 45,
+    "tags": 76,
+    "archived": false,
+    "release": {
+      "tag": "6.1.2",
+      "at": "2026-11-25T19:58:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5f5ecee776b9bdaa4e981e5f807079a9c79d633e"
+  },
+  "id": "gh:seanmiddleditch/libtelnet",
+  "kind": "repo",
+  "url": "https://github.com/seanmiddleditch/libtelnet",
+  "title": "libtelnet",
+  "why": "Parses the TELNET stream in C and handles option negotiation, so clients, servers and proxies escape IAC bytes correctly.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/seanmiddleditch/libtelnet",
+    "sha": "5f5ecee776b9bdaa4e981e5f807079a9c79d633e",
+    "file_url": "https://cdn.jsdelivr.net/gh/seanmiddleditch/libtelnet@5f5ecee776b9bdaa4e981e5f807079a9c79d633e/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 344,
+    "size_mb": 1,
+    "created_at": "2009-03-13T03:34:18Z",
+    "last_commit_at": "2020-08-15T03:59:55Z",
+    "releases": 2,
+    "tags": 8,
+    "archived": true,
+    "release": {
+      "tag": "0.23",
+      "at": "2018-10-18T06:19:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-08-15T03:59:55Z"
+}

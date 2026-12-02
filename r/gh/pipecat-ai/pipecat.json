@@ -1,0 +1,71 @@
+{
+  "id": "gh:pipecat-ai/pipecat",
+  "kind": "repo",
+  "url": "https://github.com/pipecat-ai/pipecat",
+  "title": "pipecat",
+  "why": "Chains speech recognition, an LLM and speech synthesis into one streaming pipeline, and lets specialist agents hand off mid-call.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "media/speech"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "media/speech"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pipecat-ai/pipecat",
+    "sha": "84d6b4bc3ba2702599aeb5b01026ca33d08a9a59",
+    "file_url": "https://cdn.jsdelivr.net/gh/pipecat-ai/pipecat@84d6b4bc3ba2702599aeb5b01026ca33d08a9a59/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-2-Clause",
+    "stars": 17564,
+    "size_mb": 222,
+    "created_at": "2023-12-27T12:59:00Z",
+    "last_commit_at": "2026-12-02T07:56:03Z",
+    "releases": 127,
+    "tags": 130,
+    "archived": false,
+    "release": {
+      "tag": "v1.17.0",
+      "at": "2026-11-22T23:54:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "3ab91fff1d454630e6916d04b8043ea61a43d03a"
+  ],
+  "pinned_at": "2026-12-02T07:56:03Z"
+}

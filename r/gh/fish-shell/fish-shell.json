@@ -1,0 +1,69 @@
+{
+  "id": "gh:fish-shell/fish-shell",
+  "kind": "repo",
+  "url": "https://github.com/fish-shell/fish-shell",
+  "title": "fish-shell",
+  "why": "Interactive shell with autosuggestions and tab completions that work without configuration, written in Rust.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fish-shell/fish-shell",
+    "sha": "fedc4bb3ec9f0bd0b69518ceb2537a3e95df4e55",
+    "file_url": "https://cdn.jsdelivr.net/gh/fish-shell/fish-shell@fedc4bb3ec9f0bd0b69518ceb2537a3e95df4e55/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 34596,
+    "size_mb": 197,
+    "created_at": "2012-05-10T03:00:55Z",
+    "last_commit_at": "2026-12-01T15:17:57Z",
+    "releases": 71,
+    "tags": 107,
+    "archived": false,
+    "release": {
+      "tag": "4.9.3",
+      "at": "2026-09-08T19:27:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "45befb89ed7f102f7a7ea3fcb7d6f38e099219dd"
+  ],
+  "pinned_at": "2026-12-01T15:17:57Z"
+}

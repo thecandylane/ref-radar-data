@@ -1,0 +1,62 @@
+{
+  "id": "gh:apostoldevel/ocpp-cs",
+  "kind": "repo",
+  "url": "https://github.com/apostoldevel/ocpp-cs",
+  "title": "ocpp-cs",
+  "why": "Central system with built-in emulated stations for OCPP 1.6 and 2.0.1, useful for testing a charger setup before going live.",
+  "keys": {
+    "races": [
+      "energy/ev-charging"
+    ],
+    "lanes": [
+      "energy/ev-charging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apostoldevel/ocpp-cs",
+    "sha": "186a5766f90a68fea5c79784bc3aae3024500ef6",
+    "file_url": "https://cdn.jsdelivr.net/gh/apostoldevel/ocpp-cs@186a5766f90a68fea5c79784bc3aae3024500ef6/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 79,
+    "size_mb": 28,
+    "created_at": "2019-10-11T14:53:50Z",
+    "last_commit_at": "2026-08-08T00:54:03Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2026-03-15T19:25:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-08T00:54:03Z"
+}

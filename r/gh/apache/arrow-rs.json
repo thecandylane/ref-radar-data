@@ -1,0 +1,59 @@
+{
+  "id": "gh:apache/arrow-rs",
+  "kind": "repo",
+  "url": "https://github.com/apache/arrow-rs",
+  "title": "arrow-rs",
+  "why": "Arrays and record batches in Rust with compute kernels, plus Parquet, CSV, JSON and IPC readers sharing one schema.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/arrow-rs",
+    "sha": "76d0ac0b01698381430719cb173e06da800af881",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/arrow-rs@76d0ac0b01698381430719cb173e06da800af881/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 3685,
+    "size_mb": 72,
+    "created_at": "2021-04-17T15:40:05Z",
+    "last_commit_at": "2026-12-02T03:02:13Z",
+    "releases": 43,
+    "tags": 180,
+    "archived": false,
+    "release": {
+      "tag": "60.2.0",
+      "at": "2026-11-21T16:03:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

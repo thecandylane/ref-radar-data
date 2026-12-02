@@ -1,0 +1,57 @@
+{
+  "id": "gh:carstein/syscaller",
+  "kind": "repo",
+  "url": "https://github.com/carstein/Syscaller",
+  "title": "Syscaller",
+  "why": "Runs per-architecture syscall plugins over a syscall database, one task per plugin, to probe how each system call behaves.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/carstein/Syscaller",
+    "sha": "ba753c6b5b5a91dfe2099e103bdd488a8b94f74c",
+    "file_url": "https://cdn.jsdelivr.net/gh/carstein/Syscaller@ba753c6b5b5a91dfe2099e103bdd488a8b94f74c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 48,
+    "size_mb": 0,
+    "created_at": "2017-06-11T17:29:20Z",
+    "last_commit_at": "2020-08-26T10:19:37Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2019-07-15T23:04:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

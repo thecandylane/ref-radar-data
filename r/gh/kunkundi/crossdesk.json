@@ -1,0 +1,71 @@
+{
+  "id": "gh:kunkundi/crossdesk",
+  "kind": "repo",
+  "url": "https://github.com/kunkundi/crossdesk",
+  "title": "crossdesk",
+  "why": "Connects to remote desktops over WebRTC from desktop, browser, phone or terminal, and exposes an MCP service so agents can operate them.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "agents/tools",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "agents/tools",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kunkundi/crossdesk",
+    "sha": "9f610ffc5bdefde26c6833f67927be9f75923ed4",
+    "file_url": "https://cdn.jsdelivr.net/gh/kunkundi/crossdesk@9f610ffc5bdefde26c6833f67927be9f75923ed4/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 10752,
+    "size_mb": 91,
+    "created_at": "2023-11-20T06:31:52Z",
+    "last_commit_at": "2026-12-02T09:42:33Z",
+    "releases": 57,
+    "tags": 134,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.8-1-20261201",
+      "at": "2026-12-01T13:36:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "5bf36a73a2cb983075ea1ddd27682c16e31ad8e8"
+  ],
+  "pinned_at": "2026-12-02T09:42:33Z"
+}

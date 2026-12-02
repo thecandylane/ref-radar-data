@@ -1,0 +1,59 @@
+{
+  "id": "gh:esvit/einvoicing",
+  "kind": "repo",
+  "url": "https://github.com/esvit/einvoicing",
+  "title": "esvit/einvoicing",
+  "why": "Reads and writes UBL invoice XML with Peppol and Danish ruleset checks, so TypeScript code can validate documents before sending.",
+  "keys": {
+    "races": [
+      "finance/e-invoicing"
+    ],
+    "lanes": [
+      "finance/e-invoicing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/esvit/einvoicing",
+    "sha": "82a46b37e26a09ad19c4caa66e0dcb6b2e487739",
+    "file_url": "https://cdn.jsdelivr.net/gh/esvit/einvoicing@82a46b37e26a09ad19c4caa66e0dcb6b2e487739/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 21,
+    "size_mb": 3,
+    "created_at": "2024-12-08T14:58:25Z",
+    "last_commit_at": "2026-09-12T07:49:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-12T07:49:44Z"
+}

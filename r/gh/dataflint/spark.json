@@ -1,0 +1,60 @@
+{
+  "id": "gh:dataflint/spark",
+  "kind": "repo",
+  "url": "https://github.com/dataflint/spark",
+  "title": "dataflint/spark",
+  "why": "Adds a performance tab to the existing Spark Web UI, with query heat maps and alerts for slow Spark jobs.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "infra/observability",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dataflint/spark",
+    "sha": "111862460cf88eb0a85d7bee18597d980818379e",
+    "file_url": "https://cdn.jsdelivr.net/gh/dataflint/spark@111862460cf88eb0a85d7bee18597d980818379e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 498,
+    "size_mb": 38,
+    "created_at": "2023-09-28T08:21:44Z",
+    "last_commit_at": "2026-05-25T15:22:32Z",
+    "releases": 50,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.9",
+      "at": "2026-05-18T11:36:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-25T15:22:32Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:sosedoff/pgweb",
+  "kind": "repo",
+  "url": "https://github.com/sosedoff/pgweb",
+  "title": "pgweb",
+  "why": "Browser-based explorer for PostgreSQL shipped as one binary, with SSH tunnels, multiple sessions and CSV, JSON or XML export.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sosedoff/pgweb",
+    "sha": "e4858a16d8e032730055289596ea9059a91bca64",
+    "file_url": "https://cdn.jsdelivr.net/gh/sosedoff/pgweb@e4858a16d8e032730055289596ea9059a91bca64/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 9567,
+    "size_mb": 24,
+    "created_at": "2014-10-09T01:41:32Z",
+    "last_commit_at": "2026-07-03T15:46:49Z",
+    "releases": 55,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2025-11-22T15:54:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-03T15:46:49Z"
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6de796ed36a457c8520322d6110b8f2862fd8c25"
+  },
+  "id": "gh:dl4sits/breizhcrops",
+  "kind": "repo",
+  "url": "https://github.com/dl4sits/BreizhCrops",
+  "title": "BreizhCrops",
+  "why": "Loads satellite time series for crop type identification in a few lines, and ships pretrained Transformer models to run on them.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "ml/training"
+    ],
+    "lanes": [
+      "data/datasets",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dl4sits/BreizhCrops",
+    "sha": "6de796ed36a457c8520322d6110b8f2862fd8c25",
+    "file_url": "https://cdn.jsdelivr.net/gh/dl4sits/BreizhCrops@6de796ed36a457c8520322d6110b8f2862fd8c25/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "GPL-3.0",
+    "stars": 226,
+    "size_mb": 21,
+    "created_at": "2019-04-27T12:30:07Z",
+    "last_commit_at": "2022-05-11T10:53:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-05-11T10:53:17Z",
+  "papers": [
+    {
+      "id": "arxiv:1905.11893",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

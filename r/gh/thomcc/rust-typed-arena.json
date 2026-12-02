@@ -1,0 +1,59 @@
+{
+  "id": "gh:thomcc/rust-typed-arena",
+  "kind": "repo",
+  "url": "https://github.com/thomcc/rust-typed-arena",
+  "title": "rust-typed-arena",
+  "why": "Allocates many objects of one type in a bump arena that frees them together, and into_vec hands them back to you.",
+  "keys": {
+    "races": [
+      "systems/memory"
+    ],
+    "lanes": [
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thomcc/rust-typed-arena",
+    "sha": "f1f26c3994dc881c35591cb629d8466df29e778a",
+    "file_url": "https://cdn.jsdelivr.net/gh/thomcc/rust-typed-arena@f1f26c3994dc881c35591cb629d8466df29e778a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 593,
+    "size_mb": 0,
+    "created_at": "2015-04-10T16:28:22Z",
+    "last_commit_at": "2023-04-05T06:59:41Z",
+    "releases": 0,
+    "tags": 14,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-04-05T06:59:41Z"
+}

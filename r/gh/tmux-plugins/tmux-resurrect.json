@@ -1,0 +1,61 @@
+{
+  "id": "gh:tmux-plugins/tmux-resurrect",
+  "kind": "repo",
+  "url": "https://github.com/tmux-plugins/tmux-resurrect",
+  "title": "tmux-resurrect",
+  "why": "Saves tmux panes, windows and working directories to disk so a session comes back after a reboot.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tmux-plugins/tmux-resurrect",
+    "sha": "cff343cf9e81983d3da0c8562b01616f12e8d548",
+    "file_url": "https://cdn.jsdelivr.net/gh/tmux-plugins/tmux-resurrect@cff343cf9e81983d3da0c8562b01616f12e8d548/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 13158,
+    "size_mb": 1,
+    "created_at": "2014-08-25T20:46:17Z",
+    "last_commit_at": "2023-03-06T10:20:22Z",
+    "releases": 0,
+    "tags": 21,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-03-06T10:20:22Z"
+}

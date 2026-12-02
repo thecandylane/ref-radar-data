@@ -1,0 +1,62 @@
+{
+  "id": "gh:greptimeteam/greptimedb-ingester-erl",
+  "kind": "repo",
+  "url": "https://github.com/GreptimeTeam/greptimedb-ingester-erl",
+  "title": "greptimedb-ingester-erl",
+  "why": "Writes time series points to GreptimeDB from Erlang, with streaming, async and batch writes over gRPC.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GreptimeTeam/greptimedb-ingester-erl",
+    "sha": "b5b3ae1b61287fc75e8585c64dc1fb977331b6be",
+    "file_url": "https://cdn.jsdelivr.net/gh/GreptimeTeam/greptimedb-ingester-erl@b5b3ae1b61287fc75e8585c64dc1fb977331b6be/{path}"
+  },
+  "facts": {
+    "lang": "Erlang",
+    "license": "Apache-2.0",
+    "stars": 17,
+    "size_mb": 1,
+    "created_at": "2023-04-14T07:59:47Z",
+    "last_commit_at": "2026-09-24T08:26:15Z",
+    "releases": 17,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-09-24T08:26:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-24T08:26:15Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:officialzeroxyz/zero-plugins",
+  "kind": "repo",
+  "url": "https://github.com/officialzeroxyz/zero-plugins",
+  "title": "zero-plugins",
+  "why": "Adds a Hermes plugin that injects zero context, runs a guardrail on each call and registers its skills with the agent.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/plugin-architectures"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/officialzeroxyz/zero-plugins",
+    "sha": "e4d60ce06c2669b92295b71263c58b7020d14640",
+    "file_url": "https://cdn.jsdelivr.net/gh/officialzeroxyz/zero-plugins@e4d60ce06c2669b92295b71263c58b7020d14640/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 23,
+    "size_mb": 0,
+    "created_at": "2026-06-08T16:50:40Z",
+    "last_commit_at": "2026-11-11T18:54:42Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v1.13.5",
+      "at": "2026-11-11T18:54:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-11T18:54:42Z"
+}

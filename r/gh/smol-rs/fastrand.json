@@ -1,0 +1,62 @@
+{
+  "id": "gh:smol-rs/fastrand",
+  "kind": "repo",
+  "url": "https://github.com/smol-rs/fastrand",
+  "title": "fastrand",
+  "why": "Small Rust random number generator built on Wyrand, offering shuffles, seeded runs and a per-instance Rng for speed.",
+  "keys": {
+    "races": [
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/smol-rs/fastrand",
+    "sha": "7a1cc2c69ebde6cb3442809213db3fe19a2cb0ba",
+    "file_url": "https://cdn.jsdelivr.net/gh/smol-rs/fastrand@7a1cc2c69ebde6cb3442809213db3fe19a2cb0ba/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 606,
+    "size_mb": 0,
+    "created_at": "2020-05-27T16:19:19Z",
+    "last_commit_at": "2026-07-19T12:39:43Z",
+    "releases": 14,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2026-07-19T12:41:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-19T12:39:43Z"
+}

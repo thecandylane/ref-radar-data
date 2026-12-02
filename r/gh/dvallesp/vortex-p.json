@@ -1,0 +1,84 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1fabd68e6d1923e9954fe728b6735f5184d5ae4d"
+  },
+  "id": "gh:dvallesp/vortex-p",
+  "kind": "repo",
+  "url": "https://github.com/dvallesp/vortex-p",
+  "title": "vortex-p",
+  "why": "Decomposes velocity fields from meshless or moving-mesh runs, giving Helmholtz-Hodge and Reynolds parts for cosmological flow studies.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dvallesp/vortex-p",
+    "sha": "1fabd68e6d1923e9954fe728b6735f5184d5ae4d",
+    "file_url": "https://cdn.jsdelivr.net/gh/dvallesp/vortex-p@1fabd68e6d1923e9954fe728b6735f5184d5ae4d/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "size_mb": 11,
+    "created_at": "2023-12-14T11:37:47Z",
+    "last_commit_at": "2025-11-19T10:14:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-19T10:14:40Z",
+  "papers": [
+    {
+      "id": "arxiv:2407.02562",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2103.13449",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2102.06217",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

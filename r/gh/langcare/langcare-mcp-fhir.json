@@ -1,0 +1,80 @@
+{
+  "id": "gh:langcare/langcare-mcp-fhir",
+  "kind": "repo",
+  "url": "https://github.com/langcare/langcare-mcp-fhir",
+  "title": "langcare-mcp-fhir",
+  "why": "Hands an agent 4 generic tools to read, search, create and update any FHIR R4 resource on an EMR backend.",
+  "keys": {
+    "races": [
+      "medicine/interoperability",
+      "agents/tools",
+      "medicine/ehr"
+    ],
+    "lanes": [
+      "medicine/interoperability",
+      "agents/tools",
+      "medicine/ehr"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/langcare/langcare-mcp-fhir",
+    "sha": "430598bb5a76619ef55fa34fb1fd90c65f3d4783",
+    "file_url": "https://cdn.jsdelivr.net/gh/langcare/langcare-mcp-fhir@430598bb5a76619ef55fa34fb1fd90c65f3d4783/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 77,
+    "size_mb": 15,
+    "created_at": "2026-01-26T06:05:57Z",
+    "last_commit_at": "2026-04-14T16:47:01Z",
+    "releases": 3,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2026-04-14T06:32:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-14T16:47:01Z"
+}

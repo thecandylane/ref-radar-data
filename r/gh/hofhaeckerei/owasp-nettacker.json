@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ef5f08414ce2c92c4be855a014fdf0e10c0bf49a"
+  },
+  "id": "gh:hofhaeckerei/owasp-nettacker",
+  "kind": "repo",
+  "url": "https://github.com/hofhaeckerei/owasp-nettacker",
+  "title": "owasp-nettacker",
+  "why": "Starts OWASP Nettacker with its web user interface in one docker-compose up, with ports and API key set in docker-compose.yml.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "infra/containers"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hofhaeckerei/owasp-nettacker",
+    "sha": "ef5f08414ce2c92c4be855a014fdf0e10c0bf49a",
+    "file_url": "https://cdn.jsdelivr.net/gh/hofhaeckerei/owasp-nettacker@ef5f08414ce2c92c4be855a014fdf0e10c0bf49a/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "none",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2020-05-26T11:57:35Z",
+    "last_commit_at": "2020-05-26T12:56:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-05-26T12:56:44Z"
+}

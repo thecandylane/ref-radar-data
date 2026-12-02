@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:19207c0bd4875ae6617e325ed755de35134c08af"
+  },
+  "id": "gh:dopheide-esnet/zeek-known-hosts-with-dns",
+  "kind": "repo",
+  "url": "https://github.com/dopheide-esnet/zeek-known-hosts-with-dns",
+  "title": "zeek-known-hosts-with-dns",
+  "why": "Zeek policy that adds reverse DNS to known-hosts tracking and syncs it across workers, cutting asynch DNS calls by 99%.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dopheide-esnet/zeek-known-hosts-with-dns",
+    "sha": "19207c0bd4875ae6617e325ed755de35134c08af",
+    "file_url": "https://cdn.jsdelivr.net/gh/dopheide-esnet/zeek-known-hosts-with-dns@19207c0bd4875ae6617e325ed755de35134c08af/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2019-07-26T21:32:32Z",
+    "last_commit_at": "2022-06-21T18:13:35Z",
+    "releases": 0,
+    "tags": 15,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-06-21T18:13:35Z"
+}

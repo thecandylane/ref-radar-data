@@ -1,0 +1,59 @@
+{
+  "id": "gh:mechanicalnull/sourcery_pane",
+  "kind": "repo",
+  "url": "https://github.com/mechanicalnull/sourcery_pane",
+  "title": "sourcery_pane",
+  "why": "Source view panel for a debugger that maps addresses to source lines with addr2line and keeps the cursor in sync.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/debuggers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mechanicalnull/sourcery_pane",
+    "sha": "dd133ebf553d6e05383acfd53f3ef5a1e5ae3a72",
+    "file_url": "https://cdn.jsdelivr.net/gh/mechanicalnull/sourcery_pane@dd133ebf553d6e05383acfd53f3ef5a1e5ae3a72/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2019-07-07T06:14:41Z",
+    "last_commit_at": "2019-07-15T02:00:02Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1",
+      "at": "2019-07-15T02:59:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

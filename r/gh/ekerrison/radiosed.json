@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b8aecf55de140b55e4edbc45bff76514c50b1f89"
+  },
+  "id": "gh:ekerrison/radiosed",
+  "kind": "repo",
+  "url": "https://github.com/ekerrison/RadioSED",
+  "title": "RadioSED",
+  "why": "Fits radio SED data for AGN with Bilby and Dynesty nested sampling, giving Bayesian results across 4 models.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ekerrison/RadioSED",
+    "sha": "b8aecf55de140b55e4edbc45bff76514c50b1f89",
+    "file_url": "https://cdn.jsdelivr.net/gh/ekerrison/RadioSED@b8aecf55de140b55e4edbc45bff76514c50b1f89/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "size_mb": 103,
+    "created_at": "2023-08-24T04:05:51Z",
+    "last_commit_at": "2026-06-22T00:37:08Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2024-03-13T00:37:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-22T00:37:08Z",
+  "papers": [
+    {
+      "id": "arxiv:2407.16201",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

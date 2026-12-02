@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:81822278432bc33e101116427e05fa4f69265a01"
+  },
+  "id": "gh:mit-lcp/mimic.mit.edu",
+  "kind": "repo",
+  "url": "https://github.com/MIT-LCP/mimic.mit.edu",
+  "title": "mimic.mit.edu",
+  "why": "Run the Jekyll site locally with bundler to preview MIMIC documentation edits, and file database issues in mimic-code.",
+  "keys": {
+    "races": [
+      "medicine/health-data",
+      "web/static-sites"
+    ],
+    "lanes": [
+      "medicine/health-data",
+      "web/static-sites"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MIT-LCP/mimic.mit.edu",
+    "sha": "81822278432bc33e101116427e05fa4f69265a01",
+    "file_url": "https://cdn.jsdelivr.net/gh/MIT-LCP/mimic.mit.edu@81822278432bc33e101116427e05fa4f69265a01/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "MIT",
+    "stars": 162,
+    "size_mb": 53,
+    "created_at": "2015-08-25T14:44:04Z",
+    "last_commit_at": "2026-07-25T15:47:13Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2022-11-28T18:42:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-25T15:47:13Z"
+}

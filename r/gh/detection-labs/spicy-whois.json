@@ -1,0 +1,57 @@
+{
+  "id": "gh:detection-labs/spicy-whois",
+  "kind": "repo",
+  "url": "https://github.com/detection-labs/spicy-whois",
+  "title": "spicy-whois",
+  "why": "Zeek analyzer that turns WHOIS queries and replies into whois.log records, classing each query as domain, ipv4, ipv6 or asn.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/detection-labs/spicy-whois",
+    "sha": "e54b397ee88cd2f3f5c35f68558153c70e0d1e46",
+    "file_url": "https://cdn.jsdelivr.net/gh/detection-labs/spicy-whois@e54b397ee88cd2f3f5c35f68558153c70e0d1e46/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-06-11T02:55:39Z",
+    "last_commit_at": "2026-06-10T00:00:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-10T00:00:00Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:rehints/efixplorer",
+  "kind": "repo",
+  "url": "https://github.com/REhints/efiXplorer",
+  "title": "efiXplorer",
+  "why": "Loads UEFI firmware into idb and annotates protocol GUIDs, SMM handlers and boot services for hexrays decompiler output.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "embedded/firmware"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/REhints/efiXplorer",
+    "sha": "110a8d9086848da3c3798a3bff3c4c101a79986a",
+    "file_url": "https://cdn.jsdelivr.net/gh/REhints/efiXplorer@110a8d9086848da3c3798a3bff3c4c101a79986a/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 1152,
+    "size_mb": 56,
+    "created_at": "2020-06-30T07:02:30Z",
+    "last_commit_at": "2026-10-31T03:24:16Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v6.3.0",
+      "at": "2026-08-20T00:14:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

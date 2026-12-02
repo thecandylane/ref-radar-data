@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a9adb854cdec76bcc455e35b2201c1ae026f35c4"
+  },
+  "id": "gh:minio/directpv",
+  "kind": "repo",
+  "url": "https://github.com/minio/directpv",
+  "title": "directpv",
+  "why": "Lets Kubernetes pods use drives on each server, discovering, formatting and mounting them through a CSI driver.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/minio/directpv",
+    "sha": "a9adb854cdec76bcc455e35b2201c1ae026f35c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/minio/directpv@a9adb854cdec76bcc455e35b2201c1ae026f35c4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 700,
+    "size_mb": 8,
+    "created_at": "2020-06-17T23:09:16Z",
+    "last_commit_at": "2026-03-24T17:23:36Z",
+    "releases": 77,
+    "tags": 81,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.19",
+      "at": "2026-03-25T18:26:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-24T17:23:36Z"
+}

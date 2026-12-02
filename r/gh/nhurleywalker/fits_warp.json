@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6563c82483c79e30d1b8ede6d0a69cfca39ecd5e"
+  },
+  "id": "gh:nhurleywalker/fits_warp",
+  "kind": "repo",
+  "url": "https://github.com/nhurleywalker/fits_warp",
+  "title": "fits_warp",
+  "why": "Corrects ionospheric position offsets in radio catalogues and FITS images by fitting a radial basis model to a crossmatch.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nhurleywalker/fits_warp",
+    "sha": "6563c82483c79e30d1b8ede6d0a69cfca39ecd5e",
+    "file_url": "https://cdn.jsdelivr.net/gh/nhurleywalker/fits_warp@6563c82483c79e30d1b8ede6d0a69cfca39ecd5e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2018-05-15T04:07:23Z",
+    "last_commit_at": "2026-02-16T06:05:17Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v2.0",
+      "at": "2019-08-08T08:45:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-16T06:05:17Z",
+  "papers": [
+    {
+      "id": "arxiv:1808.08017",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

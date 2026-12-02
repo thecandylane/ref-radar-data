@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:801deffdbe7a99dedbced98b441e3258c8bf9444"
+  },
+  "id": "gh:hengyoush/kyanos",
+  "kind": "repo",
+  "url": "https://github.com/hengyoush/kyanos",
+  "title": "kyanos",
+  "why": "Finds the slowest requests from the command line and splits their latency across kernel stages using eBPF, without packet capturing.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "infra/observability"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hengyoush/kyanos",
+    "sha": "801deffdbe7a99dedbced98b441e3258c8bf9444",
+    "file_url": "https://cdn.jsdelivr.net/gh/hengyoush/kyanos@801deffdbe7a99dedbced98b441e3258c8bf9444/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 5086,
+    "size_mb": 39,
+    "created_at": "2024-04-30T08:36:56Z",
+    "last_commit_at": "2026-06-16T10:00:43Z",
+    "releases": 15,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2026-06-10T13:07:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-16T10:00:43Z"
+}

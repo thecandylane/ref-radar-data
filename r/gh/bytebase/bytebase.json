@@ -1,0 +1,65 @@
+{
+  "id": "gh:bytebase/bytebase",
+  "kind": "repo",
+  "url": "https://github.com/bytebase/bytebase",
+  "title": "bytebase",
+  "why": "Reviews every schema change and query from people or AI agents, with time-boxed access and an MCP server to connect agents.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "agents/tools"
+    ],
+    "lanes": [
+      "data/databases",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bytebase/bytebase",
+    "sha": "de8483806404df662292a727fb656c20b6f9e503",
+    "file_url": "https://cdn.jsdelivr.net/gh/bytebase/bytebase@de8483806404df662292a727fb656c20b6f9e503/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 14764,
+    "size_mb": 215,
+    "created_at": "2021-01-27T04:33:50Z",
+    "last_commit_at": "2026-12-02T08:04:06Z",
+    "releases": 138,
+    "tags": 143,
+    "archived": false,
+    "release": {
+      "tag": "3.25.0",
+      "at": "2026-11-20T15:22:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "b06f6eeb0c5fa7e92abf45e258c51012e5801a28"
+  ],
+  "pinned_at": "2026-12-02T08:04:06Z"
+}

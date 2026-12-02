@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9bef884e12278a7b89b64adbfb9379c021d3c102"
+  },
+  "id": "gh:egulias/emailvalidator",
+  "kind": "repo",
+  "url": "https://github.com/egulias/EmailValidator",
+  "title": "EmailValidator",
+  "why": "Validates email addresses against RFC 5321 and 5322 rules, with an optional DNS check that the domain accepts email.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/egulias/EmailValidator",
+    "sha": "9bef884e12278a7b89b64adbfb9379c021d3c102",
+    "file_url": "https://cdn.jsdelivr.net/gh/egulias/EmailValidator@9bef884e12278a7b89b64adbfb9379c021d3c102/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 11644,
+    "size_mb": 1,
+    "created_at": "2013-05-19T15:23:00Z",
+    "last_commit_at": "2026-11-22T16:52:20Z",
+    "releases": 63,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "4.0.5",
+      "at": "2026-11-22T22:05:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-22T16:52:20Z"
+}

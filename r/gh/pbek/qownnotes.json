@@ -1,0 +1,72 @@
+{
+  "id": "gh:pbek/qownnotes",
+  "kind": "repo",
+  "url": "https://github.com/pbek/QOwnNotes",
+  "title": "QOwnNotes",
+  "why": "Native Qt notepad for plain-text Markdown files with wiki-style links and backlinks, plus an MCP server so agents can search notes.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/knowledge-brains",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pbek/QOwnNotes",
+    "sha": "1410cfa502f3630c42663bebc8762d0092d53017",
+    "file_url": "https://cdn.jsdelivr.net/gh/pbek/QOwnNotes@1410cfa502f3630c42663bebc8762d0092d53017/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 5986,
+    "size_mb": 770,
+    "created_at": "2014-12-02T14:38:05Z",
+    "last_commit_at": "2026-12-01T19:09:10Z",
+    "releases": 1000,
+    "tags": 1802,
+    "archived": false,
+    "release": {
+      "tag": "v26.12.0",
+      "at": "2026-12-01T19:35:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "dd6ac5600715661a3c2d81899df920e9d672382e"
+  ],
+  "pinned_at": "2026-12-01T19:09:10Z"
+}

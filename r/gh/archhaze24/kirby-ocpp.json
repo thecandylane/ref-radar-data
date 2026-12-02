@@ -1,0 +1,64 @@
+{
+  "id": "gh:archhaze24/kirby-ocpp",
+  "kind": "repo",
+  "url": "https://github.com/archhaze24/kirby-ocpp",
+  "title": "kirby-ocpp",
+  "why": "Simulates a central system and charge points for OCPP 1.6 and 2.0.1, with scripted faults and a terminal interface.",
+  "keys": {
+    "races": [
+      "energy/ev-charging",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "energy/ev-charging",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/archhaze24/kirby-ocpp",
+    "sha": "d7cd549711281ba3ba7ff807adf4bdfbd865eb6a",
+    "file_url": "https://cdn.jsdelivr.net/gh/archhaze24/kirby-ocpp@d7cd549711281ba3ba7ff807adf4bdfbd865eb6a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 12,
+    "created_at": "2026-06-17T02:04:47Z",
+    "last_commit_at": "2026-11-22T13:24:59Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.0",
+      "at": "2026-11-22T13:51:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-22T13:24:59Z"
+}

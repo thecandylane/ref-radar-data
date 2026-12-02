@@ -1,0 +1,59 @@
+{
+  "id": "gh:v2raya/v2raya",
+  "kind": "repo",
+  "url": "https://github.com/v2rayA/v2rayA",
+  "title": "v2rayA",
+  "why": "Routes traffic through Xray and v2ray cores, picking the node with the lowest latency and offering transparent proxy modes.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/v2rayA/v2rayA",
+    "sha": "29a76535ca8bce3932a621bbed1ed0c93d01c5fb",
+    "file_url": "https://cdn.jsdelivr.net/gh/v2rayA/v2rayA@29a76535ca8bce3932a621bbed1ed0c93d01c5fb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 15925,
+    "size_mb": 11,
+    "created_at": "2019-10-18T20:42:06Z",
+    "last_commit_at": "2026-12-01T10:28:51Z",
+    "releases": 188,
+    "tags": 190,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.16",
+      "at": "2026-11-18T11:45:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ac5e16c0db3108c3c70803126b62c9739d5d645e"
+  },
+  "id": "gh:giuspugl/fgcluster",
+  "kind": "repo",
+  "url": "https://github.com/giuspugl/fgcluster",
+  "title": "fgcluster",
+  "why": "Clusters Healpix sky maps by pixel similarity, and when uncertainty maps are given it accounts for statistical significance, running in parallel with mpi4py.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/giuspugl/fgcluster",
+    "sha": "ac5e16c0db3108c3c70803126b62c9739d5d645e",
+    "file_url": "https://cdn.jsdelivr.net/gh/giuspugl/fgcluster@ac5e16c0db3108c3c70803126b62c9739d5d645e/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2020-04-16T20:20:58Z",
+    "last_commit_at": "2022-06-08T09:11:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-06-08T09:11:17Z",
+  "papers": [
+    {
+      "id": "arxiv:2109.11562",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

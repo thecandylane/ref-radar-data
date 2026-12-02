@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:446f79be52d3e83dea92d7ff352c883154404fbb"
+  },
+  "id": "gh:perceptioncomputinglab/ted_dcmis",
+  "kind": "repo",
+  "url": "https://github.com/PerceptionComputingLab/TED_DCMIS",
+  "title": "TED_DCMIS",
+  "why": "Trains a segmentation model on new medical domains without forgetting old ones, using tri-enhanced distillation for diversity, accuracy and stability.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "medicine/medical-imaging"
+    ],
+    "lanes": [
+      "ml/vision",
+      "medicine/medical-imaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PerceptionComputingLab/TED_DCMIS",
+    "sha": "446f79be52d3e83dea92d7ff352c883154404fbb",
+    "file_url": "https://cdn.jsdelivr.net/gh/PerceptionComputingLab/TED_DCMIS@446f79be52d3e83dea92d7ff352c883154404fbb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 9,
+    "size_mb": 0,
+    "created_at": "2023-11-29T14:58:05Z",
+    "last_commit_at": "2026-05-07T08:22:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-07T08:22:45Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.39690",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

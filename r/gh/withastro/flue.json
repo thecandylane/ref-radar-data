@@ -1,0 +1,68 @@
+{
+  "id": "gh:withastro/flue",
+  "kind": "repo",
+  "url": "https://github.com/withastro/flue",
+  "title": "flue",
+  "why": "Connects agents to Discord, GitHub, Intercom and other channels, with webhook signatures checked before each event reaches the handler.",
+  "keys": {
+    "races": [
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/bot-frameworks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/withastro/flue",
+    "sha": "129c6796fca8ea9b64fcfc86211b0dff5cfe05df",
+    "file_url": "https://cdn.jsdelivr.net/gh/withastro/flue@129c6796fca8ea9b64fcfc86211b0dff5cfe05df/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 8713,
+    "size_mb": 19,
+    "created_at": "2026-02-07T22:27:04Z",
+    "last_commit_at": "2026-11-18T08:56:33Z",
+    "releases": 308,
+    "tags": 340,
+    "archived": false,
+    "release": {
+      "tag": "@flue/cli@2.2.2",
+      "at": "2026-09-28T20:38:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-18T08:56:33Z"
+}

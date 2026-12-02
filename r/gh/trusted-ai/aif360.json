@@ -1,0 +1,68 @@
+{
+  "id": "gh:trusted-ai/aif360",
+  "kind": "repo",
+  "url": "https://github.com/Trusted-AI/AIF360",
+  "title": "AIF360",
+  "why": "Runs fairness metrics on a dataset or model, then applies reweighing or adversarial debiasing to reduce bias in either.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/statistics"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Trusted-AI/AIF360",
+    "sha": "34877916b789e569edf5c0aac033403ca90f34b3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Trusted-AI/AIF360@34877916b789e569edf5c0aac033403ca90f34b3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2887,
+    "size_mb": 7,
+    "created_at": "2018-08-22T20:47:15Z",
+    "last_commit_at": "2026-06-12T15:37:41Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.1",
+      "at": "2024-04-08T20:02:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-12T15:37:41Z",
+  "papers": [
+    {
+      "id": "arxiv:2305.06967",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:ucbrise/clipper",
+  "kind": "repo",
+  "url": "https://github.com/ucbrise/clipper",
+  "title": "clipper",
+  "why": "Puts a REST prediction endpoint in front of models from several frameworks, with adaptive batching and caching, though it is no longer maintained.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/gateways"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ucbrise/clipper",
+    "sha": "9f25e3fc7f8edc891615e81c5b80d3d8aed72608",
+    "file_url": "https://cdn.jsdelivr.net/gh/ucbrise/clipper@9f25e3fc7f8edc891615e81c5b80d3d8aed72608/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 1418,
+    "size_mb": 24,
+    "created_at": "2016-10-27T17:30:27Z",
+    "last_commit_at": "2020-07-30T23:19:20Z",
+    "releases": 5,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2019-06-07T01:58:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-07-30T23:19:20Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:georgejeffers/uk-case-law-mcp-server",
+  "kind": "repo",
+  "url": "https://github.com/georgejeffers/uk-case-law-mcp-server",
+  "title": "uk-case-law-mcp-server",
+  "why": "Gives Claude UK case law search from 2003 on, with full judgment text fetched by neutral citation from The National Archives.",
+  "keys": {
+    "races": [
+      "legal/case-law",
+      "agents/tools"
+    ],
+    "lanes": [
+      "legal/case-law",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/georgejeffers/uk-case-law-mcp-server",
+    "sha": "ea92d45e20dfca9cdb765376e35f86e88ce9b1d4",
+    "file_url": "https://cdn.jsdelivr.net/gh/georgejeffers/uk-case-law-mcp-server@ea92d45e20dfca9cdb765376e35f86e88ce9b1d4/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "size_mb": 0,
+    "created_at": "2025-12-28T10:21:21Z",
+    "last_commit_at": "2025-12-28T10:24:52Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2025-12-28T10:33:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-28T10:24:52Z"
+}

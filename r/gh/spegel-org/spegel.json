@@ -1,0 +1,68 @@
+{
+  "id": "gh:spegel-org/spegel",
+  "kind": "repo",
+  "url": "https://github.com/spegel-org/spegel",
+  "title": "spegel",
+  "why": "Feeds containerd pulls from peer nodes by writing mirror host configuration, so each node serves images to the others.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spegel-org/spegel",
+    "sha": "abe685a082fc02ff916c0aaece87fd78ba09a2cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/spegel-org/spegel@abe685a082fc02ff916c0aaece87fd78ba09a2cd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3845,
+    "size_mb": 6,
+    "created_at": "2023-01-24T14:39:22Z",
+    "last_commit_at": "2026-11-25T08:35:10Z",
+    "releases": 48,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.2",
+      "at": "2026-11-25T08:44:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T08:35:10Z"
+}

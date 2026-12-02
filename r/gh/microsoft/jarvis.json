@@ -1,0 +1,80 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7624cf388b47334ff8a0868e7d862dde18cfda86"
+  },
+  "id": "gh:microsoft/jarvis",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/JARVIS",
+  "title": "microsoft/JARVIS",
+  "why": "An LLM plans each request, picks Hugging Face expert models for the subtasks and runs them, with inference_mode choosing local or hybrid endpoints.",
+  "keys": {
+    "races": [
+      "agents/assistants"
+    ],
+    "lanes": [
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/JARVIS",
+    "sha": "7624cf388b47334ff8a0868e7d862dde18cfda86",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/JARVIS@7624cf388b47334ff8a0868e7d862dde18cfda86/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 25828,
+    "size_mb": 41,
+    "created_at": "2023-03-30T02:57:12Z",
+    "last_commit_at": "2025-07-29T13:44:12Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-29T13:44:12Z",
+  "papers": [
+    {
+      "id": "arxiv:2401.06201",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2311.18760",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2303.17580",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

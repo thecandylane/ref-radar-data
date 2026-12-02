@@ -1,0 +1,62 @@
+{
+  "id": "gh:greptimeteam/greptimedb-ingester-ts",
+  "kind": "repo",
+  "url": "https://github.com/GreptimeTeam/greptimedb-ingester-ts",
+  "title": "greptimedb-ingester-ts",
+  "why": "Writes rows to GreptimeDB from TypeScript over gRPC, streaming Arrow batches with retry and optional compression.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GreptimeTeam/greptimedb-ingester-ts",
+    "sha": "485994ee1822e3f02d419a061b60ce654c064d04",
+    "file_url": "https://cdn.jsdelivr.net/gh/GreptimeTeam/greptimedb-ingester-ts@485994ee1822e3f02d419a061b60ce654c064d04/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-04-19T06:32:05Z",
+    "last_commit_at": "2026-09-24T08:24:41Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-09-24T08:47:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-24T08:24:41Z"
+}

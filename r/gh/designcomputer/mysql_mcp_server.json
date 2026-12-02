@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:943ce83816372a03e5872be5424ebfcf252aa5ac"
+  },
+  "id": "gh:designcomputer/mysql_mcp_server",
+  "kind": "repo",
+  "url": "https://github.com/designcomputer/mysql_mcp_server",
+  "title": "mysql_mcp_server",
+  "why": "Lets an agent list resources, run queries and read tables from MySQL, with identifier checks and an optional SSH tunnel.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "agents/tools"
+    ],
+    "lanes": [
+      "data/databases",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/designcomputer/mysql_mcp_server",
+    "sha": "943ce83816372a03e5872be5424ebfcf252aa5ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/designcomputer/mysql_mcp_server@943ce83816372a03e5872be5424ebfcf252aa5ac/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1423,
+    "size_mb": 0,
+    "created_at": "2024-12-03T20:53:52Z",
+    "last_commit_at": "2026-10-28T19:14:31Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.5",
+      "at": "2026-10-28T19:14:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-28T19:14:31Z"
+}

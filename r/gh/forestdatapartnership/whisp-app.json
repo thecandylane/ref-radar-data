@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d47387a4117c5789b5c3967e91ad51cb7bcc6b50"
+  },
+  "id": "gh:forestdatapartnership/whisp-app",
+  "kind": "repo",
+  "url": "https://github.com/forestdatapartnership/whisp-app",
+  "title": "whisp-app",
+  "why": "Submit geometry, WKT or geo IDs and get Earth Engine risk results per commodity, with a risk tree for each area.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/forestdatapartnership/whisp-app",
+    "sha": "d47387a4117c5789b5c3967e91ad51cb7bcc6b50",
+    "file_url": "https://cdn.jsdelivr.net/gh/forestdatapartnership/whisp-app@d47387a4117c5789b5c3967e91ad51cb7bcc6b50/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 10,
+    "size_mb": 3,
+    "created_at": "2024-03-07T14:34:32Z",
+    "last_commit_at": "2026-12-01T00:31:33Z",
+    "releases": 23,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2026-11-30T20:19:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T00:31:33Z"
+}

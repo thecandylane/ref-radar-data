@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1ff82b612c381fa16a9553953ca59a26635b3816"
+  },
+  "id": "gh:dopheide-esnet/bro-quic",
+  "kind": "repo",
+  "url": "https://github.com/dopheide-esnet/bro-quic",
+  "title": "bro-quic",
+  "why": "Bro analyzer that tries to identify QUIC traffic in recorded sessions, so you can count it apart from other protocols.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dopheide-esnet/bro-quic",
+    "sha": "1ff82b612c381fa16a9553953ca59a26635b3816",
+    "file_url": "https://cdn.jsdelivr.net/gh/dopheide-esnet/bro-quic@1ff82b612c381fa16a9553953ca59a26635b3816/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2017-10-15T22:16:00Z",
+    "last_commit_at": "2017-10-15T23:20:50Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2017-10-15T23:20:50Z"
+}

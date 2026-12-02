@@ -1,0 +1,62 @@
+{
+  "id": "gh:shadowsocks/shadowsocks-windows",
+  "kind": "repo",
+  "url": "https://github.com/shadowsocks/shadowsocks-windows",
+  "title": "shadowsocks-windows",
+  "why": "Windows tray proxy client that builds PAC rules from geosite domain lists and switches between servers automatically.",
+  "keys": {
+    "races": [
+      "privacy/anonymity",
+      "infra/networking",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "privacy/anonymity",
+      "infra/networking",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/shadowsocks/shadowsocks-windows",
+    "sha": "891d971682eefcaa2e640258d3b352a3ad3b2233",
+    "file_url": "https://cdn.jsdelivr.net/gh/shadowsocks/shadowsocks-windows@891d971682eefcaa2e640258d3b352a3ad3b2233/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "NOASSERTION",
+    "stars": 59484,
+    "size_mb": 13,
+    "created_at": "2013-01-14T07:54:16Z",
+    "last_commit_at": "2025-01-01T08:08:23Z",
+    "releases": 55,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "4.4.1.0",
+      "at": "2022-02-08T11:03:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-01-01T08:08:23Z"
+}

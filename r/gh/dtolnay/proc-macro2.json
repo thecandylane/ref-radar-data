@@ -1,0 +1,62 @@
+{
+  "id": "gh:dtolnay/proc-macro2",
+  "kind": "repo",
+  "url": "https://github.com/dtolnay/proc-macro2",
+  "title": "proc-macro2",
+  "why": "Wraps the compiler proc macro types so macro code can be tested outside a macro, with a fallback TokenStream and Span.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dtolnay/proc-macro2",
+    "sha": "d1de9ba2366bdf35f2959ac7cc478fe5bfb556b7",
+    "file_url": "https://cdn.jsdelivr.net/gh/dtolnay/proc-macro2@d1de9ba2366bdf35f2959ac7cc478fe5bfb556b7/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 949,
+    "size_mb": 2,
+    "created_at": "2017-05-20T02:35:07Z",
+    "last_commit_at": "2026-11-28T22:05:50Z",
+    "releases": 163,
+    "tags": 163,
+    "archived": false,
+    "release": {
+      "tag": "1.0.107",
+      "at": "2026-07-19T00:18:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-28T22:05:50Z"
+}

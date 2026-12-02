@@ -1,0 +1,68 @@
+{
+  "id": "gh:awslabs/mcp",
+  "kind": "repo",
+  "url": "https://github.com/awslabs/mcp",
+  "title": "mcp",
+  "why": "Gives coding assistants AWS documentation and infrastructure as code help through separate stdio MCP servers, one per AWS area.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/cloud-ops",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/awslabs/mcp",
+    "sha": "a4471cac4a603caf7edfc624246b4ac916e6efac",
+    "file_url": "https://cdn.jsdelivr.net/gh/awslabs/mcp@a4471cac4a603caf7edfc624246b4ac916e6efac/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 9979,
+    "size_mb": 137,
+    "created_at": "2025-03-21T00:39:00Z",
+    "last_commit_at": "2026-12-02T06:52:21Z",
+    "releases": 241,
+    "tags": 249,
+    "archived": false,
+    "release": {
+      "tag": "2026.11.20261130235500",
+      "at": "2026-12-01T00:58:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "c11c2b02b6133b3eb3d6b7cdd0c1d10c7253167a"
+  ],
+  "pinned_at": "2026-12-02T06:52:21Z"
+}

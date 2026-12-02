@@ -1,0 +1,59 @@
+{
+  "id": "gh:pestphp/pest-plugin-mutate",
+  "kind": "repo",
+  "url": "https://github.com/pestphp/pest-plugin-mutate",
+  "title": "pest-plugin-mutate",
+  "why": "Plugin for the Pest PHP test framework that adds mutation testing, so mutated code must fail the existing tests.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pestphp/pest-plugin-mutate",
+    "sha": "d0c87110416b699413cc073b8dcc92e440d81931",
+    "file_url": "https://cdn.jsdelivr.net/gh/pestphp/pest-plugin-mutate@d0c87110416b699413cc073b8dcc92e440d81931/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 48,
+    "size_mb": 1,
+    "created_at": "2023-10-25T11:35:13Z",
+    "last_commit_at": "2026-08-10T11:01:27Z",
+    "releases": 5,
+    "tags": 16,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-10T11:01:27Z"
+}

@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:46bd4c963ec2b28c5241c03c161bdc41bb93fdc0"
+  },
+  "id": "gh:d3mondev/puredns",
+  "kind": "repo",
+  "url": "https://github.com/d3mondev/puredns",
+  "title": "puredns",
+  "why": "Resolves large subdomain wordlists through massdns and drops wildcard and poisoned DNS answers by checking trusted resolvers.",
+  "keys": {
+    "races": [
+      "recon/domains"
+    ],
+    "lanes": [
+      "recon/domains"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/d3mondev/puredns",
+    "sha": "46bd4c963ec2b28c5241c03c161bdc41bb93fdc0",
+    "file_url": "https://cdn.jsdelivr.net/gh/d3mondev/puredns@46bd4c963ec2b28c5241c03c161bdc41bb93fdc0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 2272,
+    "size_mb": 1,
+    "created_at": "2020-07-29T23:02:14Z",
+    "last_commit_at": "2026-02-23T16:24:28Z",
+    "releases": 2,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.1",
+      "at": "2023-04-11T18:09:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-23T16:24:28Z"
+}
