@@ -1,0 +1,62 @@
+{
+  "id": "gh:bakers-build/bakers-build",
+  "kind": "repo",
+  "url": "https://github.com/bakers-build/bakers-build",
+  "title": "bakers-build",
+  "why": "Drives claude and codex agents from one conductor config, each through its own addon, with a TUI for watching runs.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/orchestration/harness-adapters",
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bakers-build/bakers-build",
+    "sha": "e402807f0053fbc2e0ee92304ed0a553dbfeacfa",
+    "file_url": "https://cdn.jsdelivr.net/gh/bakers-build/bakers-build@e402807f0053fbc2e0ee92304ed0a553dbfeacfa/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "size_mb": 33,
+    "created_at": "2026-11-02T19:10:47Z",
+    "last_commit_at": "2026-12-02T20:06:01Z",
+    "releases": 14,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.19.0",
+      "at": "2026-12-02T21:46:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

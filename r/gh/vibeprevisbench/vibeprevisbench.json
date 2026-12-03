@@ -1,0 +1,60 @@
+{
+  "id": "gh:vibeprevisbench/vibeprevisbench",
+  "kind": "repo",
+  "url": "https://github.com/vibeprevisbench/vibeprevisbench",
+  "title": "vibeprevisbench",
+  "why": "Replays a coding agent's Blender Python program and scores the 4D scene against hidden facts from a brief.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "media/video",
+      "agents/skills"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "media/video",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "media/video/code-video"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vibeprevisbench/vibeprevisbench",
+    "sha": "ce50f80f573b5758f29c10d645c5426879167cc6",
+    "file_url": "https://cdn.jsdelivr.net/gh/vibeprevisbench/vibeprevisbench@ce50f80f573b5758f29c10d645c5426879167cc6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 35,
+    "size_mb": 24,
+    "created_at": "2026-11-02T17:09:35Z",
+    "last_commit_at": "2026-11-19T07:06:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

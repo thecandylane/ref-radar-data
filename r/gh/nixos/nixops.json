@@ -1,7 +1,4 @@
 {
-  "archive": {
-    "swh": "swh:1:rev:fd4b8031dbaf753545188b7c380194e47604dbac"
-  },
   "id": "gh:nixos/nixops",
   "kind": "repo",
   "url": "https://github.com/NixOS/nixops",
@@ -27,8 +24,8 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/NixOS/nixops",
-    "sha": "fd4b8031dbaf753545188b7c380194e47604dbac",
-    "file_url": "https://cdn.jsdelivr.net/gh/NixOS/nixops@fd4b8031dbaf753545188b7c380194e47604dbac/{path}"
+    "sha": "6182fc130c0266a9e3ee7563ce05c9edbb41f788",
+    "file_url": "https://cdn.jsdelivr.net/gh/NixOS/nixops@6182fc130c0266a9e3ee7563ce05c9edbb41f788/{path}"
   },
   "facts": {
     "lang": "Python",
@@ -36,14 +33,14 @@
     "stars": 2220,
     "size_mb": 7,
     "created_at": "2011-10-24T15:49:58Z",
-    "last_commit_at": "2025-12-28T16:45:15Z",
+    "last_commit_at": "2026-12-02T15:56:35Z",
     "releases": 0,
     "tags": 15,
     "archived": false,
     "release": null
   },
   "reuse": "copy",
-  "maturity": "quiet",
+  "maturity": "stable",
   "status": null,
   "stats": {
     "picks": {},
@@ -56,9 +53,8 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pack": {
-    "sha": "fd4b8031dbaf753545188b7c380194e47604dbac",
-    "v": 4
-  },
-  "pinned_at": "2025-12-28T16:45:15Z"
+  "pins_before": [
+    "fd4b8031dbaf753545188b7c380194e47604dbac"
+  ],
+  "pinned_at": "2026-12-02T15:56:35Z"
 }

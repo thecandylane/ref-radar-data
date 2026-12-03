@@ -1,0 +1,67 @@
+{
+  "id": "gh:minio/kes",
+  "kind": "repo",
+  "url": "https://github.com/minio/kes",
+  "title": "kes",
+  "why": "Hands applications encryption keys over an API and keeps them in Vault, Fortanix or Azure key stores, with audit logs.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/minio/kes",
+    "sha": "63649d0ea9be882887631cf315c4655f3c090d8f",
+    "file_url": "https://cdn.jsdelivr.net/gh/minio/kes@63649d0ea9be882887631cf315c4655f3c090d8f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 499,
+    "size_mb": 2,
+    "created_at": "2019-12-06T14:48:00Z",
+    "last_commit_at": "2025-05-27T18:49:52Z",
+    "releases": 82,
+    "tags": 86,
+    "archived": true,
+    "release": {
+      "tag": "2025-03-12T09-35-18Z",
+      "at": "2025-03-12T17:22:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

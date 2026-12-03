@@ -1,4 +1,7 @@
 {
+  "archive": {
+    "swh": "swh:1:rev:05e9d6984607c27b283ba5972d361534d493e1ac"
+  },
   "id": "gh:microsoft/winget-cli",
   "kind": "repo",
   "url": "https://github.com/microsoft/winget-cli",
@@ -26,16 +29,16 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/microsoft/winget-cli",
-    "sha": "79d6f1924963b3faf0360184a585c6db4b5d3492",
-    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/winget-cli@79d6f1924963b3faf0360184a585c6db4b5d3492/{path}"
+    "sha": "05e9d6984607c27b283ba5972d361534d493e1ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/winget-cli@05e9d6984607c27b283ba5972d361534d493e1ac/{path}"
   },
   "facts": {
     "lang": "C++",
     "license": "MIT",
-    "stars": 26671,
-    "size_mb": 46,
+    "stars": 26672,
+    "size_mb": 47,
     "created_at": "2019-07-16T22:16:49Z",
-    "last_commit_at": "2026-12-01T17:55:20Z",
+    "last_commit_at": "2026-12-03T00:41:01Z",
     "releases": 139,
     "tags": 144,
     "archived": false,
@@ -58,9 +61,8 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pack": {
-    "sha": "79d6f1924963b3faf0360184a585c6db4b5d3492",
-    "v": 4
-  },
-  "pinned_at": "2026-11-26T01:06:00Z"
+  "pins_before": [
+    "79d6f1924963b3faf0360184a585c6db4b5d3492"
+  ],
+  "pinned_at": "2026-12-03T00:41:01Z"
 }

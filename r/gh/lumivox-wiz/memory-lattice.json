@@ -1,0 +1,69 @@
+{
+  "id": "gh:lumivox-wiz/memory-lattice",
+  "kind": "repo",
+  "url": "https://github.com/Lumivox-wiz/memory-lattice",
+  "title": "memory-lattice",
+  "why": "Agent memory store whose recall fades on an Ebbinghaus curve, reinforced on each hit, with encrypted backups to files.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "learning/spaced-repetition"
+    ],
+    "lanes": [
+      "agents/memory",
+      "learning/spaced-repetition"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lumivox-wiz/memory-lattice",
+    "sha": "5bc909bf3d4d479ce44c511ab18a6b3e9bea3476",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lumivox-wiz/memory-lattice@5bc909bf3d4d479ce44c511ab18a6b3e9bea3476/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 2,
+    "created_at": "2026-11-02T13:53:01Z",
+    "last_commit_at": "2026-12-01T11:07:03Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.14",
+      "at": "2026-12-01T11:07:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

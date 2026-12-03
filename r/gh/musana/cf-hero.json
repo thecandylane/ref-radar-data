@@ -1,0 +1,70 @@
+{
+  "id": "gh:musana/cf-hero",
+  "kind": "repo",
+  "url": "https://github.com/musana/CF-Hero",
+  "title": "CF-Hero",
+  "why": "Finds origin servers hiding behind Cloudflare by checking DNS history and page titles, with candidates from Shodan and Censys.",
+  "keys": {
+    "races": [
+      "recon/domains"
+    ],
+    "lanes": [
+      "recon/domains"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/musana/CF-Hero",
+    "sha": "1ead2a378459d320deb9141b87d7098870c22648",
+    "file_url": "https://cdn.jsdelivr.net/gh/musana/CF-Hero@1ead2a378459d320deb9141b87d7098870c22648/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 2656,
+    "size_mb": 1,
+    "created_at": "2023-07-17T13:51:24Z",
+    "last_commit_at": "2026-06-26T05:43:08Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2025-06-01T17:14:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-26T05:43:08Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:har5h98/crm-lifecycle-ops",
+  "kind": "repo",
+  "url": "https://github.com/har5h98/crm-lifecycle-ops",
+  "title": "crm-lifecycle-ops",
+  "why": "Checks Braze, Klaviyo and Iterable campaigns for links, accessibility, preheaders and personalization, and serves those checks to agents over MCP.",
+  "keys": {
+    "races": [
+      "marketing/email",
+      "agents/tools"
+    ],
+    "lanes": [
+      "marketing/email",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/har5h98/crm-lifecycle-ops",
+    "sha": "04ef7b3ea55114b145768f1520d88a465fda8e3b",
+    "file_url": "https://cdn.jsdelivr.net/gh/har5h98/crm-lifecycle-ops@04ef7b3ea55114b145768f1520d88a465fda8e3b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 3,
+    "created_at": "2026-11-03T01:34:21Z",
+    "last_commit_at": "2026-11-10T05:44:11Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.6",
+      "at": "2026-11-10T05:44:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-10T05:44:11Z"
+}
