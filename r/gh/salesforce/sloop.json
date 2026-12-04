@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:eccfa3a532c8ef93b8aeefd8cfe6a040f056a133"
+  },
+  "id": "gh:salesforce/sloop",
+  "kind": "repo",
+  "url": "https://github.com/salesforce/sloop",
+  "title": "sloop",
+  "why": "Records Kubernetes events and resource state changes in a database, so you can inspect resources that no longer exist after a rollout.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/salesforce/sloop",
+    "sha": "eccfa3a532c8ef93b8aeefd8cfe6a040f056a133",
+    "file_url": "https://cdn.jsdelivr.net/gh/salesforce/sloop@eccfa3a532c8ef93b8aeefd8cfe6a040f056a133/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 1586,
+    "size_mb": 5,
+    "created_at": "2019-09-12T00:11:11Z",
+    "last_commit_at": "2026-02-17T16:38:56Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.2",
+      "at": "2022-12-08T19:50:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

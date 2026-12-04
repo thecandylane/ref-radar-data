@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b1ef26a55cdb60d236a5cb199c4234c704f46726"
+  },
+  "id": "gh:orlp/pdqsort",
+  "kind": "repo",
+  "url": "https://github.com/orlp/pdqsort",
+  "title": "pdqsort",
+  "why": "Drop-in replacement for std::sort that handles common input patterns quickly, with a branchless variant for arithmetic types.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/orlp/pdqsort",
+    "sha": "b1ef26a55cdb60d236a5cb199c4234c704f46726",
+    "file_url": "https://cdn.jsdelivr.net/gh/orlp/pdqsort@b1ef26a55cdb60d236a5cb199c4234c704f46726/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Zlib",
+    "stars": 2518,
+    "size_mb": 0,
+    "created_at": "2015-02-22T21:01:03Z",
+    "last_commit_at": "2021-03-14T19:25:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2106.05123",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

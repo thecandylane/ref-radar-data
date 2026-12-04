@@ -1,0 +1,58 @@
+{
+  "id": "gh:zai-org/open-autoglm",
+  "kind": "repo",
+  "url": "https://github.com/zai-org/Open-AutoGLM",
+  "title": "Open-AutoGLM",
+  "why": "Runs a phone's screen over ADB or HDC, with a model that reads the screen and plans each tap, swipe and typed step.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "mobile/android"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "mobile/android"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zai-org/Open-AutoGLM",
+    "sha": "86f55382982fb054e8fc98ca80609dff8a2cdc3c",
+    "file_url": "https://cdn.jsdelivr.net/gh/zai-org/Open-AutoGLM@86f55382982fb054e8fc98ca80609dff8a2cdc3c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 26715,
+    "size_mb": 5,
+    "created_at": "2025-12-08T09:23:44Z",
+    "last_commit_at": "2026-03-06T08:38:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

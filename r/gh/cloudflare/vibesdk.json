@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:32c9e429cd2712ea5959a89f65ae434162b89229"
+  },
+  "id": "gh:cloudflare/vibesdk",
+  "kind": "repo",
+  "url": "https://github.com/cloudflare/vibesdk",
+  "title": "vibesdk",
+  "why": "Describe an app and the agent plans, edits files and deploys a preview, each project living in its own Durable Object workspace.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/sandboxes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudflare/vibesdk",
+    "sha": "32c9e429cd2712ea5959a89f65ae434162b89229",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudflare/vibesdk@32c9e429cd2712ea5959a89f65ae434162b89229/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 5496,
+    "size_mb": 7,
+    "created_at": "2025-08-25T15:07:31Z",
+    "last_commit_at": "2026-10-22T01:15:27Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0",
+      "at": "2026-02-06T20:22:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

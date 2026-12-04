@@ -1,0 +1,56 @@
+{
+  "id": "gh:criticalpathsecurity/zeek-intelligence-feeds",
+  "kind": "repo",
+  "url": "https://github.com/CriticalPathSecurity/Zeek-Intelligence-Feeds",
+  "title": "Zeek-Intelligence-Feeds",
+  "why": "Zeek intelligence files built from public threat feeds, so matches to indicators are written to intel.log for review.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CriticalPathSecurity/Zeek-Intelligence-Feeds",
+    "sha": "15f658eadba358893d6980261e9572f238d4f0c8",
+    "file_url": "https://cdn.jsdelivr.net/gh/CriticalPathSecurity/Zeek-Intelligence-Feeds@15f658eadba358893d6980261e9572f238d4f0c8/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "MIT",
+    "stars": 408,
+    "size_mb": 34,
+    "created_at": "2020-08-20T13:13:32Z",
+    "last_commit_at": "2026-12-03T12:03:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

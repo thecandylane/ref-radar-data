@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3cb50f89b9db04ea1fd1072b818efefb08e03a6f"
+  },
+  "id": "gh:cornelk/hashmap",
+  "kind": "repo",
+  "url": "https://github.com/cornelk/hashmap",
+  "title": "hashmap",
+  "why": "Go map that stays lock-free for concurrent reads, trading away write speed under heavy writes, as its benchmarks show.",
+  "keys": {
+    "races": [
+      "practice/performance"
+    ],
+    "lanes": [
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cornelk/hashmap",
+    "sha": "3cb50f89b9db04ea1fd1072b818efefb08e03a6f",
+    "file_url": "https://cdn.jsdelivr.net/gh/cornelk/hashmap@3cb50f89b9db04ea1fd1072b818efefb08e03a6f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1876,
+    "size_mb": 0,
+    "created_at": "2016-08-02T23:31:19Z",
+    "last_commit_at": "2025-07-30T17:51:16Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.8",
+      "at": "2022-09-03T00:31:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

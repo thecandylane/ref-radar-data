@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6ec4b30efe64088fc6861da0f27e5e69addc8221"
+  },
+  "id": "gh:dotnet/yarp",
+  "kind": "repo",
+  "url": "https://github.com/dotnet/yarp",
+  "title": "yarp",
+  "why": "Builds a fast reverse proxy in .NET where the pipeline and configuration API can be customized in process rather than scripted.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotnet/yarp",
+    "sha": "6ec4b30efe64088fc6861da0f27e5e69addc8221",
+    "file_url": "https://cdn.jsdelivr.net/gh/dotnet/yarp@6ec4b30efe64088fc6861da0f27e5e69addc8221/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 9667,
+    "size_mb": 23,
+    "created_at": "2020-03-05T18:10:21Z",
+    "last_commit_at": "2026-11-23T09:46:29Z",
+    "releases": 29,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.0",
+      "at": "2025-02-27T16:52:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

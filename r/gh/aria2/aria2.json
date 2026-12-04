@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9e7273583f83e881e3ec067b523ba88724088d2f"
+  },
+  "id": "gh:aria2/aria2",
+  "kind": "repo",
+  "url": "https://github.com/aria2/aria2",
+  "title": "aria2",
+  "why": "Command-line download utility that fetches one file from several sources at once, and can be driven over RPC.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aria2/aria2",
+    "sha": "9e7273583f83e881e3ec067b523ba88724088d2f",
+    "file_url": "https://cdn.jsdelivr.net/gh/aria2/aria2@9e7273583f83e881e3ec067b523ba88724088d2f/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 43708,
+    "size_mb": 31,
+    "created_at": "2010-11-27T09:41:48Z",
+    "last_commit_at": "2026-06-25T14:49:27Z",
+    "releases": 24,
+    "tags": 152,
+    "archived": false,
+    "release": {
+      "tag": "release-1.37.0",
+      "at": "2023-11-15T12:07:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

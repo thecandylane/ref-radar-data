@@ -1,0 +1,59 @@
+{
+  "id": "gh:google-github-actions/run-gemini-cli",
+  "kind": "repo",
+  "url": "https://github.com/google-github-actions/run-gemini-cli",
+  "title": "run-gemini-cli",
+  "why": "Runs Gemini as a GitHub workflow step with plan approval checks and eval suites for issue triage and PR review.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "agents/coding"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google-github-actions/run-gemini-cli",
+    "sha": "07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d",
+    "file_url": "https://cdn.jsdelivr.net/gh/google-github-actions/run-gemini-cli@07d4f8d2ee4a891b5e2541e0ea2c78536ed7147d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 2144,
+    "size_mb": 1,
+    "created_at": "2025-07-11T15:49:11Z",
+    "last_commit_at": "2026-11-29T23:22:10Z",
+    "releases": 22,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.22",
+      "at": "2026-04-24T02:30:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

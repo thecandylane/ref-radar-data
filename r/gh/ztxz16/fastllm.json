@@ -1,0 +1,63 @@
+{
+  "id": "gh:ztxz16/fastllm",
+  "kind": "repo",
+  "url": "https://github.com/ztxz16/fastllm",
+  "title": "fastllm",
+  "why": "Runs dense and MoE models without PyTorch, mixing GPU, CPU and disk memory, and plans device use itself with an auto flag.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/distributed-inference"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ztxz16/fastllm",
+    "sha": "3d438a2df0b6cd282f8e06cf8abe985306c59ebc",
+    "file_url": "https://cdn.jsdelivr.net/gh/ztxz16/fastllm@3d438a2df0b6cd282f8e06cf8abe985306c59ebc/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 5135,
+    "size_mb": 79,
+    "created_at": "2023-05-13T08:32:51Z",
+    "last_commit_at": "2026-12-03T01:17:29Z",
+    "releases": 3,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v1.9.2",
+      "at": "2026-11-15T21:54:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

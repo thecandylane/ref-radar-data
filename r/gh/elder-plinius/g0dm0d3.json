@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f6301765fb90eb7b336bdf365319cd2fe44b1187"
+  },
+  "id": "gh:elder-plinius/g0dm0d3",
+  "kind": "repo",
+  "url": "https://github.com/elder-plinius/G0DM0D3",
+  "title": "G0DM0D3",
+  "why": "Sends one prompt to up to 60 OpenRouter models at once and scores the replies on a 100-point composite.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps",
+      "llm-infra/gateways",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps",
+      "llm-infra/gateways",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elder-plinius/G0DM0D3",
+    "sha": "f6301765fb90eb7b336bdf365319cd2fe44b1187",
+    "file_url": "https://cdn.jsdelivr.net/gh/elder-plinius/G0DM0D3@f6301765fb90eb7b336bdf365319cd2fe44b1187/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 13262,
+    "size_mb": 1,
+    "created_at": "2026-03-25T17:43:02Z",
+    "last_commit_at": "2026-07-15T14:48:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

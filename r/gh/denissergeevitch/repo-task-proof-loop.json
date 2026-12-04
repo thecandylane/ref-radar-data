@@ -1,0 +1,58 @@
+{
+  "id": "gh:denissergeevitch/repo-task-proof-loop",
+  "kind": "repo",
+  "url": "https://github.com/DenisSergeevitch/repo-task-proof-loop",
+  "title": "repo-task-proof-loop",
+  "why": "Splits coding tasks into spec freeze, build, fresh verify and fix passes, keeping the evidence in a repo-local task folder.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/engineering-skills"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DenisSergeevitch/repo-task-proof-loop",
+    "sha": "853622144588798dc1b3babc81ed9499328321bf",
+    "file_url": "https://cdn.jsdelivr.net/gh/DenisSergeevitch/repo-task-proof-loop@853622144588798dc1b3babc81ed9499328321bf/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 726,
+    "size_mb": 0,
+    "created_at": "2026-03-22T17:42:54Z",
+    "last_commit_at": "2026-04-01T20:30:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

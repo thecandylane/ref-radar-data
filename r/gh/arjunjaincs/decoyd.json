@@ -1,0 +1,67 @@
+{
+  "id": "gh:arjunjaincs/decoyd",
+  "kind": "repo",
+  "url": "https://github.com/arjunjaincs/decoyd",
+  "title": "decoyd",
+  "why": "Plants decoy AWS, SSH and GitHub credentials on a machine, then sends an alert to Slack, Teams or ntfy when one is used.",
+  "keys": {
+    "races": [
+      "netsec/honeypot",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/honeypot",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arjunjaincs/decoyd",
+    "sha": "dd908d578743bcac24a483b0beaebe4583d4e4cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/arjunjaincs/decoyd@dd908d578743bcac24a483b0beaebe4583d4e4cc/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 7,
+    "size_mb": 1,
+    "created_at": "2026-07-11T11:57:18Z",
+    "last_commit_at": "2026-11-13T06:13:20Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-11-13T06:17:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

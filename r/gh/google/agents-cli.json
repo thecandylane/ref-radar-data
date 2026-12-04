@@ -1,0 +1,63 @@
+{
+  "id": "gh:google/agents-cli",
+  "kind": "repo",
+  "url": "https://github.com/google/agents-cli",
+  "title": "agents-cli",
+  "why": "Scaffolds and deploys Google ADK agent projects from the command line, with templates for LangChain and Claude-based agents.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/agents-cli",
+    "sha": "75e3caa3ef729da3bcde6bf3cb8f572f2bd47f4d",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/agents-cli@75e3caa3ef729da3bcde6bf3cb8f572f2bd47f4d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 6486,
+    "size_mb": 14,
+    "created_at": "2026-04-08T17:09:55Z",
+    "last_commit_at": "2026-12-02T14:04:26Z",
+    "releases": 33,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v1.17.0",
+      "at": "2026-12-02T14:12:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

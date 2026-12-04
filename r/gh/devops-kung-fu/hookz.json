@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:087a185511fef9021daafcb3665dd11fbc8005b4"
+  },
+  "id": "gh:devops-kung-fu/hookz",
+  "kind": "repo",
+  "url": "https://github.com/devops-kung-fu/hookz",
+  "title": "hookz",
+  "why": "Generates git hooks from a .hookz.yaml file, so lint, tidy and tests run before each commit and push.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/devops-kung-fu/hookz",
+    "sha": "087a185511fef9021daafcb3665dd11fbc8005b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/devops-kung-fu/hookz@087a185511fef9021daafcb3665dd11fbc8005b4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MPL-2.0",
+    "stars": 78,
+    "size_mb": 2,
+    "created_at": "2021-03-03T18:59:10Z",
+    "last_commit_at": "2024-03-01T18:34:37Z",
+    "releases": 12,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.4",
+      "at": "2024-03-01T18:40:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:argoproj/argo-events",
+  "kind": "repo",
+  "url": "https://github.com/argoproj/argo-events",
+  "title": "argo-events",
+  "why": "Runs Kubernetes event sources and sensors that react to webhooks, queues and cloud events by triggering workflows in the cluster.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/argoproj/argo-events",
+    "sha": "4fbdcc422b2279390409d964d18a051a0c19b312",
+    "file_url": "https://cdn.jsdelivr.net/gh/argoproj/argo-events@4fbdcc422b2279390409d964d18a051a0c19b312/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2719,
+    "size_mb": 163,
+    "created_at": "2018-05-17T15:06:49Z",
+    "last_commit_at": "2026-12-01T21:04:30Z",
+    "releases": 77,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v1.9.12",
+      "at": "2026-12-01T20:23:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

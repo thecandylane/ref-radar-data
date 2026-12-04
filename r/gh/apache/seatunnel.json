@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d900a1f24893216a491168dba2687b4b6cee7f1a"
+  },
+  "id": "gh:apache/seatunnel",
+  "kind": "repo",
+  "url": "https://github.com/apache/seatunnel",
+  "title": "seatunnel",
+  "why": "Syncs data across over 160 connectors in batch or real-time CDC, with a distributed snapshot that keeps synced data consistent.",
+  "keys": {
+    "races": [
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/seatunnel",
+    "sha": "d900a1f24893216a491168dba2687b4b6cee7f1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/seatunnel@d900a1f24893216a491168dba2687b4b6cee7f1a/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 9853,
+    "size_mb": 84,
+    "created_at": "2017-08-05T09:14:47Z",
+    "last_commit_at": "2026-12-03T12:38:36Z",
+    "releases": 55,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "3.1.0",
+      "at": "2026-11-17T16:51:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

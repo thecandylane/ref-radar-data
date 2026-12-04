@@ -1,0 +1,56 @@
+{
+  "id": "gh:wireguard/wireguard-windows",
+  "kind": "repo",
+  "url": "https://github.com/WireGuard/wireguard-windows",
+  "title": "wireguard-windows",
+  "why": "Runs WireGuard tunnels on Windows as a background service, with a desktop UI for starting, stopping and editing them.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "infra/networking",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/WireGuard/wireguard-windows",
+    "sha": "6ece77bc487c8aa697e3c092197621c4f3e5ccb8",
+    "file_url": "https://cdn.jsdelivr.net/gh/WireGuard/wireguard-windows@6ece77bc487c8aa697e3c092197621c4f3e5ccb8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2935,
+    "size_mb": 12,
+    "created_at": "2019-02-04T16:53:42Z",
+    "last_commit_at": "2026-09-22T21:05:45Z",
+    "releases": 0,
+    "tags": 85,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

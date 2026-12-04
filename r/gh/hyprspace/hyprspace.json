@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a0d0788b5934999a929cdfbaa769036f035bf118"
+  },
+  "id": "gh:hyprspace/hyprspace",
+  "kind": "repo",
+  "url": "https://github.com/hyprspace/hyprspace",
+  "title": "hyprspace",
+  "why": "Peer-to-peer VPN that connects nodes behind NAT directly over libp2p, with no port forwarding or central relay needed.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hyprspace/hyprspace",
+    "sha": "a0d0788b5934999a929cdfbaa769036f035bf118",
+    "file_url": "https://cdn.jsdelivr.net/gh/hyprspace/hyprspace@a0d0788b5934999a929cdfbaa769036f035bf118/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 253,
+    "size_mb": 2,
+    "created_at": "2024-04-27T16:02:26Z",
+    "last_commit_at": "2026-08-26T22:47:40Z",
+    "releases": 12,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v0.15.0",
+      "at": "2026-06-23T14:50:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

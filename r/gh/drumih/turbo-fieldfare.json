@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f24e598528b19331eca79d79e7c5150832362bb7"
+  },
+  "id": "gh:drumih/turbo-fieldfare",
+  "kind": "repo",
+  "url": "https://github.com/drumih/turbo-fieldfare",
+  "title": "turbo-fieldfare",
+  "why": "Runs Gemma models on Apple silicon from a Swift CLI and a macOS app, with a decode service and Gemma tool-call parsing.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/drumih/turbo-fieldfare",
+    "sha": "f24e598528b19331eca79d79e7c5150832362bb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/drumih/turbo-fieldfare@f24e598528b19331eca79d79e7c5150832362bb7/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "Apache-2.0",
+    "stars": 7484,
+    "size_mb": 6,
+    "created_at": "2026-07-17T15:57:54Z",
+    "last_commit_at": "2026-11-24T08:25:51Z",
+    "releases": 26,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "0.10.1",
+      "at": "2026-11-24T08:48:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

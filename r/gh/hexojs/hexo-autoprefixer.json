@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e985c8f114f17309f45109c910965f962fa40c75"
+  },
+  "id": "gh:hexojs/hexo-autoprefixer",
+  "kind": "repo",
+  "url": "https://github.com/hexojs/hexo-autoprefixer",
+  "title": "hexo-autoprefixer",
+  "why": "Runs Autoprefixer over the CSS of a Hexo blog, with an exclude list in the config for files like *.min.css.",
+  "keys": {
+    "races": [
+      "web/static-sites",
+      "web/css"
+    ],
+    "lanes": [
+      "web/static-sites",
+      "web/css"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hexojs/hexo-autoprefixer",
+    "sha": "e985c8f114f17309f45109c910965f962fa40c75",
+    "file_url": "https://cdn.jsdelivr.net/gh/hexojs/hexo-autoprefixer@e985c8f114f17309f45109c910965f962fa40c75/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 18,
+    "size_mb": 0,
+    "created_at": "2015-02-01T09:10:22Z",
+    "last_commit_at": "2023-07-29T00:10:39Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "2.0.0",
+      "at": "2018-12-26T00:10:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:mattpocock/sandcastle",
+  "kind": "repo",
+  "url": "https://github.com/mattpocock/sandcastle",
+  "title": "sandcastle",
+  "why": "Runs Claude Code, Codex and Cursor agents inside Docker, Podman or bwrap sandboxes, each on its own worktree.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/sandboxes/secure-runtimes",
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mattpocock/sandcastle",
+    "sha": "dcb4d09cef80f36328d56bc9e1330bdfa605249d",
+    "file_url": "https://cdn.jsdelivr.net/gh/mattpocock/sandcastle@dcb4d09cef80f36328d56bc9e1330bdfa605249d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 9390,
+    "size_mb": 7,
+    "created_at": "2026-03-17T14:49:05Z",
+    "last_commit_at": "2026-12-03T09:26:35Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.0",
+      "at": "2026-12-02T14:47:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

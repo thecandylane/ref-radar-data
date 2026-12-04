@@ -1,0 +1,61 @@
+{
+  "id": "gh:traceloop/openllmetry",
+  "kind": "repo",
+  "url": "https://github.com/traceloop/openllmetry",
+  "title": "openllmetry",
+  "why": "Adds OpenTelemetry tracing to OpenAI, Anthropic and Chroma calls, so traces reach the Datadog or Honeycomb backend you already run.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/traceloop/openllmetry",
+    "sha": "b870d8afabc40dc804cbdf3601be73cd20d5db3b",
+    "file_url": "https://cdn.jsdelivr.net/gh/traceloop/openllmetry@b870d8afabc40dc804cbdf3601be73cd20d5db3b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 7563,
+    "size_mb": 66,
+    "created_at": "2023-09-02T14:42:59Z",
+    "last_commit_at": "2026-12-01T14:58:19Z",
+    "releases": 265,
+    "tags": 532,
+    "archived": false,
+    "release": {
+      "tag": "0.63.1",
+      "at": "2026-11-16T19:09:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

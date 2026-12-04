@@ -1,0 +1,58 @@
+{
+  "id": "gh:tidwall/evio",
+  "kind": "repo",
+  "url": "https://github.com/tidwall/evio",
+  "title": "evio",
+  "why": "Event loop server library for Go that calls epoll and kqueue directly instead of the net package, with multithreaded and SO_REUSEPORT options.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tidwall/evio",
+    "sha": "6dff809d85b7e469567b216bb54897ae17e1455d",
+    "file_url": "https://cdn.jsdelivr.net/gh/tidwall/evio@6dff809d85b7e469567b216bb54897ae17e1455d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 6037,
+    "size_mb": 0,
+    "created_at": "2017-07-04T03:15:07Z",
+    "last_commit_at": "2026-05-19T13:29:02Z",
+    "releases": 0,
+    "tags": 10,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

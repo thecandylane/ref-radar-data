@@ -1,0 +1,65 @@
+{
+  "id": "gh:ptrkrysik/gr-gsm",
+  "kind": "repo",
+  "url": "https://github.com/ptrkrysik/gr-gsm",
+  "title": "gr-gsm",
+  "why": "Turns GSM radio bursts into control channel messages and tracks timeslots and frames, with A5 decryption once a key is supplied.",
+  "keys": {
+    "races": [
+      "hardware/radio"
+    ],
+    "lanes": [
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ptrkrysik/gr-gsm",
+    "sha": "7f37c7a067d041ce3e26c1387cad095ab4087793",
+    "file_url": "https://cdn.jsdelivr.net/gh/ptrkrysik/gr-gsm@7f37c7a067d041ce3e26c1387cad095ab4087793/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 1519,
+    "size_mb": 3,
+    "created_at": "2014-02-20T22:59:38Z",
+    "last_commit_at": "2026-11-13T17:58:20Z",
+    "releases": 3,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2026-11-13T14:23:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

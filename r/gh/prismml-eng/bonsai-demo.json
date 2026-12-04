@@ -1,0 +1,59 @@
+{
+  "id": "gh:prismml-eng/bonsai-demo",
+  "kind": "repo",
+  "url": "https://github.com/PrismML-Eng/Bonsai-demo",
+  "title": "Bonsai-demo",
+  "why": "Runs Bonsai models on Apple silicon through MLX and seeds Open WebUI with them, plus a script that smoke tests the local API.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon",
+      "llm-infra/chat-apps/self-hosted-chat"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PrismML-Eng/Bonsai-demo",
+    "sha": "1b0c5a2fb8c268945357e7968063ad02817f3451",
+    "file_url": "https://cdn.jsdelivr.net/gh/PrismML-Eng/Bonsai-demo@1b0c5a2fb8c268945357e7968063ad02817f3451/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 3712,
+    "size_mb": 41,
+    "created_at": "2026-03-25T19:25:09Z",
+    "last_commit_at": "2026-12-01T21:54:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:284f7c889533b78603191349f4a5c48628d7afd2"
+  },
+  "id": "gh:rs/zerolog",
+  "kind": "repo",
+  "url": "https://github.com/rs/zerolog",
+  "title": "zerolog",
+  "why": "Chained calls write each JSON log event without allocations, so a Go service can log structured fields on hot paths.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rs/zerolog",
+    "sha": "284f7c889533b78603191349f4a5c48628d7afd2",
+    "file_url": "https://cdn.jsdelivr.net/gh/rs/zerolog@284f7c889533b78603191349f4a5c48628d7afd2/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 12535,
+    "size_mb": 1,
+    "created_at": "2017-05-12T05:24:39Z",
+    "last_commit_at": "2026-11-10T15:33:05Z",
+    "releases": 0,
+    "tags": 54,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

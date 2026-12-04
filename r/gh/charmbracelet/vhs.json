@@ -1,0 +1,59 @@
+{
+  "id": "gh:charmbracelet/vhs",
+  "kind": "repo",
+  "url": "https://github.com/charmbracelet/vhs",
+  "title": "vhs",
+  "why": "Feeds a tape file of typed commands and sleeps into a virtual terminal and renders the result as GIF, MP4 or WebM.",
+  "keys": {
+    "races": [
+      "media/video",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "media/video",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/charmbracelet/vhs",
+    "sha": "ce3c02e8d90d4b59cd2489397c120e1e081997e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/charmbracelet/vhs@ce3c02e8d90d4b59cd2489397c120e1e081997e8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 21512,
+    "size_mb": 40,
+    "created_at": "2022-07-19T14:28:36Z",
+    "last_commit_at": "2026-12-03T11:11:43Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.1",
+      "at": "2026-09-24T09:30:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

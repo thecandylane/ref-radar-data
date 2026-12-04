@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d5d0002685b041d634896bed261a99bc76c9d76a"
+  },
+  "id": "gh:rakyll/go-test-trace",
+  "kind": "repo",
+  "url": "https://github.com/rakyll/go-test-trace",
+  "title": "go-test-trace",
+  "why": "Swap in for go test to get each test's timing as a span in a distributed trace, exported over OTLP to a collector you run.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "infra/observability"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rakyll/go-test-trace",
+    "sha": "d5d0002685b041d634896bed261a99bc76c9d76a",
+    "file_url": "https://cdn.jsdelivr.net/gh/rakyll/go-test-trace@d5d0002685b041d634896bed261a99bc76c9d76a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 390,
+    "size_mb": 0,
+    "created_at": "2021-07-10T01:29:09Z",
+    "last_commit_at": "2021-11-16T06:38:44Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.1",
+      "at": "2021-10-12T03:56:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

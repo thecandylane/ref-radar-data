@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:81f56f8c24637d2fd2adb5f37071c6d4cb72b571"
+  },
+  "id": "gh:melkeydev/go-blueprint",
+  "kind": "repo",
+  "url": "https://github.com/Melkeydev/go-blueprint",
+  "title": "go-blueprint",
+  "why": "CLI that scaffolds a Go project with a chosen web framework, database driver and optional extras like HTMX or Docker.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Melkeydev/go-blueprint",
+    "sha": "81f56f8c24637d2fd2adb5f37071c6d4cb72b571",
+    "file_url": "https://cdn.jsdelivr.net/gh/Melkeydev/go-blueprint@81f56f8c24637d2fd2adb5f37071c6d4cb72b571/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 8983,
+    "size_mb": 9,
+    "created_at": "2023-10-11T07:20:12Z",
+    "last_commit_at": "2025-07-19T22:44:10Z",
+    "releases": 73,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.11",
+      "at": "2025-07-10T19:44:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

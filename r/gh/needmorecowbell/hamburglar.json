@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:87cec6a57add4bd487df37e80f04559555c1b01c"
+  },
+  "id": "gh:needmorecowbell/hamburglar",
+  "kind": "repo",
+  "url": "https://github.com/needmorecowbell/Hamburglar",
+  "title": "Hamburglar",
+  "why": "Scans folders, pages or git repos with regex filters and yara rules, reporting emails, private keys and ipv4 addresses it finds.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/needmorecowbell/Hamburglar",
+    "sha": "87cec6a57add4bd487df37e80f04559555c1b01c",
+    "file_url": "https://cdn.jsdelivr.net/gh/needmorecowbell/Hamburglar@87cec6a57add4bd487df37e80f04559555c1b01c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 319,
+    "size_mb": 35,
+    "created_at": "2018-07-14T01:01:02Z",
+    "last_commit_at": "2025-12-31T20:41:40Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

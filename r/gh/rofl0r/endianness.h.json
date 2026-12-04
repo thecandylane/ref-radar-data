@@ -1,0 +1,59 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7fc56770cb93ed16fee25d3b45e65e49b5e443e8"
+  },
+  "id": "gh:rofl0r/endianness.h",
+  "kind": "repo",
+  "url": "https://github.com/rofl0r/endianness.h",
+  "title": "endianness.h",
+  "why": "Drop-in header that reports byte order at compile time and provides end_ conversion macros for protocol data.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "systems/os"
+    ],
+    "lanes": [
+      "data/serialization",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rofl0r/endianness.h",
+    "sha": "7fc56770cb93ed16fee25d3b45e65e49b5e443e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/rofl0r/endianness.h@7fc56770cb93ed16fee25d3b45e65e49b5e443e8/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 34,
+    "size_mb": 0,
+    "created_at": "2017-11-07T11:57:00Z",
+    "last_commit_at": "2021-09-15T22:05:43Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

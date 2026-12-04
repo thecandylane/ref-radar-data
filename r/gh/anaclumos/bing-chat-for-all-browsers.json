@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:49724c7c66e829dc2f8300dc57190ede5733698b"
+  },
+  "id": "gh:anaclumos/bing-chat-for-all-browsers",
+  "kind": "repo",
+  "url": "https://github.com/anaclumos/bing-chat-for-all-browsers",
+  "title": "bing-chat-for-all-browsers",
+  "why": "Archived extension that puts Bing ChatGPT into Chrome and Firefox, with its author shutting it down in the README.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anaclumos/bing-chat-for-all-browsers",
+    "sha": "49724c7c66e829dc2f8300dc57190ede5733698b",
+    "file_url": "https://cdn.jsdelivr.net/gh/anaclumos/bing-chat-for-all-browsers@49724c7c66e829dc2f8300dc57190ede5733698b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1420,
+    "size_mb": 2,
+    "created_at": "2023-02-11T02:02:56Z",
+    "last_commit_at": "2023-06-30T18:18:10Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": true,
+    "release": {
+      "tag": "1.0.7",
+      "at": "2023-04-19T23:10:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:774223e4e7f6e28242c8925d348cd6d543df0bf5"
+  },
+  "id": "gh:schickling/chromeless",
+  "kind": "repo",
+  "url": "https://github.com/schickling/chromeless",
+  "title": "chromeless",
+  "why": "Drives Chrome from Node in parallel test runs, and a remote proxy can send the same script to a Lambda function.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "infra/serverless"
+    ],
+    "capabilities": [
+      "dev-tools/testing/integration-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/schickling/chromeless",
+    "sha": "774223e4e7f6e28242c8925d348cd6d543df0bf5",
+    "file_url": "https://cdn.jsdelivr.net/gh/schickling/chromeless@774223e4e7f6e28242c8925d348cd6d543df0bf5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 13206,
+    "size_mb": 1,
+    "created_at": "2017-06-01T16:11:11Z",
+    "last_commit_at": "2018-07-30T17:00:01Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": true,
+    "release": {
+      "tag": "v1.5.2",
+      "at": "2018-05-12T16:36:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

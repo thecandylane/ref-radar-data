@@ -1,0 +1,61 @@
+{
+  "id": "gh:followcat/hc-tui",
+  "kind": "repo",
+  "url": "https://github.com/followcat/hc-tui",
+  "title": "hc-tui",
+  "why": "Terminal client that talks JSON-RPC to a local core over a socket, with tmux-style copy mode and image paste from the clipboard.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/followcat/hc-tui",
+    "sha": "82c9fbcb20625850a8c4c2f2471b8fccd004ab34",
+    "file_url": "https://cdn.jsdelivr.net/gh/followcat/hc-tui@82c9fbcb20625850a8c4c2f2471b8fccd004ab34/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 20,
+    "size_mb": 4,
+    "created_at": "2026-11-04T06:58:30Z",
+    "last_commit_at": "2026-11-19T14:36:40Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.16",
+      "at": "2026-11-19T12:19:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

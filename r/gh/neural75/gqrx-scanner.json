@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bbd372c79796247c77854a8e6007a33c1a3ad87d"
+  },
+  "id": "gh:neural75/gqrx-scanner",
+  "kind": "repo",
+  "url": "https://github.com/neural75/gqrx-scanner",
+  "title": "gqrx-scanner",
+  "why": "Steps a gqrx receiver through frequency lists and bookmarks, and holds on a channel when voice activity is detected.",
+  "keys": {
+    "races": [
+      "hardware/radio"
+    ],
+    "lanes": [
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neural75/gqrx-scanner",
+    "sha": "bbd372c79796247c77854a8e6007a33c1a3ad87d",
+    "file_url": "https://cdn.jsdelivr.net/gh/neural75/gqrx-scanner@bbd372c79796247c77854a8e6007a33c1a3ad87d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 308,
+    "size_mb": 1,
+    "created_at": "2017-07-31T21:32:24Z",
+    "last_commit_at": "2026-09-05T07:40:58Z",
+    "releases": 9,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-06-07T23:41:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

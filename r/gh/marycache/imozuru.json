@@ -1,0 +1,61 @@
+{
+  "id": "gh:marycache/imozuru",
+  "kind": "repo",
+  "url": "https://github.com/MaryCache/imozuru",
+  "title": "imozuru",
+  "why": "Claude skill whose scripts ingest saved links, fetch each page and write a digest with source counts and hit status.",
+  "keys": {
+    "races": [
+      "media/news",
+      "agents/skills"
+    ],
+    "lanes": [
+      "media/news",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "media/news/news-digests"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MaryCache/imozuru",
+    "sha": "d33a9d8b261293b6051ec74f135f6b726d58b1be",
+    "file_url": "https://cdn.jsdelivr.net/gh/MaryCache/imozuru@d33a9d8b261293b6051ec74f135f6b726d58b1be/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1593,
+    "size_mb": 2,
+    "created_at": "2026-10-13T05:56:21Z",
+    "last_commit_at": "2026-11-26T04:15:02Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.3",
+      "at": "2026-11-26T04:15:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

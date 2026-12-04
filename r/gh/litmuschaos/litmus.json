@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7a7a4ebb9e20ae443cde072ec069dc6ab8eb94aa"
+  },
+  "id": "gh:litmuschaos/litmus",
+  "kind": "repo",
+  "url": "https://github.com/litmuschaos/litmus",
+  "title": "litmus",
+  "why": "Induces faults in Kubernetes workloads from ChaosEngine resources, and ChaosResult records each experiment verdict.",
+  "keys": {
+    "races": [
+      "practice/reliability",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "practice/reliability",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/litmuschaos/litmus",
+    "sha": "7a7a4ebb9e20ae443cde072ec069dc6ab8eb94aa",
+    "file_url": "https://cdn.jsdelivr.net/gh/litmuschaos/litmus@7a7a4ebb9e20ae443cde072ec069dc6ab8eb94aa/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 5753,
+    "size_mb": 174,
+    "created_at": "2017-03-15T07:02:59Z",
+    "last_commit_at": "2026-12-02T09:38:56Z",
+    "releases": 122,
+    "tags": 122,
+    "archived": false,
+    "release": {
+      "tag": "3.33.0",
+      "at": "2026-10-15T09:58:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

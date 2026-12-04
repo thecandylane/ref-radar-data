@@ -1,0 +1,58 @@
+{
+  "id": "gh:nvidia/personaplex",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/personaplex",
+  "title": "personaplex",
+  "why": "Streams speech in and out of a Moshi-based model from a browser client, with the audio decoded in a worker and sent over ws.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "llm-infra/inference",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "media/speech",
+      "llm-infra/inference",
+      "agents/assistants"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/personaplex",
+    "sha": "5eaf65760b25b076478166b62a7b84c44bb81124",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/personaplex@5eaf65760b25b076478166b62a7b84c44bb81124/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 12415,
+    "size_mb": 5,
+    "created_at": "2026-01-05T19:10:35Z",
+    "last_commit_at": "2026-11-30T02:03:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

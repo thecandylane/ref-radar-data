@@ -1,0 +1,61 @@
+{
+  "id": "gh:wuqinqiang/helloword",
+  "kind": "repo",
+  "url": "https://github.com/wuqinqiang/helloword",
+  "title": "helloword",
+  "why": "Turns a list of English words into a short passage with the ChatGPT API, then pushes it to Telegram or Lark on a cron schedule.",
+  "keys": {
+    "races": [
+      "learning/exercises"
+    ],
+    "lanes": [
+      "learning/exercises"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wuqinqiang/helloword",
+    "sha": "37eb1adba37e115cb98634eb381e2c67835b70db",
+    "file_url": "https://cdn.jsdelivr.net/gh/wuqinqiang/helloword@37eb1adba37e115cb98634eb381e2c67835b70db/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 70,
+    "size_mb": 1,
+    "created_at": "2023-02-06T13:35:21Z",
+    "last_commit_at": "2023-03-08T12:47:30Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2023-03-08T12:50:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

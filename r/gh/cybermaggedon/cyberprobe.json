@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d86bb780ed27238fc1f7d3d9217f9aed69c92c42"
+  },
+  "id": "gh:cybermaggedon/cyberprobe",
+  "kind": "repo",
+  "url": "https://github.com/cybermaggedon/cyberprobe",
+  "title": "cyberprobe",
+  "why": "Splits packet capture from analysis: probes forward matching packets to cybermon, which emits events through Lua scripts.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cybermaggedon/cyberprobe",
+    "sha": "d86bb780ed27238fc1f7d3d9217f9aed69c92c42",
+    "file_url": "https://cdn.jsdelivr.net/gh/cybermaggedon/cyberprobe@d86bb780ed27238fc1f7d3d9217f9aed69c92c42/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 175,
+    "size_mb": 6,
+    "created_at": "2017-01-28T02:35:56Z",
+    "last_commit_at": "2024-09-13T16:23:27Z",
+    "releases": 111,
+    "tags": 143,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.2",
+      "at": "2020-07-01T12:57:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

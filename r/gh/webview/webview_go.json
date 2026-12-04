@@ -1,0 +1,56 @@
+{
+  "id": "gh:webview/webview_go",
+  "kind": "repo",
+  "url": "https://github.com/webview/webview_go",
+  "title": "webview_go",
+  "why": "Lets a Go program open a native webview window and run JavaScript in it, through cgo bindings to the C webview library.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "web/browsers"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/webview/webview_go",
+    "sha": "6173450d4dd61511002d897d55e4d0b6e75aeb96",
+    "file_url": "https://cdn.jsdelivr.net/gh/webview/webview_go@6173450d4dd61511002d897d55e4d0b6e75aeb96/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 465,
+    "size_mb": 0,
+    "created_at": "2020-06-12T11:00:26Z",
+    "last_commit_at": "2024-08-31T12:06:33Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

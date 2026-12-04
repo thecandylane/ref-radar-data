@@ -1,0 +1,65 @@
+{
+  "id": "gh:librespark/libretv",
+  "kind": "repo",
+  "url": "https://github.com/LibreSpark/LibreTV",
+  "title": "LibreTV",
+  "why": "Searches Apple CMS catalog sites from the server and plays matches with ArtPlayer and hls.js streams.",
+  "keys": {
+    "races": [
+      "media/video",
+      "web/frameworks",
+      "web/css"
+    ],
+    "lanes": [
+      "media/video",
+      "web/frameworks",
+      "web/css"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LibreSpark/LibreTV",
+    "sha": "ddb96fda25c3d671b9277fe2c23ec698176edc55",
+    "file_url": "https://cdn.jsdelivr.net/gh/LibreSpark/LibreTV@ddb96fda25c3d671b9277fe2c23ec698176edc55/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 26831,
+    "size_mb": 4,
+    "created_at": "2025-04-06T10:52:08Z",
+    "last_commit_at": "2026-11-30T13:28:24Z",
+    "releases": 8,
+    "tags": 74,
+    "archived": false,
+    "release": {
+      "tag": "v2.24.1",
+      "at": "2026-11-30T13:29:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

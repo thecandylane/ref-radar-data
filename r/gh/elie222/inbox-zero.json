@@ -1,0 +1,67 @@
+{
+  "id": "gh:elie222/inbox-zero",
+  "kind": "repo",
+  "url": "https://github.com/elie222/inbox-zero",
+  "title": "inbox-zero",
+  "why": "Sorts Gmail and Outlook mail in the background and drafts replies matched to your tone, with rules written in plain English.",
+  "keys": {
+    "races": [
+      "agents/assistants"
+    ],
+    "lanes": [
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elie222/inbox-zero",
+    "sha": "bf8e861e787c9f3c8b8ddb439af4ba0418bbb3db",
+    "file_url": "https://cdn.jsdelivr.net/gh/elie222/inbox-zero@bf8e861e787c9f3c8b8ddb439af4ba0418bbb3db/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 13211,
+    "size_mb": 138,
+    "created_at": "2023-07-12T15:34:57Z",
+    "last_commit_at": "2026-12-03T11:40:33Z",
+    "releases": 42,
+    "tags": 676,
+    "archived": false,
+    "release": {
+      "tag": "desktop-v0.1.32",
+      "at": "2026-12-02T12:59:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

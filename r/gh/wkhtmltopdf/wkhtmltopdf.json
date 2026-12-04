@@ -1,0 +1,61 @@
+{
+  "id": "gh:wkhtmltopdf/wkhtmltopdf",
+  "kind": "repo",
+  "url": "https://github.com/wkhtmltopdf/wkhtmltopdf",
+  "title": "wkhtmltopdf",
+  "why": "Renders HTML to PDF and image files headless with QtWebKit, so a server can make documents without a display.",
+  "keys": {
+    "races": [
+      "media/typesetting"
+    ],
+    "lanes": [
+      "media/typesetting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wkhtmltopdf/wkhtmltopdf",
+    "sha": "024b2b2bb459dd904d15b911d04c6df4ff2c9031",
+    "file_url": "https://cdn.jsdelivr.net/gh/wkhtmltopdf/wkhtmltopdf@024b2b2bb459dd904d15b911d04c6df4ff2c9031/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "LGPL-3.0",
+    "stars": 14542,
+    "size_mb": 6,
+    "created_at": "2009-08-07T14:27:43Z",
+    "last_commit_at": "2022-06-29T04:37:38Z",
+    "releases": 15,
+    "tags": 50,
+    "archived": true,
+    "release": {
+      "tag": "0.12.6",
+      "at": "2020-06-10T18:48:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

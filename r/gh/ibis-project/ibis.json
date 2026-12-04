@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6d40f963fee940063e09956c7e60d073f4302259"
+  },
+  "id": "gh:ibis-project/ibis",
+  "kind": "repo",
+  "url": "https://github.com/ibis-project/ibis",
+  "title": "ibis",
+  "why": "Writes one Python dataframe expression that compiles to SQL for more than 20 backends, so DuckDB and BigQuery share code.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ibis-project/ibis",
+    "sha": "6d40f963fee940063e09956c7e60d073f4302259",
+    "file_url": "https://cdn.jsdelivr.net/gh/ibis-project/ibis@6d40f963fee940063e09956c7e60d073f4302259/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 6708,
+    "size_mb": 191,
+    "created_at": "2015-04-17T20:43:46Z",
+    "last_commit_at": "2026-11-05T21:53:09Z",
+    "releases": 36,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "12.0.0",
+      "at": "2026-02-07T14:30:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

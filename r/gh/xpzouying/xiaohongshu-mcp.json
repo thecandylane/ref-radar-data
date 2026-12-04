@@ -1,0 +1,68 @@
+{
+  "id": "gh:xpzouying/xiaohongshu-mcp",
+  "kind": "repo",
+  "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+  "title": "xiaohongshu-mcp",
+  "why": "Gives an AI assistant MCP tools to check login, search, publish image notes and comment on Xiaohongshu, driven by a headless browser.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xpzouying/xiaohongshu-mcp",
+    "sha": "795641f9ef051d8514b0ded54caf5a1658ce01b2",
+    "file_url": "https://cdn.jsdelivr.net/gh/xpzouying/xiaohongshu-mcp@795641f9ef051d8514b0ded54caf5a1658ce01b2/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 17459,
+    "size_mb": 84,
+    "created_at": "2025-08-03T09:08:45Z",
+    "last_commit_at": "2026-11-30T16:38:59Z",
+    "releases": 145,
+    "tags": 145,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.0",
+      "at": "2026-11-30T16:40:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

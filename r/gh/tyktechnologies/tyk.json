@@ -1,0 +1,78 @@
+{
+  "id": "gh:tyktechnologies/tyk",
+  "kind": "repo",
+  "url": "https://github.com/TykTechnologies/tyk",
+  "title": "tyk",
+  "why": "Puts auth, rate limits and per-tool access control in front of MCP servers, applying policy to each JSON-RPC call.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/llm-gateway",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TykTechnologies/tyk",
+    "sha": "940566b372f800abacc2732217cb4fad81cb5b3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/TykTechnologies/tyk@940566b372f800abacc2732217cb4fad81cb5b3e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 10911,
+    "size_mb": 262,
+    "created_at": "2014-05-07T14:38:24Z",
+    "last_commit_at": "2026-12-03T12:20:04Z",
+    "releases": 299,
+    "tags": 1227,
+    "archived": false,
+    "release": {
+      "tag": "v5.16.0",
+      "at": "2026-10-27T07:39:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

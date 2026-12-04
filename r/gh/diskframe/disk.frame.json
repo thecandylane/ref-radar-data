@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e589d90b15b9f198f82a045481c4797b17b8f8ca"
+  },
+  "id": "gh:diskframe/disk.frame",
+  "kind": "repo",
+  "url": "https://github.com/DiskFrame/disk.frame",
+  "title": "disk.frame",
+  "why": "Splits a larger-than-RAM table into fst chunks on disk and runs dplyr verbs over them in parallel, though now soft-deprecated.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "data/storage"
+    ],
+    "lanes": [
+      "data/analytics",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DiskFrame/disk.frame",
+    "sha": "e589d90b15b9f198f82a045481c4797b17b8f8ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/DiskFrame/disk.frame@e589d90b15b9f198f82a045481c4797b17b8f8ca/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 593,
+    "size_mb": 4,
+    "created_at": "2014-12-30T03:08:52Z",
+    "last_commit_at": "2023-02-01T12:24:41Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.6",
+      "at": "2022-01-30T22:43:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

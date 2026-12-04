@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0ee3263f944ea721c355f826aa90d636d012a512"
+  },
+  "id": "gh:seemoo-lab/owl",
+  "kind": "repo",
+  "url": "https://github.com/seemoo-lab/owl",
+  "title": "seemoo-lab/owl",
+  "why": "Emulates Apple's AWDL wireless protocol in user space, building Wi-Fi frames and tracking peers and channel sequences.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "hardware/radio"
+    ],
+    "lanes": [
+      "infra/networking",
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/seemoo-lab/owl",
+    "sha": "0ee3263f944ea721c355f826aa90d636d012a512",
+    "file_url": "https://cdn.jsdelivr.net/gh/seemoo-lab/owl@0ee3263f944ea721c355f826aa90d636d012a512/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 1575,
+    "size_mb": 0,
+    "created_at": "2019-05-14T08:08:27Z",
+    "last_commit_at": "2026-10-12T09:24:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:zu1k/nali",
+  "kind": "repo",
+  "url": "https://github.com/zu1k/nali",
+  "title": "nali",
+  "why": "Looks up IP addresses on each input line against local GeoIP, QQwry, ip2region and other databases, with an update command.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "infra/networking",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zu1k/nali",
+    "sha": "1651b7a17cd6b4fce3942d024891af64d2bdac84",
+    "file_url": "https://cdn.jsdelivr.net/gh/zu1k/nali@1651b7a17cd6b4fce3942d024891af64d2bdac84/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 4106,
+    "size_mb": 37,
+    "created_at": "2020-07-17T01:02:26Z",
+    "last_commit_at": "2026-09-30T11:16:27Z",
+    "releases": 44,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.1",
+      "at": "2023-12-11T01:54:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

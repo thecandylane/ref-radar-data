@@ -1,0 +1,56 @@
+{
+  "id": "gh:hyperknot/openfreemap",
+  "kind": "repo",
+  "url": "https://github.com/hyperknot/openfreemap",
+  "title": "openfreemap",
+  "why": "Serves OpenStreetMap vector tiles from Btrfs images with hard-linked files and nginx, so no tile server runs.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hyperknot/openfreemap",
+    "sha": "c093144b4ee4fd741f469811b93f4eb227465665",
+    "file_url": "https://cdn.jsdelivr.net/gh/hyperknot/openfreemap@c093144b4ee4fd741f469811b93f4eb227465665/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 6565,
+    "size_mb": 4,
+    "created_at": "2023-12-13T12:16:45Z",
+    "last_commit_at": "2026-12-01T00:10:36Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

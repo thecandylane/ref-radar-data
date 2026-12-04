@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:99d2c790b303c1d75de5cd90499800283e4b9681"
+  },
+  "id": "gh:fornwall/rust-script",
+  "kind": "repo",
+  "url": "https://github.com/fornwall/rust-script",
+  "title": "rust-script",
+  "why": "Runs a Rust file directly, pulling in crates from a cargo block in its header, with no separate build step.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fornwall/rust-script",
+    "sha": "99d2c790b303c1d75de5cd90499800283e4b9681",
+    "file_url": "https://cdn.jsdelivr.net/gh/fornwall/rust-script@99d2c790b303c1d75de5cd90499800283e4b9681/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1662,
+    "size_mb": 1,
+    "created_at": "2020-10-24T21:00:13Z",
+    "last_commit_at": "2025-08-16T09:35:56Z",
+    "releases": 32,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "0.36.0",
+      "at": "2025-08-16T09:36:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

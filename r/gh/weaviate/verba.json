@@ -1,0 +1,59 @@
+{
+  "id": "gh:weaviate/verba",
+  "kind": "repo",
+  "url": "https://github.com/weaviate/Verba",
+  "title": "Verba",
+  "why": "Archived RAG chatbot that imports PDF and DOCX files into Weaviate and answers with hybrid search over them.",
+  "keys": {
+    "races": [
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/weaviate/Verba",
+    "sha": "70b6cfb8ef59c9f178ffccfaf3aadcf737757a18",
+    "file_url": "https://cdn.jsdelivr.net/gh/weaviate/Verba@70b6cfb8ef59c9f178ffccfaf3aadcf737757a18/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 7688,
+    "size_mb": 47,
+    "created_at": "2023-07-28T16:53:42Z",
+    "last_commit_at": "2026-06-08T09:25:14Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": true,
+    "release": {
+      "tag": "v2.1.3",
+      "at": "2025-07-14T11:24:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

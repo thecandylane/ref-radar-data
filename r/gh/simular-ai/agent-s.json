@@ -1,0 +1,79 @@
+{
+  "id": "gh:simular-ai/agent-s",
+  "kind": "repo",
+  "url": "https://github.com/simular-ai/Agent-S",
+  "title": "Agent-S",
+  "why": "Sends a plain English task to an agent that looks at the screen and clicks, types and scrolls, with an on-device mode on a local Ollama model.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/simular-ai/Agent-S",
+    "sha": "4fb4bd9e67a1de575e5071b5a63afd19a115c2b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/simular-ai/Agent-S@4fb4bd9e67a1de575e5071b5a63afd19a115c2b0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 13101,
+    "size_mb": 64,
+    "created_at": "2024-10-09T15:43:12Z",
+    "last_commit_at": "2026-12-03T05:56:37Z",
+    "releases": 23,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.13",
+      "at": "2026-12-01T07:15:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2504.00906",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2410.08164",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

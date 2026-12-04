@@ -1,0 +1,63 @@
+{
+  "id": "gh:dolevf/graphql-cop",
+  "kind": "repo",
+  "url": "https://github.com/dolevf/graphql-cop",
+  "title": "graphql-cop",
+  "why": "Probes a GraphQL endpoint with graph queries read from a custom wordlist, so weak spots show up in the output.",
+  "keys": {
+    "races": [
+      "websec/api",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "websec/api",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dolevf/graphql-cop",
+    "sha": "2b7e086efae672f28b419c7fcdfe6b48d846c9dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/dolevf/graphql-cop@2b7e086efae672f28b419c7fcdfe6b48d846c9dc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 703,
+    "size_mb": 0,
+    "created_at": "2022-02-06T07:00:42Z",
+    "last_commit_at": "2025-11-07T20:22:12Z",
+    "releases": 14,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "1.15",
+      "at": "2025-11-07T15:30:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

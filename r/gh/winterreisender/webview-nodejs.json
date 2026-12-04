@@ -1,0 +1,61 @@
+{
+  "id": "gh:winterreisender/webview-nodejs",
+  "kind": "repo",
+  "url": "https://github.com/Winterreisender/webview-nodejs",
+  "title": "webview-nodejs",
+  "why": "Brings the webview library to Node.js, so a script can open a desktop GUI on WebKit or Edge with its own page.",
+  "keys": {
+    "races": [
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Winterreisender/webview-nodejs",
+    "sha": "8a9ff20e47fc511ac58fb6ab952a4342cf22063e",
+    "file_url": "https://cdn.jsdelivr.net/gh/Winterreisender/webview-nodejs@8a9ff20e47fc511ac58fb6ab952a4342cf22063e/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 125,
+    "size_mb": 2,
+    "created_at": "2022-09-07T14:39:42Z",
+    "last_commit_at": "2026-06-30T04:18:54Z",
+    "releases": 3,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.4",
+      "at": "2023-07-29T15:04:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

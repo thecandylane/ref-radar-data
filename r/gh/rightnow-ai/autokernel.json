@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:49302f8b0ec97afc6f087e082e67766f556471fd"
+  },
+  "id": "gh:rightnow-ai/autokernel",
+  "kind": "repo",
+  "url": "https://github.com/RightNow-AI/autokernel",
+  "title": "autokernel",
+  "why": "Lets a coding agent loop over Triton and CUDA kernel rewrites and benchmark each against baselines, keeping only the ones that verify.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "agents/coding",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "agents/coding/long-running"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RightNow-AI/autokernel",
+    "sha": "49302f8b0ec97afc6f087e082e67766f556471fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/RightNow-AI/autokernel@49302f8b0ec97afc6f087e082e67766f556471fd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1647,
+    "size_mb": 1,
+    "created_at": "2026-03-11T00:12:46Z",
+    "last_commit_at": "2026-11-18T03:08:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

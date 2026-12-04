@@ -1,0 +1,59 @@
+{
+  "id": "gh:gluster/glusterfs",
+  "kind": "repo",
+  "url": "https://github.com/gluster/glusterfs",
+  "title": "glusterfs",
+  "why": "Pools servers into one scalable network filesystem with replication and erasure coding, reachable through FUSE or libgfapi.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gluster/glusterfs",
+    "sha": "12a9fe66612c9a0dec9ee6838921d95fe769afae",
+    "file_url": "https://cdn.jsdelivr.net/gh/gluster/glusterfs@12a9fe66612c9a0dec9ee6838921d95fe769afae/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 5276,
+    "size_mb": 174,
+    "created_at": "2011-02-17T05:00:49Z",
+    "last_commit_at": "2026-12-03T05:59:01Z",
+    "releases": 1,
+    "tags": 581,
+    "archived": false,
+    "release": {
+      "tag": "v11.2",
+      "at": "2025-07-02T14:57:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

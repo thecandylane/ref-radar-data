@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:68bedac52d2fd038c76288b187d98cdc0e98f254"
+  },
+  "id": "gh:go-ini/ini",
+  "kind": "repo",
+  "url": "https://github.com/go-ini/ini",
+  "title": "ini",
+  "why": "Loads INI files in Go and decodes their sections into a struct, with shadows, nested values and key expansion.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-ini/ini",
+    "sha": "68bedac52d2fd038c76288b187d98cdc0e98f254",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-ini/ini@68bedac52d2fd038c76288b187d98cdc0e98f254/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3538,
+    "size_mb": 1,
+    "created_at": "2014-12-18T07:36:37Z",
+    "last_commit_at": "2026-11-19T03:03:20Z",
+    "releases": 35,
+    "tags": 115,
+    "archived": false,
+    "release": {
+      "tag": "v1.68.0",
+      "at": "2026-11-11T20:59:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

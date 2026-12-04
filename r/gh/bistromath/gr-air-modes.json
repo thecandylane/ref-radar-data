@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9e2515a56609658f168f0c833a14ca4d2332713e"
+  },
+  "id": "gh:bistromath/gr-air-modes",
+  "kind": "repo",
+  "url": "https://github.com/bistromath/gr-air-modes",
+  "title": "gr-air-modes",
+  "why": "Decodes Mode S and ADS-B aircraft broadcasts from a USRP or RTLSDR, writing them out as text, SQLite, KML or SBS-1.",
+  "keys": {
+    "races": [
+      "hardware/radio"
+    ],
+    "lanes": [
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bistromath/gr-air-modes",
+    "sha": "9e2515a56609658f168f0c833a14ca4d2332713e",
+    "file_url": "https://cdn.jsdelivr.net/gh/bistromath/gr-air-modes@9e2515a56609658f168f0c833a14ca4d2332713e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 488,
+    "size_mb": 1,
+    "created_at": "2010-09-15T05:12:39Z",
+    "last_commit_at": "2020-05-06T16:39:40Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

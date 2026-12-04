@@ -1,0 +1,57 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9e7f4b4e1f6bba61ca9c3b1d4639c97e16185775"
+  },
+  "id": "gh:btrdb/btrdb",
+  "kind": "repo",
+  "url": "https://github.com/BTrDB/btrdb",
+  "title": "btrdb",
+  "why": "Go bindings for BTrDB that follow version 5, a very recent rewrite, while you likely want the version 4 bindings.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BTrDB/btrdb",
+    "sha": "9e7f4b4e1f6bba61ca9c3b1d4639c97e16185775",
+    "file_url": "https://cdn.jsdelivr.net/gh/BTrDB/btrdb@9e7f4b4e1f6bba61ca9c3b1d4639c97e16185775/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-2-Clause",
+    "stars": 22,
+    "size_mb": 1,
+    "created_at": "2016-04-25T08:28:28Z",
+    "last_commit_at": "2023-02-10T21:38:39Z",
+    "releases": 0,
+    "tags": 16,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

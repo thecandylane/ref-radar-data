@@ -1,0 +1,64 @@
+{
+  "id": "gh:phys-ai/llm-ecosystem-selection",
+  "kind": "repo",
+  "url": "https://github.com/phys-ai/llm-ecosystem-selection",
+  "title": "llm-ecosystem-selection",
+  "why": "Replays logged LLM agent runs to test which model mixes stay stable, with bootstrap and AUC checks on the early warning signal.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "data/statistics"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/phys-ai/llm-ecosystem-selection",
+    "sha": "4f392ede20a512d24a1fc153fc2f30fd8e989fba",
+    "file_url": "https://cdn.jsdelivr.net/gh/phys-ai/llm-ecosystem-selection@4f392ede20a512d24a1fc153fc2f30fd8e989fba/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-03T02:01:01Z",
+    "last_commit_at": "2026-10-30T21:50:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.03445",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

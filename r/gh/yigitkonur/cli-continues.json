@@ -1,0 +1,63 @@
+{
+  "id": "gh:yigitkonur/cli-continues",
+  "kind": "repo",
+  "url": "https://github.com/yigitkonur/cli-continues",
+  "title": "cli-continues",
+  "why": "Moves a half-finished Claude Code, Codex or Cursor session into another tool with its files and tool activity.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/memory/session-handoff",
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yigitkonur/cli-continues",
+    "sha": "e486cd22a592d89d890cff056624647fbe9cbe80",
+    "file_url": "https://cdn.jsdelivr.net/gh/yigitkonur/cli-continues@e486cd22a592d89d890cff056624647fbe9cbe80/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1625,
+    "size_mb": 3,
+    "created_at": "2026-01-31T10:16:42Z",
+    "last_commit_at": "2026-05-07T03:04:48Z",
+    "releases": 0,
+    "tags": 24,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

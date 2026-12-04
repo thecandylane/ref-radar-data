@@ -1,0 +1,56 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fae115ca090791375c15c5c5188bba8428a08cf4"
+  },
+  "id": "gh:alphadose/haxmap",
+  "kind": "repo",
+  "url": "https://github.com/alphadose/haxmap",
+  "title": "haxmap",
+  "why": "Go hashmap for concurrent reads and writes, built on lock-free buckets and xxHash, with benchmarks against sync.Map.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alphadose/haxmap",
+    "sha": "fae115ca090791375c15c5c5188bba8428a08cf4",
+    "file_url": "https://cdn.jsdelivr.net/gh/alphadose/haxmap@fae115ca090791375c15c5c5188bba8428a08cf4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1036,
+    "size_mb": 0,
+    "created_at": "2022-08-08T02:36:05Z",
+    "last_commit_at": "2024-10-27T06:56:59Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.1",
+      "at": "2024-10-27T06:58:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

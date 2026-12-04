@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a2d8f7790eac63a6668583a060cb45903410a91b"
+  },
+  "id": "gh:google/gops",
+  "kind": "repo",
+  "url": "https://github.com/google/gops",
+  "title": "gops",
+  "why": "Lists running Go processes and attaches to one by PID to print stacks, memstats and CPU or heap pprof profiles.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "practice/performance"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/gops",
+    "sha": "a2d8f7790eac63a6668583a060cb45903410a91b",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/gops@a2d8f7790eac63a6668583a060cb45903410a91b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 7026,
+    "size_mb": 7,
+    "created_at": "2016-11-10T23:49:31Z",
+    "last_commit_at": "2025-05-14T12:49:27Z",
+    "releases": 28,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.29",
+      "at": "2026-01-08T08:23:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

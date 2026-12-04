@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0d973fe433eebfe3eee6e7f2eeb1322f8976ab42"
+  },
+  "id": "gh:pavelyazev/gr-dect2",
+  "kind": "repo",
+  "url": "https://github.com/pavelyazev/gr-dect2",
+  "title": "gr-dect2",
+  "why": "Receives live DECT voice from base stations and handsets on USRP or HackRF, routing audio to a sound card when no encryption is applied.",
+  "keys": {
+    "races": [
+      "hardware/radio"
+    ],
+    "lanes": [
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pavelyazev/gr-dect2",
+    "sha": "0d973fe433eebfe3eee6e7f2eeb1322f8976ab42",
+    "file_url": "https://cdn.jsdelivr.net/gh/pavelyazev/gr-dect2@0d973fe433eebfe3eee6e7f2eeb1322f8976ab42/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 122,
+    "size_mb": 0,
+    "created_at": "2015-07-12T21:00:21Z",
+    "last_commit_at": "2025-03-16T20:13:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

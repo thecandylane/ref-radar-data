@@ -1,0 +1,65 @@
+{
+  "id": "gh:specterops/sharphound",
+  "kind": "repo",
+  "url": "https://github.com/SpecterOps/SharpHound",
+  "title": "SharpHound",
+  "why": "Collects domain data over LDAP and writes JSON files for each object type, with loop collection and stealth mode.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SpecterOps/SharpHound",
+    "sha": "3a227dd49008416508e4aabf3a489a5c53cac940",
+    "file_url": "https://cdn.jsdelivr.net/gh/SpecterOps/SharpHound@3a227dd49008416508e4aabf3a489a5c53cac940/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "GPL-3.0",
+    "stars": 1392,
+    "size_mb": 0,
+    "created_at": "2021-07-12T17:07:04Z",
+    "last_commit_at": "2026-11-24T16:11:43Z",
+    "releases": 62,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v2.18.0",
+      "at": "2026-11-12T14:55:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

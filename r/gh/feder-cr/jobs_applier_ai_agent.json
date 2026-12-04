@@ -1,0 +1,67 @@
+{
+  "id": "gh:feder-cr/jobs_applier_ai_agent",
+  "kind": "repo",
+  "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+  "title": "Jobs_Applier_AI_Agent",
+  "why": "Searches postings that match your resume, scores each one, then fills and sends applications in a Firefox window.",
+  "keys": {
+    "races": [
+      "hr/recruiting",
+      "agents/tools",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "hr/recruiting",
+      "agents/tools",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+    "sha": "2e7599c35bde81936ceb70ee4c2a1a18675d2006",
+    "file_url": "https://cdn.jsdelivr.net/gh/feder-cr/Jobs_Applier_AI_Agent@2e7599c35bde81936ceb70ee4c2a1a18675d2006/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 32727,
+    "size_mb": 138,
+    "created_at": "2024-08-04T12:15:06Z",
+    "last_commit_at": "2026-12-02T05:30:55Z",
+    "releases": 30,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "jobs-latest",
+      "at": "2026-11-04T10:56:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

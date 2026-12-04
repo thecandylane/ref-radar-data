@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0f32b2aaac71d31d55de5b074196938033aaff7e"
+  },
+  "id": "gh:jina-ai/serve",
+  "kind": "repo",
+  "url": "https://github.com/jina-ai/serve",
+  "title": "serve",
+  "why": "Serves Python executors over gRPC or HTTP with replicas, shards and dynamic batching, then exports the flow to Kubernetes or Docker Compose.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jina-ai/serve",
+    "sha": "0f32b2aaac71d31d55de5b074196938033aaff7e",
+    "file_url": "https://cdn.jsdelivr.net/gh/jina-ai/serve@0f32b2aaac71d31d55de5b074196938033aaff7e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 21852,
+    "size_mb": 1642,
+    "created_at": "2020-02-13T17:04:44Z",
+    "last_commit_at": "2025-03-24T13:59:53Z",
+    "releases": 313,
+    "tags": 426,
+    "archived": false,
+    "release": {
+      "tag": "v3.28.0",
+      "at": "2024-11-12T08:26:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

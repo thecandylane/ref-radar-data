@@ -1,0 +1,58 @@
+{
+  "id": "gh:stanford-iris-lab/meta-harness",
+  "kind": "repo",
+  "url": "https://github.com/stanford-iris-lab/meta-harness",
+  "title": "meta-harness",
+  "why": "Has Claude propose agent harness variants, then scores each run on terminal_bench_2 tasks and text classification suites.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/optimization/harness-optimization"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stanford-iris-lab/meta-harness",
+    "sha": "430235011563837090d9c608f8ab4a72dc053de4",
+    "file_url": "https://cdn.jsdelivr.net/gh/stanford-iris-lab/meta-harness@430235011563837090d9c608f8ab4a72dc053de4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1833,
+    "size_mb": 2,
+    "created_at": "2026-04-15T05:31:36Z",
+    "last_commit_at": "2026-11-29T05:28:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

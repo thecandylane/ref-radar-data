@@ -1,0 +1,60 @@
+{
+  "id": "gh:liustack/sqlite",
+  "kind": "repo",
+  "url": "https://github.com/liustack/sqlite",
+  "title": "liustack/sqlite",
+  "why": "Go SQLite driver that funnels writes through a single write lock and adds a publish and consume queue in the same database.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/queues"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/liustack/sqlite",
+    "sha": "8332193ad1fad312897adcf524397ba1d2083c0e",
+    "file_url": "https://cdn.jsdelivr.net/gh/liustack/sqlite@8332193ad1fad312897adcf524397ba1d2083c0e/{path}"
+  },
+  "facts": {
+    "lang": "Assembly",
+    "license": "MIT",
+    "stars": 236,
+    "size_mb": 31,
+    "created_at": "2026-11-03T21:40:35Z",
+    "last_commit_at": "2026-12-03T12:36:18Z",
+    "releases": 0,
+    "tags": 15,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}
