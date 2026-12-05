@@ -1,0 +1,65 @@
+{
+  "id": "gh:matthart1983/netwatch",
+  "kind": "repo",
+  "url": "https://github.com/matthart1983/netwatch",
+  "title": "netwatch",
+  "why": "Terminal UI for watching live connections, with pcap capture, TLS decryption and a metrics exporter behind it.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "netsec/capture",
+      "infra/observability"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "netsec/capture",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/matthart1983/netwatch",
+    "sha": "87740a86737f18b0d20b807ad8ab011f148edcd0",
+    "file_url": "https://cdn.jsdelivr.net/gh/matthart1983/netwatch@87740a86737f18b0d20b807ad8ab011f148edcd0/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 3921,
+    "size_mb": 436,
+    "created_at": "2026-02-14T21:24:32Z",
+    "last_commit_at": "2026-12-02T20:20:26Z",
+    "releases": 98,
+    "tags": 104,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-11-19T11:05:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

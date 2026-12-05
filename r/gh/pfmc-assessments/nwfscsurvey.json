@@ -1,0 +1,57 @@
+{
+  "id": "gh:pfmc-assessments/nwfscsurvey",
+  "kind": "repo",
+  "url": "https://github.com/pfmc-assessments/nwfscSurvey",
+  "title": "nwfscSurvey",
+  "why": "Pulls NWFSC warehouse data, then computes design-based indices of abundance and age composition for groundfish assessments.",
+  "keys": {
+    "races": [
+      "data/statistics"
+    ],
+    "lanes": [
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pfmc-assessments/nwfscSurvey",
+    "sha": "f91bd98fb07ce02607f27f30813e79e8df60c220",
+    "file_url": "https://cdn.jsdelivr.net/gh/pfmc-assessments/nwfscSurvey@f91bd98fb07ce02607f27f30813e79e8df60c220/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 12,
+    "size_mb": 14,
+    "created_at": "2014-11-08T00:38:17Z",
+    "last_commit_at": "2026-11-04T23:12:08Z",
+    "releases": 11,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v.2.8.2",
+      "at": "2026-05-27T17:23:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

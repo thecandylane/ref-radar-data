@@ -1,0 +1,61 @@
+{
+  "id": "gh:googleanalytics/google-analytics-mcp",
+  "kind": "repo",
+  "url": "https://github.com/googleanalytics/google-analytics-mcp",
+  "title": "google-analytics-mcp",
+  "why": "Gives an agent MCP tools that run Google Analytics reports, realtime queries and conversion funnels through the user's own Google login.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "data/analytics"
+    ],
+    "lanes": [
+      "agents/tools",
+      "data/analytics"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/googleanalytics/google-analytics-mcp",
+    "sha": "513188263ec7c0d5290fcbb868bc0523a2753c16",
+    "file_url": "https://cdn.jsdelivr.net/gh/googleanalytics/google-analytics-mcp@513188263ec7c0d5290fcbb868bc0523a2753c16/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3927,
+    "size_mb": 0,
+    "created_at": "2025-07-16T16:48:00Z",
+    "last_commit_at": "2026-11-30T19:44:22Z",
+    "releases": 11,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "1.1.0",
+      "at": "2026-11-06T17:23:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

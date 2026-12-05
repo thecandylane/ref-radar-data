@@ -1,0 +1,61 @@
+{
+  "id": "gh:djlint/djlint",
+  "kind": "repo",
+  "url": "https://github.com/djlint/djLint",
+  "title": "djLint",
+  "why": "Lints and reformats HTML template files, and runs a language server so editors flag problems as you type.",
+  "keys": {
+    "races": [
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/djlint/djLint",
+    "sha": "ce3b53c32069213671dc46d1f329f64e914b549a",
+    "file_url": "https://cdn.jsdelivr.net/gh/djlint/djLint@ce3b53c32069213671dc46d1f329f64e914b549a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 969,
+    "size_mb": 46,
+    "created_at": "2021-07-12T18:23:55Z",
+    "last_commit_at": "2026-12-04T16:59:27Z",
+    "releases": 249,
+    "tags": 253,
+    "archived": false,
+    "release": {
+      "tag": "v1.54.5",
+      "at": "2026-12-03T20:19:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

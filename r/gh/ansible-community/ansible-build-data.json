@@ -1,0 +1,54 @@
+{
+  "id": "gh:ansible-community/ansible-build-data",
+  "kind": "repo",
+  "url": "https://github.com/ansible-community/ansible-build-data",
+  "title": "ansible-build-data",
+  "why": "Nox sessions that build the mkdocs site, run lint and scan with zizmor, so one command checks the repo.",
+  "keys": {
+    "races": [
+      "dev-tools/docs"
+    ],
+    "lanes": [
+      "dev-tools/docs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ansible-community/ansible-build-data",
+    "sha": "1c481d0450879ba139def9f31dceeea1afc10456",
+    "file_url": "https://cdn.jsdelivr.net/gh/ansible-community/ansible-build-data@1c481d0450879ba139def9f31dceeea1afc10456/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 143,
+    "size_mb": 204,
+    "created_at": "2020-04-01T14:53:35Z",
+    "last_commit_at": "2026-12-01T22:25:18Z",
+    "releases": 0,
+    "tags": 210,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

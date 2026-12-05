@@ -1,0 +1,65 @@
+{
+  "id": "gh:lightning-ai/litdata",
+  "kind": "repo",
+  "url": "https://github.com/Lightning-AI/litData",
+  "title": "litData",
+  "why": "Optimizes datasets into files that a torch loader streams from object storage, with benchmark scripts that time each read path.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/storage"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lightning-AI/litData",
+    "sha": "bc897f92d5ae767275269dfe7740538a7c002731",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lightning-AI/litData@bc897f92d5ae767275269dfe7740538a7c002731/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 617,
+    "size_mb": 4,
+    "created_at": "2024-02-15T18:44:16Z",
+    "last_commit_at": "2026-12-01T17:32:24Z",
+    "releases": 78,
+    "tags": 83,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.77",
+      "at": "2026-12-01T17:32:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

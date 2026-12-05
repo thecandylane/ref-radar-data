@@ -1,0 +1,63 @@
+{
+  "id": "gh:guysoft/octopi",
+  "kind": "repo",
+  "url": "https://github.com/guysoft/OctoPi",
+  "title": "OctoPi",
+  "why": "Packages a flashable image for print servers, and nightly scripts rebuild the download page with sha256 hashes.",
+  "keys": {
+    "races": [
+      "industrial/3d-printing",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "industrial/3d-printing",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/guysoft/OctoPi",
+    "sha": "53613af93235674bc21eb41e0be8ec24130ba6e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/guysoft/OctoPi@53613af93235674bc21eb41e0be8ec24130ba6e8/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "GPL-3.0",
+    "stars": 2679,
+    "size_mb": 2,
+    "created_at": "2013-07-04T10:57:56Z",
+    "last_commit_at": "2026-12-04T21:57:44Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "1.1.0",
+      "at": "2025-05-05T19:25:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

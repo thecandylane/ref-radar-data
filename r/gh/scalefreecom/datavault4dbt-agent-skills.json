@@ -1,0 +1,59 @@
+{
+  "id": "gh:scalefreecom/datavault4dbt-agent-skills",
+  "kind": "repo",
+  "url": "https://github.com/ScalefreeCOM/datavault4dbt-agent-skills",
+  "title": "datavault4dbt-agent-skills",
+  "why": "Validates the top-level keys of skill files so an agent loads only well-formed skills for dbt data vault work.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "agents/skills"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ScalefreeCOM/datavault4dbt-agent-skills",
+    "sha": "578a0533f5e3c85317a66bd93d58dca7966ff590",
+    "file_url": "https://cdn.jsdelivr.net/gh/ScalefreeCOM/datavault4dbt-agent-skills@578a0533f5e3c85317a66bd93d58dca7966ff590/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 25,
+    "size_mb": 0,
+    "created_at": "2026-06-17T13:58:37Z",
+    "last_commit_at": "2026-10-19T12:17:51Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-08-28T04:53:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

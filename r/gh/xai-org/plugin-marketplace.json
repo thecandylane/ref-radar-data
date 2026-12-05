@@ -1,0 +1,59 @@
+{
+  "id": "gh:xai-org/plugin-marketplace",
+  "kind": "repo",
+  "url": "https://github.com/xai-org/plugin-marketplace",
+  "title": "plugin-marketplace",
+  "why": "Scans each plugin folder for skills, MCP servers, hooks and LSP servers, and bumps pinned git SHAs in the catalog by opening a PR.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xai-org/plugin-marketplace",
+    "sha": "4992c8917305613ae9b84213ed4f362445fcf9e1",
+    "file_url": "https://cdn.jsdelivr.net/gh/xai-org/plugin-marketplace@4992c8917305613ae9b84213ed4f362445fcf9e1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 403,
+    "size_mb": 3,
+    "created_at": "2026-05-15T19:36:53Z",
+    "last_commit_at": "2026-12-04T16:15:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:ansible/team-devtools",
+  "kind": "repo",
+  "url": "https://github.com/ansible/team-devtools",
+  "title": "team-devtools",
+  "why": "Flags unsigned commits, bypassed CI and post-merge pushes in a repo's history, as a skill coding agents can run.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "agents/skills"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ansible/team-devtools",
+    "sha": "5c301590627b226ba341527cecedaefb00f23bf4",
+    "file_url": "https://cdn.jsdelivr.net/gh/ansible/team-devtools@5c301590627b226ba341527cecedaefb00f23bf4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 25,
+    "size_mb": 4,
+    "created_at": "2021-09-05T08:50:52Z",
+    "last_commit_at": "2026-12-04T11:17:32Z",
+    "releases": 8,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v26.4.0",
+      "at": "2026-04-01T14:40:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

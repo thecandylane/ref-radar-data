@@ -1,0 +1,63 @@
+{
+  "id": "gh:geco-bern/rsofun",
+  "kind": "repo",
+  "url": "https://github.com/geco-bern/rsofun",
+  "title": "rsofun",
+  "why": "Bridges R to the growth models through a C wrapper, offering full-run and one-step entry points for each model.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "agriculture/crop-models"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "agriculture/crop-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/geco-bern/rsofun",
+    "sha": "0bf91fc97dc0bbc650aeb04f985972bae7bd4b1d",
+    "file_url": "https://cdn.jsdelivr.net/gh/geco-bern/rsofun@0bf91fc97dc0bbc650aeb04f985972bae7bd4b1d/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "size_mb": 225,
+    "created_at": "2018-10-24T15:48:42Z",
+    "last_commit_at": "2026-09-25T07:35:04Z",
+    "releases": 11,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v5.1.0",
+      "at": "2025-10-10T11:47:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

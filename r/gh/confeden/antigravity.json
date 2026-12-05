@@ -1,0 +1,65 @@
+{
+  "id": "gh:confeden/antigravity",
+  "kind": "repo",
+  "url": "https://github.com/confeden/Antigravity",
+  "title": "Antigravity",
+  "why": "Runs a local DNS forwarder and proxy settings for an AI IDE, with checks that bench a server that stops answering.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "infra/networking",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/api-proxy"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/confeden/Antigravity",
+    "sha": "e29b4bd2ffdc9745af2eec923226389ea22ed453",
+    "file_url": "https://cdn.jsdelivr.net/gh/confeden/Antigravity@e29b4bd2ffdc9745af2eec923226389ea22ed453/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 2063,
+    "size_mb": 2,
+    "created_at": "2026-02-08T19:51:27Z",
+    "last_commit_at": "2026-12-03T02:56:24Z",
+    "releases": 89,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v2.38.0.1",
+      "at": "2026-12-04T21:49:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:relai-ai/agent-eval-loop",
+  "kind": "repo",
+  "url": "https://github.com/relai-ai/agent-eval-loop",
+  "title": "agent-eval-loop",
+  "why": "Scores coding-agent trials with hidden tests and a judge, and tracks each run in a benchmark ledger.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/skills"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/relai-ai/agent-eval-loop",
+    "sha": "fc589eac4232d54e1582d89f8f2aa273d0f8b9d0",
+    "file_url": "https://cdn.jsdelivr.net/gh/relai-ai/agent-eval-loop@fc589eac4232d54e1582d89f8f2aa273d0f8b9d0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 189,
+    "size_mb": 2,
+    "created_at": "2026-11-11T14:20:50Z",
+    "last_commit_at": "2026-12-03T02:29:50Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.2",
+      "at": "2026-11-25T15:13:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

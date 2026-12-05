@@ -1,0 +1,66 @@
+{
+  "id": "gh:nguyenphutrong/quotio",
+  "kind": "repo",
+  "url": "https://github.com/nguyenphutrong/quotio",
+  "title": "quotio",
+  "why": "Tracks usage and reset times across several subscription accounts for each provider, and serves a local proxy endpoint for them.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "agents/clients"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/multi-account",
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nguyenphutrong/quotio",
+    "sha": "3b797f023744ea6bd77127be34c22e7ab00b36b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/nguyenphutrong/quotio@3b797f023744ea6bd77127be34c22e7ab00b36b6/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 4922,
+    "size_mb": 94,
+    "created_at": "2025-12-24T14:42:00Z",
+    "last_commit_at": "2026-11-26T14:02:42Z",
+    "releases": 90,
+    "tags": 97,
+    "archived": false,
+    "release": {
+      "tag": "v0.33.1",
+      "at": "2026-10-03T06:52:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:khazp/vibe-coding-prompt-template",
+  "kind": "repo",
+  "url": "https://github.com/KhazP/vibe-coding-prompt-template",
+  "title": "vibe-coding-prompt-template",
+  "why": "Scaffolds a project with agent instruction files, PRD and handoff docs, then runs a doctor check for placeholders left unfilled.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding",
+      "practice/process"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding",
+      "practice/process"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KhazP/vibe-coding-prompt-template",
+    "sha": "b008bc86a156d7c2129418f254aa2f645af162df",
+    "file_url": "https://cdn.jsdelivr.net/gh/KhazP/vibe-coding-prompt-template@b008bc86a156d7c2129418f254aa2f645af162df/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3290,
+    "size_mb": 1,
+    "created_at": "2025-04-14T17:27:16Z",
+    "last_commit_at": "2026-11-17T15:52:38Z",
+    "releases": 9,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2026-11-17T15:52:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

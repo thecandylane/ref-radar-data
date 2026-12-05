@@ -1,0 +1,65 @@
+{
+  "id": "gh:ucb-bar/chipyard",
+  "kind": "repo",
+  "url": "https://github.com/ucb-bar/chipyard",
+  "title": "chipyard",
+  "why": "Chip configurations and FPGA harnesses for Arty, Genesys2, VC707, VCU118 and NexysVideo boards, with generated docs and build scripts.",
+  "keys": {
+    "races": [
+      "engineering/hdl"
+    ],
+    "lanes": [
+      "engineering/hdl"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ucb-bar/chipyard",
+    "sha": "a7946ede9bd625204435715dc40c750e2f8a251f",
+    "file_url": "https://cdn.jsdelivr.net/gh/ucb-bar/chipyard@a7946ede9bd625204435715dc40c750e2f8a251f/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "BSD-3-Clause",
+    "stars": 2482,
+    "size_mb": 65,
+    "created_at": "2016-10-24T17:03:58Z",
+    "last_commit_at": "2026-11-10T23:40:50Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "1.15.0",
+      "at": "2026-10-15T14:34:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1911.09925",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

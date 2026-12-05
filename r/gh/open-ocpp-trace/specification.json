@@ -1,0 +1,54 @@
+{
+  "id": "gh:open-ocpp-trace/specification",
+  "kind": "repo",
+  "url": "https://github.com/open-ocpp-trace/specification",
+  "title": "specification",
+  "why": "Validates OCPP trace conformance by checking raw fidelity and building consumer views from the trace.",
+  "keys": {
+    "races": [
+      "energy/ev-charging"
+    ],
+    "lanes": [
+      "energy/ev-charging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-ocpp-trace/specification",
+    "sha": "c9c2499d821f6d5f7d5981da86b50d225c1d9ef8",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-ocpp-trace/specification@c9c2499d821f6d5f7d5981da86b50d225c1d9ef8/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 4,
+    "size_mb": 0,
+    "created_at": "2026-07-16T15:14:05Z",
+    "last_commit_at": "2026-07-22T14:40:07Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

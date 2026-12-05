@@ -1,0 +1,63 @@
+{
+  "id": "gh:inventwo/iobroker.snapmaker",
+  "kind": "repo",
+  "url": "https://github.com/inventwo/ioBroker.snapmaker",
+  "title": "ioBroker.snapmaker",
+  "why": "Publishes Snapmaker status, progress and enclosure state into ioBroker states, so home automation can react to print jobs.",
+  "keys": {
+    "races": [
+      "industrial/3d-printing",
+      "industrial/cnc"
+    ],
+    "lanes": [
+      "industrial/3d-printing",
+      "industrial/cnc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/inventwo/ioBroker.snapmaker",
+    "sha": "150ec902767091ffcdf971706be1d13614344b99",
+    "file_url": "https://cdn.jsdelivr.net/gh/inventwo/ioBroker.snapmaker@150ec902767091ffcdf971706be1d13614344b99/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-11-05T07:34:19Z",
+    "last_commit_at": "2026-11-18T08:28:45Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2026-11-18T08:36:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

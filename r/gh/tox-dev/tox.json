@@ -1,0 +1,63 @@
+{
+  "id": "gh:tox-dev/tox",
+  "kind": "repo",
+  "url": "https://github.com/tox-dev/tox",
+  "title": "tox",
+  "why": "Runs a project's commands inside virtualenv environments defined in config, with plugin hooks for new env types and options.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tox-dev/tox",
+    "sha": "3690972156ad93384de2fc065b7a855babb4b3a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/tox-dev/tox@3690972156ad93384de2fc065b7a855babb4b3a7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3987,
+    "size_mb": 19,
+    "created_at": "2016-09-17T16:54:22Z",
+    "last_commit_at": "2026-12-04T21:44:12Z",
+    "releases": 347,
+    "tags": 350,
+    "archived": false,
+    "release": {
+      "tag": "4.67.20",
+      "at": "2026-12-04T17:20:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:builderz-labs/mission-control",
+  "kind": "repo",
+  "url": "https://github.com/builderz-labs/mission-control",
+  "title": "mission-control",
+  "why": "Dashboard for agent tasks and sessions with a terminal view, and an MCP server so agents can query and update it.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/tools",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/tools",
+      "web/frameworks"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/builderz-labs/mission-control",
+    "sha": "7f0fe9e8937f726bd3309affc3b80efcff0eb09f",
+    "file_url": "https://cdn.jsdelivr.net/gh/builderz-labs/mission-control@7f0fe9e8937f726bd3309affc3b80efcff0eb09f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 6549,
+    "size_mb": 19,
+    "created_at": "2026-02-13T04:06:19Z",
+    "last_commit_at": "2026-12-02T02:25:44Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.0",
+      "at": "2026-07-25T08:10:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:qdrant/qdrant-client",
+  "kind": "repo",
+  "url": "https://github.com/qdrant/qdrant-client",
+  "title": "qdrant-client",
+  "why": "Python client for a vector database that also embeds text and images locally through fastembed, with sync and async calls.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "ml/embeddings"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "ml/embeddings"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qdrant/qdrant-client",
+    "sha": "1b5bb8589e5a8c124bcf80164736c7c92370c871",
+    "file_url": "https://cdn.jsdelivr.net/gh/qdrant/qdrant-client@1b5bb8589e5a8c124bcf80164736c7c92370c871/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1380,
+    "size_mb": 8,
+    "created_at": "2021-02-09T01:33:20Z",
+    "last_commit_at": "2026-10-26T06:23:24Z",
+    "releases": 58,
+    "tags": 112,
+    "archived": false,
+    "release": {
+      "tag": "v1.20.0",
+      "at": "2026-10-22T11:35:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
