@@ -1,0 +1,59 @@
+{
+  "id": "gh:romiluz13/pi-agent-skills",
+  "kind": "repo",
+  "url": "https://github.com/romiluz13/pi-agent-skills",
+  "title": "pi-agent-skills",
+  "why": "Answers Pi questions from a pinned pi-mono checkout, with every cited path verified on disk in CI before it ships.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/romiluz13/pi-agent-skills",
+    "sha": "88ba8f74df13bcffb7b34a8778e6a3759bed2afc",
+    "file_url": "https://cdn.jsdelivr.net/gh/romiluz13/pi-agent-skills@88ba8f74df13bcffb7b34a8778e6a3759bed2afc/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 20,
+    "size_mb": 0,
+    "created_at": "2026-04-13T20:30:22Z",
+    "last_commit_at": "2026-04-13T21:08:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-13T21:08:36Z"
+}

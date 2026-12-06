@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1c2aac43a8d32169ef55c51f02133848f4184f3d"
+  },
+  "id": "gh:bcgov/ssdtools",
+  "kind": "repo",
+  "url": "https://github.com/bcgov/ssdtools",
+  "title": "ssdtools",
+  "why": "Model-averages six default distributions by AIC, with bootstrapped intervals on hazard concentrations and proportions.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bcgov/ssdtools",
+    "sha": "1c2aac43a8d32169ef55c51f02133848f4184f3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/bcgov/ssdtools@1c2aac43a8d32169ef55c51f02133848f4184f3d/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "Apache-2.0",
+    "stars": 42,
+    "size_mb": 103,
+    "created_at": "2017-11-28T22:29:01Z",
+    "last_commit_at": "2026-08-31T23:49:14Z",
+    "releases": 14,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.0",
+      "at": "2026-09-01T01:40:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-31T23:49:14Z"
+}

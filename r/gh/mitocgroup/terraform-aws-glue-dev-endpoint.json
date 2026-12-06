@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9600b1d1dadf354fe71990a94b32d4b013a3ddd8"
+  },
+  "id": "gh:mitocgroup/terraform-aws-glue-dev-endpoint",
+  "kind": "repo",
+  "url": "https://github.com/MitocGroup/terraform-aws-glue-dev-endpoint",
+  "title": "terraform-aws-glue-dev-endpoint",
+  "why": "Terraform code that creates, updates or deletes AWS Glue dev endpoints, with DPU count, subnet and public-key settings.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "infra/iac",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MitocGroup/terraform-aws-glue-dev-endpoint",
+    "sha": "9600b1d1dadf354fe71990a94b32d4b013a3ddd8",
+    "file_url": "https://cdn.jsdelivr.net/gh/MitocGroup/terraform-aws-glue-dev-endpoint@9600b1d1dadf354fe71990a94b32d4b013a3ddd8/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "MPL-2.0",
+    "stars": 15,
+    "size_mb": 0,
+    "created_at": "2019-01-07T14:10:37Z",
+    "last_commit_at": "2019-01-08T13:49:43Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.1",
+      "at": "2019-05-28T23:17:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2019-01-08T13:49:43Z"
+}

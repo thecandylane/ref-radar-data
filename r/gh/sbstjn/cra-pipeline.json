@@ -1,0 +1,61 @@
+{
+  "id": "gh:sbstjn/cra-pipeline",
+  "kind": "repo",
+  "url": "https://github.com/sbstjn/cra-pipeline",
+  "title": "cra-pipeline",
+  "why": "Example CDK stack that wires a GitHub hook to CodePipeline and serves a create-react-app build from an S3 website bucket.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sbstjn/cra-pipeline",
+    "sha": "3a5d1aacce874d37dfb4f16e8853b5d2234f6c7d",
+    "file_url": "https://cdn.jsdelivr.net/gh/sbstjn/cra-pipeline@3a5d1aacce874d37dfb4f16e8853b5d2234f6c7d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 41,
+    "size_mb": 1,
+    "created_at": "2020-01-22T11:16:05Z",
+    "last_commit_at": "2020-01-23T21:54:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-01-23T21:54:48Z"
+}

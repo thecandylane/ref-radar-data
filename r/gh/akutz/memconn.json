@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:dae351d188b37f7caf4a46aaac4dd80a3748dcbb"
+  },
+  "id": "gh:akutz/memconn",
+  "kind": "repo",
+  "url": "https://github.com/akutz/memconn",
+  "title": "memconn",
+  "why": "Named in-memory net.Conn connections for Go, so an HTTP or gRPC server can be reached without a TCP socket.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akutz/memconn",
+    "sha": "dae351d188b37f7caf4a46aaac4dd80a3748dcbb",
+    "file_url": "https://cdn.jsdelivr.net/gh/akutz/memconn@dae351d188b37f7caf4a46aaac4dd80a3748dcbb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 552,
+    "size_mb": 0,
+    "created_at": "2017-12-07T21:54:19Z",
+    "last_commit_at": "2021-11-10T23:36:53Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-11-10T23:36:53Z"
+}

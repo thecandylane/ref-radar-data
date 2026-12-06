@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b39fbd97303574a77f6acaed923fad41c781691c"
+  },
+  "id": "gh:open-mmlab/mim",
+  "kind": "repo",
+  "url": "https://github.com/open-mmlab/mim",
+  "title": "mim",
+  "why": "One command line to install OpenMMLab codebases, download checkpoints by name and launch train, test or gridsearch runs.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-mmlab/mim",
+    "sha": "b39fbd97303574a77f6acaed923fad41c781691c",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-mmlab/mim@b39fbd97303574a77f6acaed923fad41c781691c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 381,
+    "size_mb": 1,
+    "created_at": "2021-05-19T12:35:18Z",
+    "last_commit_at": "2023-11-24T02:24:59Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.10",
+      "at": "2023-08-28T08:56:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-11-24T02:24:59Z"
+}

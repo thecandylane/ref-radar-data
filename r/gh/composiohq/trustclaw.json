@@ -1,0 +1,64 @@
+{
+  "id": "gh:composiohq/trustclaw",
+  "kind": "repo",
+  "url": "https://github.com/ComposioHQ/trustclaw",
+  "title": "trustclaw",
+  "why": "Personal agent that runs cron jobs and Telegram chats, flushing memory and compacting long conversations to keep context.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents",
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ComposioHQ/trustclaw",
+    "sha": "5b254d6e302b7ef8071e1084c20b4f188d61008b",
+    "file_url": "https://cdn.jsdelivr.net/gh/ComposioHQ/trustclaw@5b254d6e302b7ef8071e1084c20b4f188d61008b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 927,
+    "size_mb": 6,
+    "created_at": "2026-05-05T03:33:19Z",
+    "last_commit_at": "2026-11-17T05:15:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-17T05:15:01Z"
+}

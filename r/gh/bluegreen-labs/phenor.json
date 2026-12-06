@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5637b046c7073a9bc6624a2ccb531977605dfa9f"
+  },
+  "id": "gh:bluegreen-labs/phenor",
+  "kind": "repo",
+  "url": "https://github.com/bluegreen-labs/phenor",
+  "title": "phenor",
+  "why": "Calibrates phenology models such as TT with GenSA against PhenoCam transition dates, then runs them over gridded climate data.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bluegreen-labs/phenor",
+    "sha": "5637b046c7073a9bc6624a2ccb531977605dfa9f",
+    "file_url": "https://cdn.jsdelivr.net/gh/bluegreen-labs/phenor@5637b046c7073a9bc6624a2ccb531977605dfa9f/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 51,
+    "size_mb": 36,
+    "created_at": "2017-03-24T21:40:25Z",
+    "last_commit_at": "2026-02-10T14:00:09Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2022-05-11T10:43:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-10T14:00:09Z"
+}

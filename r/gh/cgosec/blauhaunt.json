@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4138430494985492e91d408d8136d87614f245bb"
+  },
+  "id": "gh:cgosec/blauhaunt",
+  "kind": "repo",
+  "url": "https://github.com/cgosec/Blauhaunt",
+  "title": "Blauhaunt",
+  "why": "Runs entirely in the browser to graph logon events between hosts and users, so an analyst can choose the next system to pivot to.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "data/analytics"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cgosec/Blauhaunt",
+    "sha": "4138430494985492e91d408d8136d87614f245bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/cgosec/Blauhaunt@4138430494985492e91d408d8136d87614f245bb/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 188,
+    "size_mb": 1,
+    "created_at": "2023-10-13T19:21:40Z",
+    "last_commit_at": "2026-08-18T20:06:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-18T20:06:34Z"
+}

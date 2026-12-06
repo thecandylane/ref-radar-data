@@ -1,0 +1,58 @@
+{
+  "id": "gh:williambailey/pacproxy",
+  "kind": "repo",
+  "url": "https://github.com/williambailey/pacproxy",
+  "title": "pacproxy",
+  "why": "Gives apps without PAC support a local listener that picks proxies per URL, and -r prints the choice and exits.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/williambailey/pacproxy",
+    "sha": "5abfadde6e2ae058465bd52a7161a52920093d4d",
+    "file_url": "https://cdn.jsdelivr.net/gh/williambailey/pacproxy@5abfadde6e2ae058465bd52a7161a52920093d4d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 153,
+    "size_mb": 0,
+    "created_at": "2015-04-04T15:57:37Z",
+    "last_commit_at": "2026-03-19T15:00:01Z",
+    "releases": 11,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.6",
+      "at": "2026-03-19T14:57:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-19T15:00:01Z"
+}

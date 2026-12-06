@@ -1,0 +1,60 @@
+{
+  "id": "gh:cloud-custodian/cloud-custodian",
+  "kind": "repo",
+  "url": "https://github.com/cloud-custodian/cloud-custodian",
+  "title": "cloud-custodian",
+  "why": "Write cloud policies in YAML that filter resources and act on matches, such as tagging or stopping instances across AWS, Azure and GCP.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloud-custodian/cloud-custodian",
+    "sha": "568dd6f8afc4891a3b6ccfb7efc493fda90657da",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloud-custodian/cloud-custodian@568dd6f8afc4891a3b6ccfb7efc493fda90657da/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 6121,
+    "size_mb": 139,
+    "created_at": "2016-03-01T01:11:20Z",
+    "last_commit_at": "2026-12-04T20:45:58Z",
+    "releases": 86,
+    "tags": 125,
+    "archived": false,
+    "release": {
+      "tag": "0.9.53.0",
+      "at": "2026-10-01T22:58:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T20:45:58Z"
+}

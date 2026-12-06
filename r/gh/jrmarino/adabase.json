@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f537eb248b0e3a980edc608b3c7add30a49f4de7"
+  },
+  "id": "gh:jrmarino/adabase",
+  "kind": "repo",
+  "url": "https://github.com/jrmarino/AdaBase",
+  "title": "AdaBase",
+  "why": "Thick bindings for Ada code that reach MySQL, PostgreSQL and SQLite from a single library.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jrmarino/AdaBase",
+    "sha": "f537eb248b0e3a980edc608b3c7add30a49f4de7",
+    "file_url": "https://cdn.jsdelivr.net/gh/jrmarino/AdaBase@f537eb248b0e3a980edc608b3c7add30a49f4de7/{path}"
+  },
+  "facts": {
+    "lang": "Ada",
+    "license": "ISC",
+    "stars": 35,
+    "size_mb": 1,
+    "created_at": "2015-04-19T16:50:09Z",
+    "last_commit_at": "2022-10-16T00:56:00Z",
+    "releases": 1,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v3.2",
+      "at": "2022-10-16T01:13:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-10-16T00:56:00Z"
+}

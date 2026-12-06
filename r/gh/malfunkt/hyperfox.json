@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1a8c26fb22ba4e6992eb9fb91e7d6a5c025bfe13"
+  },
+  "id": "gh:malfunkt/hyperfox",
+  "kind": "repo",
+  "url": "https://github.com/malfunkt/hyperfox",
+  "title": "hyperfox",
+  "why": "Records HTTP and HTTPS traffic into a SQLite file as a transparent proxy, with a web UI and TLS interception using your own root CA.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/malfunkt/hyperfox",
+    "sha": "1a8c26fb22ba4e6992eb9fb91e7d6a5c025bfe13",
+    "file_url": "https://cdn.jsdelivr.net/gh/malfunkt/hyperfox@1a8c26fb22ba4e6992eb9fb91e7d6a5c025bfe13/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1625,
+    "size_mb": 2,
+    "created_at": "2012-11-05T13:04:12Z",
+    "last_commit_at": "2020-04-27T02:13:40Z",
+    "releases": 6,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2020-04-27T02:20:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-04-27T02:13:40Z"
+}

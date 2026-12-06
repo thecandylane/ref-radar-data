@@ -1,0 +1,60 @@
+{
+  "id": "gh:zefan-cai/kvcache-factory",
+  "kind": "repo",
+  "url": "https://github.com/Zefan-Cai/KVCache-Factory",
+  "title": "KVCache-Factory",
+  "why": "Compares many KV cache compression methods under one LongBench and needle-in-a-haystack harness for long-context decoding.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit",
+      "agents/context/context-compaction"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Zefan-Cai/KVCache-Factory",
+    "sha": "68cd9551a63fedf362ddb0edb008badd04c24996",
+    "file_url": "https://raw.githubusercontent.com/Zefan-Cai/KVCache-Factory/68cd9551a63fedf362ddb0edb008badd04c24996/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1395,
+    "size_mb": 187,
+    "created_at": "2024-06-05T08:02:23Z",
+    "last_commit_at": "2026-08-12T23:23:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-12T23:23:14Z"
+}

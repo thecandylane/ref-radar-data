@@ -1,0 +1,62 @@
+{
+  "id": "gh:ath-maas/pixelle-video",
+  "kind": "repo",
+  "url": "https://github.com/ATH-MaaS/Pixelle-Video",
+  "title": "Pixelle-Video",
+  "why": "Type a topic and it writes the script, makes images and voice-over with ComfyUI or APIs, and assembles the video.",
+  "keys": {
+    "races": [
+      "media/video",
+      "media/speech"
+    ],
+    "lanes": [
+      "media/video",
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ATH-MaaS/Pixelle-Video",
+    "sha": "848b054e4fae40dabc62ec58e960b573e83793ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/ATH-MaaS/Pixelle-Video@848b054e4fae40dabc62ec58e960b573e83793ac/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 30736,
+    "size_mb": 28,
+    "created_at": "2025-11-07T06:34:27Z",
+    "last_commit_at": "2026-06-14T12:40:58Z",
+    "releases": 12,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.15",
+      "at": "2026-01-27T13:51:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-14T12:40:58Z"
+}

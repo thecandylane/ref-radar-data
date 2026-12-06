@@ -1,0 +1,64 @@
+{
+  "id": "gh:conwnet/github1s",
+  "kind": "repo",
+  "url": "https://github.com/conwnet/github1s",
+  "title": "github1s",
+  "why": "Opens any GitHub repository in a VS Code window in the browser so you can search code and read diffs without cloning.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/conwnet/github1s",
+    "sha": "b7986d533049d6a6bb2ff1360b46e06f89d616cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/conwnet/github1s@b7986d533049d6a6bb2ff1360b46e06f89d616cd/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 23305,
+    "size_mb": 20,
+    "created_at": "2019-06-16T09:55:25Z",
+    "last_commit_at": "2026-12-02T12:02:24Z",
+    "releases": 67,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "v0.35.5",
+      "at": "2026-11-17T12:30:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T12:02:24Z"
+}

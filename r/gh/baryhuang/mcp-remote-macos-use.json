@@ -1,0 +1,64 @@
+{
+  "id": "gh:baryhuang/mcp-remote-macos-use",
+  "kind": "repo",
+  "url": "https://github.com/baryhuang/mcp-remote-macos-use",
+  "title": "mcp-remote-macos-use",
+  "why": "Gives Claude Desktop screenshots and mouse and keyboard control of a Mac over Screen Sharing, with no agent on the target machine.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/baryhuang/mcp-remote-macos-use",
+    "sha": "58c13c785ce76ad1d37975e9b7aa32303b8d7c22",
+    "file_url": "https://cdn.jsdelivr.net/gh/baryhuang/mcp-remote-macos-use@58c13c785ce76ad1d37975e9b7aa32303b8d7c22/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 493,
+    "size_mb": 0,
+    "created_at": "2025-03-21T19:29:54Z",
+    "last_commit_at": "2025-04-30T06:48:52Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.2",
+      "at": "2025-04-16T02:42:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-04-30T06:48:52Z"
+}

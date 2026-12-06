@@ -1,0 +1,62 @@
+{
+  "id": "gh:maksim-burtsev/simple-man",
+  "kind": "repo",
+  "url": "https://github.com/Maksim-Burtsev/simple-man",
+  "title": "simple-man",
+  "why": "Trims coding agent replies to blocker, fix and risk, cutting output tokens by 32.4% across 84 cases with no lost facts.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/skills/writing-skills"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Maksim-Burtsev/simple-man",
+    "sha": "bf37f83442622fe7a89d3316cd6b9bcc344523b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/Maksim-Burtsev/simple-man@bf37f83442622fe7a89d3316cd6b9bcc344523b9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 11,
+    "size_mb": 8,
+    "created_at": "2026-05-19T17:58:19Z",
+    "last_commit_at": "2026-09-01T20:18:41Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-08-22T13:01:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-01T20:18:41Z"
+}

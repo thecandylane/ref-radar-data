@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b3d821c7935f92a2fc910ede0d64bb51f78f242e"
+  },
+  "id": "gh:fake-useragent/fake-useragent",
+  "kind": "repo",
+  "url": "https://github.com/fake-useragent/fake-useragent",
+  "title": "fake-useragent",
+  "why": "Hands a scraper a random real-world user-agent string, filtered by browser, OS, platform or minimum version.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fake-useragent/fake-useragent",
+    "sha": "b3d821c7935f92a2fc910ede0d64bb51f78f242e",
+    "file_url": "https://cdn.jsdelivr.net/gh/fake-useragent/fake-useragent@b3d821c7935f92a2fc910ede0d64bb51f78f242e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4040,
+    "size_mb": 2,
+    "created_at": "2013-03-04T07:14:29Z",
+    "last_commit_at": "2025-11-12T19:38:45Z",
+    "releases": 20,
+    "tags": 25,
+    "archived": true,
+    "release": {
+      "tag": "2.2.0",
+      "at": "2025-04-14T15:30:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-12T19:38:45Z"
+}

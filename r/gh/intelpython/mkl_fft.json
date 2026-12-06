@@ -1,0 +1,59 @@
+{
+  "id": "gh:intelpython/mkl_fft",
+  "kind": "repo",
+  "url": "https://github.com/IntelPython/mkl_fft",
+  "title": "mkl_fft",
+  "why": "Swaps NumPy and SciPy FFT calls for MKL-backed ones, with a patch that can be installed or restored.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/IntelPython/mkl_fft",
+    "sha": "84ce3f407a487d91dcfb491f1f64f1c61366c07f",
+    "file_url": "https://cdn.jsdelivr.net/gh/IntelPython/mkl_fft@84ce3f407a487d91dcfb491f1f64f1c61366c07f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 77,
+    "size_mb": 1,
+    "created_at": "2017-10-05T22:13:50Z",
+    "last_commit_at": "2026-12-05T17:46:27Z",
+    "releases": 37,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "2.4.0",
+      "at": "2026-10-19T10:26:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

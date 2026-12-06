@@ -1,0 +1,61 @@
+{
+  "id": "gh:skoobe/riofs",
+  "kind": "repo",
+  "url": "https://github.com/skoobe/riofs",
+  "title": "riofs",
+  "why": "FUSE mount for S3 buckets on Linux and MacOSX, built for legacy daemons that cannot talk to S3 natively and handles buckets with many thousands of keys.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/skoobe/riofs",
+    "sha": "40e5396252b6b80efd99513371f571cd987982b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/skoobe/riofs@40e5396252b6b80efd99513371f571cd987982b5/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 400,
+    "size_mb": 1,
+    "created_at": "2013-03-08T10:58:53Z",
+    "last_commit_at": "2018-05-02T13:15:17Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-05-02T13:15:17Z"
+}

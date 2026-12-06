@@ -1,0 +1,62 @@
+{
+  "id": "gh:protocol-zero-0/compound-memory",
+  "kind": "repo",
+  "url": "https://github.com/Protocol-zero-0/compound-memory",
+  "title": "compound-memory",
+  "why": "Recalls memories from Claude, Codex and Agy sessions and writes them back into each agent's settings and markdown files.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Protocol-zero-0/compound-memory",
+    "sha": "4d0de0e668b331151bbcab2a0b456fa85648b498",
+    "file_url": "https://cdn.jsdelivr.net/gh/Protocol-zero-0/compound-memory@4d0de0e668b331151bbcab2a0b456fa85648b498/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 348,
+    "size_mb": 2,
+    "created_at": "2026-09-22T20:49:29Z",
+    "last_commit_at": "2026-11-25T20:19:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T20:19:56Z"
+}

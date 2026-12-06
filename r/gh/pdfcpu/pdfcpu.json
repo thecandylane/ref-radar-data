@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a21a372de6864eccd9e554df63c7950dfd1a4b47"
+  },
+  "id": "gh:pdfcpu/pdfcpu",
+  "kind": "repo",
+  "url": "https://github.com/pdfcpu/pdfcpu",
+  "title": "pdfcpu",
+  "why": "Validates, merges, splits and encrypts PDFs from the command line or as a Go library, with signature checks and form filling.",
+  "keys": {
+    "races": [
+      "media/typesetting"
+    ],
+    "lanes": [
+      "media/typesetting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pdfcpu/pdfcpu",
+    "sha": "a21a372de6864eccd9e554df63c7950dfd1a4b47",
+    "file_url": "https://raw.githubusercontent.com/pdfcpu/pdfcpu/a21a372de6864eccd9e554df63c7950dfd1a4b47/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 8933,
+    "size_mb": 433,
+    "created_at": "2017-06-18T17:27:38Z",
+    "last_commit_at": "2026-10-28T22:06:21Z",
+    "releases": 77,
+    "tags": 81,
+    "archived": false,
+    "release": {
+      "tag": "v0.16.4",
+      "at": "2026-10-27T21:17:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-28T22:06:21Z"
+}

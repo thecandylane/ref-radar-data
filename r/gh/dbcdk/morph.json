@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1b1554a536d726960b68db17219b872ec32376bd"
+  },
+  "id": "gh:dbcdk/morph",
+  "kind": "repo",
+  "url": "https://github.com/DBCDK/morph",
+  "title": "morph",
+  "why": "Deploys NixOS configs to several hosts in turn, with health checks that make each switch fairly safe to roll out.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DBCDK/morph",
+    "sha": "1b1554a536d726960b68db17219b872ec32376bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/DBCDK/morph@1b1554a536d726960b68db17219b872ec32376bd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1073,
+    "size_mb": 0,
+    "created_at": "2018-09-24T08:05:12Z",
+    "last_commit_at": "2026-07-20T07:42:14Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.0",
+      "at": "2024-10-23T08:41:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-20T07:42:14Z"
+}

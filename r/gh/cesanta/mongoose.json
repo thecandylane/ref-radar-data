@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f3189519d8cce8cdb300644ee5d4c0054305516c"
+  },
+  "id": "gh:cesanta/mongoose",
+  "kind": "repo",
+  "url": "https://github.com/cesanta/mongoose",
+  "title": "cesanta/mongoose",
+  "why": "C library that puts a TCP/IP stack, HTTP server and MQTT client into two files for microcontrollers, bare metal or RTOS.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "infra/networking"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cesanta/mongoose",
+    "sha": "f3189519d8cce8cdb300644ee5d4c0054305516c",
+    "file_url": "https://cdn.jsdelivr.net/gh/cesanta/mongoose@f3189519d8cce8cdb300644ee5d4c0054305516c/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 13168,
+    "size_mb": 53,
+    "created_at": "2012-08-14T15:09:51Z",
+    "last_commit_at": "2026-12-03T12:46:50Z",
+    "releases": 53,
+    "tags": 61,
+    "archived": false,
+    "release": {
+      "tag": "7.24",
+      "at": "2026-11-18T12:56:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-03T12:46:50Z"
+}

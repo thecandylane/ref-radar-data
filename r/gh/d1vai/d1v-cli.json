@@ -1,0 +1,62 @@
+{
+  "id": "gh:d1vai/d1v-cli",
+  "kind": "repo",
+  "url": "https://github.com/d1vai/d1v-cli",
+  "title": "d1v-cli",
+  "why": "Deploys preview and production builds from the terminal, opens container shells, and starts Codex or Claude Code sessions for a project.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "agents/clients"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/d1vai/d1v-cli",
+    "sha": "7781db31cea568107984f98800a8640862bb2c13",
+    "file_url": "https://cdn.jsdelivr.net/gh/d1vai/d1v-cli@7781db31cea568107984f98800a8640862bb2c13/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 25,
+    "size_mb": 2,
+    "created_at": "2026-03-06T15:06:15Z",
+    "last_commit_at": "2026-09-04T12:57:11Z",
+    "releases": 44,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.46",
+      "at": "2026-09-04T13:05:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-04T12:57:11Z"
+}

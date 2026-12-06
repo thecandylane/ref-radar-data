@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:aea51ca645f3756e1d8a6199d53566c0bfe29456"
+  },
+  "id": "gh:cnr-isti-vclab/taglab",
+  "kind": "repo",
+  "url": "https://github.com/cnr-isti-vclab/TagLab",
+  "title": "TagLab",
+  "why": "Annotates coral imagery in a Qt window, then trains DeepLab and YOLO11 segmentation models on the labels from tiles.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "ml/vision",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cnr-isti-vclab/TagLab",
+    "sha": "aea51ca645f3756e1d8a6199d53566c0bfe29456",
+    "file_url": "https://raw.githubusercontent.com/cnr-isti-vclab/TagLab/aea51ca645f3756e1d8a6199d53566c0bfe29456/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 127,
+    "size_mb": 376,
+    "created_at": "2019-07-24T08:20:16Z",
+    "last_commit_at": "2026-11-04T11:25:55Z",
+    "releases": 43,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v2026.11.4",
+      "at": "2026-11-04T11:25:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T11:25:55Z",
+  "papers": [
+    {
+      "id": "arxiv:2112.12702",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

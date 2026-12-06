@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e2842e2f8fe138b275f378ebc46bfbbd561f391d"
+  },
+  "id": "gh:aws/aws-codebuild-docker-images",
+  "kind": "repo",
+  "url": "https://github.com/aws/aws-codebuild-docker-images",
+  "title": "aws-codebuild-docker-images",
+  "why": "Runs CodeBuild builds locally from the Docker images, so a build can be tried on a laptop before a pipeline run.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws/aws-codebuild-docker-images",
+    "sha": "e2842e2f8fe138b275f378ebc46bfbbd561f391d",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws/aws-codebuild-docker-images@e2842e2f8fe138b275f378ebc46bfbbd561f391d/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "NOASSERTION",
+    "stars": 1164,
+    "size_mb": 1,
+    "created_at": "2017-04-26T19:53:01Z",
+    "last_commit_at": "2026-10-30T14:28:47Z",
+    "releases": 49,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "26.03.25",
+      "at": "2026-04-13T09:19:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-30T14:28:47Z"
+}

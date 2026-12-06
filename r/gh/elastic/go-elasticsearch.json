@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f13cda04963bfeb467279a4f1151dbe71d76a90d"
+  },
+  "id": "gh:elastic/go-elasticsearch",
+  "kind": "repo",
+  "url": "https://github.com/elastic/go-elasticsearch",
+  "title": "go-elasticsearch",
+  "why": "Typed and low-level calls to Elasticsearch in one client, with a BulkIndexer helper, and v8 and v9 modules that can share a single project.",
+  "keys": {
+    "races": [
+      "data/search"
+    ],
+    "lanes": [
+      "data/search"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elastic/go-elasticsearch",
+    "sha": "f13cda04963bfeb467279a4f1151dbe71d76a90d",
+    "file_url": "https://cdn.jsdelivr.net/gh/elastic/go-elasticsearch@f13cda04963bfeb467279a4f1151dbe71d76a90d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 6070,
+    "size_mb": 133,
+    "created_at": "2017-03-27T17:56:15Z",
+    "last_commit_at": "2026-10-05T10:02:11Z",
+    "releases": 85,
+    "tags": 101,
+    "archived": false,
+    "release": {
+      "tag": "v9.5.3",
+      "at": "2026-11-17T21:30:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-05T10:02:11Z"
+}

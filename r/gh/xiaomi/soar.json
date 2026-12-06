@@ -1,0 +1,59 @@
+{
+  "id": "gh:xiaomi/soar",
+  "kind": "repo",
+  "url": "https://github.com/XiaoMi/soar",
+  "title": "soar",
+  "why": "Applies heuristic rules to MySQL statements and reads EXPLAIN output to suggest multi-column index changes.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/XiaoMi/soar",
+    "sha": "5ed8574ae59f5c9eb8a2c7d33d14747bb46c1229",
+    "file_url": "https://cdn.jsdelivr.net/gh/XiaoMi/soar@5ed8574ae59f5c9eb8a2c7d33d14747bb46c1229/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 8741,
+    "size_mb": 13,
+    "created_at": "2018-10-08T10:05:29Z",
+    "last_commit_at": "2023-12-15T09:13:07Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-12-15T09:13:07Z"
+}

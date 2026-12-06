@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b9b3abc6bd64c2ecc3ab7bcff352b52644153b0e"
+  },
+  "id": "gh:garrigue/labltk",
+  "kind": "repo",
+  "url": "https://github.com/garrigue/labltk",
+  "title": "labltk",
+  "why": "Type safe OCaml bindings for Tcl/Tk, so GUI apps are written in OCaml and the OCamlBrowser library viewer is included.",
+  "keys": {
+    "races": [
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/garrigue/labltk",
+    "sha": "b9b3abc6bd64c2ecc3ab7bcff352b52644153b0e",
+    "file_url": "https://cdn.jsdelivr.net/gh/garrigue/labltk@b9b3abc6bd64c2ecc3ab7bcff352b52644153b0e/{path}"
+  },
+  "facts": {
+    "lang": "OCaml",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "size_mb": 1,
+    "created_at": "2015-03-27T02:56:28Z",
+    "last_commit_at": "2026-02-20T00:46:52Z",
+    "releases": 11,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "8.06.16",
+      "at": "2026-02-20T00:50:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-20T00:46:52Z"
+}

@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1e8fd71e389c3d504da6ba5f280245906d68af6b"
+  },
+  "id": "gh:aokp/vendor_aokp_ics",
+  "kind": "repo",
+  "url": "https://github.com/AOKP/vendor_aokp_ics",
+  "title": "vendor_aokp_ics",
+  "why": "Vendor tree for building the AOKP Android ICS ROM, with a repo manifest to sync and mka commands for a flashable zip.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.mkdn",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AOKP/vendor_aokp_ics",
+    "sha": "1e8fd71e389c3d504da6ba5f280245906d68af6b",
+    "file_url": "https://cdn.jsdelivr.net/gh/AOKP/vendor_aokp_ics@1e8fd71e389c3d504da6ba5f280245906d68af6b/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 50,
+    "size_mb": 369,
+    "created_at": "2011-12-21T20:23:03Z",
+    "last_commit_at": "2012-07-12T00:43:35Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2012-07-12T00:43:35Z"
+}

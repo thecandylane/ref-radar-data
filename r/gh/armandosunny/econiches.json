@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ca44dbc7133798d0903b5badb4f383bf97fbacc0"
+  },
+  "id": "gh:armandosunny/econiches",
+  "kind": "repo",
+  "url": "https://github.com/armandosunny/EcoNicheS",
+  "title": "EcoNicheS",
+  "why": "Runs niche models in a Shiny dashboard, cleaning GBIF records with CoordinateCleaner before fitting models with biomod2 and MAXENT.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/armandosunny/EcoNicheS",
+    "sha": "ca44dbc7133798d0903b5badb4f383bf97fbacc0",
+    "file_url": "https://cdn.jsdelivr.net/gh/armandosunny/EcoNicheS@ca44dbc7133798d0903b5badb4f383bf97fbacc0/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 33,
+    "size_mb": 21,
+    "created_at": "2023-06-21T21:38:16Z",
+    "last_commit_at": "2026-06-20T07:35:46Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "EcoNicheS",
+      "at": "2024-07-20T03:25:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-20T07:35:46Z"
+}

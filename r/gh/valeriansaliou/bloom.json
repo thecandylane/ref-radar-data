@@ -1,0 +1,62 @@
+{
+  "id": "gh:valeriansaliou/bloom",
+  "kind": "repo",
+  "url": "https://github.com/valeriansaliou/bloom",
+  "title": "valeriansaliou/bloom",
+  "why": "Caches REST API GET responses in Redis between load balancers and workers, with Bloom-Response headers setting TTL and buckets.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/valeriansaliou/bloom",
+    "sha": "2170f585676c89101946c8afff757e45c5dce152",
+    "file_url": "https://cdn.jsdelivr.net/gh/valeriansaliou/bloom@2170f585676c89101946c8afff757e45c5dce152/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MPL-2.0",
+    "stars": 724,
+    "size_mb": 1,
+    "created_at": "2017-06-16T14:01:37Z",
+    "last_commit_at": "2026-05-25T16:11:25Z",
+    "releases": 46,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v1.39.2",
+      "at": "2026-05-25T16:15:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-25T16:11:25Z"
+}

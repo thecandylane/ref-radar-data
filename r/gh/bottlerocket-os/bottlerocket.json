@@ -1,0 +1,66 @@
+{
+  "id": "gh:bottlerocket-os/bottlerocket",
+  "kind": "repo",
+  "url": "https://github.com/bottlerocket-os/bottlerocket",
+  "title": "bottlerocket",
+  "why": "Container host OS with no SSH server or shell, where settings change through an API and updates swap whole filesystem images.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "systems/os",
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bottlerocket-os/bottlerocket",
+    "sha": "5e8a9d86d04bc8bb43404d9b329af74b02d16d2a",
+    "file_url": "https://cdn.jsdelivr.net/gh/bottlerocket-os/bottlerocket@5e8a9d86d04bc8bb43404d9b329af74b02d16d2a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 9711,
+    "size_mb": 17,
+    "created_at": "2019-04-03T23:28:55Z",
+    "last_commit_at": "2026-12-04T04:26:05Z",
+    "releases": 140,
+    "tags": 140,
+    "archived": false,
+    "release": {
+      "tag": "v1.70.0",
+      "at": "2026-11-18T20:43:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T04:26:05Z"
+}

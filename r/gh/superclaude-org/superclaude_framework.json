@@ -1,0 +1,66 @@
+{
+  "id": "gh:superclaude-org/superclaude_framework",
+  "kind": "repo",
+  "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "title": "SuperClaude_Framework",
+  "why": "Adds 30 slash commands, 20 agents and 7 behavioral modes to Claude Code, installed with one pipx command.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+    "sha": "ad307ed7640ea8a70a973a97343a766afe711154",
+    "file_url": "https://cdn.jsdelivr.net/gh/SuperClaude-Org/SuperClaude_Framework@ad307ed7640ea8a70a973a97343a766afe711154/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 23985,
+    "size_mb": 4,
+    "created_at": "2025-06-22T12:03:53Z",
+    "last_commit_at": "2026-12-03T15:42:46Z",
+    "releases": 14,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v4.3.1",
+      "at": "2026-11-27T10:05:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-03T15:42:46Z"
+}

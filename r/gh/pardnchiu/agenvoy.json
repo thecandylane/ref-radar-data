@@ -1,0 +1,75 @@
+{
+  "id": "gh:pardnchiu/agenvoy",
+  "kind": "repo",
+  "url": "https://github.com/pardnchiu/Agenvoy",
+  "title": "Agenvoy",
+  "why": "A local agent you reach from a terminal, Discord or Telegram, running scheduled tasks and skills with rules on which paths it can read.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/clients",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/clients",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents",
+      "agents/clients/terminal-clients",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pardnchiu/Agenvoy",
+    "sha": "d802c6a401682c9e10132d399c5bea13d7e3319b",
+    "file_url": "https://cdn.jsdelivr.net/gh/pardnchiu/Agenvoy@d802c6a401682c9e10132d399c5bea13d7e3319b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 688,
+    "size_mb": 28,
+    "created_at": "2026-02-05T02:16:07Z",
+    "last_commit_at": "2026-12-05T22:50:03Z",
+    "releases": 272,
+    "tags": 272,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.4",
+      "at": "2026-12-05T21:59:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

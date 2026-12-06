@@ -1,0 +1,67 @@
+{
+  "id": "gh:tursodatabase/agentfs",
+  "kind": "repo",
+  "url": "https://github.com/tursodatabase/agentfs",
+  "title": "agentfs",
+  "why": "Keeps an agent's files, key-value state and tool calls in one SQLite file, so you can query its history with SQL and snapshot it with cp.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/memory/context-databases",
+      "agents/sandboxes/run-replay"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tursodatabase/agentfs",
+    "sha": "0a014ebd4918615baff589ed17486e557e7c6a23",
+    "file_url": "https://cdn.jsdelivr.net/gh/tursodatabase/agentfs@0a014ebd4918615baff589ed17486e557e7c6a23/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 3549,
+    "size_mb": 4,
+    "created_at": "2025-10-24T17:05:06Z",
+    "last_commit_at": "2026-06-03T10:47:45Z",
+    "releases": 58,
+    "tags": 73,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.4",
+      "at": "2026-03-25T08:03:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-03T10:47:45Z"
+}

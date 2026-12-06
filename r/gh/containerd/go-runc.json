@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:68364566898bcedbf19ac5ff82acbca51546cbc3"
+  },
+  "id": "gh:containerd/go-runc",
+  "kind": "repo",
+  "url": "https://github.com/containerd/go-runc",
+  "title": "go-runc",
+  "why": "Go bindings over the runc binary that cover its CLI settings and features, so a Go app can drive containers without shelling out by hand.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/containerd/go-runc",
+    "sha": "68364566898bcedbf19ac5ff82acbca51546cbc3",
+    "file_url": "https://cdn.jsdelivr.net/gh/containerd/go-runc@68364566898bcedbf19ac5ff82acbca51546cbc3/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 177,
+    "size_mb": 0,
+    "created_at": "2016-12-05T18:37:42Z",
+    "last_commit_at": "2026-08-25T16:44:57Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.1",
+      "at": "2026-08-25T17:59:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-25T16:44:57Z"
+}

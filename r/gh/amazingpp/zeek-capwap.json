@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:25f296ed1e37364af143ca32797aee4cd99e7508"
+  },
+  "id": "gh:amazingpp/zeek-capwap",
+  "kind": "repo",
+  "url": "https://github.com/AmazingPP/zeek-capwap",
+  "title": "zeek-capwap",
+  "why": "Decodes CAPWAP tunnel packets on port 5247 inside Zeek and emits an event for each encapsulated packet, following RFC 5415 and 5416.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AmazingPP/zeek-capwap",
+    "sha": "25f296ed1e37364af143ca32797aee4cd99e7508",
+    "file_url": "https://cdn.jsdelivr.net/gh/AmazingPP/zeek-capwap@25f296ed1e37364af143ca32797aee4cd99e7508/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2023-02-21T08:17:20Z",
+    "last_commit_at": "2023-02-23T03:10:54Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-23T03:10:54Z"
+}

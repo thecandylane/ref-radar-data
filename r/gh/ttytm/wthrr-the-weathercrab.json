@@ -1,0 +1,64 @@
+{
+  "id": "gh:ttytm/wthrr-the-weathercrab",
+  "kind": "repo",
+  "url": "https://github.com/ttytm/wthrr-the-weathercrab",
+  "title": "wthrr-the-weathercrab",
+  "why": "Shows weather for a typed address in the terminal and saves a default place, so a bare call just prints the forecast.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ttytm/wthrr-the-weathercrab",
+    "sha": "8c71fe8930f534f12ad66e0bcb119667717e2a0f",
+    "file_url": "https://cdn.jsdelivr.net/gh/ttytm/wthrr-the-weathercrab@8c71fe8930f534f12ad66e0bcb119667717e2a0f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 501,
+    "size_mb": 3,
+    "created_at": "2022-07-12T12:45:42Z",
+    "last_commit_at": "2025-01-02T14:45:32Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.1",
+      "at": "2024-10-04T09:53:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-01-02T14:45:32Z"
+}

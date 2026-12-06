@@ -1,0 +1,113 @@
+{
+  "id": "gh:fla-org/flash-linear-attention",
+  "kind": "repo",
+  "url": "https://github.com/fla-org/flash-linear-attention",
+  "title": "flash-linear-attention",
+  "why": "Training-ready linear attention and state space layers built from hardware-efficient kernels, verified on NVIDIA, AMD and Intel hardware.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fla-org/flash-linear-attention",
+    "sha": "de9f182aaa2cfcb6af854f76d9f831cd662d747a",
+    "file_url": "https://cdn.jsdelivr.net/gh/fla-org/flash-linear-attention@de9f182aaa2cfcb6af854f76d9f831cd662d747a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6118,
+    "size_mb": 14,
+    "created_at": "2023-12-20T06:50:18Z",
+    "last_commit_at": "2026-12-05T14:13:20Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.1",
+      "at": "2026-12-03T20:03:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "faa3c8a3ccbba777c98a2de5d7db4d2e628510dd"
+  ],
+  "pinned_at": "2026-12-05T14:13:20Z",
+  "papers": [
+    {
+      "id": "arxiv:2506.05233",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2505.16381",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2503.14456",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2412.06464",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2409.07146",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2406.06484",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2404.07904",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2312.06635",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gh:zce/velite",
+  "kind": "repo",
+  "url": "https://github.com/zce/velite",
+  "title": "velite",
+  "why": "Compiles Markdown, YAML and JSON files into typed records, each checked against a Zod schema you write.",
+  "keys": {
+    "races": [
+      "web/cms",
+      "data/serialization"
+    ],
+    "lanes": [
+      "web/cms",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zce/velite",
+    "sha": "04453e39df0ffee661474e981355e2e3b4e63867",
+    "file_url": "https://cdn.jsdelivr.net/gh/zce/velite@04453e39df0ffee661474e981355e2e3b4e63867/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 826,
+    "size_mb": 11,
+    "created_at": "2023-10-26T07:21:29Z",
+    "last_commit_at": "2026-08-03T01:07:20Z",
+    "releases": 20,
+    "tags": 82,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2026-06-17T07:55:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-03T01:07:20Z"
+}

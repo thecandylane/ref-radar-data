@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:630b6b7dadaf74dba02aabb3eaa649c203be4f88"
+  },
+  "id": "gh:aws-samples/lambda-ecs-worker-pattern",
+  "kind": "repo",
+  "url": "https://github.com/aws-samples/lambda-ecs-worker-pattern",
+  "title": "lambda-ecs-worker-pattern",
+  "why": "Shows how a Lambda function queues work on SQS and starts an ECS task that runs the heavy job.",
+  "keys": {
+    "races": [
+      "infra/serverless"
+    ],
+    "lanes": [
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws-samples/lambda-ecs-worker-pattern",
+    "sha": "630b6b7dadaf74dba02aabb3eaa649c203be4f88",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws-samples/lambda-ecs-worker-pattern@630b6b7dadaf74dba02aabb3eaa649c203be4f88/{path}"
+  },
+  "facts": {
+    "lang": "POV-Ray SDL",
+    "license": "Apache-2.0",
+    "stars": 294,
+    "size_mb": 0,
+    "created_at": "2015-07-28T17:15:24Z",
+    "last_commit_at": "2017-08-08T21:20:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2017-08-08T21:20:52Z"
+}

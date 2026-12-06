@@ -1,0 +1,58 @@
+{
+  "id": "gh:sdr-enthusiasts/plane-alert-db",
+  "kind": "repo",
+  "url": "https://github.com/sdr-enthusiasts/plane-alert-db",
+  "title": "plane-alert-db",
+  "why": "Checks the main aircraft database for duplicate ICAO codes, duplicate regs, bad links and malformed hex values before each update.",
+  "keys": {
+    "races": [
+      "data/datasets"
+    ],
+    "lanes": [
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sdr-enthusiasts/plane-alert-db",
+    "sha": "c266186c020235ba731986397fb17b2e29d5e604",
+    "file_url": "https://cdn.jsdelivr.net/gh/sdr-enthusiasts/plane-alert-db@c266186c020235ba731986397fb17b2e29d5e604/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 149,
+    "size_mb": 212,
+    "created_at": "2021-03-12T10:12:13Z",
+    "last_commit_at": "2026-11-26T11:51:14Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.4",
+      "at": "2023-11-01T01:18:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-26T11:51:14Z"
+}

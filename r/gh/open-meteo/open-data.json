@@ -1,0 +1,60 @@
+{
+  "id": "gh:open-meteo/open-data",
+  "kind": "repo",
+  "url": "https://github.com/open-meteo/open-data",
+  "title": "open-data",
+  "why": "Lists the weather models on the AWS bucket, with resolution, forecast length and update cadence for each one.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/datasets",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-meteo/open-data",
+    "sha": "4fd52ad16c417c49bff45fab4bf175e5ea5760f2",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-meteo/open-data@4fd52ad16c417c49bff45fab4bf175e5ea5760f2/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 187,
+    "size_mb": 0,
+    "created_at": "2023-11-14T16:21:39Z",
+    "last_commit_at": "2025-07-25T15:47:37Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2025-05-04T15:46:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-25T15:47:37Z"
+}

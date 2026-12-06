@@ -1,0 +1,62 @@
+{
+  "id": "gh:travis-ci/travis.rb",
+  "kind": "repo",
+  "url": "https://github.com/travis-ci/travis.rb",
+  "title": "travis.rb",
+  "why": "Lists builds, streams logs and restarts jobs from the terminal, and its Ruby library drives the same API.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/travis-ci/travis.rb",
+    "sha": "d298045e3e01b45d7c9cc60214cdddd326a445dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/travis-ci/travis.rb@d298045e3e01b45d7c9cc60214cdddd326a445dc/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1592,
+    "size_mb": 2,
+    "created_at": "2013-01-09T00:25:13Z",
+    "last_commit_at": "2024-10-25T11:48:30Z",
+    "releases": 32,
+    "tags": 85,
+    "archived": false,
+    "release": {
+      "tag": "v1.14.0",
+      "at": "2024-05-29T13:02:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-25T11:48:30Z"
+}

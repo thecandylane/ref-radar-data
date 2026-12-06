@@ -1,0 +1,65 @@
+{
+  "id": "gh:fatwang2/search2ai",
+  "kind": "repo",
+  "url": "https://github.com/fatwang2/search2ai",
+  "title": "search2ai",
+  "why": "One search call across many providers, with fallback chains when one fails, exposed as MCP tools and an OpenAPI server.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fatwang2/search2ai",
+    "sha": "2ea223b5070d0de8b6c087e6b8b269d007b6681b",
+    "file_url": "https://cdn.jsdelivr.net/gh/fatwang2/search2ai@2ea223b5070d0de8b6c087e6b8b269d007b6681b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1291,
+    "size_mb": 3,
+    "created_at": "2023-12-18T02:02:46Z",
+    "last_commit_at": "2026-12-04T02:45:12Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-10-22T14:38:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T02:45:12Z"
+}

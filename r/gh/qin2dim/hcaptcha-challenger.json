@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:28ee79b80bad2e5a7d713acdf2d9376e3a46e73e"
+  },
+  "id": "gh:qin2dim/hcaptcha-challenger",
+  "kind": "repo",
+  "url": "https://github.com/QIN2DIM/hcaptcha-challenger",
+  "title": "hcaptcha-challenger",
+  "why": "Passes hCaptcha image challenges for browser agents by sending them to a multimodal model, with YOLOv8 and ResNet ONNX models as plug-ins.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/QIN2DIM/hcaptcha-challenger",
+    "sha": "28ee79b80bad2e5a7d713acdf2d9376e3a46e73e",
+    "file_url": "https://cdn.jsdelivr.net/gh/QIN2DIM/hcaptcha-challenger@28ee79b80bad2e5a7d713acdf2d9376e3a46e73e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 2601,
+    "size_mb": 176,
+    "created_at": "2022-02-15T07:08:12Z",
+    "last_commit_at": "2026-08-15T02:53:10Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.19.0",
+      "at": "2026-01-05T02:12:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-15T02:53:10Z"
+}

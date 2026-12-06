@@ -1,0 +1,68 @@
+{
+  "id": "gh:jiabaobei/memory-bridge",
+  "kind": "repo",
+  "url": "https://github.com/jiabaobei/memory-bridge",
+  "title": "memory-bridge",
+  "why": "Syncs agent memory across machines through a folder or rclone netdisk, with passphrase encryption and an MCP server.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/session-handoff",
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jiabaobei/memory-bridge",
+    "sha": "1dcc9ff1dd6795c8026cd2c2cc93650234279a9e",
+    "file_url": "https://cdn.jsdelivr.net/gh/jiabaobei/memory-bridge@1dcc9ff1dd6795c8026cd2c2cc93650234279a9e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 613,
+    "size_mb": 3,
+    "created_at": "2026-08-29T04:34:06Z",
+    "last_commit_at": "2026-11-24T05:44:56Z",
+    "releases": 54,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v0.33.3",
+      "at": "2026-11-24T05:22:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-24T05:44:56Z"
+}

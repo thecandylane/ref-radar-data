@@ -1,0 +1,72 @@
+{
+  "id": "gh:jscutlery/devkit",
+  "kind": "repo",
+  "url": "https://github.com/jscutlery/devkit",
+  "title": "devkit",
+  "why": "Angular test harnesses for Cypress and Playwright, plus an SWC plugin that rewrites Angular component decorators and props.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "web/frameworks",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "web/frameworks",
+      "languages/compilers"
+    ],
+    "capabilities": [
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jscutlery/devkit",
+    "sha": "a7e29a949c16067f3d1c991a9e4beb105fe44a5f",
+    "file_url": "https://cdn.jsdelivr.net/gh/jscutlery/devkit@a7e29a949c16067f3d1c991a9e4beb105fe44a5f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 268,
+    "size_mb": 41,
+    "created_at": "2020-12-01T13:32:34Z",
+    "last_commit_at": "2026-11-25T16:58:59Z",
+    "releases": 355,
+    "tags": 485,
+    "archived": false,
+    "release": {
+      "tag": "swc-angular-0.23.1",
+      "at": "2026-10-24T20:38:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T16:58:59Z"
+}

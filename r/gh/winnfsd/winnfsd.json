@@ -1,0 +1,64 @@
+{
+  "id": "gh:winnfsd/winnfsd",
+  "kind": "repo",
+  "url": "https://github.com/winnfsd/winnfsd",
+  "title": "winnfsd",
+  "why": "Exports Windows folders over NFS v3 to Linux clients, a faster route than shared folders for virtual machines.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/networking"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/winnfsd/winnfsd",
+    "sha": "d833130fab6ed1fcf7fe89ecc628ad1fdf464c86",
+    "file_url": "https://cdn.jsdelivr.net/gh/winnfsd/winnfsd@d833130fab6ed1fcf7fe89ecc628ad1fdf464c86/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 542,
+    "size_mb": 0,
+    "created_at": "2015-07-21T13:48:57Z",
+    "last_commit_at": "2018-01-16T20:37:29Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "2.4.0",
+      "at": "2017-11-13T18:07:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-01-16T20:37:29Z"
+}

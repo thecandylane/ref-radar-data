@@ -1,0 +1,58 @@
+{
+  "id": "gh:rust-postgres/rust-postgres",
+  "kind": "repo",
+  "url": "https://github.com/rust-postgres/rust-postgres",
+  "title": "rust-postgres",
+  "why": "Async and blocking PostgreSQL client built on tokio-postgres, with derive macros mapping composite and enum types to fields.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rust-postgres/rust-postgres",
+    "sha": "fba8a4ba40e3bda6cdee5b821c7ebc4e4e5e5d33",
+    "file_url": "https://cdn.jsdelivr.net/gh/rust-postgres/rust-postgres@fba8a4ba40e3bda6cdee5b821c7ebc4e4e5e5d33/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 4047,
+    "size_mb": 5,
+    "created_at": "2013-07-23T04:43:50Z",
+    "last_commit_at": "2026-12-05T09:16:52Z",
+    "releases": 166,
+    "tags": 241,
+    "archived": false,
+    "release": {
+      "tag": "postgres-v0.19.15",
+      "at": "2026-12-03T15:52:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-05T09:16:52Z"
+}

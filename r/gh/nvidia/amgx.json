@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:91a8413ef267b1c32aff4014c02820e1c5897ac2"
+  },
+  "id": "gh:nvidia/amgx",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/AMGX",
+  "title": "AMGX",
+  "why": "Solves linear systems on GPUs with algebraic multigrid and Krylov solvers set by JSON configs, scaling across MPI processes.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/AMGX",
+    "sha": "91a8413ef267b1c32aff4014c02820e1c5897ac2",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/AMGX@91a8413ef267b1c32aff4014c02820e1c5897ac2/{path}"
+  },
+  "facts": {
+    "lang": "Cuda",
+    "license": "none",
+    "stars": 710,
+    "size_mb": 3,
+    "created_at": "2017-10-04T16:12:16Z",
+    "last_commit_at": "2026-07-09T07:00:23Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2025-12-21T15:42:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-09T07:00:23Z"
+}

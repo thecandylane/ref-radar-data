@@ -1,6 +1,6 @@
 {
   "archive": {
-    "swh": "swh:1:rev:b95660552719f8b40ad119c99eab5ffa87cee562"
+    "swh": "swh:1:rev:fbae610359bfb9a5c15bb083b32c6c3bbcfa23b8"
   },
   "id": "gh:nginx/kubernetes-ingress",
   "kind": "repo",
@@ -37,8 +37,8 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/nginx/kubernetes-ingress",
-    "sha": "b95660552719f8b40ad119c99eab5ffa87cee562",
-    "file_url": "https://cdn.jsdelivr.net/gh/nginx/kubernetes-ingress@b95660552719f8b40ad119c99eab5ffa87cee562/{path}"
+    "sha": "fbae610359bfb9a5c15bb083b32c6c3bbcfa23b8",
+    "file_url": "https://cdn.jsdelivr.net/gh/nginx/kubernetes-ingress@fbae610359bfb9a5c15bb083b32c6c3bbcfa23b8/{path}"
   },
   "facts": {
     "lang": "Go",
@@ -68,5 +68,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pins_before": [
+    "b95660552719f8b40ad119c99eab5ffa87cee562"
+  ],
+  "pinned_at": "2026-12-03T17:03:21Z"
 }

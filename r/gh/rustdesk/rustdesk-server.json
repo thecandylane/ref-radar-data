@@ -1,0 +1,63 @@
+{
+  "id": "gh:rustdesk/rustdesk-server",
+  "kind": "repo",
+  "url": "https://github.com/rustdesk/rustdesk-server",
+  "title": "rustdesk-server",
+  "why": "Runs the rendezvous and relay servers for your own remote desktop network, configured by flags, environment variables or an .env file.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rustdesk/rustdesk-server",
+    "sha": "a04cdde016751bf97b6be455e647edf7248a9ff9",
+    "file_url": "https://cdn.jsdelivr.net/gh/rustdesk/rustdesk-server@a04cdde016751bf97b6be455e647edf7248a9ff9/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 10901,
+    "size_mb": 2,
+    "created_at": "2020-09-28T15:37:59Z",
+    "last_commit_at": "2026-12-05T08:55:24Z",
+    "releases": 21,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "1.1.16",
+      "at": "2026-07-20T22:25:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

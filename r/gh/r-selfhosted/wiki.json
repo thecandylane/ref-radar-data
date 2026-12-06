@@ -1,0 +1,57 @@
+{
+  "id": "gh:r-selfhosted/wiki",
+  "kind": "repo",
+  "url": "https://github.com/r-selfhosted/wiki",
+  "title": "r-selfhosted/wiki",
+  "why": "Source for the r/SelfHosted wiki, built with Retype, with a script that normalizes custom icons before the Docker build runs.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "dev-tools/docs"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "dev-tools/docs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/r-selfhosted/wiki",
+    "sha": "031aeb31493361903437c1b48ca558238b8598c0",
+    "file_url": "https://cdn.jsdelivr.net/gh/r-selfhosted/wiki@031aeb31493361903437c1b48ca558238b8598c0/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 446,
+    "size_mb": 0,
+    "created_at": "2023-06-26T17:45:43Z",
+    "last_commit_at": "2026-07-23T20:20:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-23T20:20:22Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:1password/connect-sdk-python",
+  "kind": "repo",
+  "url": "https://github.com/1Password/connect-sdk-python",
+  "title": "connect-sdk-python",
+  "why": "Python client for the 1Password Connect server that reads and writes vault items, files and fields from your own code.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/1Password/connect-sdk-python",
+    "sha": "df8e44070bc95649604217293f3256ee0f4886a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/1Password/connect-sdk-python@df8e44070bc95649604217293f3256ee0f4886a7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 235,
+    "size_mb": 0,
+    "created_at": "2020-11-30T20:18:30Z",
+    "last_commit_at": "2026-11-30T14:32:42Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.1",
+      "at": "2026-10-21T21:57:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

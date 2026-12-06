@@ -1,0 +1,60 @@
+{
+  "id": "gh:waditu/tushare",
+  "kind": "repo",
+  "url": "https://github.com/waditu/tushare",
+  "title": "tushare",
+  "why": "Fetches stock history with get_hist_data and realtime quotes via get_realtime_quotes, returning pandas tables.",
+  "keys": {
+    "races": [
+      "finance/markets"
+    ],
+    "lanes": [
+      "finance/markets"
+    ],
+    "capabilities": [
+      "finance/markets/market-data"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/waditu/tushare",
+    "sha": "093856995af0811d3ebbe8c179b8febf4ae706f0",
+    "file_url": "https://cdn.jsdelivr.net/gh/waditu/tushare@093856995af0811d3ebbe8c179b8febf4ae706f0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 15513,
+    "size_mb": 7,
+    "created_at": "2015-01-07T07:51:14Z",
+    "last_commit_at": "2020-03-04T14:36:33Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "0.2.0",
+      "at": "2015-03-23T02:28:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-03-04T14:36:33Z"
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:07285717f08986f12b91b986301dc5367f1c0262"
+  },
+  "id": "gh:munterfi/glacier-flow-model",
+  "kind": "repo",
+  "url": "https://github.com/munterfi/glacier-flow-model",
+  "title": "glacier-flow-model",
+  "why": "Simulates glacier thickness and flow across a DEM from a mass balance gradient, run to steady state.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/munterfi/glacier-flow-model",
+    "sha": "07285717f08986f12b91b986301dc5367f1c0262",
+    "file_url": "https://cdn.jsdelivr.net/gh/munterfi/glacier-flow-model@07285717f08986f12b91b986301dc5367f1c0262/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 10,
+    "created_at": "2017-07-09T17:38:06Z",
+    "last_commit_at": "2024-12-17T18:14:40Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2023-12-05T22:20:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-12-17T18:14:40Z"
+}

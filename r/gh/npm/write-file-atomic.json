@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:23e111d95367e1d987c1b4d7823791eaaf6b21df"
+  },
+  "id": "gh:npm/write-file-atomic",
+  "kind": "repo",
+  "url": "https://github.com/npm/write-file-atomic",
+  "title": "write-file-atomic",
+  "why": "Writes the tmpfile then renames it over the target, and reuses the old file's uid, gid and mode when no chown is given.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/npm/write-file-atomic",
+    "sha": "23e111d95367e1d987c1b4d7823791eaaf6b21df",
+    "file_url": "https://cdn.jsdelivr.net/gh/npm/write-file-atomic@23e111d95367e1d987c1b4d7823791eaaf6b21df/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "ISC",
+    "stars": 261,
+    "size_mb": 1,
+    "created_at": "2014-09-10T23:25:49Z",
+    "last_commit_at": "2026-06-18T15:50:20Z",
+    "releases": 11,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v8.0.0",
+      "at": "2026-05-08T18:29:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-18T15:50:20Z"
+}

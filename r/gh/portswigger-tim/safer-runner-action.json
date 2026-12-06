@@ -1,0 +1,65 @@
+{
+  "id": "gh:portswigger-tim/safer-runner-action",
+  "kind": "repo",
+  "url": "https://github.com/portswigger-tim/safer-runner-action",
+  "title": "safer-runner-action",
+  "why": "Restricts which domains a GitHub Actions runner can reach, using iptables, CoreDNS and mitmproxy, and reports blocked requests.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "cyber/supply-chain",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "cyber/supply-chain",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/portswigger-tim/safer-runner-action",
+    "sha": "3573e45e3995d1bf728db7a490094e34b178bc7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/portswigger-tim/safer-runner-action@3573e45e3995d1bf728db7a490094e34b178bc7c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 4,
+    "size_mb": 3,
+    "created_at": "2025-04-03T18:40:57Z",
+    "last_commit_at": "2026-11-18T08:56:44Z",
+    "releases": 19,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.4",
+      "at": "2026-11-18T08:56:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

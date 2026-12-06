@@ -1,0 +1,68 @@
+{
+  "id": "gh:xming521/weclone",
+  "kind": "repo",
+  "url": "https://github.com/xming521/WeClone",
+  "title": "WeClone",
+  "why": "Distills chat history into a life portrait that personal assistants read over MCP, with each fact traced to its source.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools",
+      "ml/training"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools",
+      "ml/training"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xming521/WeClone",
+    "sha": "d3001cfe3928ceef87d2010300f57b544f5ed3a4",
+    "file_url": "https://cdn.jsdelivr.net/gh/xming521/WeClone@d3001cfe3928ceef87d2010300f57b544f5ed3a4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 18453,
+    "size_mb": 13,
+    "created_at": "2024-01-31T05:11:12Z",
+    "last_commit_at": "2026-12-05T14:44:09Z",
+    "releases": 16,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.5",
+      "at": "2026-12-05T14:46:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "ebea5e5063c20601146887f53a042e40f3f5c91d"
+  ],
+  "pinned_at": "2026-12-05T14:44:09Z"
+}

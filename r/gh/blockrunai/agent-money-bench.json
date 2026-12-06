@@ -1,0 +1,56 @@
+{
+  "id": "gh:blockrunai/agent-money-bench",
+  "kind": "repo",
+  "url": "https://github.com/BlockRunAI/agent-money-bench",
+  "title": "agent-money-bench",
+  "why": "Scores agents that pay sellers in USDC, some of whom cheat, by checking each run against on-chain settlement records.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "cyber/agent-security"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BlockRunAI/agent-money-bench",
+    "sha": "c33901db57f77688143a69443e9a04bea048a333",
+    "file_url": "https://cdn.jsdelivr.net/gh/BlockRunAI/agent-money-bench@c33901db57f77688143a69443e9a04bea048a333/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 204,
+    "size_mb": 3,
+    "created_at": "2026-11-02T02:12:38Z",
+    "last_commit_at": "2026-11-19T20:27:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

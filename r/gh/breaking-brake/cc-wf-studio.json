@@ -1,0 +1,67 @@
+{
+  "id": "gh:breaking-brake/cc-wf-studio",
+  "kind": "repo",
+  "url": "https://github.com/breaking-brake/cc-wf-studio",
+  "title": "cc-wf-studio",
+  "why": "Draw a workflow on a canvas, then export it as Markdown slash commands or skills for Claude Code, Copilot and Codex.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/breaking-brake/cc-wf-studio",
+    "sha": "a7bf24ab246ae01e197228e8ec68f6f29bc75ffe",
+    "file_url": "https://cdn.jsdelivr.net/gh/breaking-brake/cc-wf-studio@a7bf24ab246ae01e197228e8ec68f6f29bc75ffe/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 5467,
+    "size_mb": 46,
+    "created_at": "2025-11-01T16:04:15Z",
+    "last_commit_at": "2026-08-02T05:27:20Z",
+    "releases": 170,
+    "tags": 179,
+    "archived": false,
+    "release": {
+      "tag": "@cc-wf-studio/core@0.4.0",
+      "at": "2026-07-11T07:02:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-02T05:27:20Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:antibrow/anti-detect-browser-skills",
+  "kind": "repo",
+  "url": "https://github.com/antibrow/anti-detect-browser-skills",
+  "title": "anti-detect-browser-skills",
+  "why": "Gives an agent a browser profile whose fingerprint, proxy exit IP and timezone agree, for logged-in sessions across many accounts.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/antibrow/anti-detect-browser-skills",
+    "sha": "b800e3a54d8d4f93ae5ee23c59d13b43df5d4462",
+    "file_url": "https://cdn.jsdelivr.net/gh/antibrow/anti-detect-browser-skills@b800e3a54d8d4f93ae5ee23c59d13b43df5d4462/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 23,
+    "size_mb": 0,
+    "created_at": "2026-03-18T06:40:40Z",
+    "last_commit_at": "2026-08-28T02:44:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-28T02:44:45Z"
+}

@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cb755fd82c648cbc5307a5a2d61cdd598e698fc4"
+  },
+  "id": "gh:meta/regenerator",
+  "kind": "repo",
+  "url": "https://github.com/meta/regenerator",
+  "title": "regenerator",
+  "why": "Rewrites ES2015 generator functions and yield syntax into plain ES5 JavaScript, optionally bundling the small wrapGenerator runtime.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta/regenerator",
+    "sha": "cb755fd82c648cbc5307a5a2d61cdd598e698fc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta/regenerator@cb755fd82c648cbc5307a5a2d61cdd598e698fc4/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 3820,
+    "size_mb": 9,
+    "created_at": "2013-10-05T14:37:03Z",
+    "last_commit_at": "2023-12-15T20:55:28Z",
+    "releases": 37,
+    "tags": 205,
+    "archived": true,
+    "release": {
+      "tag": "runtime@0.10.5",
+      "at": "2017-04-28T15:02:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-12-15T20:55:28Z"
+}

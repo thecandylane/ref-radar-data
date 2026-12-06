@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fa5ec20d106d32725813e85ffbf36b4b1745d119"
+  },
+  "id": "gh:iiasa/ibis.isdm",
+  "kind": "repo",
+  "url": "https://github.com/iiasa/ibis.iSDM",
+  "title": "ibis.iSDM",
+  "why": "Fits integrated species distribution models that combine several biodiversity datasets with priors, offsets and scenario projections.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iiasa/ibis.iSDM",
+    "sha": "fa5ec20d106d32725813e85ffbf36b4b1745d119",
+    "file_url": "https://cdn.jsdelivr.net/gh/iiasa/ibis.iSDM@fa5ec20d106d32725813e85ffbf36b4b1745d119/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "CC-BY-4.0",
+    "stars": 26,
+    "size_mb": 454,
+    "created_at": "2021-01-21T20:27:17Z",
+    "last_commit_at": "2026-06-15T21:06:54Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.7",
+      "at": "2026-03-07T11:52:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-15T21:06:54Z"
+}

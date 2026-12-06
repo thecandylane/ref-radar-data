@@ -1,0 +1,74 @@
+{
+  "id": "gh:tohnperfect/usbgym",
+  "kind": "repo",
+  "url": "https://github.com/tohnperfect/USBGym",
+  "title": "USBGym",
+  "why": "Simulates a robot arm scanning anatomy in MuJoCo, rendering CT volumes into images for training visual policies.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "ml/training",
+      "medicine/medical-imaging"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "ml/training",
+      "medicine/medical-imaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tohnperfect/USBGym",
+    "sha": "cc2e95f9a906b4e39b3fc14d31d9190d19157cbe",
+    "file_url": "https://cdn.jsdelivr.net/gh/tohnperfect/USBGym@cc2e95f9a906b4e39b3fc14d31d9190d19157cbe/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 4,
+    "created_at": "2026-11-04T08:56:07Z",
+    "last_commit_at": "2026-12-03T07:30:06Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.1",
+      "at": "2026-12-03T07:49:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-03T07:30:06Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.08352",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

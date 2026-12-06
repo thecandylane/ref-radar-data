@@ -1,0 +1,55 @@
+{
+  "id": "gh:analogdevicesinc/linux_image_adi-scripts",
+  "kind": "repo",
+  "url": "https://github.com/analogdevicesinc/linux_image_ADI-scripts",
+  "title": "linux_image_ADI-scripts",
+  "why": "Rebuilds device trees and restores boot images on ADI boards, plus GPIO pinctrl and power sequencing tests for Stingray.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/analogdevicesinc/linux_image_ADI-scripts",
+    "sha": "cdbab3400161e150ea765789f7935b6f44a8bbc8",
+    "file_url": "https://cdn.jsdelivr.net/gh/analogdevicesinc/linux_image_ADI-scripts@cdbab3400161e150ea765789f7935b6f44a8bbc8/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "BSD-3-Clause",
+    "stars": 30,
+    "size_mb": 0,
+    "created_at": "2013-03-12T15:03:12Z",
+    "last_commit_at": "2026-11-24T14:36:47Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-24T14:36:47Z"
+}

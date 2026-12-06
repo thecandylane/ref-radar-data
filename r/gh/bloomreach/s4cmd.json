@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9f790d9b885b7f44991040bb4b19081a9265fac6"
+  },
+  "id": "gh:bloomreach/s4cmd",
+  "kind": "repo",
+  "url": "https://github.com/bloomreach/s4cmd",
+  "title": "s4cmd",
+  "why": "S3 command line tool on boto3 that runs multi-threaded transfers and batch deletes up to 1000 files per call.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bloomreach/s4cmd",
+    "sha": "9f790d9b885b7f44991040bb4b19081a9265fac6",
+    "file_url": "https://cdn.jsdelivr.net/gh/bloomreach/s4cmd@9f790d9b885b7f44991040bb4b19081a9265fac6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1392,
+    "size_mb": 0,
+    "created_at": "2012-11-10T04:09:23Z",
+    "last_commit_at": "2024-07-21T12:59:31Z",
+    "releases": 0,
+    "tags": 6,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-07-21T12:59:31Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:apify/apify-mcp-server",
+  "kind": "repo",
+  "url": "https://github.com/apify/apify-mcp-server",
+  "title": "apify-mcp-server",
+  "why": "Gives an agent thousands of Apify Store scrapers through one connection, loading only the tools each task needs.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apify/apify-mcp-server",
+    "sha": "6663b2b2dd9171e71f12175e344dd4877202a45e",
+    "file_url": "https://cdn.jsdelivr.net/gh/apify/apify-mcp-server@6663b2b2dd9171e71f12175e344dd4877202a45e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 19460,
+    "size_mb": 12,
+    "created_at": "2025-01-02T15:43:09Z",
+    "last_commit_at": "2026-12-04T21:08:43Z",
+    "releases": 200,
+    "tags": 207,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.3",
+      "at": "2026-12-03T12:49:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T21:08:43Z"
+}

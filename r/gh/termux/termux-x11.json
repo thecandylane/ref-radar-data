@@ -1,0 +1,58 @@
+{
+  "id": "gh:termux/termux-x11",
+  "kind": "repo",
+  "url": "https://github.com/termux/termux-x11",
+  "title": "termux-x11",
+  "why": "Gives Termux on Android a full X11 server, so Linux desktop apps like XFCE show in an Android window.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/termux/termux-x11",
+    "sha": "cde380c2abae8bb54c69eaf983167a8cebbfd047",
+    "file_url": "https://cdn.jsdelivr.net/gh/termux/termux-x11@cde380c2abae8bb54c69eaf983167a8cebbfd047/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "GPL-3.0",
+    "stars": 5276,
+    "size_mb": 14,
+    "created_at": "2019-08-25T23:51:04Z",
+    "last_commit_at": "2026-12-03T13:10:29Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "nightly",
+      "at": "2026-12-03T13:15:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-03T13:10:29Z"
+}

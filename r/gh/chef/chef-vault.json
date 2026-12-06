@@ -1,0 +1,62 @@
+{
+  "id": "gh:chef/chef-vault",
+  "kind": "repo",
+  "url": "https://github.com/chef/chef-vault",
+  "title": "chef-vault",
+  "why": "Habitat plan scripts set the build and install hooks that package this vault library for each target platform.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/iac"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/iac"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chef/chef-vault",
+    "sha": "761fc2fff144e53e3ff55ab85df478c7dd2bb0bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/chef/chef-vault@761fc2fff144e53e3ff55ab85df478c7dd2bb0bc/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "Apache-2.0",
+    "stars": 404,
+    "size_mb": 1,
+    "created_at": "2013-04-08T18:05:36Z",
+    "last_commit_at": "2026-12-04T18:58:49Z",
+    "releases": 0,
+    "tags": 91,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

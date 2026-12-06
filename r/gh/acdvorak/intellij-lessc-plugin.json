@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:565626c5182ea4c296dbd1d5d7edf1dd33c71772"
+  },
+  "id": "gh:acdvorak/intellij-lessc-plugin",
+  "kind": "repo",
+  "url": "https://github.com/acdvorak/intellij-lessc-plugin",
+  "title": "intellij-lessc-plugin",
+  "why": "Recompiles LESS files to CSS on save inside IntelliJ, follows @import chains, and copies output to several directories.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "web/css",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "web/css",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/acdvorak/intellij-lessc-plugin",
+    "sha": "565626c5182ea4c296dbd1d5d7edf1dd33c71772",
+    "file_url": "https://cdn.jsdelivr.net/gh/acdvorak/intellij-lessc-plugin@565626c5182ea4c296dbd1d5d7edf1dd33c71772/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "none",
+    "stars": 75,
+    "size_mb": 22,
+    "created_at": "2012-06-02T05:41:19Z",
+    "last_commit_at": "2014-01-11T20:36:51Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2014-01-11T20:36:51Z"
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:664454b689d68614bcfc0b1d57fc2a28b5862825"
+  },
+  "id": "gh:feyninc/chonkie",
+  "kind": "repo",
+  "url": "https://github.com/feyninc/chonkie",
+  "title": "chonkie",
+  "why": "Chain chunkers, refinery steps and embeddings in one Pipeline, then write the chunks into vector stores such as pgvector or Qdrant.",
+  "keys": {
+    "races": [
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search",
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/feyninc/chonkie",
+    "sha": "664454b689d68614bcfc0b1d57fc2a28b5862825",
+    "file_url": "https://cdn.jsdelivr.net/gh/feyninc/chonkie@664454b689d68614bcfc0b1d57fc2a28b5862825/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4860,
+    "size_mb": 27,
+    "created_at": "2025-03-29T05:10:03Z",
+    "last_commit_at": "2026-08-26T18:50:38Z",
+    "releases": 45,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.0",
+      "at": "2026-07-07T10:04:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-26T18:50:38Z"
+}

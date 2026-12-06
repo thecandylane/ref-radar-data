@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:dd290c0b706b8a8c2f86cfbffaae9c17715b431d"
+  },
+  "id": "gh:digitalocean/nginxconfig.io",
+  "kind": "repo",
+  "url": "https://github.com/digitalocean/nginxconfig.io",
+  "title": "nginxconfig.io",
+  "why": "Generates NGINX configs from form choices for HTTPS, HSTS, PHP and caching, and shows how each option changes the output.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/digitalocean/nginxconfig.io",
+    "sha": "dd290c0b706b8a8c2f86cfbffaae9c17715b431d",
+    "file_url": "https://cdn.jsdelivr.net/gh/digitalocean/nginxconfig.io@dd290c0b706b8a8c2f86cfbffaae9c17715b431d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 28227,
+    "size_mb": 9,
+    "created_at": "2018-01-05T14:21:14Z",
+    "last_commit_at": "2024-10-04T15:13:03Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-04T15:13:03Z"
+}

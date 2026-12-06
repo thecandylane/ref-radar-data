@@ -1,0 +1,60 @@
+{
+  "id": "gh:molml/molforge",
+  "kind": "repo",
+  "url": "https://github.com/molML/molforge",
+  "title": "molforge",
+  "why": "Pulls ChEMBL bioactivity data, standardizes the molecules, filters by property distribution and generates 3D conformer ensembles from one config.",
+  "keys": {
+    "races": [
+      "engineering/chemistry",
+      "biology/bioinformatics"
+    ],
+    "lanes": [
+      "engineering/chemistry",
+      "biology/bioinformatics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/molML/molforge",
+    "sha": "ddfe4f24dc50e8dd0702fd0a0e6ffa5d1c58d0b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/molML/molforge@ddfe4f24dc50e8dd0702fd0a0e6ffa5d1c58d0b6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 8,
+    "size_mb": 1,
+    "created_at": "2025-11-27T18:15:34Z",
+    "last_commit_at": "2026-08-06T11:24:03Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-07-09T18:49:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-06T11:24:03Z"
+}

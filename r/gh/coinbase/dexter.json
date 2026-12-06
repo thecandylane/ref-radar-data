@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a56da61a2267a3cf5a16b778b78b0b27ac631681"
+  },
+  "id": "gh:coinbase/dexter",
+  "kind": "repo",
+  "url": "https://github.com/coinbase/dexter",
+  "title": "coinbase/dexter",
+  "why": "Agents on each host poll S3 for investigations, then return reports encrypted to each authorized investigator.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coinbase/dexter",
+    "sha": "a56da61a2267a3cf5a16b778b78b0b27ac631681",
+    "file_url": "https://cdn.jsdelivr.net/gh/coinbase/dexter@a56da61a2267a3cf5a16b778b78b0b27ac631681/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 125,
+    "size_mb": 0,
+    "created_at": "2018-09-21T18:09:23Z",
+    "last_commit_at": "2019-06-21T21:02:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2019-06-21T21:02:39Z"
+}

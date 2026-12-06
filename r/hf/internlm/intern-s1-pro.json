@@ -1,0 +1,62 @@
+{
+  "id": "hf:internlm/intern-s1-pro",
+  "kind": "model",
+  "url": "https://huggingface.co/internlm/Intern-S1-Pro",
+  "title": "Intern-S1-Pro",
+  "why": "Open-weight scientific model with a trillion-parameter mixture-of-experts design, served through LMDeploy, vLLM or SGLang and reached over an OpenAI-style API.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/tools"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/internlm/Intern-S1-Pro",
+    "sha": "054ef1ef4bb7eaf0543502954e34dfb082f4fad9",
+    "file_url": "https://huggingface.co/internlm/Intern-S1-Pro/raw/054ef1ef4bb7eaf0543502954e34dfb082f4fad9/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 919337,
+    "created_at": "2026-02-02T15:05:12.000Z",
+    "last_commit_at": "2026-09-15T03:08:14.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 276,
+    "downloads_30d": 11664
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-15T03:08:14.000Z"
+}

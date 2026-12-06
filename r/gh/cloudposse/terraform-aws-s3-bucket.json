@@ -1,0 +1,59 @@
+{
+  "id": "gh:cloudposse/terraform-aws-s3-bucket",
+  "kind": "repo",
+  "url": "https://github.com/cloudposse/terraform-aws-s3-bucket",
+  "title": "terraform-aws-s3-bucket",
+  "why": "Terraform module that makes an S3 bucket with versioning, lifecycle rules and encryption, plus an optional IAM user.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/iac",
+      "cyber/identity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudposse/terraform-aws-s3-bucket",
+    "sha": "2db3a550472095e626f4cbc8b670680e5fb7a430",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudposse/terraform-aws-s3-bucket@2db3a550472095e626f4cbc8b670680e5fb7a430/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "Apache-2.0",
+    "stars": 178,
+    "size_mb": 4,
+    "created_at": "2019-01-15T07:14:21Z",
+    "last_commit_at": "2026-10-20T03:15:04Z",
+    "releases": 98,
+    "tags": 103,
+    "archived": false,
+    "release": {
+      "tag": "v4.15.0",
+      "at": "2026-07-21T01:07:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

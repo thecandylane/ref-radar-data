@@ -1,0 +1,57 @@
+{
+  "id": "gh:juxt/allium",
+  "kind": "repo",
+  "url": "https://github.com/juxt/allium",
+  "title": "juxt/allium",
+  "why": "Generates editor agent files from one skill body, and hooks that show an install notice only once per project.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juxt/allium",
+    "sha": "7f615cef94a189bc4153b3f510517a71220d5fe2",
+    "file_url": "https://cdn.jsdelivr.net/gh/juxt/allium@7f615cef94a189bc4153b3f510517a71220d5fe2/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 550,
+    "size_mb": 1,
+    "created_at": "2026-01-25T19:49:03Z",
+    "last_commit_at": "2026-11-19T11:27:41Z",
+    "releases": 0,
+    "tags": 21,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T11:27:41Z"
+}

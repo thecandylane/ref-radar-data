@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1e7cbc8cc172ee721145470c33fe08b01771717c"
+  },
+  "id": "gh:mohuishou/protoc-gen-go-gin",
+  "kind": "repo",
+  "url": "https://github.com/mohuishou/protoc-gen-go-gin",
+  "title": "protoc-gen-go-gin",
+  "why": "Turns protobuf service methods into Gin routes, picking GET, POST, PUT or DELETE from the method name prefix.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "data/serialization",
+      "web/frameworks"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mohuishou/protoc-gen-go-gin",
+    "sha": "1e7cbc8cc172ee721145470c33fe08b01771717c",
+    "file_url": "https://cdn.jsdelivr.net/gh/mohuishou/protoc-gen-go-gin@1e7cbc8cc172ee721145470c33fe08b01771717c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 119,
+    "size_mb": 0,
+    "created_at": "2021-02-24T02:55:19Z",
+    "last_commit_at": "2021-05-08T07:47:06Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2021-02-27T13:41:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-05-08T07:47:06Z"
+}

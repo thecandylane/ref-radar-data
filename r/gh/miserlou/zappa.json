@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5a11c17f5ecf0568bdb73b4baf6fb08ff0184f39"
+  },
+  "id": "gh:miserlou/zappa",
+  "kind": "repo",
+  "url": "https://github.com/Miserlou/Zappa",
+  "title": "Zappa",
+  "why": "Deploys Python web apps like Flask and Django to AWS Lambda, but development moved and versions after 0.52.0 ship from another repo.",
+  "keys": {
+    "races": [
+      "infra/serverless"
+    ],
+    "lanes": [
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Miserlou/Zappa",
+    "sha": "5a11c17f5ecf0568bdb73b4baf6fb08ff0184f39",
+    "file_url": "https://cdn.jsdelivr.net/gh/Miserlou/Zappa@5a11c17f5ecf0568bdb73b4baf6fb08ff0184f39/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 11803,
+    "size_mb": 6,
+    "created_at": "2016-01-20T21:57:04Z",
+    "last_commit_at": "2021-02-20T16:10:31Z",
+    "releases": 6,
+    "tags": 122,
+    "archived": false,
+    "release": {
+      "tag": "0.51.0",
+      "at": "2020-03-09T13:51:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-02-20T16:10:31Z"
+}

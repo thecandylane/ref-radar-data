@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:de2a323975a64ae2e9f5a1b569d87a21c41e6a77"
+  },
+  "id": "gh:ostafen/clover",
+  "kind": "repo",
+  "url": "https://github.com/ostafen/clover",
+  "title": "clover",
+  "why": "Stores JSON documents in collections inside an embedded Go database, with single-field indexes and a choice of Bolt or Badger storage.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ostafen/clover",
+    "sha": "de2a323975a64ae2e9f5a1b569d87a21c41e6a77",
+    "file_url": "https://cdn.jsdelivr.net/gh/ostafen/clover@de2a323975a64ae2e9f5a1b569d87a21c41e6a77/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 835,
+    "size_mb": 1,
+    "created_at": "2022-01-28T19:25:23Z",
+    "last_commit_at": "2025-09-09T06:13:01Z",
+    "releases": 4,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2022-05-21T17:03:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-09-09T06:13:01Z"
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b9dfdfb2bb7a4715923f43c3aa428f4fa99e8cc4"
+  },
+  "id": "gh:camlp4/camlp4",
+  "kind": "repo",
+  "url": "https://github.com/camlp4/camlp4",
+  "title": "camlp4",
+  "why": "Extends OCaml syntax through extensible parsers, but it is no longer maintained, so new code should use ppx instead.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/camlp4/camlp4",
+    "sha": "b9dfdfb2bb7a4715923f43c3aa428f4fa99e8cc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/camlp4/camlp4@b9dfdfb2bb7a4715923f43c3aa428f4fa99e8cc4/{path}"
+  },
+  "facts": {
+    "lang": "OCaml",
+    "license": "NOASSERTION",
+    "stars": 103,
+    "size_mb": 40,
+    "created_at": "2013-08-20T22:54:13Z",
+    "last_commit_at": "2026-06-25T18:43:35Z",
+    "releases": 8,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "5.5+1",
+      "at": "2026-06-25T18:49:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-25T18:43:35Z"
+}

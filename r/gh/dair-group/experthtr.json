@@ -1,0 +1,69 @@
+{
+  "id": "gh:dair-group/experthtr",
+  "kind": "repo",
+  "url": "https://github.com/DAIR-Group/ExpertHTR",
+  "title": "ExpertHTR",
+  "why": "Page-level HTR transcription on a pretrained backbone, with expert routing, LoRA adapters and paired bootstrap evaluation.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DAIR-Group/ExpertHTR",
+    "sha": "2ba4859ccfdfc2eb735dc6d5fa8d1a78ea5e5581",
+    "file_url": "https://cdn.jsdelivr.net/gh/DAIR-Group/ExpertHTR@2ba4859ccfdfc2eb735dc6d5fa8d1a78ea5e5581/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4,
+    "size_mb": 3,
+    "created_at": "2026-09-03T14:38:14Z",
+    "last_commit_at": "2026-11-30T17:02:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T17:02:49Z",
+  "papers": [
+    {
+      "id": "arxiv:2609.12705",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

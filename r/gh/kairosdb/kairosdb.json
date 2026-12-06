@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7446e4f73553fad63803b36e5b791179438b4cd9"
+  },
+  "id": "gh:kairosdb/kairosdb",
+  "kind": "repo",
+  "url": "https://github.com/kairosdb/kairosdb",
+  "title": "kairosdb",
+  "why": "Time series store built on Cassandra for fast, scalable metrics, with a Helm chart for trying it out on Kubernetes.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kairosdb/kairosdb",
+    "sha": "7446e4f73553fad63803b36e5b791179438b4cd9",
+    "file_url": "https://cdn.jsdelivr.net/gh/kairosdb/kairosdb@7446e4f73553fad63803b36e5b791179438b4cd9/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 1756,
+    "size_mb": 57,
+    "created_at": "2013-02-05T22:27:48Z",
+    "last_commit_at": "2026-01-29T14:36:14Z",
+    "releases": 15,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2021-08-09T04:31:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-29T14:36:14Z"
+}

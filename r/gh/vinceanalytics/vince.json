@@ -1,0 +1,68 @@
+{
+  "id": "gh:vinceanalytics/vince",
+  "kind": "repo",
+  "url": "https://github.com/vinceanalytics/vince",
+  "title": "vince",
+  "why": "Self-hosted web analytics shipped as a single binary, with no cookies and existing Plausible scripts pointed at it.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "data/analytics",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vinceanalytics/vince",
+    "sha": "fc06f7a22f785e6e152cb72e3210fcc099b07fa5",
+    "file_url": "https://raw.githubusercontent.com/vinceanalytics/vince/fc06f7a22f785e6e152cb72e3210fcc099b07fa5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 2010,
+    "size_mb": 596,
+    "created_at": "2023-06-02T11:17:54Z",
+    "last_commit_at": "2025-09-01T07:16:52Z",
+    "releases": 85,
+    "tags": 95,
+    "archived": false,
+    "release": {
+      "tag": "v1.11.8",
+      "at": "2025-09-01T07:21:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-09-01T07:16:52Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:apache/iggy",
+  "kind": "repo",
+  "url": "https://github.com/apache/iggy",
+  "title": "iggy",
+  "why": "Persistent message log in Rust that serves QUIC, TCP, WebSocket and HTTP clients, with consumer groups and an MCP server that gives LLMs context.",
+  "keys": {
+    "races": [
+      "data/queues",
+      "agents/tools"
+    ],
+    "lanes": [
+      "data/queues",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/iggy",
+    "sha": "125d4746360e5bf00393ff12f37fb91e5650ab02",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/iggy@125d4746360e5bf00393ff12f37fb91e5650ab02/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 5409,
+    "size_mb": 128,
+    "created_at": "2023-03-18T21:39:42Z",
+    "last_commit_at": "2026-12-05T20:10:02Z",
+    "releases": 108,
+    "tags": 714,
+    "archived": false,
+    "release": {
+      "tag": "server-0.10.0",
+      "at": "2026-11-07T09:32:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "338810ad77472241a97928fa22271319ea236f54"
+  ],
+  "pinned_at": "2026-12-05T20:10:02Z"
+}

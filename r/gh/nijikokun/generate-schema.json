@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:01a95bb85d85599b8be5d4824d36d53283697ddf"
+  },
+  "id": "gh:nijikokun/generate-schema",
+  "kind": "repo",
+  "url": "https://github.com/nijikokun/generate-schema",
+  "title": "generate-schema",
+  "why": "Turns a JSON object into a MySQL, JSON Schema, Mongoose or BigQuery schema, and a REPL tries it without a file.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nijikokun/generate-schema",
+    "sha": "01a95bb85d85599b8be5d4824d36d53283697ddf",
+    "file_url": "https://cdn.jsdelivr.net/gh/nijikokun/generate-schema@01a95bb85d85599b8be5d4824d36d53283697ddf/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1073,
+    "size_mb": 0,
+    "created_at": "2015-02-16T23:35:53Z",
+    "last_commit_at": "2024-01-30T21:06:16Z",
+    "releases": 1,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2017-04-01T00:15:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-01-30T21:06:16Z"
+}

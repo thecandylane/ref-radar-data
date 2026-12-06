@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0d9813d73bc5cb1c32d022224febe3cf4b2f7563"
+  },
+  "id": "gh:hemingnm/enmwizard",
+  "kind": "repo",
+  "url": "https://github.com/HemingNM/ENMwizard",
+  "title": "ENMwizard",
+  "why": "Automates MaxEnt model tuning across many species with ENMeval, from cutting climate rasters to AICc averaging, on one or many cores.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HemingNM/ENMwizard",
+    "sha": "0d9813d73bc5cb1c32d022224febe3cf4b2f7563",
+    "file_url": "https://cdn.jsdelivr.net/gh/HemingNM/ENMwizard@0d9813d73bc5cb1c32d022224febe3cf4b2f7563/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 16,
+    "size_mb": 1,
+    "created_at": "2017-09-26T14:36:50Z",
+    "last_commit_at": "2023-12-27T14:28:42Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-12-27T14:28:42Z",
+  "papers": [
+    {
+      "id": "arxiv:1807.04346",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

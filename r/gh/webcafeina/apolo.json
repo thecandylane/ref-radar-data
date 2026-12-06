@@ -1,0 +1,68 @@
+{
+  "id": "gh:webcafeina/apolo",
+  "kind": "repo",
+  "url": "https://github.com/webcafeina/Apolo",
+  "title": "Apolo",
+  "why": "Compresses and converts photos to WebP, AVIF, JPEG, PNG and HEIC, traces vector outlines, and runs as a local MCP server.",
+  "keys": {
+    "races": [
+      "media/photo-editing",
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/photo-editing",
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/webcafeina/Apolo",
+    "sha": "67fe967ff3f4042a0d29c5d656f3829fa8172f04",
+    "file_url": "https://cdn.jsdelivr.net/gh/webcafeina/Apolo@67fe967ff3f4042a0d29c5d656f3829fa8172f04/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "size_mb": 141,
+    "created_at": "2026-10-06T10:58:00Z",
+    "last_commit_at": "2026-11-27T13:10:45Z",
+    "releases": 40,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.3",
+      "at": "2026-11-27T12:49:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-27T13:10:45Z"
+}

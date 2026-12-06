@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e8eb9f3bad23962d03db4af936abeeabd8b4071b"
+  },
+  "id": "gh:netflix/simianarmy",
+  "kind": "repo",
+  "url": "https://github.com/Netflix/SimianArmy",
+  "title": "SimianArmy",
+  "why": "Randomly fails cloud instances to test whether applications tolerate instance failures; the project is retired and its parts moved elsewhere.",
+  "keys": {
+    "races": [
+      "practice/reliability"
+    ],
+    "lanes": [
+      "practice/reliability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Netflix/SimianArmy",
+    "sha": "e8eb9f3bad23962d03db4af936abeeabd8b4071b",
+    "file_url": "https://cdn.jsdelivr.net/gh/Netflix/SimianArmy@e8eb9f3bad23962d03db4af936abeeabd8b4071b/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 7969,
+    "size_mb": 15,
+    "created_at": "2012-07-06T22:00:05Z",
+    "last_commit_at": "2018-08-31T23:26:46Z",
+    "releases": 4,
+    "tags": 7,
+    "archived": true,
+    "release": {
+      "tag": "v2.5.3",
+      "at": "2017-01-04T02:48:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-08-31T23:26:46Z"
+}

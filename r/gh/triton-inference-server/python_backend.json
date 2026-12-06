@@ -1,0 +1,59 @@
+{
+  "id": "gh:triton-inference-server/python_backend",
+  "kind": "repo",
+  "url": "https://github.com/triton-inference-server/python_backend",
+  "title": "python_backend",
+  "why": "Runs Python model code inside Triton, moving requests and tensors to a Python stub through shared memory and message queues.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/triton-inference-server/python_backend",
+    "sha": "942b66fc1472e98ec3e346475dd3dbd9d21d3264",
+    "file_url": "https://cdn.jsdelivr.net/gh/triton-inference-server/python_backend@942b66fc1472e98ec3e346475dd3dbd9d21d3264/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 684,
+    "size_mb": 1,
+    "created_at": "2020-09-01T00:43:25Z",
+    "last_commit_at": "2026-10-15T11:03:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-15T11:03:59Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gh:lichamnesia/openseek",
+  "kind": "repo",
+  "url": "https://github.com/LichAmnesia/openseek",
+  "title": "openseek",
+  "why": "Terminal coding agent across 28 providers, with a Plan mode that stays read-only until you confirm execution.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents",
+      "agents/clients/terminal-clients",
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LichAmnesia/openseek",
+    "sha": "3f2ad0b2494cd7793393aa5504e39c444702a0f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/LichAmnesia/openseek@3f2ad0b2494cd7793393aa5504e39c444702a0f3/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 209,
+    "size_mb": 1,
+    "created_at": "2026-05-10T01:47:22Z",
+    "last_commit_at": "2026-08-04T00:01:52Z",
+    "releases": 3,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.11",
+      "at": "2026-08-04T00:01:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-04T00:01:52Z"
+}

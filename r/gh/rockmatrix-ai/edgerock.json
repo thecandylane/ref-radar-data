@@ -1,0 +1,59 @@
+{
+  "id": "gh:rockmatrix-ai/edgerock",
+  "kind": "repo",
+  "url": "https://github.com/rockmatrix-ai/EdgeRock",
+  "title": "EdgeRock",
+  "why": "Ships a model with independent memory state, plugged into vLLM and SGLang, plus verifiers for math, code and instruction-following scores.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rockmatrix-ai/EdgeRock",
+    "sha": "ef10366bc38df4434c99b91ca2ce28e0ae23bdba",
+    "file_url": "https://cdn.jsdelivr.net/gh/rockmatrix-ai/EdgeRock@ef10366bc38df4434c99b91ca2ce28e0ae23bdba/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1401,
+    "size_mb": 31,
+    "created_at": "2026-10-07T17:21:11Z",
+    "last_commit_at": "2026-10-23T10:52:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-23T10:52:30Z"
+}

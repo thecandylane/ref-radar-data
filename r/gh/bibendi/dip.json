@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9e2cafbcb163fbc8ead4152868908e9241a20648"
+  },
+  "id": "gh:bibendi/dip",
+  "kind": "repo",
+  "url": "https://github.com/bibendi/dip",
+  "title": "dip",
+  "why": "Runs project commands inside a Dockerized app with native-like shell aliases loaded from dip.yml for each project directory.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bibendi/dip",
+    "sha": "9e2cafbcb163fbc8ead4152868908e9241a20648",
+    "file_url": "https://cdn.jsdelivr.net/gh/bibendi/dip@9e2cafbcb163fbc8ead4152868908e9241a20648/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1349,
+    "size_mb": 1,
+    "created_at": "2016-10-06T04:56:38Z",
+    "last_commit_at": "2026-09-13T19:26:53Z",
+    "releases": 72,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v8.4.0",
+      "at": "2026-09-13T19:28:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-13T19:26:53Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh:stelligent/cloudformation_templates",
+  "kind": "repo",
+  "url": "https://github.com/stelligent/cloudformation_templates",
+  "title": "cloudformation_templates",
+  "why": "Pick VPC, NAT, bastion and VPN CloudFormation templates as layers, and run each from the console or a shell script without editing.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stelligent/cloudformation_templates",
+    "sha": "74addde798e276adb45ec9f1487f4a5e2f58cabb",
+    "file_url": "https://cdn.jsdelivr.net/gh/stelligent/cloudformation_templates@74addde798e276adb45ec9f1487f4a5e2f58cabb/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 572,
+    "size_mb": 2,
+    "created_at": "2016-03-30T16:43:14Z",
+    "last_commit_at": "2020-06-15T19:17:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-06-15T19:17:29Z"
+}

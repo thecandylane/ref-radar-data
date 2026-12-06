@@ -1,0 +1,60 @@
+{
+  "id": "gh:weaveworks/weave",
+  "kind": "repo",
+  "url": "https://github.com/weaveworks/weave",
+  "title": "weave",
+  "why": "Connects containers across multiple hosts into one virtual network with automatic discovery, with no port mappings to set up.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/weaveworks/weave",
+    "sha": "8c8476381d48820891356497bfcee6337e99a401",
+    "file_url": "https://cdn.jsdelivr.net/gh/weaveworks/weave@8c8476381d48820891356497bfcee6337e99a401/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 6599,
+    "size_mb": 27,
+    "created_at": "2014-08-18T05:19:07Z",
+    "last_commit_at": "2022-11-23T10:40:02Z",
+    "releases": 75,
+    "tags": 75,
+    "archived": true,
+    "release": {
+      "tag": "v2.8.1",
+      "at": "2021-01-25T11:32:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-11-23T10:40:02Z"
+}

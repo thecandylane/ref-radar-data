@@ -1,0 +1,67 @@
+{
+  "id": "gh:apache/pinot",
+  "kind": "repo",
+  "url": "https://github.com/apache/pinot",
+  "title": "pinot",
+  "why": "Runs low-latency SQL aggregations over fresh Kafka streams and batch data, with vector similarity search for RAG.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "data/databases",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "data/analytics",
+      "data/databases",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/pinot",
+    "sha": "94cd9fbb9e637b4ee64e9dc135a49e95816d617b",
+    "file_url": "https://raw.githubusercontent.com/apache/pinot/94cd9fbb9e637b4ee64e9dc135a49e95816d617b/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 6180,
+    "size_mb": 369,
+    "created_at": "2014-05-19T23:27:48Z",
+    "last_commit_at": "2026-12-05T05:04:32Z",
+    "releases": 25,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "release-1.6.0",
+      "at": "2026-10-23T04:05:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "be0ed21cb4f4cbb9d3de109e7ec85639e78567e0"
+  ],
+  "pinned_at": "2026-12-05T05:04:32Z"
+}

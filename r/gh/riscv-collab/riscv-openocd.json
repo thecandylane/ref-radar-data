@@ -1,0 +1,64 @@
+{
+  "id": "gh:riscv-collab/riscv-openocd",
+  "kind": "repo",
+  "url": "https://github.com/riscv-collab/riscv-openocd",
+  "title": "riscv-openocd",
+  "why": "Archived fork of OpenOCD with RISC-V debug support now merged upstream, so send new patches to mainline OpenOCD instead.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/riscv-collab/riscv-openocd",
+    "sha": "10b7a647da03cb64fd25db76261712c388ad6468",
+    "file_url": "https://cdn.jsdelivr.net/gh/riscv-collab/riscv-openocd@10b7a647da03cb64fd25db76261712c388ad6468/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 517,
+    "size_mb": 41,
+    "created_at": "2016-07-19T22:37:02Z",
+    "last_commit_at": "2026-07-17T21:49:34Z",
+    "releases": 6,
+    "tags": 14,
+    "archived": true,
+    "release": {
+      "tag": "v2018.12.0",
+      "at": "2018-12-22T16:17:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-17T21:49:34Z"
+}

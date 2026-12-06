@@ -1,0 +1,60 @@
+{
+  "id": "gh:terraform-aws-modules/terraform-aws-cloudwatch",
+  "kind": "repo",
+  "url": "https://github.com/terraform-aws-modules/terraform-aws-cloudwatch",
+  "title": "terraform-aws-cloudwatch",
+  "why": "Terraform modules for CloudWatch log groups, metric alarms, metric streams and CIS benchmark alarms, each usable alone.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/terraform-aws-modules/terraform-aws-cloudwatch",
+    "sha": "f6dff9f79a5f4d2653b359182364f30db638ad48",
+    "file_url": "https://cdn.jsdelivr.net/gh/terraform-aws-modules/terraform-aws-cloudwatch@f6dff9f79a5f4d2653b359182364f30db638ad48/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "Apache-2.0",
+    "stars": 179,
+    "size_mb": 0,
+    "created_at": "2019-06-17T19:37:42Z",
+    "last_commit_at": "2026-10-30T17:12:06Z",
+    "releases": 31,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v6.0.0",
+      "at": "2026-10-30T17:12:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-30T17:12:06Z"
+}

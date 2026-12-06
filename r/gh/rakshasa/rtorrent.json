@@ -1,0 +1,62 @@
+{
+  "id": "gh:rakshasa/rtorrent",
+  "kind": "repo",
+  "url": "https://github.com/rakshasa/rtorrent",
+  "title": "rtorrent",
+  "why": "Terminal display built on curses drives torrent downloads, with an scgi and rpc layer for scripting sessions from outside.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rakshasa/rtorrent",
+    "sha": "e33ccc36ad0d0b7969a7d20a4935f091dd8e6d5f",
+    "file_url": "https://cdn.jsdelivr.net/gh/rakshasa/rtorrent@e33ccc36ad0d0b7969a7d20a4935f091dd8e6d5f/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 4900,
+    "size_mb": 6,
+    "created_at": "2011-10-03T04:07:26Z",
+    "last_commit_at": "2026-11-30T11:05:51Z",
+    "releases": 39,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v0.16.29",
+      "at": "2026-11-26T13:36:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T11:05:51Z"
+}

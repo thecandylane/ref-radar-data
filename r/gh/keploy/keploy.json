@@ -1,0 +1,73 @@
+{
+  "id": "gh:keploy/keploy",
+  "kind": "repo",
+  "url": "https://github.com/keploy/keploy",
+  "title": "keploy",
+  "why": "Records real API calls and database traffic with eBPF and replays them as tests and mocks, so no SDK or code change is needed.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "websec/api"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "websec/api"
+    ],
+    "capabilities": [
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/keploy/keploy",
+    "sha": "fe81ae37bd26d593d9fc1099bbc6bf8505114849",
+    "file_url": "https://cdn.jsdelivr.net/gh/keploy/keploy@fe81ae37bd26d593d9fc1099bbc6bf8505114849/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 20117,
+    "size_mb": 304,
+    "created_at": "2022-01-19T10:40:31Z",
+    "last_commit_at": "2026-12-06T06:26:36Z",
+    "releases": 902,
+    "tags": 926,
+    "archived": false,
+    "release": {
+      "tag": "v3.8.2",
+      "at": "2026-12-05T07:50:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "3266136676d35bf481d3e6b23e5462befad55fcb"
+  ],
+  "pinned_at": "2026-12-06T06:26:36Z"
+}

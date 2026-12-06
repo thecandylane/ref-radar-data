@@ -1,0 +1,64 @@
+{
+  "id": "gh:s3ql/s3ql",
+  "kind": "repo",
+  "url": "https://github.com/s3ql/s3ql",
+  "title": "s3ql",
+  "why": "Mounts S3 backends as a FUSE filesystem with a block cache, plus fsck and verify tools for checking the data.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s3ql/s3ql",
+    "sha": "af0d59ea08cde87b4bee56e7f04be29cd59ac33d",
+    "file_url": "https://cdn.jsdelivr.net/gh/s3ql/s3ql@af0d59ea08cde87b4bee56e7f04be29cd59ac33d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1282,
+    "size_mb": 9,
+    "created_at": "2015-07-12T20:33:18Z",
+    "last_commit_at": "2026-11-27T09:18:27Z",
+    "releases": 44,
+    "tags": 143,
+    "archived": false,
+    "release": {
+      "tag": "s3ql-6.4.0",
+      "at": "2026-11-20T09:17:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-27T09:18:27Z"
+}

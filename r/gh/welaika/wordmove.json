@@ -1,0 +1,68 @@
+{
+  "id": "gh:welaika/wordmove",
+  "kind": "repo",
+  "url": "https://github.com/welaika/wordmove",
+  "title": "wordmove",
+  "why": "Pushes and pulls a WordPress site and its database between a local install and remote servers, with hooks around each step.",
+  "keys": {
+    "races": [
+      "web/cms",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "web/cms",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.mdown",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/welaika/wordmove",
+    "sha": "4927925dff3e51d29d48e49d9e23e9dd48627ecc",
+    "file_url": "https://cdn.jsdelivr.net/gh/welaika/wordmove@4927925dff3e51d29d48e49d9e23e9dd48627ecc/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1881,
+    "size_mb": 1,
+    "created_at": "2011-11-30T14:07:56Z",
+    "last_commit_at": "2026-02-02T11:03:43Z",
+    "releases": 29,
+    "tags": 101,
+    "archived": false,
+    "release": {
+      "tag": "v5.2.2",
+      "at": "2021-09-14T07:47:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-02T11:03:43Z"
+}

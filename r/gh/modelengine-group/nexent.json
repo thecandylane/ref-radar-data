@@ -1,0 +1,77 @@
+{
+  "id": "gh:modelengine-group/nexent",
+  "kind": "repo",
+  "url": "https://github.com/ModelEngine-Group/nexent",
+  "title": "nexent",
+  "why": "Generates runnable agents from natural language descriptions, with a knowledge base, layered memory and MCP tools in one stack.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "llm-infra/rag",
+      "agents/skills",
+      "agents/tools",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "llm-infra/rag",
+      "agents/skills",
+      "agents/tools",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms",
+      "agents/tools/mcp-servers",
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ModelEngine-Group/nexent",
+    "sha": "4a38cf5f7800a22d9276d3ea50595aa97d654486",
+    "file_url": "https://raw.githubusercontent.com/ModelEngine-Group/nexent/4a38cf5f7800a22d9276d3ea50595aa97d654486/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6338,
+    "size_mb": 233,
+    "created_at": "2025-04-28T10:44:33Z",
+    "last_commit_at": "2026-12-06T08:09:59Z",
+    "releases": 61,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "v2.9.0",
+      "at": "2026-11-30T13:14:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "9143dbd0ca51524fd3119f32e82a3f64fe1f808d"
+  ],
+  "pinned_at": "2026-12-06T08:09:59Z"
+}

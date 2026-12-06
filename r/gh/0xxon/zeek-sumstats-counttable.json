@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4340348f23b5e807f2f8eae835eb02170efee347"
+  },
+  "id": "gh:0xxon/zeek-sumstats-counttable",
+  "kind": "repo",
+  "url": "https://github.com/0xxon/zeek-sumstats-counttable",
+  "title": "zeek-sumstats-counttable",
+  "why": "Adds a COUNTTABLE reducer to Zeek sumstats that tallies each string key separately per host, for example HTTP status codes.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "infra/observability"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xxon/zeek-sumstats-counttable",
+    "sha": "4340348f23b5e807f2f8eae835eb02170efee347",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xxon/zeek-sumstats-counttable@4340348f23b5e807f2f8eae835eb02170efee347/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2016-09-23T19:23:21Z",
+    "last_commit_at": "2021-04-15T10:19:06Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-04-15T10:19:06Z"
+}

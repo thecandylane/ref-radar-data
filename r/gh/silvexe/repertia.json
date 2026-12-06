@@ -1,0 +1,62 @@
+{
+  "id": "gh:silvexe/repertia",
+  "kind": "repo",
+  "url": "https://github.com/silvexe/RepertIA",
+  "title": "RepertIA",
+  "why": "Reads Windows, mac and Linux artifacts from a case, unlocks APFS volumes, and writes a report with AI model details.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/silvexe/RepertIA",
+    "sha": "6ff6c0e6d2a049e578d3b8b8c53dbe4879b16b5d",
+    "file_url": "https://cdn.jsdelivr.net/gh/silvexe/RepertIA@6ff6c0e6d2a049e578d3b8b8c53dbe4879b16b5d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 26,
+    "size_mb": 35,
+    "created_at": "2026-10-24T06:30:31Z",
+    "last_commit_at": "2026-12-01T11:50:14Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.7",
+      "at": "2026-12-01T11:42:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T11:50:14Z"
+}

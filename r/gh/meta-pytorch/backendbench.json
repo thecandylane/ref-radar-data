@@ -1,0 +1,57 @@
+{
+  "id": "gh:meta-pytorch/backendbench",
+  "kind": "repo",
+  "url": "https://github.com/meta-pytorch/BackendBench",
+  "title": "BackendBench",
+  "why": "Tests LLM-written PyTorch kernels against OpInfo correctness suites and Hugging Face tensor shapes before they override core operators.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta-pytorch/BackendBench",
+    "sha": "2a8d7e19e2c13c789ff2dceb44883ea8ea04dab4",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta-pytorch/BackendBench@2a8d7e19e2c13c789ff2dceb44883ea8ea04dab4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 160,
+    "size_mb": 3,
+    "created_at": "2025-06-24T22:44:22Z",
+    "last_commit_at": "2026-01-08T23:39:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-08T23:39:08Z"
+}

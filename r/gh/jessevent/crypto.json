@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ded4a2b97c981c61863881114252a9f16d2ead43"
+  },
+  "id": "gh:jessevent/crypto",
+  "kind": "repo",
+  "url": "https://github.com/JesseVent/crypto",
+  "title": "crypto",
+  "why": "Fetches historical and current coin prices from CoinMarketCap into R, with xts conversion and a rate limit of 30 calls per minute.",
+  "keys": {
+    "races": [
+      "finance/markets"
+    ],
+    "lanes": [
+      "finance/markets"
+    ],
+    "capabilities": [
+      "finance/markets/market-data"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JesseVent/crypto",
+    "sha": "ded4a2b97c981c61863881114252a9f16d2ead43",
+    "file_url": "https://cdn.jsdelivr.net/gh/JesseVent/crypto@ded4a2b97c981c61863881114252a9f16d2ead43/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 147,
+    "size_mb": 24,
+    "created_at": "2017-12-19T02:51:58Z",
+    "last_commit_at": "2025-10-08T14:20:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-10-08T14:20:49Z"
+}

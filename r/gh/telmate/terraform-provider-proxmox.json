@@ -1,0 +1,60 @@
+{
+  "id": "gh:telmate/terraform-provider-proxmox",
+  "kind": "repo",
+  "url": "https://github.com/Telmate/terraform-provider-proxmox",
+  "title": "terraform-provider-proxmox",
+  "why": "Terraform provider that manages Proxmox VMs, LXC containers, pools and ISO storage, with a guest reboot setting for changes.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Telmate/terraform-provider-proxmox",
+    "sha": "a864b97abd1b9bfc97a602b5627783a422863aa0",
+    "file_url": "https://cdn.jsdelivr.net/gh/Telmate/terraform-provider-proxmox@a864b97abd1b9bfc97a602b5627783a422863aa0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2969,
+    "size_mb": 2,
+    "created_at": "2017-02-09T04:52:35Z",
+    "last_commit_at": "2026-10-31T17:21:02Z",
+    "releases": 51,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.2-rc10",
+      "at": "2026-08-30T23:10:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-31T17:21:02Z"
+}

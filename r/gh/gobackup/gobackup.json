@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:33048dc9b59648c02f6f95989f4d4416007c8c4d"
+  },
+  "id": "gh:gobackup/gobackup",
+  "kind": "repo",
+  "url": "https://github.com/gobackup/gobackup",
+  "title": "gobackup",
+  "why": "Schedules database and file dumps to cloud storage, configured per model in yml, with compression and no dependencies.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gobackup/gobackup",
+    "sha": "33048dc9b59648c02f6f95989f4d4416007c8c4d",
+    "file_url": "https://cdn.jsdelivr.net/gh/gobackup/gobackup@33048dc9b59648c02f6f95989f4d4416007c8c4d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3097,
+    "size_mb": 1,
+    "created_at": "2017-09-06T09:14:52Z",
+    "last_commit_at": "2026-08-14T11:00:58Z",
+    "releases": 75,
+    "tags": 80,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.1",
+      "at": "2026-07-06T06:34:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-14T11:00:58Z"
+}

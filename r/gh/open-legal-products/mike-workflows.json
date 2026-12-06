@@ -1,0 +1,55 @@
+{
+  "id": "gh:open-legal-products/mike-workflows",
+  "kind": "repo",
+  "url": "https://github.com/open-legal-products/mike-workflows",
+  "title": "mike-workflows",
+  "why": "Checks workflow files for broken markdown links and docx references before a legal workflow runs.",
+  "keys": {
+    "races": [
+      "legal/document-assembly"
+    ],
+    "lanes": [
+      "legal/document-assembly"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-legal-products/mike-workflows",
+    "sha": "20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-legal-products/mike-workflows@20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 105,
+    "size_mb": 1,
+    "created_at": "2026-07-07T18:20:12Z",
+    "last_commit_at": "2026-10-20T13:37:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-20T13:37:48Z"
+}

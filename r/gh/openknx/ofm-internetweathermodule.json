@@ -1,0 +1,61 @@
+{
+  "id": "gh:openknx/ofm-internetweathermodule",
+  "kind": "repo",
+  "url": "https://github.com/OpenKNX/OFM-InternetWeatherModule",
+  "title": "OFM-InternetWeatherModule",
+  "why": "Pulls OpenWeatherMap and Open-Meteo values into an OpenKNX module on ESP32 boards, but its blocking HTTP requests can stall other modules.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenKNX/OFM-InternetWeatherModule",
+    "sha": "59835fde3bb0950fa1ebf6c931a29f24c8019dbb",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenKNX/OFM-InternetWeatherModule@59835fde3bb0950fa1ebf6c931a29f24c8019dbb/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2024-04-22T09:03:39Z",
+    "last_commit_at": "2026-08-18T17:49:31Z",
+    "releases": 2,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-18T17:49:31Z"
+}

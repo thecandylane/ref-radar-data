@@ -1,0 +1,59 @@
+{
+  "id": "gh:oxikkk/ida-clang-include",
+  "kind": "repo",
+  "url": "https://github.com/oxiKKK/ida-clang-include",
+  "title": "ida-clang-include",
+  "why": "Brings clang-parsed include files and macros into IDA types, and shows a diff dialog before any sync is applied.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oxiKKK/ida-clang-include",
+    "sha": "566839088a4876be799a1391391b9238cc243b30",
+    "file_url": "https://cdn.jsdelivr.net/gh/oxiKKK/ida-clang-include@566839088a4876be799a1391391b9238cc243b30/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 8,
+    "size_mb": 4,
+    "created_at": "2026-03-08T22:27:07Z",
+    "last_commit_at": "2026-09-20T10:57:39Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "1.3.0",
+      "at": "2026-09-20T10:44:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

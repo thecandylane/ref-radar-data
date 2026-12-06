@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8ff991327fd1c68369c2fb576215d0eabffca0e1"
+  },
+  "id": "gh:jessfraz/dockerfiles",
+  "kind": "repo",
+  "url": "https://github.com/jessfraz/dockerfiles",
+  "title": "dockerfiles",
+  "why": "Dockerfiles for desktop and server images, each with a command at the top showing how to run it.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jessfraz/dockerfiles",
+    "sha": "8ff991327fd1c68369c2fb576215d0eabffca0e1",
+    "file_url": "https://cdn.jsdelivr.net/gh/jessfraz/dockerfiles@8ff991327fd1c68369c2fb576215d0eabffca0e1/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "MIT",
+    "stars": 13945,
+    "size_mb": 72,
+    "created_at": "2014-09-11T17:48:44Z",
+    "last_commit_at": "2021-03-27T18:30:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-03-27T18:30:56Z"
+}

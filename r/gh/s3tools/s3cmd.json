@@ -1,0 +1,60 @@
+{
+  "id": "gh:s3tools/s3cmd",
+  "kind": "repo",
+  "url": "https://github.com/s3tools/s3cmd",
+  "title": "s3cmd",
+  "why": "Command line client for S3 buckets with recursive put, get and sync, and a cron-friendly option for automated backups from batch scripts.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s3tools/s3cmd",
+    "sha": "cee84f9c539a7bbf5ee73c7bf29a47632119c0c6",
+    "file_url": "https://cdn.jsdelivr.net/gh/s3tools/s3cmd@cee84f9c539a7bbf5ee73c7bf29a47632119c0c6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 4915,
+    "size_mb": 5,
+    "created_at": "2011-06-07T02:08:24Z",
+    "last_commit_at": "2025-10-22T23:26:17Z",
+    "releases": 10,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2023-12-12T02:57:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-10-22T23:26:17Z"
+}

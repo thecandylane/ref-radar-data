@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:977efa62006db9cc37affefa6685194c79a848fb"
+  },
+  "id": "gh:fastmap-io/fastmap",
+  "kind": "repo",
+  "url": "https://github.com/fastmap-io/fastmap",
+  "title": "fastmap",
+  "why": "Parallelize any Python function over many workers in one fastmap.map call, instead of wiring up Lambda by hand.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fastmap-io/fastmap",
+    "sha": "977efa62006db9cc37affefa6685194c79a848fb",
+    "file_url": "https://cdn.jsdelivr.net/gh/fastmap-io/fastmap@977efa62006db9cc37affefa6685194c79a848fb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 19,
+    "size_mb": 0,
+    "created_at": "2020-08-01T02:47:56Z",
+    "last_commit_at": "2021-07-30T08:12:27Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "fastmap-0.0.4",
+      "at": "2020-10-22T01:48:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-07-30T08:12:27Z"
+}

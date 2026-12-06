@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1e6856d5c521855c36849f4165b21f9d2568057f"
+  },
+  "id": "gh:chenyangkang/stemflow",
+  "kind": "repo",
+  "url": "https://github.com/chenyangkang/stemflow",
+  "title": "stemflow",
+  "why": "Fits ensemble models over spatial windows with calibration and DuckDB lazy loading, so training data need not sit in memory.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "data/statistics"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chenyangkang/stemflow",
+    "sha": "1e6856d5c521855c36849f4165b21f9d2568057f",
+    "file_url": "https://raw.githubusercontent.com/chenyangkang/stemflow/1e6856d5c521855c36849f4165b21f9d2568057f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 26,
+    "size_mb": 463,
+    "created_at": "2023-07-31T11:08:34Z",
+    "last_commit_at": "2026-10-29T00:54:48Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-10-29T01:35:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-29T00:54:48Z"
+}

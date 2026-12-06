@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ee7f2e88501f61aa95c742dd5f429f039935ee90"
+  },
+  "id": "gh:open-mmlab/mmpretrain",
+  "kind": "repo",
+  "url": "https://github.com/open-mmlab/mmpretrain",
+  "title": "mmpretrain",
+  "why": "Pretraining toolbox with self-supervised methods such as MAE and MoCo, plus multimodal models like LLaVA, benchmarked in one codebase.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-mmlab/mmpretrain",
+    "sha": "ee7f2e88501f61aa95c742dd5f429f039935ee90",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-mmlab/mmpretrain@ee7f2e88501f61aa95c742dd5f429f039935ee90/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3862,
+    "size_mb": 14,
+    "created_at": "2020-07-09T16:25:04Z",
+    "last_commit_at": "2024-11-01T06:27:36Z",
+    "releases": 36,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2023-07-31T11:36:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-11-01T06:27:36Z",
+  "papers": [
+    {
+      "id": "arxiv:2308.00261",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1909.13719",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1805.09501",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

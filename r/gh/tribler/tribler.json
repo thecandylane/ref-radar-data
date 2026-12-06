@@ -1,0 +1,62 @@
+{
+  "id": "gh:tribler/tribler",
+  "kind": "repo",
+  "url": "https://github.com/Tribler/tribler",
+  "title": "tribler",
+  "why": "Runs torrent downloads over its own Tor-like network, with hidden services for seeding and end-to-end encryption.",
+  "keys": {
+    "races": [
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Tribler/tribler",
+    "sha": "ec470669b1ef0812592fc7545b3eba1fd285f07c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Tribler/tribler@ec470669b1ef0812592fc7545b3eba1fd285f07c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 5365,
+    "size_mb": 139,
+    "created_at": "2013-02-25T14:51:58Z",
+    "last_commit_at": "2026-11-24T13:58:31Z",
+    "releases": 163,
+    "tags": 197,
+    "archived": false,
+    "release": {
+      "tag": "v8.4.3",
+      "at": "2026-06-18T09:19:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-24T13:58:31Z"
+}

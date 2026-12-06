@@ -1,0 +1,79 @@
+{
+  "id": "gh:rcourtman/pulse",
+  "kind": "repo",
+  "url": "https://github.com/rcourtman/Pulse",
+  "title": "rcourtman/Pulse",
+  "why": "Single Go server that tracks Proxmox backup coverage, Docker hosts and Kubernetes pods, then sends alerts by webhook.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/hosting",
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/hosting",
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rcourtman/Pulse",
+    "sha": "9e1ac19f8340e8eee21ce67ab3998fe3f0b189d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/rcourtman/Pulse@9e1ac19f8340e8eee21ce67ab3998fe3f0b189d2/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 7292,
+    "size_mb": 407,
+    "created_at": "2025-02-14T15:36:13Z",
+    "last_commit_at": "2026-12-06T09:54:07Z",
+    "releases": 594,
+    "tags": 865,
+    "archived": false,
+    "release": {
+      "tag": "v6.10.0",
+      "at": "2026-12-02T08:39:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "d170f39583dcc934b1d7cc03abaaf3e1581ec5c1"
+  ],
+  "pinned_at": "2026-12-06T09:54:07Z"
+}

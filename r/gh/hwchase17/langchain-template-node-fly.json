@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:385c8455ee8e2f8c26e0e9548f5f50c9ce7e287f"
+  },
+  "id": "gh:hwchase17/langchain-template-node-fly",
+  "kind": "repo",
+  "url": "https://github.com/hwchase17/langchain-template-node-fly",
+  "title": "langchain-template-node-fly",
+  "why": "Starter Node app serving a /chat endpoint backed by OpenAI, with a Fly launch command that sets the API key.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hwchase17/langchain-template-node-fly",
+    "sha": "385c8455ee8e2f8c26e0e9548f5f50c9ce7e287f",
+    "file_url": "https://cdn.jsdelivr.net/gh/hwchase17/langchain-template-node-fly@385c8455ee8e2f8c26e0e9548f5f50c9ce7e287f/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "none",
+    "stars": 30,
+    "size_mb": 31,
+    "created_at": "2023-02-24T17:17:47Z",
+    "last_commit_at": "2023-02-26T17:44:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-26T17:44:29Z"
+}

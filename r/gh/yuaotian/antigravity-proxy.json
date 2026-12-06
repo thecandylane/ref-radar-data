@@ -1,0 +1,69 @@
+{
+  "id": "gh:yuaotian/antigravity-proxy",
+  "kind": "repo",
+  "url": "https://github.com/yuaotian/antigravity-proxy",
+  "title": "antigravity-proxy",
+  "why": "Tracks model usage, cache hit rates and prices from a desktop console and an MCP server, with the proxy behind it.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yuaotian/antigravity-proxy",
+    "sha": "d297397bd582596dcd8fe858457eb64fc843f8ed",
+    "file_url": "https://cdn.jsdelivr.net/gh/yuaotian/antigravity-proxy@d297397bd582596dcd8fe858457eb64fc843f8ed/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 6654,
+    "size_mb": 65,
+    "created_at": "2026-01-08T10:23:46Z",
+    "last_commit_at": "2026-12-04T19:39:30Z",
+    "releases": 32,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "v2.6.20",
+      "at": "2026-12-04T19:39:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T19:39:30Z"
+}

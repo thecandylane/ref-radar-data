@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bb4533e81b16aa37c2baba6f73fce97c8b1b1d3d"
+  },
+  "id": "gh:cyb3rfox/aurora-incident-response",
+  "kind": "repo",
+  "url": "https://github.com/cyb3rfox/Aurora-Incident-Response",
+  "title": "Aurora-Incident-Response",
+  "why": "Tracks findings and tasks across an incident in a desktop app, with visual timelines, lateral movement views and MISP integration.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cyb3rfox/Aurora-Incident-Response",
+    "sha": "bb4533e81b16aa37c2baba6f73fce97c8b1b1d3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/cyb3rfox/Aurora-Incident-Response@bb4533e81b16aa37c2baba6f73fce97c8b1b1d3d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 1091,
+    "size_mb": 2,
+    "created_at": "2020-06-09T12:12:09Z",
+    "last_commit_at": "2022-10-26T06:40:21Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "0.6.6",
+      "at": "2021-03-29T13:13:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-10-26T06:40:21Z"
+}

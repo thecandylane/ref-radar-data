@@ -1,0 +1,61 @@
+{
+  "id": "gh:tokio-rs/mini-redis",
+  "kind": "repo",
+  "url": "https://github.com/tokio-rs/mini-redis",
+  "title": "mini-redis",
+  "why": "A small Redis server and client in Rust that shows Tokio patterns like graceful shutdown, pub/sub and framing, meant for study, not production.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "learning/exercises"
+    ],
+    "lanes": [
+      "data/databases",
+      "learning/exercises"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tokio-rs/mini-redis",
+    "sha": "3d93b42bc363220f85af4fc9e1bebd35b588a4a3",
+    "file_url": "https://cdn.jsdelivr.net/gh/tokio-rs/mini-redis@3d93b42bc363220f85af4fc9e1bebd35b588a4a3/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 4819,
+    "size_mb": 0,
+    "created_at": "2019-12-04T05:48:38Z",
+    "last_commit_at": "2026-04-15T09:28:32Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-15T09:28:32Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "hf:sagar32/lipimix",
+  "kind": "model",
+  "url": "https://huggingface.co/Sagar32/LipiMix",
+  "title": "LipiMix",
+  "why": "Pretrained byT5 and mT5 checkpoints in .pt files, one trained on augmented data and one on the original dataset.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "LipiMix_augmented_trained_byT5.pt",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/Sagar32/LipiMix",
+    "sha": "3a69cbf8dbc93d269dc92b3f007d18e8cfbf1b1a",
+    "file_url": "https://huggingface.co/Sagar32/LipiMix/raw/3a69cbf8dbc93d269dc92b3f007d18e8cfbf1b1a/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "size_mb": 8401,
+    "created_at": "2026-09-26T14:57:06.000Z",
+    "last_commit_at": "2026-09-26T15:28:33.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 0,
+    "downloads_30d": 0
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-26T15:28:33.000Z"
+}

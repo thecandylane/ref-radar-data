@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1f7622e58264a786cee22d9a8371ef50bd625e20"
+  },
+  "id": "gh:jipegit/osxauditor",
+  "kind": "repo",
+  "url": "https://github.com/jipegit/OSXAuditor",
+  "title": "OSXAuditor",
+  "why": "Collects macOS artifacts like quarantine events, browser history and launch agents, then hashes each one, though it is no longer maintained.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jipegit/OSXAuditor",
+    "sha": "1f7622e58264a786cee22d9a8371ef50bd625e20",
+    "file_url": "https://cdn.jsdelivr.net/gh/jipegit/OSXAuditor@1f7622e58264a786cee22d9a8371ef50bd625e20/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 3129,
+    "size_mb": 1,
+    "created_at": "2013-06-19T17:26:45Z",
+    "last_commit_at": "2020-07-27T22:34:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-07-27T22:34:24Z"
+}

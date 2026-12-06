@@ -1,0 +1,66 @@
+{
+  "id": "gh:revanced/revanced-manager",
+  "kind": "repo",
+  "url": "https://github.com/ReVanced/revanced-manager",
+  "title": "revanced-manager",
+  "why": "Android app that patches other apps with ReVanced patches, letting you pick patches and signing settings on the phone.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "agents/tools"
+    ],
+    "lanes": [
+      "mobile/android",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ReVanced/revanced-manager",
+    "sha": "2a88257b71d35c9f141907ffea67c87e51bbb0db",
+    "file_url": "https://cdn.jsdelivr.net/gh/ReVanced/revanced-manager@2a88257b71d35c9f141907ffea67c87e51bbb0db/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 30348,
+    "size_mb": 40,
+    "created_at": "2022-03-18T19:38:55Z",
+    "last_commit_at": "2026-05-11T19:40:00Z",
+    "releases": 297,
+    "tags": 312,
+    "archived": false,
+    "release": {
+      "tag": "v2.6.0",
+      "at": "2026-04-26T13:06:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-11T19:40:00Z"
+}

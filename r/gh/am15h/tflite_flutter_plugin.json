@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e744dea5ba0fbaf3823f3ae18a879d4217977c04"
+  },
+  "id": "gh:am15h/tflite_flutter_plugin",
+  "kind": "repo",
+  "url": "https://github.com/am15h/tflite_flutter_plugin",
+  "title": "tflite_flutter_plugin",
+  "why": "Runs TFLite models on Android, iOS and desktop from Dart by binding the C API, with NNAPI and GPU delegates; the repo is deprecated.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/am15h/tflite_flutter_plugin",
+    "sha": "e744dea5ba0fbaf3823f3ae18a879d4217977c04",
+    "file_url": "https://cdn.jsdelivr.net/gh/am15h/tflite_flutter_plugin@e744dea5ba0fbaf3823f3ae18a879d4217977c04/{path}"
+  },
+  "facts": {
+    "lang": "Dart",
+    "license": "Apache-2.0",
+    "stars": 539,
+    "size_mb": 73,
+    "created_at": "2020-02-10T18:14:44Z",
+    "last_commit_at": "2026-05-31T15:00:15Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2021-11-04T12:21:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-31T15:00:15Z"
+}

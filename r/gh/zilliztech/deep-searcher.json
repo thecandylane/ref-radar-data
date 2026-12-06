@@ -1,0 +1,60 @@
+{
+  "id": "gh:zilliztech/deep-searcher",
+  "kind": "repo",
+  "url": "https://github.com/zilliztech/deep-searcher",
+  "title": "deep-searcher",
+  "why": "Runs an LLM reasoning loop over a Milvus index of private files, then writes a report from what it found.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search",
+      "agents/assistants/deep-research"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zilliztech/deep-searcher",
+    "sha": "ddc36db317836bd42302b36f03166bec5324708d",
+    "file_url": "https://cdn.jsdelivr.net/gh/zilliztech/deep-searcher@ddc36db317836bd42302b36f03166bec5324708d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 8416,
+    "size_mb": 17,
+    "created_at": "2025-02-08T02:07:05Z",
+    "last_commit_at": "2026-09-22T10:08:42Z",
+    "releases": 1,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-22T10:08:42Z"
+}

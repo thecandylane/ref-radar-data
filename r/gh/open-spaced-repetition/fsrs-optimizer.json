@@ -1,0 +1,64 @@
+{
+  "id": "gh:open-spaced-repetition/fsrs-optimizer",
+  "kind": "repo",
+  "url": "https://github.com/open-spaced-repetition/fsrs-optimizer",
+  "title": "fsrs-optimizer",
+  "why": "Refines the FSRS algorithm using your personal review logs in revlog.csv, so schedules follow your own recall.",
+  "keys": {
+    "races": [
+      "learning/spaced-repetition",
+      "data/statistics"
+    ],
+    "lanes": [
+      "learning/spaced-repetition",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-spaced-repetition/fsrs-optimizer",
+    "sha": "ac2a82d222c4ea809985236e2a52e058da524c40",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-spaced-repetition/fsrs-optimizer@ac2a82d222c4ea809985236e2a52e058da524c40/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 113,
+    "size_mb": 0,
+    "created_at": "2023-07-28T08:05:45Z",
+    "last_commit_at": "2026-08-06T04:58:40Z",
+    "releases": 127,
+    "tags": 127,
+    "archived": false,
+    "release": {
+      "tag": "v6.5.0",
+      "at": "2026-02-02T06:17:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-06T04:58:40Z"
+}

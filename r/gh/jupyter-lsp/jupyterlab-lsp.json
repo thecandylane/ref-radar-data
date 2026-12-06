@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e2e569321bc45702718030fabfe7dd38d0457f25"
+  },
+  "id": "gh:jupyter-lsp/jupyterlab-lsp",
+  "kind": "repo",
+  "url": "https://github.com/jupyter-lsp/jupyterlab-lsp",
+  "title": "jupyterlab-lsp",
+  "why": "Brings hover, rename and diagnostics to JupyterLab notebooks through Language Server Protocol servers, and completes code without a running kernel.",
+  "keys": {
+    "races": [
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyter-lsp/jupyterlab-lsp",
+    "sha": "e2e569321bc45702718030fabfe7dd38d0457f25",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyter-lsp/jupyterlab-lsp@e2e569321bc45702718030fabfe7dd38d0457f25/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-3-Clause",
+    "stars": 2005,
+    "size_mb": 10,
+    "created_at": "2019-08-17T11:34:22Z",
+    "last_commit_at": "2026-04-01T19:13:21Z",
+    "releases": 63,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v5.3.0",
+      "at": "2026-04-02T09:36:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-01T19:13:21Z"
+}

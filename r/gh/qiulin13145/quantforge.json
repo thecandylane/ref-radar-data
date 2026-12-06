@@ -1,0 +1,71 @@
+{
+  "id": "gh:qiulin13145/quantforge",
+  "kind": "repo",
+  "url": "https://github.com/qiulin13145/QuantForge",
+  "title": "QuantForge",
+  "why": "Runs rounds where a Codex backend proposes quantize programs, an evaluator measures each block, and only improvements are kept.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qiulin13145/QuantForge",
+    "sha": "b352b6144e25374cb9a31104a8061c916fc4145d",
+    "file_url": "https://cdn.jsdelivr.net/gh/qiulin13145/QuantForge@b352b6144e25374cb9a31104a8061c916fc4145d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 4,
+    "created_at": "2026-10-27T09:15:31Z",
+    "last_commit_at": "2026-10-28T03:22:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-28T03:22:00Z",
+  "papers": [
+    {
+      "id": "arxiv:2609.34680",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

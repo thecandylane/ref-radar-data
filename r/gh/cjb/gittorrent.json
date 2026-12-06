@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7b25402100059692b7161f05a8a23e872bf1f3dc"
+  },
+  "id": "gh:cjb/gittorrent",
+  "kind": "repo",
+  "url": "https://github.com/cjb/GitTorrent",
+  "title": "GitTorrent",
+  "why": "Clones Git repositories over a BitTorrent network through a gittorrent URL that git clone uses directly.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cjb/GitTorrent",
+    "sha": "7b25402100059692b7161f05a8a23e872bf1f3dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/cjb/GitTorrent@7b25402100059692b7161f05a8a23e872bf1f3dc/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 4760,
+    "size_mb": 0,
+    "created_at": "2015-05-28T14:29:12Z",
+    "last_commit_at": "2015-09-25T17:29:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2015-09-25T17:29:20Z"
+}

@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ba33bab77006cfb81cbd6ecc44a8fc2728d24793"
+  },
+  "id": "gh:libfuse/sshfs",
+  "kind": "repo",
+  "url": "https://github.com/libfuse/sshfs",
+  "title": "sshfs",
+  "why": "Mounts a remote directory over SFTP with no server-side setup, and can bypass SSH with a direct port for speed.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/networking",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/libfuse/sshfs",
+    "sha": "ba33bab77006cfb81cbd6ecc44a8fc2728d24793",
+    "file_url": "https://cdn.jsdelivr.net/gh/libfuse/sshfs@ba33bab77006cfb81cbd6ecc44a8fc2728d24793/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 7775,
+    "size_mb": 1,
+    "created_at": "2015-12-21T18:47:27Z",
+    "last_commit_at": "2026-11-14T09:03:48Z",
+    "releases": 24,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "sshfs-3.7.7",
+      "at": "2026-11-11T08:48:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-14T09:03:48Z"
+}

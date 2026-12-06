@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:abf6be1bb79d9ad3ae33ea22f5294642a50f2fcd"
+  },
+  "id": "gh:cornell-zhang/hisparse",
+  "kind": "repo",
+  "url": "https://github.com/cornell-zhang/HiSparse",
+  "title": "HiSparse",
+  "why": "SpMV accelerator for HBM-equipped Alveo U280 FPGAs written in HLS, with fixed-point and floating-point builds to benchmark.",
+  "keys": {
+    "races": [
+      "engineering/hdl",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "engineering/hdl",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cornell-zhang/HiSparse",
+    "sha": "abf6be1bb79d9ad3ae33ea22f5294642a50f2fcd",
+    "file_url": "https://cdn.jsdelivr.net/gh/cornell-zhang/HiSparse@abf6be1bb79d9ad3ae33ea22f5294642a50f2fcd/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 107,
+    "size_mb": 112,
+    "created_at": "2021-12-08T00:48:04Z",
+    "last_commit_at": "2024-09-23T14:22:02Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "AE-release",
+      "at": "2022-01-05T03:43:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-09-23T14:22:02Z"
+}

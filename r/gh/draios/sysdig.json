@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e91d29b401b98bbda580f11e1ef092dc55a5fbaa"
+  },
+  "id": "gh:draios/sysdig",
+  "kind": "repo",
+  "url": "https://github.com/draios/sysdig",
+  "title": "sysdig",
+  "why": "Records system calls from the Linux kernel into trace files, so container activity can be inspected later with full system state.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "infra/observability",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/draios/sysdig",
+    "sha": "e91d29b401b98bbda580f11e1ef092dc55a5fbaa",
+    "file_url": "https://raw.githubusercontent.com/draios/sysdig/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 8325,
+    "size_mb": 184,
+    "created_at": "2014-01-15T05:45:17Z",
+    "last_commit_at": "2026-04-13T12:32:03Z",
+    "releases": 112,
+    "tags": 371,
+    "archived": false,
+    "release": {
+      "tag": "0.41.4",
+      "at": "2026-01-29T12:17:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-13T12:32:03Z"
+}

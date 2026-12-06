@@ -1,0 +1,62 @@
+{
+  "id": "gh:rise-x-lab/sprout",
+  "kind": "repo",
+  "url": "https://github.com/RISE-X-Lab/SPROUT",
+  "title": "SPROUT",
+  "why": "Runs agent tasks in podman containers or microVMs, with btrfs snapshots that branch a run from a parent state.",
+  "keys": {
+    "races": [
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/sandboxes/run-replay"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RISE-X-Lab/SPROUT",
+    "sha": "6b73b753d27d1829630f0f840e11d749f4f49dac",
+    "file_url": "https://cdn.jsdelivr.net/gh/RISE-X-Lab/SPROUT@6b73b753d27d1829630f0f840e11d749f4f49dac/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 507,
+    "size_mb": 2,
+    "created_at": "2026-09-26T05:47:36Z",
+    "last_commit_at": "2026-10-31T03:47:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-31T03:47:47Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:talkstream/ru-text",
+  "kind": "repo",
+  "url": "https://github.com/talkstream/ru-text",
+  "title": "ru-text",
+  "why": "Runs typography, passive voice and pleonasm checks over prose, then a release gate that fails the build on bad findings.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/writing-skills"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/talkstream/ru-text",
+    "sha": "1dc845098f15cd364301b22c38b00f3129811414",
+    "file_url": "https://cdn.jsdelivr.net/gh/talkstream/ru-text@1dc845098f15cd364301b22c38b00f3129811414/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 318,
+    "size_mb": 7,
+    "created_at": "2026-03-28T16:00:17Z",
+    "last_commit_at": "2026-12-02T12:39:28Z",
+    "releases": 35,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v2.10.10",
+      "at": "2026-10-18T08:26:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T12:39:28Z"
+}
