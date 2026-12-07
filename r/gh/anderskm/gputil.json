@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:752e4c20103701700b54305c7c2b14b08d80ecea"
+  },
+  "id": "gh:anderskm/gputil",
+  "kind": "repo",
+  "url": "https://github.com/anderskm/gputil",
+  "title": "gputil",
+  "why": "Returns GPUs whose load and memory stay under set limits, so a Python script can claim a free card via nvidia-smi.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "infra/observability"
+    ],
+    "lanes": [
+      "ml/training",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anderskm/gputil",
+    "sha": "752e4c20103701700b54305c7c2b14b08d80ecea",
+    "file_url": "https://cdn.jsdelivr.net/gh/anderskm/gputil@752e4c20103701700b54305c7c2b14b08d80ecea/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1218,
+    "size_mb": 0,
+    "created_at": "2017-01-16T11:57:43Z",
+    "last_commit_at": "2026-04-02T20:24:17Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2018-12-18T08:58:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-02T20:24:17Z"
+}

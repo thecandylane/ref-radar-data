@@ -1,0 +1,70 @@
+{
+  "id": "gh:alireza0/s-ui",
+  "kind": "repo",
+  "url": "https://github.com/alireza0/s-ui",
+  "title": "s-ui",
+  "why": "Manages sing-box inbounds, clients and traffic caps from a web panel, and serves subscription links in link, JSON and Clash formats.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alireza0/s-ui",
+    "sha": "44a3f5934e96ff342d5a6cebdb86a618be2d5a6f",
+    "file_url": "https://cdn.jsdelivr.net/gh/alireza0/s-ui@44a3f5934e96ff342d5a6cebdb86a618be2d5a6f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 10442,
+    "size_mb": 2,
+    "created_at": "2024-02-13T00:15:37Z",
+    "last_commit_at": "2026-12-04T11:31:01Z",
+    "releases": 58,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.10",
+      "at": "2026-12-03T23:51:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T11:31:01Z"
+}

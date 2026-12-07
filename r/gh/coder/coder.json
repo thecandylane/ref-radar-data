@@ -1,0 +1,71 @@
+{
+  "id": "gh:coder/coder",
+  "kind": "repo",
+  "url": "https://github.com/coder/coder",
+  "title": "coder/coder",
+  "why": "Self-hosted workspaces defined in Terraform, where the agent loop runs on your control plane and no API keys sit in workspaces.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "agents/coding",
+      "agents/sandboxes",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "agents/coding",
+      "agents/sandboxes",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coder/coder",
+    "sha": "bda3d07b702618ecb0a07dac4e57d6665354b254",
+    "file_url": "https://raw.githubusercontent.com/coder/coder/bda3d07b702618ecb0a07dac4e57d6665354b254/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 17583,
+    "size_mb": 671,
+    "created_at": "2021-12-22T06:08:52Z",
+    "last_commit_at": "2026-12-07T05:25:07Z",
+    "releases": 430,
+    "tags": 451,
+    "archived": false,
+    "release": {
+      "tag": "v2.39.5",
+      "at": "2026-11-24T23:27:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "61179e5416e6655284d261b29a07e5162caf14e2"
+  ],
+  "pinned_at": "2026-12-07T05:25:07Z"
+}

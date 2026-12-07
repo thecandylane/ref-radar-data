@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4d28b547a20ef5d6b5bce229e568aeba0d5af12a"
+  },
+  "id": "gh:mentaljam/download_water_data",
+  "kind": "repo",
+  "url": "https://github.com/mentaljam/download_water_data",
+  "title": "download_water_data",
+  "why": "Fetches Global Surface Water layers from Copernicus by dataset name and revision, skipping files already on disk unless forced.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mentaljam/download_water_data",
+    "sha": "4d28b547a20ef5d6b5bce229e568aeba0d5af12a",
+    "file_url": "https://cdn.jsdelivr.net/gh/mentaljam/download_water_data@4d28b547a20ef5d6b5bce229e568aeba0d5af12a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 61,
+    "size_mb": 0,
+    "created_at": "2017-12-23T17:06:07Z",
+    "last_commit_at": "2023-07-12T06:44:17Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2023-07-12T06:49:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-07-12T06:44:17Z"
+}

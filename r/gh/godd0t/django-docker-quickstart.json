@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2b76208c26ea28660ed7fa99b81089d7666da0de"
+  },
+  "id": "gh:godd0t/django-docker-quickstart",
+  "kind": "repo",
+  "url": "https://github.com/godd0t/django-docker-quickstart",
+  "title": "django-docker-quickstart",
+  "why": "Starter Django project wired to Docker Compose with Postgres, Redis, Celery and Traefik, booted with a make build-dev shortcut.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "infra/containers",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "infra/containers",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/godd0t/django-docker-quickstart",
+    "sha": "2b76208c26ea28660ed7fa99b81089d7666da0de",
+    "file_url": "https://cdn.jsdelivr.net/gh/godd0t/django-docker-quickstart@2b76208c26ea28660ed7fa99b81089d7666da0de/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 247,
+    "size_mb": 0,
+    "created_at": "2023-05-10T07:00:30Z",
+    "last_commit_at": "2025-02-11T22:30:28Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-11T22:30:28Z"
+}

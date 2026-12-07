@@ -1,0 +1,59 @@
+{
+  "id": "gh:timcera/hspfbintoolbox",
+  "kind": "repo",
+  "url": "https://github.com/timcera/hspfbintoolbox",
+  "title": "hspfbintoolbox",
+  "why": "Reads time series out of HSPF binary files from the command line or as pandas DataFrames, so output can pipe into tstoolbox.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/timcera/hspfbintoolbox",
+    "sha": "7a57dffa4bce3dfffce57df15714ddf9095600b7",
+    "file_url": "https://cdn.jsdelivr.net/gh/timcera/hspfbintoolbox@7a57dffa4bce3dfffce57df15714ddf9095600b7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 9,
+    "size_mb": 17,
+    "created_at": "2014-12-14T07:34:53Z",
+    "last_commit_at": "2026-09-03T08:08:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-03T08:08:22Z"
+}

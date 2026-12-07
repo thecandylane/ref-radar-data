@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5f7439c51ec248a0c585f7d90a41a6f57773b912"
+  },
+  "id": "gh:alibaba-edu/qwen-bailian-usagetraces-anon",
+  "kind": "repo",
+  "url": "https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon",
+  "title": "qwen-bailian-usagetraces-anon",
+  "why": "Anonymized Qwen serving traces with hash block IDs, for replaying KVCache hit patterns when benchmarking LLM serving systems.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "data/datasets"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon",
+    "sha": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "file_url": "https://cdn.jsdelivr.net/gh/alibaba-edu/qwen-bailian-usagetraces-anon@5f7439c51ec248a0c585f7d90a41a6f57773b912/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 194,
+    "size_mb": 25,
+    "created_at": "2025-05-20T02:31:27Z",
+    "last_commit_at": "2026-04-23T08:36:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-23T08:36:04Z",
+  "papers": [
+    {
+      "id": "arxiv:2506.02634",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

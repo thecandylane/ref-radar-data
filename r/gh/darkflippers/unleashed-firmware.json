@@ -1,0 +1,69 @@
+{
+  "id": "gh:darkflippers/unleashed-firmware",
+  "kind": "repo",
+  "url": "https://github.com/DarkFlippers/unleashed-firmware",
+  "title": "unleashed-firmware",
+  "why": "Custom firmware for Flipper Zero adding Sub-GHz protocol decoders, NFC parsers and IR remotes while staying compatible with the original API.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "hardware/radio",
+      "hardware/nfc"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "hardware/radio",
+      "hardware/nfc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "ReadMe.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DarkFlippers/unleashed-firmware",
+    "sha": "92ab25d7b9a2dbd0f7990fbfcc4fae1d2776d43d",
+    "file_url": "https://cdn.jsdelivr.net/gh/DarkFlippers/unleashed-firmware@92ab25d7b9a2dbd0f7990fbfcc4fae1d2776d43d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 22975,
+    "size_mb": 105,
+    "created_at": "2022-03-16T12:46:45Z",
+    "last_commit_at": "2026-12-06T19:20:24Z",
+    "releases": 147,
+    "tags": 151,
+    "archived": false,
+    "release": {
+      "tag": "unlshd-097",
+      "at": "2026-12-06T19:20:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "d003c61015ad8b2294edaf91cebc12184c0b629d"
+  ],
+  "pinned_at": "2026-12-06T19:20:24Z"
+}

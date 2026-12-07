@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:154869da6418089decf7e1ab0cfca0e1cdfc5c49"
+  },
+  "id": "gh:docker/docker-bench-security",
+  "kind": "repo",
+  "url": "https://github.com/docker/docker-bench-security",
+  "title": "docker-bench-security",
+  "why": "Shell script that audits a Docker host against CIS benchmark checks, with -c and -e flags to pick which check ids run.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/docker/docker-bench-security",
+    "sha": "154869da6418089decf7e1ab0cfca0e1cdfc5c49",
+    "file_url": "https://cdn.jsdelivr.net/gh/docker/docker-bench-security@154869da6418089decf7e1ab0cfca0e1cdfc5c49/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 9718,
+    "size_mb": 4,
+    "created_at": "2015-05-11T00:57:26Z",
+    "last_commit_at": "2026-06-04T18:11:51Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.1",
+      "at": "2023-12-20T14:44:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-04T18:11:51Z"
+}

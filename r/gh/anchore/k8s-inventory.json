@@ -1,0 +1,71 @@
+{
+  "id": "gh:anchore/k8s-inventory",
+  "kind": "repo",
+  "url": "https://github.com/anchore/k8s-inventory",
+  "title": "k8s-inventory",
+  "why": "Collects the container images running in each namespace and sends the inventory to Anchore, batched per account route.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anchore/k8s-inventory",
+    "sha": "51e9edb0c3bf75edbe1fce99ad41545b65a40025",
+    "file_url": "https://cdn.jsdelivr.net/gh/anchore/k8s-inventory@51e9edb0c3bf75edbe1fce99ad41545b65a40025/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 73,
+    "size_mb": 2,
+    "created_at": "2020-09-15T23:06:23Z",
+    "last_commit_at": "2026-12-03T04:04:35Z",
+    "releases": 59,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.7",
+      "at": "2026-10-22T19:35:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

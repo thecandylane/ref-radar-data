@@ -1,0 +1,64 @@
+{
+  "id": "gh:tribs-model/tribs",
+  "kind": "repo",
+  "url": "https://github.com/tRIBS-Model/tRIBS",
+  "title": "tRIBS",
+  "why": "Hydrology simulator on a Delaunay mesh, with serial and parallel runs, snowpack, interception and kinematic wave routing.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tRIBS-Model/tRIBS",
+    "sha": "d0df29e050f0ee3a559fb6e8739dba49029f480a",
+    "file_url": "https://cdn.jsdelivr.net/gh/tRIBS-Model/tRIBS@d0df29e050f0ee3a559fb6e8739dba49029f480a/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 20,
+    "size_mb": 91,
+    "created_at": "2020-09-23T05:49:26Z",
+    "last_commit_at": "2026-10-29T18:54:02Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v6.0.1",
+      "at": "2026-10-29T18:56:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-29T18:54:02Z"
+}

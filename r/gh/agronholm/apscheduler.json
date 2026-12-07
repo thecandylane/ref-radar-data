@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a37e6c970419a29588818dd91bd2052776849b2b"
+  },
+  "id": "gh:agronholm/apscheduler",
+  "kind": "repo",
+  "url": "https://github.com/agronholm/apscheduler",
+  "title": "apscheduler",
+  "why": "Schedules jobs by cron, interval, calendar or one-off triggers, and stores them in PostgreSQL, MySQL, SQLite or MongoDB so workers can share them.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agronholm/apscheduler",
+    "sha": "a37e6c970419a29588818dd91bd2052776849b2b",
+    "file_url": "https://cdn.jsdelivr.net/gh/agronholm/apscheduler@a37e6c970419a29588818dd91bd2052776849b2b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 7733,
+    "size_mb": 6,
+    "created_at": "2016-03-27T12:51:50Z",
+    "last_commit_at": "2026-11-17T23:39:10Z",
+    "releases": 8,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "3.11.3",
+      "at": "2026-06-28T19:39:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-17T23:39:10Z"
+}

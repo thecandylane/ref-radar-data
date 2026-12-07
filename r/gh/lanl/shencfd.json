@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:94eae9fee5a0047b1c5f34963b62f2f1225c5b45"
+  },
+  "id": "gh:lanl/shencfd",
+  "kind": "repo",
+  "url": "https://github.com/lanl/ShenCFD",
+  "title": "ShenCFD",
+  "why": "Solves fluid flow with a pseudospectral method in plain Python, built so machine learning can discover turbulence models from its output.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "sci/sciml"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "sci/sciml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl/ShenCFD",
+    "sha": "94eae9fee5a0047b1c5f34963b62f2f1225c5b45",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanl/ShenCFD@94eae9fee5a0047b1c5f34963b62f2f1225c5b45/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-01-06T00:41:28Z",
+    "last_commit_at": "2026-01-06T00:44:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-06T00:44:06Z"
+}

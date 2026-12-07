@@ -1,0 +1,61 @@
+{
+  "id": "gh:ruby/rexml",
+  "kind": "repo",
+  "url": "https://github.com/ruby/rexml",
+  "title": "rexml",
+  "why": "Parses XML into a tree or a stream in Ruby, and stream mode runs about 1.5 times as fast but loses XPath access.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ruby/rexml",
+    "sha": "b7201c24bf5eaef6d5d22b39e4824787921a268a",
+    "file_url": "https://cdn.jsdelivr.net/gh/ruby/rexml@b7201c24bf5eaef6d5d22b39e4824787921a268a/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "BSD-2-Clause",
+    "stars": 182,
+    "size_mb": 6,
+    "created_at": "2018-05-31T03:11:12Z",
+    "last_commit_at": "2026-12-07T00:30:25Z",
+    "releases": 20,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v3.4.5",
+      "at": "2026-12-04T11:39:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

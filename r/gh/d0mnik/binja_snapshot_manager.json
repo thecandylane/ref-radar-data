@@ -1,0 +1,59 @@
+{
+  "id": "gh:d0mnik/binja_snapshot_manager",
+  "kind": "repo",
+  "url": "https://github.com/d0mnik/binja_snapshot_manager",
+  "title": "binja_snapshot_manager",
+  "why": "Keeps named snapshots of a binary view, with add, edit and remove actions in a side widget and a base snapshot.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/d0mnik/binja_snapshot_manager",
+    "sha": "2b26732300a4ca4bf05d0369715fe02397821d28",
+    "file_url": "https://cdn.jsdelivr.net/gh/d0mnik/binja_snapshot_manager@2b26732300a4ca4bf05d0369715fe02397821d28/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 5,
+    "size_mb": 0,
+    "created_at": "2024-03-29T09:50:35Z",
+    "last_commit_at": "2024-11-13T10:05:09Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2024-10-30T04:22:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

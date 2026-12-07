@@ -1,0 +1,62 @@
+{
+  "id": "gh:xfqwdsj/iamnotadeveloper",
+  "kind": "repo",
+  "url": "https://github.com/xfqwdsj/IAmNotADeveloper",
+  "title": "IAmNotADeveloper",
+  "why": "Xposed module that hides USB debugging and ADB state from apps by hooking system property reads and settings queries.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xfqwdsj/IAmNotADeveloper",
+    "sha": "d7071c66871cee5fe676111c08f61a6c405b4a07",
+    "file_url": "https://cdn.jsdelivr.net/gh/xfqwdsj/IAmNotADeveloper@d7071c66871cee5fe676111c08f61a6c405b4a07/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "MIT",
+    "stars": 656,
+    "size_mb": 1,
+    "created_at": "2022-08-22T08:36:17Z",
+    "last_commit_at": "2026-11-28T16:57:40Z",
+    "releases": 7,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "1.7.0",
+      "at": "2026-09-11T08:05:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-28T16:57:40Z"
+}

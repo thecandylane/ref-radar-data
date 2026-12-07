@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e0aa88e82ceaaa60f6bfcc478a2e0fdc175a81a2"
+  },
+  "id": "gh:p6spy/p6spy",
+  "kind": "repo",
+  "url": "https://github.com/p6spy/p6spy",
+  "title": "p6spy",
+  "why": "Intercepts JDBC transactions in any Java app and logs them without touching the app's own code.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/p6spy/p6spy",
+    "sha": "e0aa88e82ceaaa60f6bfcc478a2e0fdc175a81a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/p6spy/p6spy@e0aa88e82ceaaa60f6bfcc478a2e0fdc175a81a2/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2234,
+    "size_mb": 58,
+    "created_at": "2010-12-28T21:35:51Z",
+    "last_commit_at": "2022-02-21T16:46:12Z",
+    "releases": 25,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "p6spy-3.9.1",
+      "at": "2020-07-26T19:45:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-02-21T16:46:12Z"
+}

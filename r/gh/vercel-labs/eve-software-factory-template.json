@@ -1,0 +1,57 @@
+{
+  "id": "gh:vercel-labs/eve-software-factory-template",
+  "kind": "repo",
+  "url": "https://github.com/vercel-labs/eve-software-factory-template",
+  "title": "eve-software-factory-template",
+  "why": "Triages GitHub issues and pushes checkout branches as an agent, with each gh and git call checked against an approval policy first.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "agents/coding",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vercel-labs/eve-software-factory-template",
+    "sha": "2e26691237c1e14fcb714fa34ab1dcc0b8de88f6",
+    "file_url": "https://cdn.jsdelivr.net/gh/vercel-labs/eve-software-factory-template@2e26691237c1e14fcb714fa34ab1dcc0b8de88f6/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1213,
+    "size_mb": 2,
+    "created_at": "2026-08-12T12:34:43Z",
+    "last_commit_at": "2026-11-25T02:24:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T02:24:49Z"
+}

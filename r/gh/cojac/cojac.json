@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b60444346984dfe9756ebe7c85aa9199ede327a1"
+  },
+  "id": "gh:cojac/cojac",
+  "kind": "repo",
+  "url": "https://github.com/Cojac/Cojac",
+  "title": "Cojac",
+  "why": "Attaches to a Java program with a javaagent flag to detect overflow, NaN and cancellation, and swaps in high-precision numbers without recompiling.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Cojac/Cojac",
+    "sha": "b60444346984dfe9756ebe7c85aa9199ede327a1",
+    "file_url": "https://cdn.jsdelivr.net/gh/Cojac/Cojac@b60444346984dfe9756ebe7c85aa9199ede327a1/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 26,
+    "size_mb": 18,
+    "created_at": "2015-11-08T07:14:43Z",
+    "last_commit_at": "2024-12-12T07:27:57Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.6",
+      "at": "2024-12-12T08:45:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-12-12T07:27:57Z"
+}

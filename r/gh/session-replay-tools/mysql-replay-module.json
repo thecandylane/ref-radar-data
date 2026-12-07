@@ -1,0 +1,60 @@
+{
+  "id": "gh:session-replay-tools/mysql-replay-module",
+  "kind": "repo",
+  "url": "https://github.com/session-replay-tools/mysql-replay-module",
+  "title": "mysql-replay-module",
+  "why": "Replays complete MySQL sessions from an online server onto a target server, so MySQL apps get tested with real-world traffic.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/session-replay-tools/mysql-replay-module",
+    "sha": "caa50d11262f9529f23761fc4583de2f77d117e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/session-replay-tools/mysql-replay-module@caa50d11262f9529f23761fc4583de2f77d117e0/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 67,
+    "size_mb": 0,
+    "created_at": "2014-06-04T02:57:56Z",
+    "last_commit_at": "2025-03-13T06:57:25Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "1.0.0",
+      "at": "2017-03-17T06:47:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-03-13T06:57:25Z"
+}

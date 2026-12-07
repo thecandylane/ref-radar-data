@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9ad117a7c51ad7a0426ca4472dd50d100659573c"
+  },
+  "id": "gh:jgcri/xanthos",
+  "kind": "repo",
+  "url": "https://github.com/JGCRI/xanthos",
+  "title": "xanthos",
+  "why": "Runs a monthly global water model at 0.5 degree resolution, set up through an ini configuration file for runoff and streamflow.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JGCRI/xanthos",
+    "sha": "9ad117a7c51ad7a0426ca4472dd50d100659573c",
+    "file_url": "https://cdn.jsdelivr.net/gh/JGCRI/xanthos@9ad117a7c51ad7a0426ca4472dd50d100659573c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "size_mb": 259,
+    "created_at": "2017-04-19T22:47:48Z",
+    "last_commit_at": "2023-08-21T16:43:03Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.1",
+      "at": "2021-08-10T20:58:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-08-21T16:43:03Z"
+}

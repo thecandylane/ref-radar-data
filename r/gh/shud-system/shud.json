@@ -1,0 +1,63 @@
+{
+  "id": "gh:shud-system/shud",
+  "kind": "repo",
+  "url": "https://github.com/SHUD-System/SHUD",
+  "title": "SHUD",
+  "why": "Integrates surface, unsaturated, groundwater, river and lake flux equations in one watershed model using CVODE and Hypre solvers.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "engineering/simulation",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "engineering/simulation",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SHUD-System/SHUD",
+    "sha": "72b780c3bdaab6bc8f65e75404dcbabdc84b4b88",
+    "file_url": "https://cdn.jsdelivr.net/gh/SHUD-System/SHUD@72b780c3bdaab6bc8f65e75404dcbabdc84b4b88/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 49,
+    "size_mb": 14,
+    "created_at": "2019-11-04T23:05:10Z",
+    "last_commit_at": "2026-12-06T08:42:55Z",
+    "releases": 1,
+    "tags": 14,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T08:42:55Z"
+}

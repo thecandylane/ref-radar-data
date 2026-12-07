@@ -1,0 +1,59 @@
+{
+  "id": "gh:yifan-song793/restgpt",
+  "kind": "repo",
+  "url": "https://github.com/Yifan-Song793/RestGPT",
+  "title": "RestGPT",
+  "why": "Agent that plans REST calls against TMDB and Spotify, scored on RestBench instructions with gold solution paths.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/tools",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/tools",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Yifan-Song793/RestGPT",
+    "sha": "d99012860cb45323975bf5780152d7aa44f390f5",
+    "file_url": "https://cdn.jsdelivr.net/gh/Yifan-Song793/RestGPT@d99012860cb45323975bf5780152d7aa44f390f5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1400,
+    "size_mb": 3,
+    "created_at": "2023-08-26T09:46:40Z",
+    "last_commit_at": "2023-09-28T01:12:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-09-28T01:12:57Z"
+}

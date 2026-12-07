@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:448bb32f6c910c423fb30e3c9c2970390c6edd26"
+  },
+  "id": "gh:jeessy2/ddns-go",
+  "kind": "repo",
+  "url": "https://github.com/jeessy2/ddns-go",
+  "title": "ddns-go",
+  "why": "Keeps DNS records current as your public IPv4 or IPv6 address changes, updating Cloudflare, Dnspod and other providers and firing webhooks.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jeessy2/ddns-go",
+    "sha": "448bb32f6c910c423fb30e3c9c2970390c6edd26",
+    "file_url": "https://cdn.jsdelivr.net/gh/jeessy2/ddns-go@448bb32f6c910c423fb30e3c9c2970390c6edd26/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 17658,
+    "size_mb": 24,
+    "created_at": "2020-08-26T08:17:51Z",
+    "last_commit_at": "2026-11-21T08:50:42Z",
+    "releases": 213,
+    "tags": 219,
+    "archived": false,
+    "release": {
+      "tag": "v6.18.0",
+      "at": "2026-11-21T08:59:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-21T08:50:42Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:session-replay-tools/mysql-sgt-replay-module",
+  "kind": "repo",
+  "url": "https://github.com/session-replay-tools/mysql-sgt-replay-module",
+  "title": "mysql-sgt-replay-module",
+  "why": "Replays complete MySQL sessions captured on an online server against a target MySQL, using TCPCopy and an intercept relay for responses.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "data/databases"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/session-replay-tools/mysql-sgt-replay-module",
+    "sha": "9a2a9e75b99eaff0c3dcfd92f315da82703554e9",
+    "file_url": "https://cdn.jsdelivr.net/gh/session-replay-tools/mysql-sgt-replay-module@9a2a9e75b99eaff0c3dcfd92f315da82703554e9/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "size_mb": 0,
+    "created_at": "2014-06-04T02:59:15Z",
+    "last_commit_at": "2024-10-29T05:02:14Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "1.0.0",
+      "at": "2017-03-18T05:28:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-29T05:02:14Z"
+}

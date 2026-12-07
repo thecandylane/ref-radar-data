@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4a1a1fb888bcf503ff54c3fc89ae94d50ebffc3a"
+  },
+  "id": "gh:jfilter/split-folders",
+  "kind": "repo",
+  "url": "https://github.com/jfilter/split-folders",
+  "title": "split-folders",
+  "why": "Divides image folders into train, validation and test sets, with oversampling, stem grouping and symlinks for k-fold.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jfilter/split-folders",
+    "sha": "4a1a1fb888bcf503ff54c3fc89ae94d50ebffc3a",
+    "file_url": "https://cdn.jsdelivr.net/gh/jfilter/split-folders@4a1a1fb888bcf503ff54c3fc89ae94d50ebffc3a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 423,
+    "size_mb": 0,
+    "created_at": "2018-10-04T12:33:35Z",
+    "last_commit_at": "2026-04-16T07:28:40Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "0.6.1",
+      "at": "2026-01-28T12:53:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-16T07:28:40Z"
+}

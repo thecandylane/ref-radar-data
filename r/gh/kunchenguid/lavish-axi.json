@@ -1,0 +1,68 @@
+{
+  "id": "gh:kunchenguid/lavish-axi",
+  "kind": "repo",
+  "url": "https://github.com/kunchenguid/lavish-axi",
+  "title": "lavish-axi",
+  "why": "Lets an agent publish HTML prototypes and whiteboards for review in a browser, with layout warnings for overflow and occlusion.",
+  "keys": {
+    "races": [
+      "design/tools",
+      "dev-tools/diagrams",
+      "agents/skills"
+    ],
+    "lanes": [
+      "design/tools",
+      "dev-tools/diagrams",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kunchenguid/lavish-axi",
+    "sha": "952b80866d6076773667e1b2ff2abe22eb79fd97",
+    "file_url": "https://cdn.jsdelivr.net/gh/kunchenguid/lavish-axi@952b80866d6076773667e1b2ff2abe22eb79fd97/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 4718,
+    "size_mb": 86,
+    "created_at": "2026-05-11T18:19:29Z",
+    "last_commit_at": "2026-11-29T15:29:01Z",
+    "releases": 100,
+    "tags": 100,
+    "archived": false,
+    "release": {
+      "tag": "lavish-axi-v0.1.100",
+      "at": "2026-11-29T15:35:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-29T15:29:01Z"
+}

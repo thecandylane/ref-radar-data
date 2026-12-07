@@ -1,0 +1,61 @@
+{
+  "id": "gh:cloudtools/awacs",
+  "kind": "repo",
+  "url": "https://github.com/cloudtools/awacs",
+  "title": "awacs",
+  "why": "Python classes covering each AWS service's actions and ARNs, so policy documents are assembled in code rather than written by hand.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/iac"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/iac"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudtools/awacs",
+    "sha": "18ee268aa0b9e5ae9b3c27f291a7d8b0a97b7fe4",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudtools/awacs@18ee268aa0b9e5ae9b3c27f291a7d8b0a97b7fe4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-2-Clause",
+    "stars": 392,
+    "size_mb": 2,
+    "created_at": "2013-03-27T20:16:27Z",
+    "last_commit_at": "2026-11-30T16:43:46Z",
+    "releases": 39,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "2.6.1",
+      "at": "2026-10-20T20:44:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

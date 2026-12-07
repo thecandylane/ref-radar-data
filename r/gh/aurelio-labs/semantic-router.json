@@ -1,0 +1,67 @@
+{
+  "id": "gh:aurelio-labs/semantic-router",
+  "kind": "repo",
+  "url": "https://github.com/aurelio-labs/semantic-router",
+  "title": "aurelio-labs/semantic-router",
+  "why": "Matches an incoming message to a named route by similarity between encoder vectors, with a calibrator and encoders for OpenAI, Cohere and local models.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "ml/embeddings"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "ml/embeddings"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aurelio-labs/semantic-router",
+    "sha": "0b08fd70af338f9981223c1046c4819c6d1d67b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/aurelio-labs/semantic-router@0b08fd70af338f9981223c1046c4819c6d1d67b0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4068,
+    "size_mb": 115,
+    "created_at": "2023-10-30T12:12:45Z",
+    "last_commit_at": "2026-12-07T06:34:54Z",
+    "releases": 112,
+    "tags": 117,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2026-11-27T06:27:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2404.15869",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

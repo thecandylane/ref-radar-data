@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2dd34dfa163171c5766a7d0cac9eb56bb4ed09ad"
+  },
+  "id": "gh:hydrology-ifh/roger",
+  "kind": "repo",
+  "url": "https://github.com/Hydrology-IFH/roger",
+  "title": "roger",
+  "why": "Runoff model in pure Python that runs from plot to catchment scale, with a JAX backend for GPU and MPI for multi-node runs.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Hydrology-IFH/roger",
+    "sha": "2dd34dfa163171c5766a7d0cac9eb56bb4ed09ad",
+    "file_url": "https://raw.githubusercontent.com/Hydrology-IFH/roger/2dd34dfa163171c5766a7d0cac9eb56bb4ed09ad/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 1326,
+    "created_at": "2022-09-14T08:13:42Z",
+    "last_commit_at": "2026-07-20T12:05:37Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.8",
+      "at": "2024-12-06T09:52:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-20T12:05:37Z"
+}

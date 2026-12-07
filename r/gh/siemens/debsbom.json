@@ -1,0 +1,61 @@
+{
+  "id": "gh:siemens/debsbom",
+  "kind": "repo",
+  "url": "https://github.com/siemens/debsbom",
+  "title": "debsbom",
+  "why": "Builds CycloneDX and SPDX SBOMs from the apt and dpkg data of a Debian rootfs, and can filter and merge them.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/siemens/debsbom",
+    "sha": "250b11e52d820b07ea27cf6157f467c0dd6df272",
+    "file_url": "https://cdn.jsdelivr.net/gh/siemens/debsbom@250b11e52d820b07ea27cf6157f467c0dd6df272/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 49,
+    "size_mb": 1,
+    "created_at": "2025-09-04T13:28:42Z",
+    "last_commit_at": "2026-12-01T12:20:29Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.2",
+      "at": "2026-09-07T12:25:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

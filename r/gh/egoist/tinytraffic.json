@@ -1,0 +1,73 @@
+{
+  "id": "gh:egoist/tinytraffic",
+  "kind": "repo",
+  "url": "https://github.com/egoist/tinytraffic",
+  "title": "tinytraffic",
+  "why": "Go server that takes pageview events from a tracker script, filters bots and stores hashed-visitor stats in ClickHouse or DuckDB.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/egoist/tinytraffic",
+    "sha": "94d9124dd48689ae42afb656b25470d2222b2843",
+    "file_url": "https://cdn.jsdelivr.net/gh/egoist/tinytraffic@94d9124dd48689ae42afb656b25470d2222b2843/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 249,
+    "size_mb": 0,
+    "created_at": "2026-11-10T09:39:00Z",
+    "last_commit_at": "2026-11-12T12:08:23Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:947d1f3aaba5fec0f5cf61394869a5a47ffa7551"
+  },
+  "id": "gh:juliainterop/juliacall",
+  "kind": "repo",
+  "url": "https://github.com/JuliaInterop/JuliaCall",
+  "title": "JuliaCall",
+  "why": "Lets R code call Julia functions and packages in the same session, with type conversion handled by RCall.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JuliaInterop/JuliaCall",
+    "sha": "947d1f3aaba5fec0f5cf61394869a5a47ffa7551",
+    "file_url": "https://cdn.jsdelivr.net/gh/JuliaInterop/JuliaCall@947d1f3aaba5fec0f5cf61394869a5a47ffa7551/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "NOASSERTION",
+    "stars": 289,
+    "size_mb": 31,
+    "created_at": "2017-08-03T22:08:52Z",
+    "last_commit_at": "2026-05-27T07:39:13Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.5",
+      "at": "2022-09-08T12:51:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-27T07:39:13Z"
+}

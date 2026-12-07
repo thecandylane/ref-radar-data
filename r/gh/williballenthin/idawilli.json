@@ -1,0 +1,70 @@
+{
+  "id": "gh:williballenthin/idawilli",
+  "kind": "repo",
+  "url": "https://github.com/williballenthin/idawilli",
+  "title": "idawilli",
+  "why": "Command line tool and IDA plugins for navigating, patching and tagging functions in binaries, with scripts for segments and pointers.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "idals",
+      "kind": "path"
+    },
+    {
+      "locator": "idawilli",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/williballenthin/idawilli",
+    "sha": "4f3e48726a49bd566151ada02de6104b719a9503",
+    "file_url": "https://cdn.jsdelivr.net/gh/williballenthin/idawilli@4f3e48726a49bd566151ada02de6104b719a9503/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 203,
+    "size_mb": 28,
+    "created_at": "2016-12-14T02:23:46Z",
+    "last_commit_at": "2026-11-10T22:50:01Z",
+    "releases": 20,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v2026.11.10",
+      "at": "2026-11-10T22:50:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-05T13:50:34.558Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:statch/gitbot",
+  "kind": "repo",
+  "url": "https://github.com/statch/gitbot",
+  "title": "gitbot",
+  "why": "Brings GitHub repo, pull request and commit lookups into Discord chat, with commands themed after the git CLI.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/bot-frameworks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/statch/gitbot",
+    "sha": "37fa2431f206fadf6fcc83d6e539c6020f750a3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/statch/gitbot@37fa2431f206fadf6fcc83d6e539c6020f750a3d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 142,
+    "size_mb": 2,
+    "created_at": "2020-10-31T12:24:04Z",
+    "last_commit_at": "2026-08-10T15:35:38Z",
+    "releases": 30,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v3.5.3",
+      "at": "2026-08-02T21:11:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-10T15:35:38Z"
+}

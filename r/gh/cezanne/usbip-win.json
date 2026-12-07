@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:68001ff23bf53fbbaa81db54d35d1a29a662e183"
+  },
+  "id": "gh:cezanne/usbip-win",
+  "kind": "repo",
+  "url": "https://github.com/cezanne/usbip-win",
+  "title": "usbip-win",
+  "why": "Shares USB devices over TCP on Windows, with a server that binds devices to a stub driver and a VHCI client driver to attach them.",
+  "keys": {
+    "races": [
+      "embedded/drivers",
+      "infra/networking"
+    ],
+    "lanes": [
+      "embedded/drivers",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cezanne/usbip-win",
+    "sha": "68001ff23bf53fbbaa81db54d35d1a29a662e183",
+    "file_url": "https://cdn.jsdelivr.net/gh/cezanne/usbip-win@68001ff23bf53fbbaa81db54d35d1a29a662e183/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 2321,
+    "size_mb": 1,
+    "created_at": "2018-04-26T12:02:09Z",
+    "last_commit_at": "2025-08-20T14:29:55Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-08-20T14:29:55Z"
+}

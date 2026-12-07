@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e862fec4e6b90e2ae8784f4619cab87bded18229"
+  },
+  "id": "gh:earthai-tech/watex",
+  "kind": "repo",
+  "url": "https://github.com/earthai-tech/watex",
+  "title": "watex",
+  "why": "Finds drilling spots from synthetic ERP resistivity stations, and restores noisy EM tensors so their QC passes.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/earthai-tech/watex",
+    "sha": "e862fec4e6b90e2ae8784f4619cab87bded18229",
+    "file_url": "https://cdn.jsdelivr.net/gh/earthai-tech/watex@e862fec4e6b90e2ae8784f4619cab87bded18229/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 17,
+    "size_mb": 142,
+    "created_at": "2021-05-18T03:31:40Z",
+    "last_commit_at": "2025-02-25T12:58:17Z",
+    "releases": 22,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.3",
+      "at": "2024-03-14T05:17:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-25T12:58:17Z"
+}

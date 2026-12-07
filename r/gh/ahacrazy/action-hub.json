@@ -1,0 +1,64 @@
+{
+  "id": "gh:ahacrazy/action-hub",
+  "kind": "repo",
+  "url": "https://github.com/AhaCrazy/action-hub",
+  "title": "action-hub",
+  "why": "Keeps reusable prompt actions in a palette inside the agent client, with skills exported as zip bundles.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AhaCrazy/action-hub",
+    "sha": "bf28b02534e3da4269269dd9f1f2e2cb3b2246db",
+    "file_url": "https://cdn.jsdelivr.net/gh/AhaCrazy/action-hub@bf28b02534e3da4269269dd9f1f2e2cb3b2246db/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 4,
+    "created_at": "2026-10-27T02:47:58Z",
+    "last_commit_at": "2026-11-13T03:19:40Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-10-29T03:05:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-13T03:19:40Z"
+}

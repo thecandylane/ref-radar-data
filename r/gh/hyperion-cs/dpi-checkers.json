@@ -1,0 +1,58 @@
+{
+  "id": "gh:hyperion-cs/dpi-checkers",
+  "kind": "repo",
+  "url": "https://github.com/hyperion-cs/dpi-checkers",
+  "title": "dpi-checkers",
+  "why": "Go terminal tool that tests whether connections are blocked by DPI, running checks against hosts and DNS providers.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hyperion-cs/dpi-checkers",
+    "sha": "9bd3d28e12e5bd859a3d149123aaee5211acaa87",
+    "file_url": "https://cdn.jsdelivr.net/gh/hyperion-cs/dpi-checkers@9bd3d28e12e5bd859a3d149123aaee5211acaa87/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2115,
+    "size_mb": 15,
+    "created_at": "2025-06-30T08:06:34Z",
+    "last_commit_at": "2026-12-01T18:42:19Z",
+    "releases": 16,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "dpich-v0.15.0",
+      "at": "2026-12-01T13:50:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T18:42:19Z"
+}

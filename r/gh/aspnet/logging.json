@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2d2f31968229eddb57b6ba3d34696ef366a6c71b"
+  },
+  "id": "gh:aspnet/logging",
+  "kind": "repo",
+  "url": "https://github.com/aspnet/Logging",
+  "title": "Logging",
+  "why": "Archived C# logging abstractions, with community providers for Serilog, NLog and Sentry; new work has moved to the Extensions repo.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aspnet/Logging",
+    "sha": "2d2f31968229eddb57b6ba3d34696ef366a6c71b",
+    "file_url": "https://cdn.jsdelivr.net/gh/aspnet/Logging@2d2f31968229eddb57b6ba3d34696ef366a6c71b/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "Apache-2.0",
+    "stars": 499,
+    "size_mb": 2,
+    "created_at": "2014-01-12T04:46:28Z",
+    "last_commit_at": "2018-11-07T00:45:26Z",
+    "releases": 18,
+    "tags": 33,
+    "archived": true,
+    "release": {
+      "tag": "rel/2.0.0",
+      "at": "2017-08-14T13:04:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-11-07T00:45:26Z"
+}

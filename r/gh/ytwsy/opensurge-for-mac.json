@@ -1,0 +1,72 @@
+{
+  "id": "gh:ytwsy/opensurge-for-mac",
+  "kind": "repo",
+  "url": "https://github.com/YTwsy/OpenSurge-for-Mac",
+  "title": "OpenSurge-for-Mac",
+  "why": "Drives an open-mihomo-gateway proxy from a Wails desktop app, showing traffic, proxy health and LAN access settings.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "infra/networking",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/YTwsy/OpenSurge-for-Mac",
+    "sha": "a05aa1f2c3cae45578991f2f912d049a0f36e17e",
+    "file_url": "https://cdn.jsdelivr.net/gh/YTwsy/OpenSurge-for-Mac@a05aa1f2c3cae45578991f2f912d049a0f36e17e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 3047,
+    "size_mb": 23,
+    "created_at": "2026-06-29T15:41:44Z",
+    "last_commit_at": "2026-11-04T15:14:17Z",
+    "releases": 32,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.3",
+      "at": "2026-11-04T14:58:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T15:14:17Z"
+}

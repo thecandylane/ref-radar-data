@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a8336c1d1e3dd1a981500dae8ef9eb42066de95f"
+  },
+  "id": "gh:kingtoolbox/windterm",
+  "kind": "repo",
+  "url": "https://github.com/kingToolbox/WindTerm",
+  "title": "WindTerm",
+  "why": "Connects over SSH, Telnet or serial and runs SFTP, tmux and X11 forwarding in one terminal, with auto login and session logging.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "infra/networking"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kingToolbox/WindTerm",
+    "sha": "a8336c1d1e3dd1a981500dae8ef9eb42066de95f",
+    "file_url": "https://cdn.jsdelivr.net/gh/kingToolbox/WindTerm@a8336c1d1e3dd1a981500dae8ef9eb42066de95f/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 32837,
+    "size_mb": 18,
+    "created_at": "2019-10-09T19:56:09Z",
+    "last_commit_at": "2025-02-10T20:26:46Z",
+    "releases": 32,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "2.7.0",
+      "at": "2025-03-11T19:12:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-10T20:26:46Z"
+}

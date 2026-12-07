@@ -1,0 +1,64 @@
+{
+  "id": "gh:prometheus-community/prometheus-elector",
+  "kind": "repo",
+  "url": "https://github.com/prometheus-community/prometheus-elector",
+  "title": "prometheus-elector",
+  "why": "Runs leader election for Prometheus pairs, so only the elected instance notifies, with HTTP health checks gating its status.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/prometheus-community/prometheus-elector",
+    "sha": "df5be51ccfd52f319cfaabfd1a50e3ec0118e6b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/prometheus-community/prometheus-elector@df5be51ccfd52f319cfaabfd1a50e3ec0118e6b4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 31,
+    "size_mb": 0,
+    "created_at": "2022-11-29T14:41:51Z",
+    "last_commit_at": "2026-11-26T12:50:35Z",
+    "releases": 12,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.6",
+      "at": "2024-10-01T15:30:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-26T12:50:35Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:zdennis/activerecord-import",
+  "kind": "repo",
+  "url": "https://github.com/zdennis/activerecord-import",
+  "title": "activerecord-import",
+  "why": "Pushes ActiveRecord records into the database in batches, following associations so 100 publishers with 10K books need only 3 insert statements.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.markdown",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zdennis/activerecord-import",
+    "sha": "ed0cdadf80c84d73314a4788cc4db3bd14e27127",
+    "file_url": "https://cdn.jsdelivr.net/gh/zdennis/activerecord-import@ed0cdadf80c84d73314a4788cc4db3bd14e27127/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 4150,
+    "size_mb": 5,
+    "created_at": "2010-03-12T05:06:53Z",
+    "last_commit_at": "2026-10-26T20:42:56Z",
+    "releases": 0,
+    "tags": 84,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-26T20:42:56Z"
+}

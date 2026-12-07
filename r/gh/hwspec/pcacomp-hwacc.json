@@ -1,0 +1,59 @@
+{
+  "id": "gh:hwspec/pcacomp-hwacc",
+  "kind": "repo",
+  "url": "https://github.com/hwspec/pcacomp-hwacc",
+  "title": "pcacomp-hwacc",
+  "why": "Generates Verilog for a PCA compression block written in Scala, and Python scripts that measure its error at fp16 scaling.",
+  "keys": {
+    "races": [
+      "engineering/hdl"
+    ],
+    "lanes": [
+      "engineering/hdl"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hwspec/pcacomp-hwacc",
+    "sha": "feabce75f25cf0ebb7b02bea7be42981719dcd5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/hwspec/pcacomp-hwacc@feabce75f25cf0ebb7b02bea7be42981719dcd5b/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-01-08T23:10:45Z",
+    "last_commit_at": "2026-11-26T02:51:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-26T02:51:39Z"
+}

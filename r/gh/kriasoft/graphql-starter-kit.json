@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d35106349570002a771d70f7187c5030dd2bd7fe"
+  },
+  "id": "gh:kriasoft/graphql-starter-kit",
+  "kind": "repo",
+  "url": "https://github.com/kriasoft/graphql-starter-kit",
+  "title": "graphql-starter-kit",
+  "why": "Yarn workspaces monorepo with a GraphQL Yoga and Pothos server, Postgres migrations and Terraform config in one clone.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "dev-tools/build",
+      "infra/iac"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "dev-tools/build",
+      "infra/iac"
+    ],
+    "capabilities": [
+      "dev-tools/build/monorepo-tools"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kriasoft/graphql-starter-kit",
+    "sha": "d35106349570002a771d70f7187c5030dd2bd7fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/kriasoft/graphql-starter-kit@d35106349570002a771d70f7187c5030dd2bd7fe/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3964,
+    "size_mb": 151,
+    "created_at": "2016-09-30T13:14:17Z",
+    "last_commit_at": "2024-11-10T20:45:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-11-10T20:45:44Z"
+}

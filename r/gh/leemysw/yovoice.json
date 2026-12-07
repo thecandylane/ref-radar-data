@@ -1,0 +1,71 @@
+{
+  "id": "gh:leemysw/yovoice",
+  "kind": "repo",
+  "url": "https://github.com/leemysw/yovoice",
+  "title": "yovoice",
+  "why": "Speech studio that voices EPUB books and scripts with a voice per character, driving Kokoro, XTTS and CosyVoice controls in one place.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/speech",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech",
+      "media/speech/voice-cloning",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/leemysw/yovoice",
+    "sha": "adca8619fd5670e0698958fe4151ab4ad6765430",
+    "file_url": "https://cdn.jsdelivr.net/gh/leemysw/yovoice@adca8619fd5670e0698958fe4151ab4ad6765430/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 2487,
+    "size_mb": 27,
+    "created_at": "2026-09-15T15:18:35Z",
+    "last_commit_at": "2026-12-07T08:59:37Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.0",
+      "at": "2026-12-01T13:46:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

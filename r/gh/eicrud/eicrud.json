@@ -1,0 +1,58 @@
+{
+  "id": "gh:eicrud/eicrud",
+  "kind": "repo",
+  "url": "https://github.com/eicrud/eicrud",
+  "title": "eicrud",
+  "why": "Turns each entity class into a CRUD service, with CASL rules deciding which users may read or write it, so no controllers get hand-written.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eicrud/eicrud",
+    "sha": "68dafce500a85227b996d8fcab466d7a0c88809e",
+    "file_url": "https://cdn.jsdelivr.net/gh/eicrud/eicrud@68dafce500a85227b996d8fcab466d7a0c88809e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 807,
+    "size_mb": 2,
+    "created_at": "2024-04-07T10:34:51Z",
+    "last_commit_at": "2025-10-29T18:16:28Z",
+    "releases": 25,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.8",
+      "at": "2025-10-29T19:20:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-10-29T18:16:28Z"
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d65ac508eb56d454d565d7a53df35fa4d5403720"
+  },
+  "id": "gh:lizongying/my-tv",
+  "kind": "repo",
+  "url": "https://github.com/lizongying/my-tv",
+  "title": "my-tv",
+  "why": "Gives a TV live channel player you install with adb install of its apk, for TVs with ADB enabled.",
+  "keys": {
+    "races": [
+      "media/video",
+      "mobile/android"
+    ],
+    "lanes": [
+      "media/video",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lizongying/my-tv",
+    "sha": "d65ac508eb56d454d565d7a53df35fa4d5403720",
+    "file_url": "https://cdn.jsdelivr.net/gh/lizongying/my-tv@d65ac508eb56d454d565d7a53df35fa4d5403720/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 31966,
+    "size_mb": 71,
+    "created_at": "2023-12-04T12:18:39Z",
+    "last_commit_at": "2024-05-31T04:27:23Z",
+    "releases": 72,
+    "tags": 116,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.8",
+      "at": "2024-06-20T06:24:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-05-31T04:27:23Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:ecmwf/cfgrib",
+  "kind": "repo",
+  "url": "https://github.com/ecmwf/cfgrib",
+  "title": "cfgrib",
+  "why": "Reads GRIB files into xarray datasets with CF-style coordinates and unit conversion, so each forecast field loads with its time axes.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/serialization"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ecmwf/cfgrib",
+    "sha": "781054d49b1496000e26428349502c50ab37325f",
+    "file_url": "https://cdn.jsdelivr.net/gh/ecmwf/cfgrib@781054d49b1496000e26428349502c50ab37325f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 466,
+    "size_mb": 10,
+    "created_at": "2018-07-16T08:34:34Z",
+    "last_commit_at": "2026-12-02T21:00:40Z",
+    "releases": 2,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "0.9.14.0",
+      "at": "2024-07-22T07:25:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T21:00:40Z"
+}

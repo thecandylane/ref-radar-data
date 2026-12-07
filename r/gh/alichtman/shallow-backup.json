@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:70e0afd562c564a1125bb34aa99fe94c875551f2"
+  },
+  "id": "gh:alichtman/shallow-backup",
+  "kind": "repo",
+  "url": "https://github.com/alichtman/shallow-backup",
+  "title": "shallow-backup",
+  "why": "Backs up dotfiles, app configs, package lists and fonts into a git repo, and reinstalls them on a new machine.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "data/storage",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alichtman/shallow-backup",
+    "sha": "70e0afd562c564a1125bb34aa99fe94c875551f2",
+    "file_url": "https://cdn.jsdelivr.net/gh/alichtman/shallow-backup@70e0afd562c564a1125bb34aa99fe94c875551f2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1340,
+    "size_mb": 9,
+    "created_at": "2018-03-25T07:59:19Z",
+    "last_commit_at": "2026-10-27T01:19:19Z",
+    "releases": 31,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v6.6",
+      "at": "2026-03-21T11:43:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-27T01:19:19Z"
+}

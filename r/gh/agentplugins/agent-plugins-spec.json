@@ -1,0 +1,60 @@
+{
+  "id": "gh:agentplugins/agent-plugins-spec",
+  "kind": "repo",
+  "url": "https://github.com/agentplugins/agent-plugins-spec",
+  "title": "agent-plugins-spec",
+  "why": "Plugin manifest spec bundling Agent Skills and MCP servers into one portable package, with a plugin.json and a 1.1.0 draft adding hooks.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agentplugins/agent-plugins-spec",
+    "sha": "68f7a78ff1fe9f6702832a286ceb378667224169",
+    "file_url": "https://cdn.jsdelivr.net/gh/agentplugins/agent-plugins-spec@68f7a78ff1fe9f6702832a286ceb378667224169/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 1502,
+    "size_mb": 0,
+    "created_at": "2026-04-03T02:21:18Z",
+    "last_commit_at": "2026-12-05T00:30:20Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-05T00:30:20Z"
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1328feb5871448c8fa3d0e45b3bbc87e7c1d458a"
+  },
+  "id": "gh:duixcom/duix-avatar",
+  "kind": "repo",
+  "url": "https://github.com/duixcom/Duix-Avatar",
+  "title": "Duix-Avatar",
+  "why": "Clones a face and voice from recorded video, then drives the avatar with text or speech, all offline on a Windows machine with an NVIDIA GPU.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/tools"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/duixcom/Duix-Avatar",
+    "sha": "1328feb5871448c8fa3d0e45b3bbc87e7c1d458a",
+    "file_url": "https://raw.githubusercontent.com/duixcom/Duix-Avatar/1328feb5871448c8fa3d0e45b3bbc87e7c1d458a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 16646,
+    "size_mb": 97,
+    "created_at": "2024-12-24T03:00:26Z",
+    "last_commit_at": "2026-04-21T07:06:08Z",
+    "releases": 2,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.6",
+      "at": "2025-09-28T09:47:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-21T07:06:08Z"
+}

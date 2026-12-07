@@ -1,0 +1,57 @@
+{
+  "id": "gh:stepancheg/rust-protobuf",
+  "kind": "repo",
+  "url": "https://github.com/stepancheg/rust-protobuf",
+  "title": "rust-protobuf",
+  "why": "End-of-life Rust protobuf library; its successor is the official protobuf 4 implementation, so new code should follow that instead.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stepancheg/rust-protobuf",
+    "sha": "0118c79e51c8d54ac40deb8b82631ddef81fb00e",
+    "file_url": "https://cdn.jsdelivr.net/gh/stepancheg/rust-protobuf@0118c79e51c8d54ac40deb8b82631ddef81fb00e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2968,
+    "size_mb": 54,
+    "created_at": "2013-07-28T22:12:52Z",
+    "last_commit_at": "2025-09-21T22:00:37Z",
+    "releases": 0,
+    "tags": 116,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-09-21T22:00:37Z"
+}
