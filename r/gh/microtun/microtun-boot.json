@@ -1,0 +1,60 @@
+{
+  "id": "gh:microtun/microtun-boot",
+  "kind": "repo",
+  "url": "https://github.com/microtun/microtun-boot",
+  "title": "microtun-boot",
+  "why": "Boots and upgrades firmware on esp32c3, esp32c6 and rp235x chips, checking each image's signature and security counter before it runs.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microtun/microtun-boot",
+    "sha": "88ae873318af1a8fd6b2207ed2fd94f837b13b8f",
+    "file_url": "https://cdn.jsdelivr.net/gh/microtun/microtun-boot@88ae873318af1a8fd6b2207ed2fd94f837b13b8f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 59,
+    "size_mb": 4,
+    "created_at": "2026-11-23T15:06:56Z",
+    "last_commit_at": "2026-12-06T12:12:59Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.0",
+      "at": "2026-12-05T14:53:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gh:eilamshapira/lighttar",
+  "kind": "repo",
+  "url": "https://github.com/eilamshapira/LightTAR",
+  "title": "LightTAR",
+  "why": "Encodes text and image columns of a table with model layers, then shrinks them with a frozen PCA step before the fit.",
+  "keys": {
+    "races": [
+      "ml/embeddings",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/embeddings",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eilamshapira/LightTAR",
+    "sha": "7c0c54146029df16e9b45e25f8ac1c60625d96d7",
+    "file_url": "https://cdn.jsdelivr.net/gh/eilamshapira/LightTAR@7c0c54146029df16e9b45e25f8ac1c60625d96d7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4,
+    "size_mb": 0,
+    "created_at": "2026-11-07T12:57:26Z",
+    "last_commit_at": "2026-12-04T22:08:21Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.17600",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

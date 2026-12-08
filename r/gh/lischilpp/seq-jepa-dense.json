@@ -1,0 +1,69 @@
+{
+  "id": "gh:lischilpp/seq-jepa-dense",
+  "kind": "repo",
+  "url": "https://github.com/lischilpp/seq-jepa-dense",
+  "title": "seq-jepa-dense",
+  "why": "Pretrains a resnet18 encoder on sampled image crops, then scores it with linear accuracy, hit rate and UMAP plots.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lischilpp/seq-jepa-dense",
+    "sha": "9b59f22aa44a52933dd7c87792d59509703d58b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/lischilpp/seq-jepa-dense@9b59f22aa44a52933dd7c87792d59509703d58b4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-11-06T20:45:02Z",
+    "last_commit_at": "2026-11-09T11:03:42Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-09T11:03:42Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.05651",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d08ddc2860aa95ba8e301343a30837f157977cba"
+  },
+  "id": "gh:htacg/tidy-html5",
+  "kind": "repo",
+  "url": "https://github.com/htacg/tidy-html5",
+  "title": "tidy-html5",
+  "why": "Fixes malformed HTML through LibTidy, a C library whose changes must pass regression tests, with localized messages.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/htacg/tidy-html5",
+    "sha": "d08ddc2860aa95ba8e301343a30837f157977cba",
+    "file_url": "https://cdn.jsdelivr.net/gh/htacg/tidy-html5@d08ddc2860aa95ba8e301343a30837f157977cba/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 2846,
+    "size_mb": 6,
+    "created_at": "2011-11-17T07:11:35Z",
+    "last_commit_at": "2022-01-25T15:17:15Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "5.8.0",
+      "at": "2021-07-16T23:56:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-01-25T15:17:15Z"
+}

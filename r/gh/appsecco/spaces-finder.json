@@ -1,0 +1,54 @@
+{
+  "id": "gh:appsecco/spaces-finder",
+  "kind": "repo",
+  "url": "https://github.com/appsecco/spaces-finder",
+  "title": "spaces-finder",
+  "why": "Enumerates public storage buckets and downloads interesting files from them, locking directories so none is fetched twice.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/appsecco/spaces-finder",
+    "sha": "0532ef25e4d05562bbf67193e97f24663cdcb872",
+    "file_url": "https://cdn.jsdelivr.net/gh/appsecco/spaces-finder@0532ef25e4d05562bbf67193e97f24663cdcb872/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 156,
+    "size_mb": 0,
+    "created_at": "2017-10-03T08:09:04Z",
+    "last_commit_at": "2020-01-21T05:15:15Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
