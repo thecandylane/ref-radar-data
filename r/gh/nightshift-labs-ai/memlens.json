@@ -1,0 +1,60 @@
+{
+  "id": "gh:nightshift-labs-ai/memlens",
+  "kind": "repo",
+  "url": "https://github.com/nightshift-labs-ai/memlens",
+  "title": "memlens",
+  "why": "Converts a Linux kernel memory image into an ELF file with its symbols, so Volatility plugins can scan kernel hooks.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "systems/os"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nightshift-labs-ai/memlens",
+    "sha": "3e07dc6bc9287e7cda4ec1d63d216d5ab2ec7770",
+    "file_url": "https://cdn.jsdelivr.net/gh/nightshift-labs-ai/memlens@3e07dc6bc9287e7cda4ec1d63d216d5ab2ec7770/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 2,
+    "created_at": "2026-11-09T00:33:49Z",
+    "last_commit_at": "2026-11-18T14:52:22Z",
+    "releases": 34,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.32",
+      "at": "2026-11-20T00:04:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-18T14:52:22Z"
+}

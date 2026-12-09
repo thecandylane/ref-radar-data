@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2cbd349a3bbac4657bde887b9493750cdd05bcf2"
+  },
+  "id": "gh:mrkamel/heartbeat",
+  "kind": "repo",
+  "url": "https://github.com/mrkamel/heartbeat",
+  "title": "heartbeat",
+  "why": "Pings your Hetzner Failover IP every 30 seconds and moves it to the next server in your list when the active one stops answering.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mrkamel/heartbeat",
+    "sha": "2cbd349a3bbac4657bde887b9493750cdd05bcf2",
+    "file_url": "https://cdn.jsdelivr.net/gh/mrkamel/heartbeat@2cbd349a3bbac4657bde887b9493750cdd05bcf2/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "none",
+    "stars": 53,
+    "size_mb": 0,
+    "created_at": "2012-07-18T10:50:00Z",
+    "last_commit_at": "2021-06-14T06:33:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-06-14T06:33:45Z"
+}

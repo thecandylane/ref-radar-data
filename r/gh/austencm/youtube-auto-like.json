@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f66ff045fb01dae9e423e07a9eaea626a693d1ea"
+  },
+  "id": "gh:austencm/youtube-auto-like",
+  "kind": "repo",
+  "url": "https://github.com/austencm/youtube-auto-like",
+  "title": "youtube-auto-like",
+  "why": "Likes every new video from your subscribed channels on YouTube, so you never forget to like one.",
+  "keys": {
+    "races": [
+      "media/video",
+      "web/browsers"
+    ],
+    "lanes": [
+      "media/video",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/austencm/youtube-auto-like",
+    "sha": "f66ff045fb01dae9e423e07a9eaea626a693d1ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/austencm/youtube-auto-like@f66ff045fb01dae9e423e07a9eaea626a693d1ea/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 175,
+    "size_mb": 11,
+    "created_at": "2016-07-03T22:21:45Z",
+    "last_commit_at": "2023-12-29T07:21:09Z",
+    "releases": 15,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.1",
+      "at": "2023-12-29T07:48:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-12-29T07:21:09Z"
+}

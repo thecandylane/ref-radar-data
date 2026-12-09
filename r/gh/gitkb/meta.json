@@ -1,0 +1,64 @@
+{
+  "id": "gh:gitkb/meta",
+  "kind": "repo",
+  "url": "https://github.com/gitkb/meta",
+  "title": "meta",
+  "why": "Runs one command across many git repos in a workspace, ordered by dependency graph, with worktree checkouts and a Claude skill installer.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "dev-tools/build",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "dev-tools/build",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "dev-tools/build/monorepo-tools"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gitkb/meta",
+    "sha": "5a3022e3a4e10fd8801dd81d9eb2a52a51628393",
+    "file_url": "https://cdn.jsdelivr.net/gh/gitkb/meta@5a3022e3a4e10fd8801dd81d9eb2a52a51628393/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2334,
+    "size_mb": 8,
+    "created_at": "2016-12-14T00:06:35Z",
+    "last_commit_at": "2026-12-07T23:27:06Z",
+    "releases": 79,
+    "tags": 87,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2026-12-03T04:23:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T23:27:06Z"
+}

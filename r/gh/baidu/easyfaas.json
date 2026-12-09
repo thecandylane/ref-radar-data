@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d691e2b79fc89eeabf2b148346e48e1a198ed433"
+  },
+  "id": "gh:baidu/easyfaas",
+  "kind": "repo",
+  "url": "https://github.com/baidu/EasyFaaS",
+  "title": "EasyFaaS",
+  "why": "Runs functions on bare Linux without forcing Docker or Kubernetes, and each Pod stays stateless and manages itself.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/baidu/EasyFaaS",
+    "sha": "d691e2b79fc89eeabf2b148346e48e1a198ed433",
+    "file_url": "https://cdn.jsdelivr.net/gh/baidu/EasyFaaS@d691e2b79fc89eeabf2b148346e48e1a198ed433/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 609,
+    "size_mb": 1,
+    "created_at": "2021-04-06T13:33:45Z",
+    "last_commit_at": "2022-10-20T01:50:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-10-20T01:50:33Z"
+}

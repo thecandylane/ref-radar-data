@@ -1,0 +1,64 @@
+{
+  "id": "gh:xlch88/youtubetweak",
+  "kind": "repo",
+  "url": "https://github.com/xlch88/YouTubeTweak",
+  "title": "YouTubeTweak",
+  "why": "Adds controls for playback speed, zoom, volume boost and quality lock to YouTube pages, with a Safari build as well.",
+  "keys": {
+    "races": [
+      "media/video",
+      "web/browsers"
+    ],
+    "lanes": [
+      "media/video",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xlch88/YouTubeTweak",
+    "sha": "3615afe83054f5bb30241c6d7ecd886d655fafd7",
+    "file_url": "https://cdn.jsdelivr.net/gh/xlch88/YouTubeTweak@3615afe83054f5bb30241c6d7ecd886d655fafd7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 425,
+    "size_mb": 7,
+    "created_at": "2025-05-19T01:54:14Z",
+    "last_commit_at": "2026-12-01T13:54:17Z",
+    "releases": 23,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2026-11-23T10:19:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T13:54:17Z"
+}

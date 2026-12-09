@@ -1,0 +1,69 @@
+{
+  "id": "gh:xtu-pr-lab/dmva-gs",
+  "kind": "repo",
+  "url": "https://github.com/XTU-PR-LAB/DMVA-GS",
+  "title": "DMVA-GS",
+  "why": "Trains Gaussian splats from posed views, then renders wobble and interpolation videos and exports a PLY file.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "games/graphics"
+    ],
+    "lanes": [
+      "ml/vision",
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/XTU-PR-LAB/DMVA-GS",
+    "sha": "6c6b9ddd9a9fb386c26d441a1a22a11b5936a16f",
+    "file_url": "https://cdn.jsdelivr.net/gh/XTU-PR-LAB/DMVA-GS@6c6b9ddd9a9fb386c26d441a1a22a11b5936a16f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-09-27T08:12:29Z",
+    "last_commit_at": "2026-09-27T08:15:13Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-27T08:15:13Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.10864",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

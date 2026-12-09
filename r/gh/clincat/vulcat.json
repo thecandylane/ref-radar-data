@@ -1,0 +1,72 @@
+{
+  "id": "gh:clincat/vulcat",
+  "kind": "repo",
+  "url": "https://github.com/CLincat/vulcat",
+  "title": "vulcat",
+  "why": "Scans a target with a plugin library of payloads for Apache, Drupal, Elasticsearch and other products, with HTML and JSON output.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "cyber/offensive"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CLincat/vulcat",
+    "sha": "4ac98801f331920dd8c0840b8332164176edcab8",
+    "file_url": "https://cdn.jsdelivr.net/gh/CLincat/vulcat@4ac98801f331920dd8c0840b8332164176edcab8/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 133,
+    "size_mb": 3,
+    "created_at": "2022-04-10T13:14:02Z",
+    "last_commit_at": "2026-04-14T14:44:04Z",
+    "releases": 22,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2023-03-15T12:21:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-12-08T15:58:26.326Z"
+  }
+}

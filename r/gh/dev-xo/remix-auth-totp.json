@@ -1,0 +1,65 @@
+{
+  "id": "gh:dev-xo/remix-auth-totp",
+  "kind": "repo",
+  "url": "https://github.com/dev-xo/remix-auth-totp",
+  "title": "remix-auth-totp",
+  "why": "Adds email one-time codes and sign-in links to Remix login, keeping the pending TOTP in a cookie.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dev-xo/remix-auth-totp",
+    "sha": "40d5885e77b327054eb8068760a1133ef791d553",
+    "file_url": "https://cdn.jsdelivr.net/gh/dev-xo/remix-auth-totp@40d5885e77b327054eb8068760a1133ef791d553/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 478,
+    "size_mb": 0,
+    "created_at": "2023-01-22T12:38:54Z",
+    "last_commit_at": "2026-12-07T00:03:58Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v5.0.0",
+      "at": "2026-12-07T00:13:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

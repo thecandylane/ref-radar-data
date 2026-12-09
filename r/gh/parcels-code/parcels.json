@@ -1,0 +1,62 @@
+{
+  "id": "gh:parcels-code/parcels",
+  "kind": "repo",
+  "url": "https://github.com/Parcels-code/Parcels",
+  "title": "Parcels",
+  "why": "Moves particles through gridded flow fields with user kernels, reading netCDF4 and zarr data and writing particle output files.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Parcels-code/Parcels",
+    "sha": "855d4c57569ae860aea1525a42639114c49758a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/Parcels-code/Parcels@855d4c57569ae860aea1525a42639114c49758a2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 378,
+    "size_mb": 160,
+    "created_at": "2015-09-29T09:43:00Z",
+    "last_commit_at": "2026-12-08T07:19:42Z",
+    "releases": 44,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.4",
+      "at": "2026-12-04T08:34:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

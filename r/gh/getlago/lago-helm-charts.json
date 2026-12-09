@@ -1,0 +1,59 @@
+{
+  "id": "gh:getlago/lago-helm-charts",
+  "kind": "repo",
+  "url": "https://github.com/getlago/lago-helm-charts",
+  "title": "lago-helm-charts",
+  "why": "Helm charts for the Lago billing stack on Kubernetes, with a release script that packages the charts and pushes them to OCI.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "finance/billing"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "finance/billing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getlago/lago-helm-charts",
+    "sha": "bec6c0e83b3b159cc8d9ece8957db0df562840e7",
+    "file_url": "https://cdn.jsdelivr.net/gh/getlago/lago-helm-charts@bec6c0e83b3b159cc8d9ece8957db0df562840e7/{path}"
+  },
+  "facts": {
+    "lang": "Go Template",
+    "license": "MIT",
+    "stars": 52,
+    "size_mb": 6,
+    "created_at": "2023-02-20T09:59:37Z",
+    "last_commit_at": "2026-12-08T14:34:18Z",
+    "releases": 99,
+    "tags": 106,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.0",
+      "at": "2026-12-08T14:34:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

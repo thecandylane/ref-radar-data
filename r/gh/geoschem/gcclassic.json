@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d25e74367c95e0bec0f3a4ee803d359ae80cc32a"
+  },
+  "id": "gh:geoschem/gcclassic",
+  "kind": "repo",
+  "url": "https://github.com/geoschem/GCClassic",
+  "title": "GCClassic",
+  "why": "Release script that changes version numbers and a Sphinx docs config that formats labels and web references for this model.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "dev-tools/docs"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "dev-tools/docs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/geoschem/GCClassic",
+    "sha": "d25e74367c95e0bec0f3a4ee803d359ae80cc32a",
+    "file_url": "https://cdn.jsdelivr.net/gh/geoschem/GCClassic@d25e74367c95e0bec0f3a4ee803d359ae80cc32a/{path}"
+  },
+  "facts": {
+    "lang": "CMake",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "size_mb": 3,
+    "created_at": "2020-03-05T21:57:24Z",
+    "last_commit_at": "2026-12-07T19:47:00Z",
+    "releases": 48,
+    "tags": 305,
+    "archived": false,
+    "release": {
+      "tag": "14.8.1",
+      "at": "2026-12-08T19:29:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

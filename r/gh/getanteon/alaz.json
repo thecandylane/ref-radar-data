@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:828b997f7b9e956e411e7480ed727f7d1594ade2"
+  },
+  "id": "gh:getanteon/alaz",
+  "kind": "repo",
+  "url": "https://github.com/getanteon/alaz",
+  "title": "alaz",
+  "why": "Runs as a DaemonSet and builds a service map from eBPF traffic, with no sidecars or code changes.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getanteon/alaz",
+    "sha": "828b997f7b9e956e411e7480ed727f7d1594ade2",
+    "file_url": "https://cdn.jsdelivr.net/gh/getanteon/alaz@828b997f7b9e956e411e7480ed727f7d1594ade2/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "AGPL-3.0",
+    "stars": 708,
+    "size_mb": 7,
+    "created_at": "2023-05-18T16:36:02Z",
+    "last_commit_at": "2024-10-02T22:23:34Z",
+    "releases": 37,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.3",
+      "at": "2024-08-08T09:17:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-02T22:23:34Z"
+}

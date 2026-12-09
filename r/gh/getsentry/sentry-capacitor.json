@@ -1,0 +1,64 @@
+{
+  "id": "gh:getsentry/sentry-capacitor",
+  "kind": "repo",
+  "url": "https://github.com/getsentry/sentry-capacitor",
+  "title": "sentry-capacitor",
+  "why": "Sentry SDK for Capacitor apps that reports native crashes and logs from iOS and Android, plus HTTP request tracing.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "infra/observability",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getsentry/sentry-capacitor",
+    "sha": "44e20b6c96dc083a3394d62032f810be71c3afa8",
+    "file_url": "https://cdn.jsdelivr.net/gh/getsentry/sentry-capacitor@44e20b6c96dc083a3394d62032f810be71c3afa8/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 148,
+    "size_mb": 18,
+    "created_at": "2020-10-26T14:20:09Z",
+    "last_commit_at": "2026-11-25T12:29:28Z",
+    "releases": 74,
+    "tags": 74,
+    "archived": false,
+    "release": {
+      "tag": "4.6.0",
+      "at": "2026-11-13T13:53:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T12:29:28Z"
+}

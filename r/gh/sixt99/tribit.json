@@ -1,0 +1,70 @@
+{
+  "id": "gh:sixt99/tribit",
+  "kind": "repo",
+  "url": "https://github.com/sixt99/TriBIT",
+  "title": "TriBIT",
+  "why": "Counts triangles in matrices read from mtx files on one or several GPUs, with benchmark scripts for scalability runs.",
+  "keys": {
+    "races": [
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sixt99/TriBIT",
+    "sha": "ec747b7d2116200452180c55868cb85620085cb6",
+    "file_url": "https://cdn.jsdelivr.net/gh/sixt99/TriBIT@ec747b7d2116200452180c55868cb85620085cb6/{path}"
+  },
+  "facts": {
+    "lang": "Cuda",
+    "license": "none",
+    "stars": 2,
+    "size_mb": 22,
+    "created_at": "2026-07-09T17:07:12Z",
+    "last_commit_at": "2026-09-10T18:15:32Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-08-07T15:15:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-10T18:15:32Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.11591",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

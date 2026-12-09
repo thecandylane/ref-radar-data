@@ -1,0 +1,65 @@
+{
+  "id": "gh:rfquack/rfquack",
+  "kind": "repo",
+  "url": "https://github.com/rfquack/RFQuack",
+  "title": "RFQuack",
+  "why": "Sniffs and transmits over-the-air signals from CC1101, nRF24L01 and RF69 modules on ESP32 or Teensy boards, driven by a Python shell.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rfquack/RFQuack",
+    "sha": "3a868dfb66beb154438fd7a0bff1396bad530eb0",
+    "file_url": "https://cdn.jsdelivr.net/gh/rfquack/RFQuack@3a868dfb66beb154438fd7a0bff1396bad530eb0/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 354,
+    "size_mb": 41,
+    "created_at": "2020-03-03T14:21:28Z",
+    "last_commit_at": "2024-11-02T16:31:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-11-02T16:31:49Z"
+}

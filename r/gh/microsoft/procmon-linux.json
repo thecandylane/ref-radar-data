@@ -1,0 +1,66 @@
+{
+  "id": "gh:microsoft/procmon-linux",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/ProcMon-Linux",
+  "title": "ProcMon-Linux",
+  "why": "Traces Linux process events through eBPF and stores them in sqlite3, with a live screen view or a headless mode.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "dev-tools/debugging",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "infra/observability",
+      "dev-tools/debugging",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/ProcMon-Linux",
+    "sha": "dad42e7c646e4d2f5d3601d4d0d824d445166c82",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/ProcMon-Linux@dad42e7c646e4d2f5d3601d4d0d824d445166c82/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 4782,
+    "size_mb": 7,
+    "created_at": "2020-07-10T22:58:07Z",
+    "last_commit_at": "2026-11-04T14:12:00Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "2.3.0",
+      "at": "2026-11-06T18:40:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T14:12:00Z"
+}

@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:891b4530db8f5db2beeb44b42665999ab802799f"
+  },
+  "id": "gh:appleboy/gorush",
+  "kind": "repo",
+  "url": "https://github.com/appleboy/gorush",
+  "title": "gorush",
+  "why": "Go push server that takes one JSON request and forwards it to APNS, FCM and HMS, with worker queues and Prometheus metrics.",
+  "keys": {
+    "races": [
+      "mobile/app-backends",
+      "mobile/ios",
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/app-backends",
+      "mobile/ios",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/appleboy/gorush",
+    "sha": "891b4530db8f5db2beeb44b42665999ab802799f",
+    "file_url": "https://cdn.jsdelivr.net/gh/appleboy/gorush@891b4530db8f5db2beeb44b42665999ab802799f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 8806,
+    "size_mb": 6,
+    "created_at": "2016-03-22T07:15:20Z",
+    "last_commit_at": "2026-07-25T05:23:50Z",
+    "releases": 58,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v1.22.0",
+      "at": "2026-07-25T04:40:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-25T05:23:50Z"
+}

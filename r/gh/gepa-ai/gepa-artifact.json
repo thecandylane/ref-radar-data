@@ -1,0 +1,59 @@
+{
+  "id": "gh:gepa-ai/gepa-artifact",
+  "kind": "repo",
+  "url": "https://github.com/gepa-ai/gepa-artifact",
+  "title": "gepa-artifact",
+  "why": "Reproduces GEPA experiments that evolve prompts by reflection, with launch commands generated for each benchmark and optimizer.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "sci/optimization"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "sci/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/prompt-optimization"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gepa-ai/gepa-artifact",
+    "sha": "cbefbc1aa0f43dd39874ec4bf42211365dbda42e",
+    "file_url": "https://cdn.jsdelivr.net/gh/gepa-ai/gepa-artifact@cbefbc1aa0f43dd39874ec4bf42211365dbda42e/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 40,
+    "size_mb": 20,
+    "created_at": "2025-08-04T22:31:38Z",
+    "last_commit_at": "2026-02-08T04:42:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-08T04:42:27Z"
+}

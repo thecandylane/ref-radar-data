@@ -1,0 +1,62 @@
+{
+  "id": "gh:jarun/nnn",
+  "kind": "repo",
+  "url": "https://github.com/jarun/nnn",
+  "title": "nnn",
+  "why": "Batch renames files and analyzes disk usage from a terminal, with a 1-column mode for smaller terminals and plugins for live previews.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jarun/nnn",
+    "sha": "3af6a5c5f4b54c91b18f2cdb4f43b2bb3f0c1949",
+    "file_url": "https://cdn.jsdelivr.net/gh/jarun/nnn@3af6a5c5f4b54c91b18f2cdb4f43b2bb3f0c1949/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-2-Clause",
+    "stars": 22169,
+    "size_mb": 7,
+    "created_at": "2016-08-20T14:10:14Z",
+    "last_commit_at": "2026-12-07T12:11:54Z",
+    "releases": 44,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v5.3",
+      "at": "2026-08-15T14:12:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T12:11:54Z"
+}

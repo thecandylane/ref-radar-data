@@ -1,0 +1,62 @@
+{
+  "id": "gh:evyatarmeged/raccoon",
+  "kind": "repo",
+  "url": "https://github.com/evyatarmeged/Raccoon",
+  "title": "evyatarmeged/Raccoon",
+  "why": "Runs DNS and whois lookups, subdomain enumeration, Nmap scans, WAF detection and XSS, LFI and RFI checks in one pass.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "recon/domains",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "recon/domains",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/evyatarmeged/Raccoon",
+    "sha": "44024abaa6ca420b6b2c6f06285df306f360eb22",
+    "file_url": "https://cdn.jsdelivr.net/gh/evyatarmeged/Raccoon@44024abaa6ca420b6b2c6f06285df306f360eb22/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4084,
+    "size_mb": 1,
+    "created_at": "2018-05-13T17:05:21Z",
+    "last_commit_at": "2025-06-10T09:17:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

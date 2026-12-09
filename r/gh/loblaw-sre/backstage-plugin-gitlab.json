@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8bb4808a121c189d39941451f5702675c8451bd7"
+  },
+  "id": "gh:loblaw-sre/backstage-plugin-gitlab",
+  "kind": "repo",
+  "url": "https://github.com/loblaw-sre/backstage-plugin-gitlab",
+  "title": "backstage-plugin-gitlab",
+  "why": "Shows GitLab pipelines, merge requests, issues and contributors on each Backstage catalog entry, keyed by a project-id annotation.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/loblaw-sre/backstage-plugin-gitlab",
+    "sha": "8bb4808a121c189d39941451f5702675c8451bd7",
+    "file_url": "https://cdn.jsdelivr.net/gh/loblaw-sre/backstage-plugin-gitlab@8bb4808a121c189d39941451f5702675c8451bd7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 53,
+    "size_mb": 1,
+    "created_at": "2021-08-17T19:10:16Z",
+    "last_commit_at": "2022-12-20T21:36:49Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "0.1.24",
+      "at": "2022-08-02T15:46:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-12-20T21:36:49Z"
+}

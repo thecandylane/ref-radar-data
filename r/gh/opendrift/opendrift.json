@@ -1,0 +1,54 @@
+{
+  "id": "gh:opendrift/opendrift",
+  "kind": "repo",
+  "url": "https://github.com/OpenDrift/opendrift",
+  "title": "opendrift",
+  "why": "Simulates ocean drift of oil, larval fish, sea lice, icebergs and plastics, reading netCDF forcing from ocean and wind models.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenDrift/opendrift",
+    "sha": "44a49aa6a809f5785d82505eeedad0aacea3c17f",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenDrift/opendrift@44a49aa6a809f5785d82505eeedad0aacea3c17f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 342,
+    "size_mb": 56,
+    "created_at": "2013-12-16T13:32:04Z",
+    "last_commit_at": "2026-12-09T09:35:54Z",
+    "releases": 0,
+    "tags": 80,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

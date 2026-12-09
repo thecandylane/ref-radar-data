@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7a697757fb65925b74116c850a371320fb4d4bcb"
+  },
+  "id": "gh:actions/gh-actions-cache",
+  "kind": "repo",
+  "url": "https://github.com/actions/gh-actions-cache",
+  "title": "gh-actions-cache",
+  "why": "Lists and deletes GitHub Actions caches from the terminal by key, branch or size, a job the gh CLI now covers as gh cache.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/actions/gh-actions-cache",
+    "sha": "7a697757fb65925b74116c850a371320fb4d4bcb",
+    "file_url": "https://cdn.jsdelivr.net/gh/actions/gh-actions-cache@7a697757fb65925b74116c850a371320fb4d4bcb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 338,
+    "size_mb": 2,
+    "created_at": "2022-06-06T09:09:20Z",
+    "last_commit_at": "2024-10-21T16:20:02Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": true,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2023-10-30T20:56:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-21T16:20:02Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:rodolfonobrega/llm-structured-confidence",
+  "kind": "repo",
+  "url": "https://github.com/rodolfonobrega/llm-structured-confidence",
+  "title": "llm-structured-confidence",
+  "why": "Pulls per-field confidence from token logprobs of JSON responses, skipping structural tokens so only the value's own tokens count.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/frameworks/structured-io"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rodolfonobrega/llm-structured-confidence",
+    "sha": "4f5994da9f2c03da9efeea80761b86306621ced3",
+    "file_url": "https://cdn.jsdelivr.net/gh/rodolfonobrega/llm-structured-confidence@4f5994da9f2c03da9efeea80761b86306621ced3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4,
+    "size_mb": 0,
+    "created_at": "2026-03-11T19:21:16Z",
+    "last_commit_at": "2026-03-13T22:14:29Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.5",
+      "at": "2026-03-13T22:14:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-13T22:14:29Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:spacelift-io/spacectl",
+  "kind": "repo",
+  "url": "https://github.com/spacelift-io/spacectl",
+  "title": "spacectl",
+  "why": "Terminal client for Spacelift stacks and runs, with MCP tools that let agents list blueprints and API keys.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/iac",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spacelift-io/spacectl",
+    "sha": "671cf5b638aab6351ced7a75be0ad8b8ebec319e",
+    "file_url": "https://cdn.jsdelivr.net/gh/spacelift-io/spacectl@671cf5b638aab6351ced7a75be0ad8b8ebec319e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 173,
+    "size_mb": 1,
+    "created_at": "2021-04-04T21:11:03Z",
+    "last_commit_at": "2026-12-08T09:39:40Z",
+    "releases": 104,
+    "tags": 104,
+    "archived": false,
+    "release": {
+      "tag": "v1.30.0",
+      "at": "2026-11-13T13:43:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T09:39:40Z"
+}

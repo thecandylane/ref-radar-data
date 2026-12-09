@@ -1,0 +1,56 @@
+{
+  "id": "gh:ggml-org/llama.cpp-dev",
+  "kind": "repo",
+  "url": "https://github.com/ggml-org/llama.cpp-dev",
+  "title": "llama.cpp-dev",
+  "why": "Times how long each build of this llama.cpp fork takes, so compile slowdowns show up before they pile up.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ggml-org/llama.cpp-dev",
+    "sha": "505feae3c64492799d0ad995be69a86f4e4b44a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ggml-org/llama.cpp-dev@505feae3c64492799d0ad995be69a86f4e4b44a6/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 9,
+    "size_mb": 10,
+    "created_at": "2026-06-19T12:47:45Z",
+    "last_commit_at": "2026-12-09T09:25:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

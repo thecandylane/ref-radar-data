@@ -1,0 +1,62 @@
+{
+  "id": "gh:cnes/aviso-fes",
+  "kind": "repo",
+  "url": "https://github.com/CNES/aviso-fes",
+  "title": "aviso-fes",
+  "why": "C++ library with Python bindings that evaluates ocean tides from constituents, adding harmonic analysis and long-period equilibrium terms.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CNES/aviso-fes",
+    "sha": "a9325b4d77d87d9bf394e64f021019b6ec9c68fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/CNES/aviso-fes@a9325b4d77d87d9bf394e64f021019b6ec9c68fd/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 147,
+    "size_mb": 2,
+    "created_at": "2021-08-11T07:29:06Z",
+    "last_commit_at": "2026-12-05T16:59:59Z",
+    "releases": 15,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "2026.10.0",
+      "at": "2026-10-08T08:58:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

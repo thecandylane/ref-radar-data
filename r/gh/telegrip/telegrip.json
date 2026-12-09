@@ -1,0 +1,55 @@
+{
+  "id": "gh:telegrip/telegrip",
+  "kind": "repo",
+  "url": "https://github.com/Telegrip/Telegrip",
+  "title": "Telegrip",
+  "why": "Acquires a sparse image from a rooted Android phone and turns Telegram messages and media into readable reports with hashes.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Telegrip/Telegrip",
+    "sha": "fe62fa8ea2e718ca8cff24f31bfe5a9ae5aa33fb",
+    "file_url": "https://cdn.jsdelivr.net/gh/Telegrip/Telegrip@fe62fa8ea2e718ca8cff24f31bfe5a9ae5aa33fb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 19,
+    "size_mb": 3,
+    "created_at": "2022-01-08T20:03:22Z",
+    "last_commit_at": "2022-05-11T03:16:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-05-11T03:16:14Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:getlago/lago-agent-sdk-js",
+  "kind": "repo",
+  "url": "https://github.com/getlago/lago-agent-sdk-js",
+  "title": "lago-agent-sdk-js",
+  "why": "Sends token usage and priced cost from OpenAI, Anthropic and Cloudflare Workers AI calls to Lago, with a batched dispatcher.",
+  "keys": {
+    "races": [
+      "finance/billing",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "finance/billing",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getlago/lago-agent-sdk-js",
+    "sha": "872938780051121b2342f58901b99aade6b6fd31",
+    "file_url": "https://cdn.jsdelivr.net/gh/getlago/lago-agent-sdk-js@872938780051121b2342f58901b99aade6b6fd31/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 1,
+    "created_at": "2026-05-07T14:20:24Z",
+    "last_commit_at": "2026-12-06T22:27:28Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.1",
+      "at": "2026-09-07T18:39:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T22:27:28Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:nvidia-rtx/nvrhi",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA-RTX/NVRHI",
+  "title": "NVRHI",
+  "why": "Sits between your code and D3D12 or Vulkan, with a validation layer that tracks resource states and binding summaries.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA-RTX/NVRHI",
+    "sha": "648f745142a929a1a61c91799a3be1f6969bbcf8",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA-RTX/NVRHI@648f745142a929a1a61c91799a3be1f6969bbcf8/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 2120,
+    "size_mb": 1,
+    "created_at": "2021-07-13T08:41:32Z",
+    "last_commit_at": "2026-11-12T23:45:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-12T23:45:45Z"
+}

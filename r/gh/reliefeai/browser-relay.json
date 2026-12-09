@@ -1,0 +1,63 @@
+{
+  "id": "gh:reliefeai/browser-relay",
+  "kind": "repo",
+  "url": "https://github.com/reliefeai/browser-relay",
+  "title": "browser-relay",
+  "why": "Runs a CDP bridge through a browser extension so an agent can drive your open tabs, locally or via a remote hub.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/reliefeai/browser-relay",
+    "sha": "973434bc6b339dd56d831b1ebd089a8465850844",
+    "file_url": "https://cdn.jsdelivr.net/gh/reliefeai/browser-relay@973434bc6b339dd56d831b1ebd089a8465850844/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 139,
+    "size_mb": 1,
+    "created_at": "2026-04-28T09:00:10Z",
+    "last_commit_at": "2026-09-17T06:50:32Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.4",
+      "at": "2026-09-17T06:54:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-17T06:50:32Z"
+}

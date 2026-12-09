@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5cf9874d8335056aec0764a6000126ee11dbb84c"
+  },
+  "id": "gh:cantino/chrome_pipe",
+  "kind": "repo",
+  "url": "https://github.com/cantino/chrome_pipe",
+  "title": "chrome_pipe",
+  "why": "Gives a Chrome extension a UNIX-style terminal where commands pipe their output into the next, written in JavaScript.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "web/browsers",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cantino/chrome_pipe",
+    "sha": "5cf9874d8335056aec0764a6000126ee11dbb84c",
+    "file_url": "https://cdn.jsdelivr.net/gh/cantino/chrome_pipe@5cf9874d8335056aec0764a6000126ee11dbb84c/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 32,
+    "size_mb": 0,
+    "created_at": "2015-02-01T18:07:08Z",
+    "last_commit_at": "2019-11-17T17:49:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2019-11-17T17:49:38Z"
+}

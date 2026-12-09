@@ -1,0 +1,62 @@
+{
+  "id": "gh:goccy/go-json",
+  "kind": "repo",
+  "url": "https://github.com/goccy/go-json",
+  "title": "go-json",
+  "why": "Go encoder and decoder for JSON with a v2 options set, legacy semantics switches, raw token handling and path extraction.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/goccy/go-json",
+    "sha": "476d0bbccc7a8dc020c0b48352559fcad55549ab",
+    "file_url": "https://cdn.jsdelivr.net/gh/goccy/go-json@476d0bbccc7a8dc020c0b48352559fcad55549ab/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3783,
+    "size_mb": 7,
+    "created_at": "2020-04-19T09:32:36Z",
+    "last_commit_at": "2026-11-05T09:38:32Z",
+    "releases": 82,
+    "tags": 82,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2026-10-29T03:35:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-05T09:38:32Z"
+}

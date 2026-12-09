@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7fff2110bcef3746a918575130acfb744375f3d2"
+  },
+  "id": "gh:nwtgck/piping-server-rust",
+  "kind": "repo",
+  "url": "https://github.com/nwtgck/piping-server-rust",
+  "title": "piping-server-rust",
+  "why": "Pipes a stream from one HTTP request to another, so devices can transfer data through a server you run, with low memory cost.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nwtgck/piping-server-rust",
+    "sha": "7fff2110bcef3746a918575130acfb744375f3d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/nwtgck/piping-server-rust@7fff2110bcef3746a918575130acfb744375f3d2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 308,
+    "size_mb": 1,
+    "created_at": "2019-06-24T06:31:30Z",
+    "last_commit_at": "2025-11-21T12:40:04Z",
+    "releases": 46,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.0",
+      "at": "2024-03-01T00:10:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-21T12:40:04Z"
+}

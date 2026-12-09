@@ -1,0 +1,61 @@
+{
+  "id": "gh:tylerbackman/pubchem-bioassay-database",
+  "kind": "repo",
+  "url": "https://github.com/TylerBackman/pubchem-bioassay-database",
+  "title": "pubchem-bioassay-database",
+  "why": "Downloads PubChem bioassay records and loads them into a SQLite file, built as a Docker image for the bioassayR package.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/datasets"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TylerBackman/pubchem-bioassay-database",
+    "sha": "64e053e578fb56030a6d6b7ebd23baa1d6d9f7ed",
+    "file_url": "https://cdn.jsdelivr.net/gh/TylerBackman/pubchem-bioassay-database@64e053e578fb56030a6d6b7ebd23baa1d6d9f7ed/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 11,
+    "size_mb": 3,
+    "created_at": "2013-05-02T21:48:35Z",
+    "last_commit_at": "2016-08-02T18:01:32Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2016-08-02T18:01:32Z"
+}

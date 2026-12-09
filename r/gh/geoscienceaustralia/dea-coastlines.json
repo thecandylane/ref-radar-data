@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:44fc3b26ceac13be82f9ae072c3891b73a1a3275"
+  },
+  "id": "gh:geoscienceaustralia/dea-coastlines",
+  "kind": "repo",
+  "url": "https://github.com/GeoscienceAustralia/dea-coastlines",
+  "title": "dea-coastlines",
+  "why": "Builds annual shorelines and coastal change rates from Landsat imagery at continental scale, tidally constrained to mean sea level.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GeoscienceAustralia/dea-coastlines",
+    "sha": "44fc3b26ceac13be82f9ae072c3891b73a1a3275",
+    "file_url": "https://cdn.jsdelivr.net/gh/GeoscienceAustralia/dea-coastlines@44fc3b26ceac13be82f9ae072c3891b73a1a3275/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "stars": 66,
+    "size_mb": 40,
+    "created_at": "2020-06-30T00:32:57Z",
+    "last_commit_at": "2026-07-24T05:36:13Z",
+    "releases": 39,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "3.1.0",
+      "at": "2026-02-05T02:09:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-24T05:36:13Z"
+}

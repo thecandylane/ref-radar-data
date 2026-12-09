@@ -1,0 +1,65 @@
+{
+  "id": "gh:scriptscat/scriptcat",
+  "kind": "repo",
+  "url": "https://github.com/scriptscat/scriptcat",
+  "title": "scriptcat",
+  "why": "Runs Tampermonkey-compatible userscripts with background and scheduled execution, so pages get changed without the page itself staying open.",
+  "keys": {
+    "races": [
+      "web/browsers"
+    ],
+    "lanes": [
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scriptscat/scriptcat",
+    "sha": "e9e33710e45803ff167ff22f39a5d397a67d6ff5",
+    "file_url": "https://cdn.jsdelivr.net/gh/scriptscat/scriptcat@e9e33710e45803ff167ff22f39a5d397a67d6ff5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "GPL-3.0",
+    "stars": 6053,
+    "size_mb": 21,
+    "created_at": "2021-01-06T09:41:45Z",
+    "last_commit_at": "2026-12-09T09:55:22Z",
+    "releases": 142,
+    "tags": 143,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.2",
+      "at": "2026-11-16T03:03:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

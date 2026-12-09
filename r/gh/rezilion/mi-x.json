@@ -1,0 +1,56 @@
+{
+  "id": "gh:rezilion/mi-x",
+  "kind": "repo",
+  "url": "https://github.com/Rezilion/mi-x",
+  "title": "mi-x",
+  "why": "Runs one check script per CVE on a host, reading kernel, OpenSSL, glibc and polkit versions to say whether each is exploitable.",
+  "keys": {
+    "races": [
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Rezilion/mi-x",
+    "sha": "c545d9d43da50ef0544541f754867e1551fbf101",
+    "file_url": "https://cdn.jsdelivr.net/gh/Rezilion/mi-x@c545d9d43da50ef0544541f754867e1551fbf101/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 139,
+    "size_mb": 3,
+    "created_at": "2022-04-25T18:17:06Z",
+    "last_commit_at": "2023-08-12T14:25:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

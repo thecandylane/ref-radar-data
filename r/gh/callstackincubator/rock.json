@@ -1,0 +1,68 @@
+{
+  "id": "gh:callstackincubator/rock",
+  "kind": "repo",
+  "url": "https://github.com/callstackincubator/rock",
+  "title": "rock",
+  "why": "Builds React Native app binaries from the command line and shares a remote build cache through GitHub artifacts or S3.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "mobile/cross-platform",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/callstackincubator/rock",
+    "sha": "0efd71cb2beb6a7228cfc34fb5c7ea986cd2e794",
+    "file_url": "https://cdn.jsdelivr.net/gh/callstackincubator/rock@0efd71cb2beb6a7228cfc34fb5c7ea986cd2e794/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 701,
+    "size_mb": 10,
+    "created_at": "2024-09-20T11:30:39Z",
+    "last_commit_at": "2026-12-02T17:04:59Z",
+    "releases": 91,
+    "tags": 102,
+    "archived": false,
+    "release": {
+      "tag": "v0.15.6",
+      "at": "2026-12-02T17:05:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T17:04:59Z"
+}

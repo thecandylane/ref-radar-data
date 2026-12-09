@@ -1,0 +1,68 @@
+{
+  "id": "gh:jacob-bd/gemini-notebook-mcp-cli",
+  "kind": "repo",
+  "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+  "title": "gemini-notebook-mcp-cli",
+  "why": "Drives NotebookLM from a command line or an MCP server, so an agent can create notebooks, upload sources and download audio.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+    "sha": "8f33b8e646f3bd65b00d4ebb48fdfa5a85a8bf41",
+    "file_url": "https://cdn.jsdelivr.net/gh/jacob-bd/gemini-notebook-mcp-cli@8f33b8e646f3bd65b00d4ebb48fdfa5a85a8bf41/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6696,
+    "size_mb": 6,
+    "created_at": "2025-12-23T02:07:42Z",
+    "last_commit_at": "2026-12-09T01:35:23Z",
+    "releases": 172,
+    "tags": 180,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2026-12-09T01:39:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:oasis-tcs/sarif-spec",
+  "kind": "repo",
+  "url": "https://github.com/oasis-tcs/sarif-spec",
+  "title": "sarif-spec",
+  "why": "Source of the SARIF 2.2 specification kept as editable prose, with a bump.py script that applies date and version changes.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "data/serialization",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats",
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oasis-tcs/sarif-spec",
+    "sha": "1742a253eb654bf8a4ed7c60eaef7412b2c23553",
+    "file_url": "https://cdn.jsdelivr.net/gh/oasis-tcs/sarif-spec@1742a253eb654bf8a4ed7c60eaef7412b2c23553/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "NOASSERTION",
+    "stars": 217,
+    "size_mb": 278,
+    "created_at": "2017-09-14T19:09:43Z",
+    "last_commit_at": "2026-10-15T16:05:52Z",
+    "releases": 4,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

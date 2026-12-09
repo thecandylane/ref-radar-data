@@ -1,0 +1,59 @@
+{
+  "id": "gh:crypt32/pspki",
+  "kind": "repo",
+  "url": "https://github.com/Crypt32/PSPKI",
+  "title": "PSPKI",
+  "why": "Automates AD CS tasks from PowerShell, such as approving and revoking requests and publishing CRLs, on CA servers from 2003 to 2025.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Crypt32/PSPKI",
+    "sha": "b246b5b7b8fc37858ea1b4aad4d0fc3bd41224f6",
+    "file_url": "https://cdn.jsdelivr.net/gh/Crypt32/PSPKI@b246b5b7b8fc37858ea1b4aad4d0fc3bd41224f6/{path}"
+  },
+  "facts": {
+    "lang": "PowerShell",
+    "license": "MS-PL",
+    "stars": 454,
+    "size_mb": 6,
+    "created_at": "2016-04-26T15:53:08Z",
+    "last_commit_at": "2026-06-10T07:53:12Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v4.4.1",
+      "at": "2026-06-08T21:23:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

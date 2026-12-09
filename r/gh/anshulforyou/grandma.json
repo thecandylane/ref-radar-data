@@ -1,0 +1,65 @@
+{
+  "id": "gh:anshulforyou/grandma",
+  "kind": "repo",
+  "url": "https://github.com/anshulforyou/grandma",
+  "title": "grandma",
+  "why": "Keeps per-project memory scopes and session handoffs through shell hooks, with MCP servers added and removed from the terminal.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/session-handoff",
+      "agents/memory/project-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anshulforyou/grandma",
+    "sha": "f26c645669eea8665560e6eb23c2af36b0c3b1fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/anshulforyou/grandma@f26c645669eea8665560e6eb23c2af36b0c3b1fa/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 118,
+    "size_mb": 15,
+    "created_at": "2026-07-07T22:38:03Z",
+    "last_commit_at": "2026-11-17T08:23:37Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-17T08:23:37Z"
+}

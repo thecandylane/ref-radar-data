@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1d34ca83ed8cd0daa3580b3eb4e194e2792b8eb8"
+  },
+  "id": "gh:jglanz/deskflow-android",
+  "kind": "repo",
+  "url": "https://github.com/jglanz/deskflow-android",
+  "title": "deskflow-android",
+  "why": "Turns an Android phone or tablet into a screen for your Deskflow desktop, with text clipboard sharing and the Deskflow keyboard.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jglanz/deskflow-android",
+    "sha": "1d34ca83ed8cd0daa3580b3eb4e194e2792b8eb8",
+    "file_url": "https://cdn.jsdelivr.net/gh/jglanz/deskflow-android@1d34ca83ed8cd0daa3580b3eb4e194e2792b8eb8/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "MIT",
+    "stars": 146,
+    "size_mb": 14,
+    "created_at": "2025-05-05T19:34:31Z",
+    "last_commit_at": "2025-07-05T22:32:07Z",
+    "releases": 6,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.14",
+      "at": "2025-07-05T22:43:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-05T22:32:07Z"
+}

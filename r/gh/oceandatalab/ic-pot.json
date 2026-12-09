@@ -1,0 +1,69 @@
+{
+  "id": "gh:oceandatalab/ic-pot",
+  "kind": "repo",
+  "url": "https://github.com/oceandatalab/IC-POT",
+  "title": "IC-POT",
+  "why": "Sets up a sparse linear program that matches two point sets, pricing source and target mass that has no partner at a fixed cost.",
+  "keys": {
+    "races": [
+      "sci/optimization",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/optimization",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oceandatalab/IC-POT",
+    "sha": "de662a78ca6898ed86690aa88b5c49f264f88dc5",
+    "file_url": "https://cdn.jsdelivr.net/gh/oceandatalab/IC-POT@de662a78ca6898ed86690aa88b5c49f264f88dc5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-02T09:54:06Z",
+    "last_commit_at": "2026-11-03T11:36:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-03T11:36:30Z",
+  "papers": [
+    {
+      "id": "arxiv:2605.20030",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

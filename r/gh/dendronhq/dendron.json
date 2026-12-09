@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4420715a421756518863c47005c8c49a38e37621"
+  },
+  "id": "gh:dendronhq/dendron",
+  "kind": "repo",
+  "url": "https://github.com/dendronhq/dendron",
+  "title": "dendron",
+  "why": "Keeps markdown notes in git-backed vaults inside VS Code, and can rename a note without breaking links.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "agents/memory",
+      "dev-tools/editors"
+    ],
+    "capabilities": [
+      "agents/memory/knowledge-brains"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dendronhq/dendron",
+    "sha": "4420715a421756518863c47005c8c49a38e37621",
+    "file_url": "https://cdn.jsdelivr.net/gh/dendronhq/dendron@4420715a421756518863c47005c8c49a38e37621/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 7472,
+    "size_mb": 110,
+    "created_at": "2020-06-24T17:06:00Z",
+    "last_commit_at": "2025-06-01T21:31:25Z",
+    "releases": 0,
+    "tags": 784,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-06-01T21:31:25Z"
+}

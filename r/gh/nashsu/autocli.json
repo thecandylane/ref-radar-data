@@ -1,0 +1,64 @@
+{
+  "id": "gh:nashsu/autocli",
+  "kind": "repo",
+  "url": "https://github.com/nashsu/AutoCLI",
+  "title": "AutoCLI",
+  "why": "Fetches data from 55+ sites with one command, reusing logged-in browser sessions so agents do not manage tokens.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nashsu/AutoCLI",
+    "sha": "c0969e2c83b29a7528452b1ba555085deca8e00d",
+    "file_url": "https://cdn.jsdelivr.net/gh/nashsu/AutoCLI@c0969e2c83b29a7528452b1ba555085deca8e00d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 3043,
+    "size_mb": 4,
+    "created_at": "2026-03-24T03:04:29Z",
+    "last_commit_at": "2026-04-20T09:57:44Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.8",
+      "at": "2026-04-20T10:03:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-20T09:57:44Z"
+}

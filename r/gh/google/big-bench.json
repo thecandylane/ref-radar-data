@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:092b196c1f8f14a54bbc62f24759d43bde46dd3b"
+  },
+  "id": "gh:google/big-bench",
+  "kind": "repo",
+  "url": "https://github.com/google/BIG-bench",
+  "title": "BIG-bench",
+  "why": "Scores a model on more than 200 JSON and programmatic tasks, and the 24-task BIG-bench Lite subset is far cheaper to evaluate.",
+  "keys": {
+    "races": [
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/BIG-bench",
+    "sha": "092b196c1f8f14a54bbc62f24759d43bde46dd3b",
+    "file_url": "https://raw.githubusercontent.com/google/BIG-bench/092b196c1f8f14a54bbc62f24759d43bde46dd3b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3241,
+    "size_mb": 919,
+    "created_at": "2021-01-15T23:28:20Z",
+    "last_commit_at": "2024-01-19T05:47:50Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-01-19T05:47:50Z",
+  "papers": [
+    {
+      "id": "arxiv:2206.04615",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

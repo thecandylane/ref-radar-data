@@ -1,0 +1,58 @@
+{
+  "id": "gh:closeio/tasktiger",
+  "kind": "repo",
+  "url": "https://github.com/closeio/tasktiger",
+  "title": "tasktiger",
+  "why": "Runs Python background tasks from Redis queues with retries, cron-style schedules and per-task hard timeouts in worker processes.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/closeio/tasktiger",
+    "sha": "e4353f1e7e465c310a61c8f8f95c8379d10210cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/closeio/tasktiger@e4353f1e7e465c310a61c8f8f95c8379d10210cc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1470,
+    "size_mb": 1,
+    "created_at": "2015-05-14T00:26:32Z",
+    "last_commit_at": "2026-12-04T14:47:34Z",
+    "releases": 17,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v0.19.4",
+      "at": "2024-06-21T17:45:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T14:47:34Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gh:getzep/building-with-zep-plugin",
+  "kind": "repo",
+  "url": "https://github.com/getzep/building-with-zep-plugin",
+  "title": "building-with-zep-plugin",
+  "why": "Checks plugin manifests, marketplace entries and semver pins, and validates MCP and stdio agent plugins before a release goes out.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getzep/building-with-zep-plugin",
+    "sha": "f61057e5b4419bafb22e80d70ab07e674e76f308",
+    "file_url": "https://cdn.jsdelivr.net/gh/getzep/building-with-zep-plugin@f61057e5b4419bafb22e80d70ab07e674e76f308/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2026-08-06T19:15:45Z",
+    "last_commit_at": "2026-11-25T00:24:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T00:24:02Z"
+}

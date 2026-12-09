@@ -1,0 +1,57 @@
+{
+  "id": "gh:getzep/zep-context-plugin",
+  "kind": "repo",
+  "url": "https://github.com/getzep/zep-context-plugin",
+  "title": "zep-context-plugin",
+  "why": "Validates skill frontmatter and links, plus plugin manifests and marketplace versions, so a skill pack passes checks before it is published.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getzep/zep-context-plugin",
+    "sha": "e33b6d7e6262bc9fbeb83da5d7b26dee0cbe99ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/getzep/zep-context-plugin@e33b6d7e6262bc9fbeb83da5d7b26dee0cbe99ce/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "size_mb": 0,
+    "created_at": "2026-08-06T19:16:17Z",
+    "last_commit_at": "2026-10-23T22:49:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-23T22:49:49Z"
+}

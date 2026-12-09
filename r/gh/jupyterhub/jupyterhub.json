@@ -1,0 +1,58 @@
+{
+  "id": "gh:jupyterhub/jupyterhub",
+  "kind": "repo",
+  "url": "https://github.com/jupyterhub/jupyterhub",
+  "title": "jupyterhub",
+  "why": "Runs one Hub that spawns a notebook server per user, with authenticators and spawners you pick from a config file.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterhub/jupyterhub",
+    "sha": "30c40d4f50aee2b1a878b31d77b6585f6fb959ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterhub/jupyterhub@30c40d4f50aee2b1a878b31d77b6585f6fb959ca/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 8372,
+    "size_mb": 36,
+    "created_at": "2014-06-12T23:22:10Z",
+    "last_commit_at": "2026-12-08T23:07:56Z",
+    "releases": 0,
+    "tags": 109,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "a8baf1bed11af907a4bcaef30b02988d1610a1d1"
+  ],
+  "pinned_at": "2026-12-08T23:07:56Z"
+}

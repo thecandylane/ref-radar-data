@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8a4c6997d5754c6fb57be76ca9602cd622a22cef"
+  },
+  "id": "gh:nozbe/microfuzz",
+  "kind": "repo",
+  "url": "https://github.com/Nozbe/microfuzz",
+  "title": "microfuzz",
+  "why": "Filters short labels in memory with fuzzy matching, sorts results by how well they match, and returns character ranges for highlighting.",
+  "keys": {
+    "races": [
+      "data/search",
+      "web/ui-components"
+    ],
+    "lanes": [
+      "data/search",
+      "web/ui-components"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Nozbe/microfuzz",
+    "sha": "8a4c6997d5754c6fb57be76ca9602cd622a22cef",
+    "file_url": "https://cdn.jsdelivr.net/gh/Nozbe/microfuzz@8a4c6997d5754c6fb57be76ca9602cd622a22cef/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 262,
+    "size_mb": 5,
+    "created_at": "2023-07-14T09:36:30Z",
+    "last_commit_at": "2025-05-22T12:34:32Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-05-22T12:34:32Z"
+}

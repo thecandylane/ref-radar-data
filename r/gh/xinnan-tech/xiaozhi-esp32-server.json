@@ -1,0 +1,63 @@
+{
+  "id": "gh:xinnan-tech/xiaozhi-esp32-server",
+  "kind": "repo",
+  "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+  "title": "xiaozhi-esp32-server",
+  "why": "Backend for ESP32 voice devices over MQTT, WebSocket and UDP, with an MCP access point to call tools on the device.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+    "sha": "a7d4df5754d16c36545d51beb98d56d8a42758ba",
+    "file_url": "https://raw.githubusercontent.com/xinnan-tech/xiaozhi-esp32-server/a7d4df5754d16c36545d51beb98d56d8a42758ba/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 11546,
+    "size_mb": 192,
+    "created_at": "2025-02-02T14:25:16Z",
+    "last_commit_at": "2026-12-08T06:51:24Z",
+    "releases": 78,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.8",
+      "at": "2026-10-23T10:54:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T06:51:24Z"
+}

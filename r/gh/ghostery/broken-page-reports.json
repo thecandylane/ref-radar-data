@@ -1,0 +1,65 @@
+{
+  "id": "gh:ghostery/broken-page-reports",
+  "kind": "repo",
+  "url": "https://github.com/ghostery/broken-page-reports",
+  "title": "broken-page-reports",
+  "why": "Parses filter rules from user reports of broken pages and checks issue titles, so a maintainer can see which blocker rule breaks a site.",
+  "keys": {
+    "races": [
+      "privacy/anti-tracking",
+      "privacy/blocklists"
+    ],
+    "lanes": [
+      "privacy/anti-tracking",
+      "privacy/blocklists"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ghostery/broken-page-reports",
+    "sha": "c695b827cd28f0aa2c64a88e6d9d97155deab8c6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ghostery/broken-page-reports@c695b827cd28f0aa2c64a88e6d9d97155deab8c6/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 17,
+    "size_mb": 2,
+    "created_at": "2022-09-12T13:25:15Z",
+    "last_commit_at": "2026-12-07T14:44:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T14:44:37Z"
+}

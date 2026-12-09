@@ -1,0 +1,69 @@
+{
+  "id": "gh:itsfutsy/omegastar",
+  "kind": "repo",
+  "url": "https://github.com/itsfutsy/OmegaStar",
+  "title": "OmegaStar",
+  "why": "Desktop office where a team of agents is hired, placed on an org chart and tracked through runs, requests and usage.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams",
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/itsfutsy/OmegaStar",
+    "sha": "bb5924a13ca09e1f71fd46f73f4c685e44ae5cdc",
+    "file_url": "https://cdn.jsdelivr.net/gh/itsfutsy/OmegaStar@bb5924a13ca09e1f71fd46f73f4c685e44ae5cdc/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 21,
+    "size_mb": 45,
+    "created_at": "2026-10-11T01:10:55Z",
+    "last_commit_at": "2026-12-08T11:26:39Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.9",
+      "at": "2026-12-04T02:54:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T11:26:39Z"
+}

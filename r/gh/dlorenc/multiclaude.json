@@ -1,0 +1,72 @@
+{
+  "id": "gh:dlorenc/multiclaude",
+  "kind": "repo",
+  "url": "https://github.com/dlorenc/multiclaude",
+  "title": "multiclaude",
+  "why": "Spawns several Claude Code agents, each in its own tmux window and git worktree, with a merge queue that merges passing PRs.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams",
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dlorenc/multiclaude",
+    "sha": "dfad1a58343bceaf20017fe93cfad55af54550d1",
+    "file_url": "https://cdn.jsdelivr.net/gh/dlorenc/multiclaude@dfad1a58343bceaf20017fe93cfad55af54550d1/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 567,
+    "size_mb": 1,
+    "created_at": "2026-01-18T18:15:25Z",
+    "last_commit_at": "2026-01-28T23:14:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-28T23:14:09Z"
+}

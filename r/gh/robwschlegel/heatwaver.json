@@ -1,0 +1,64 @@
+{
+  "id": "gh:robwschlegel/heatwaver",
+  "kind": "repo",
+  "url": "https://github.com/robwschlegel/heatwaveR",
+  "title": "heatwaveR",
+  "why": "Runs event detection and climatology calculation for heatwaves in R, with the climatology step compiled from cpp code.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/robwschlegel/heatwaveR",
+    "sha": "e0ae30dc48f3eee1e25190e97916a2223126f714",
+    "file_url": "https://cdn.jsdelivr.net/gh/robwschlegel/heatwaveR@e0ae30dc48f3eee1e25190e97916a2223126f714/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 58,
+    "size_mb": 94,
+    "created_at": "2018-04-24T09:33:11Z",
+    "last_commit_at": "2026-10-20T14:44:30Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.5",
+      "at": "2021-01-11T09:58:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-20T14:44:30Z"
+}

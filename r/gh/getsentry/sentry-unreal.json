@@ -1,0 +1,60 @@
+{
+  "id": "gh:getsentry/sentry-unreal",
+  "kind": "repo",
+  "url": "https://github.com/getsentry/sentry-unreal",
+  "title": "sentry-unreal",
+  "why": "Unreal plugin for sending crash and event reports, with breadcrumbs, a feedback form and a debug symbol upload step.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "games/engines"
+    ],
+    "lanes": [
+      "infra/observability",
+      "games/engines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getsentry/sentry-unreal",
+    "sha": "f6a32b22f37aa396a76a8e406c6aabf82858e763",
+    "file_url": "https://cdn.jsdelivr.net/gh/getsentry/sentry-unreal@f6a32b22f37aa396a76a8e406c6aabf82858e763/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 178,
+    "size_mb": 85,
+    "created_at": "2022-03-03T13:41:56Z",
+    "last_commit_at": "2026-12-08T06:49:25Z",
+    "releases": 79,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "1.28.0",
+      "at": "2026-11-30T22:05:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T06:49:25Z"
+}

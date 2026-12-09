@@ -1,0 +1,59 @@
+{
+  "id": "hf:remsky/kokoro-inno-clone-tuner",
+  "kind": "model",
+  "url": "https://huggingface.co/remsky/kokoro-inno-clone-tuner",
+  "title": "kokoro-inno-clone-tuner",
+  "why": "Zero-shot tuner that turns a 5 to 30 s reference clip into a Kokoro voice pack that loads in the stock KPipeline.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/voice-cloning",
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/remsky/kokoro-inno-clone-tuner",
+    "sha": "af949e191a0c714653fbc5ded51045aa4d83bf7a",
+    "file_url": "https://huggingface.co/remsky/kokoro-inno-clone-tuner/raw/af949e191a0c714653fbc5ded51045aa4d83bf7a/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 179,
+    "created_at": "2026-08-31T02:47:06.000Z",
+    "last_commit_at": "2026-11-11T07:23:00.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 30,
+    "downloads_30d": 1620448
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-11T07:23:00.000Z"
+}

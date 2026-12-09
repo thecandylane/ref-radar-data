@@ -1,0 +1,64 @@
+{
+  "id": "gh:am-will/gooey-pi",
+  "kind": "repo",
+  "url": "https://github.com/am-will/gooey-pi",
+  "title": "gooey-pi",
+  "why": "Runs several coding agents side by side in an Electron desktop app, with git checkouts, worktrees and a model picker.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/coding",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/am-will/gooey-pi",
+    "sha": "f63b9cfa707488880eeb9f47984fbf383e397322",
+    "file_url": "https://cdn.jsdelivr.net/gh/am-will/gooey-pi@f63b9cfa707488880eeb9f47984fbf383e397322/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 983,
+    "size_mb": 73,
+    "created_at": "2026-08-06T03:02:41Z",
+    "last_commit_at": "2026-10-25T05:01:56Z",
+    "releases": 18,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.21",
+      "at": "2026-10-25T05:19:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-25T05:01:56Z"
+}

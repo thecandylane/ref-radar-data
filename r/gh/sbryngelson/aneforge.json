@@ -1,0 +1,61 @@
+{
+  "id": "gh:sbryngelson/aneforge",
+  "kind": "repo",
+  "url": "https://github.com/sbryngelson/ANEForge",
+  "title": "ANEForge",
+  "why": "Runs linear algebra, FFT and Llama-style models on the Apple Neural Engine by compiling graphs to its native format.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "sci/numerics"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sbryngelson/ANEForge",
+    "sha": "d6b312cd293ad5b9cdebc3a2f62fdfd063d022db",
+    "file_url": "https://cdn.jsdelivr.net/gh/sbryngelson/ANEForge@d6b312cd293ad5b9cdebc3a2f62fdfd063d022db/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 86,
+    "size_mb": 28,
+    "created_at": "2026-06-12T20:15:28Z",
+    "last_commit_at": "2026-12-09T04:02:59Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-11-21T15:48:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:boldingbruggeman/getm-rewrite",
+  "kind": "repo",
+  "url": "https://github.com/BoldingBruggeman/getm-rewrite",
+  "title": "getm-rewrite",
+  "why": "Python layer over the GETM ocean model for grids, domains, open boundaries and output, plus fetching reanalysis and bathymetry forcing.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BoldingBruggeman/getm-rewrite",
+    "sha": "8022bdefc66048de2df44142f21a57f79477883c",
+    "file_url": "https://cdn.jsdelivr.net/gh/BoldingBruggeman/getm-rewrite@8022bdefc66048de2df44142f21a57f79477883c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "size_mb": 3,
+    "created_at": "2020-06-30T07:28:13Z",
+    "last_commit_at": "2026-11-12T09:52:42Z",
+    "releases": 25,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.29",
+      "at": "2026-11-03T10:07:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-12T09:52:42Z"
+}

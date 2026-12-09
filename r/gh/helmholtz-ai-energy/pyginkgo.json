@@ -1,0 +1,61 @@
+{
+  "id": "gh:helmholtz-ai-energy/pyginkgo",
+  "kind": "repo",
+  "url": "https://github.com/Helmholtz-AI-Energy/pyGinkgo",
+  "title": "pyGinkgo",
+  "why": "Python bindings over the Ginkgo sparse linear algebra library, with CG, GMRES, LOBPCG and ILU preconditioners.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Helmholtz-AI-Energy/pyGinkgo",
+    "sha": "c1866ef19d33ce78ab0ec2f4048eb6c5086ea011",
+    "file_url": "https://cdn.jsdelivr.net/gh/Helmholtz-AI-Energy/pyGinkgo@c1866ef19d33ce78ab0ec2f4048eb6c5086ea011/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 25,
+    "size_mb": 1,
+    "created_at": "2024-05-16T07:17:15Z",
+    "last_commit_at": "2026-11-04T13:18:04Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T13:18:04Z"
+}

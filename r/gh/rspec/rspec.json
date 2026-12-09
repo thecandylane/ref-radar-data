@@ -1,0 +1,56 @@
+{
+  "id": "gh:rspec/rspec",
+  "kind": "repo",
+  "url": "https://github.com/rspec/rspec",
+  "title": "rspec",
+  "why": "Ruby test framework whose scripts decide what to run, detecting MRI and Ruby versions before each run.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rspec/rspec",
+    "sha": "79328fe81b2f189e746d4a1f0641844c3ec171df",
+    "file_url": "https://cdn.jsdelivr.net/gh/rspec/rspec@79328fe81b2f189e746d4a1f0641844c3ec171df/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 126,
+    "size_mb": 13,
+    "created_at": "2024-11-27T01:05:29Z",
+    "last_commit_at": "2026-12-09T09:56:01Z",
+    "releases": 0,
+    "tags": 35,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

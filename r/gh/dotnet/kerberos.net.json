@@ -1,0 +1,61 @@
+{
+  "id": "gh:dotnet/kerberos.net",
+  "kind": "repo",
+  "url": "https://github.com/dotnet/Kerberos.NET",
+  "title": "Kerberos.NET",
+  "why": "Kerberos ticket and PAC validation library in C#, with a command-line shell for requesting tickets, keytabs and pings.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotnet/Kerberos.NET",
+    "sha": "f7a3518dbd422c3570904b0adb6f416c8d5f36d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/dotnet/Kerberos.NET@f7a3518dbd422c3570904b0adb6f416c8d5f36d2/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 568,
+    "size_mb": 3,
+    "created_at": "2017-03-19T15:56:39Z",
+    "last_commit_at": "2026-10-22T23:11:21Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v4.5.45",
+      "at": "2020-10-21T04:31:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:ecmwf-ifs/ecwam",
+  "kind": "repo",
+  "url": "https://github.com/ecmwf-ifs/ecwam",
+  "title": "ecwam",
+  "why": "Sets up ECMWF wave model runs on HPC clusters, with scripts that fetch MARS data and run preset and validation steps.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ecmwf-ifs/ecwam",
+    "sha": "205d23efbbb4b148d8a6836b215a4f7244886e48",
+    "file_url": "https://cdn.jsdelivr.net/gh/ecmwf-ifs/ecwam@205d23efbbb4b148d8a6836b215a4f7244886e48/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "Apache-2.0",
+    "stars": 23,
+    "size_mb": 7,
+    "created_at": "2023-03-20T17:04:12Z",
+    "last_commit_at": "2026-12-08T14:25:24Z",
+    "releases": 0,
+    "tags": 37,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

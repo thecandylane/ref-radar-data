@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b02bec27dc5af781de134adfc1751e050ec0a071"
+  },
+  "id": "gh:cloudstax/firecamp",
+  "kind": "repo",
+  "url": "https://github.com/cloudstax/firecamp",
+  "title": "firecamp",
+  "why": "Runs MongoDB, Cassandra and Kafka in containers, keeping each member's data volume attached when it moves between nodes.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "infra/containers",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "data/databases",
+      "infra/containers",
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudstax/firecamp",
+    "sha": "b02bec27dc5af781de134adfc1751e050ec0a071",
+    "file_url": "https://raw.githubusercontent.com/cloudstax/firecamp/b02bec27dc5af781de134adfc1751e050ec0a071/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 215,
+    "size_mb": 27,
+    "created_at": "2017-05-20T16:27:33Z",
+    "last_commit_at": "2024-04-11T04:17:27Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2018-06-12T05:22:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-04-11T04:17:27Z"
+}

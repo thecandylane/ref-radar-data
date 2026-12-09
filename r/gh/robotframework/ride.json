@@ -1,0 +1,66 @@
+{
+  "id": "gh:robotframework/ride",
+  "kind": "repo",
+  "url": "https://github.com/robotframework/RIDE",
+  "title": "RIDE",
+  "why": "Edits Robot Framework test data in a wxPython IDE, with localized files from version 6.1 and a Crowdin GUI translation project.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "dev-tools/editors",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "dev-tools/editors",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/robotframework/RIDE",
+    "sha": "66c69cfb71d6ebfbd79fb726ee2b4b6f0c71d64b",
+    "file_url": "https://cdn.jsdelivr.net/gh/robotframework/RIDE@66c69cfb71d6ebfbd79fb726ee2b4b6f0c71d64b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1010,
+    "size_mb": 47,
+    "created_at": "2011-09-27T11:53:40Z",
+    "last_commit_at": "2026-08-12T08:55:34Z",
+    "releases": 48,
+    "tags": 105,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.4",
+      "at": "2026-07-09T01:44:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-12T08:55:34Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:learningcircuit/local-deep-research",
+  "kind": "repo",
+  "url": "https://github.com/LearningCircuit/local-deep-research",
+  "title": "local-deep-research",
+  "why": "Runs agentic research where the LLM chooses among arXiv, PubMed and your private documents, then writes a cited report locally.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "agents/assistants/deep-research"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LearningCircuit/local-deep-research",
+    "sha": "2f80ebeb71fd6f8914dfef38448d517281f1742d",
+    "file_url": "https://cdn.jsdelivr.net/gh/LearningCircuit/local-deep-research@2f80ebeb71fd6f8914dfef38448d517281f1742d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 9766,
+    "size_mb": 149,
+    "created_at": "2025-02-09T15:41:32Z",
+    "last_commit_at": "2026-12-08T23:11:32Z",
+    "releases": 179,
+    "tags": 181,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.6",
+      "at": "2026-12-05T10:05:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "aaf37a8641f0d04e36abaa6ff712c86e1a46ef84"
+  ],
+  "pinned_at": "2026-12-08T23:11:32Z"
+}
