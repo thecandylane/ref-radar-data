@@ -1,0 +1,75 @@
+{
+  "id": "gh:elysia395/dsh-wallpaper-engine",
+  "kind": "repo",
+  "url": "https://github.com/elysia395/dsh-wallpaper-engine",
+  "title": "dsh-wallpaper-engine",
+  "why": "Plays Wallpaper Engine scenes behind the DSH web UI by reading the Steam package files and their mp4 videos directly.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "media/video",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/clients",
+      "media/video",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elysia395/dsh-wallpaper-engine",
+    "sha": "91077b2ba65d0c8ac76938619aa506ae0b17077d",
+    "file_url": "https://cdn.jsdelivr.net/gh/elysia395/dsh-wallpaper-engine@91077b2ba65d0c8ac76938619aa506ae0b17077d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 9260,
+    "size_mb": 201,
+    "created_at": "2026-08-16T16:04:08Z",
+    "last_commit_at": "2026-12-10T03:21:16Z",
+    "releases": 18,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.3",
+      "at": "2026-12-10T03:22:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:tabbit-browser/dsh-tabbit",
+  "kind": "repo",
+  "url": "https://github.com/Tabbit-Browser/dsh-tabbit",
+  "title": "dsh-tabbit",
+  "why": "Lets an agent list and evaluate tabs in a running Tabbit instance through its CLI, with private-address checks on fetches.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "web/browsers"
+    ],
+    "lanes": [
+      "agents/tools",
+      "web/browsers"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Tabbit-Browser/dsh-tabbit",
+    "sha": "84579bca331999259ce43bdb1c5a45be60c0ee6c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Tabbit-Browser/dsh-tabbit@84579bca331999259ce43bdb1c5a45be60c0ee6c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 137,
+    "size_mb": 2,
+    "created_at": "2026-08-14T10:44:31Z",
+    "last_commit_at": "2026-12-09T09:14:31Z",
+    "releases": 12,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.2",
+      "at": "2026-12-09T09:14:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-09T09:14:31Z"
+}

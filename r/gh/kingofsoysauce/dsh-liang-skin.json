@@ -1,0 +1,70 @@
+{
+  "id": "gh:kingofsoysauce/dsh-liang-skin",
+  "kind": "repo",
+  "url": "https://github.com/kingOfSoySauce/dsh-liang-skin",
+  "title": "dsh-liang-skin",
+  "why": "Adds an animated character portrait and ambient backdrop to the conversation view, with an effort slider that moves the portrait.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "agents/clients"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kingOfSoySauce/dsh-liang-skin",
+    "sha": "89d1243c54c1a51d35a260d374e9d3262d963980",
+    "file_url": "https://cdn.jsdelivr.net/gh/kingOfSoySauce/dsh-liang-skin@89d1243c54c1a51d35a260d374e9d3262d963980/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 430,
+    "size_mb": 109,
+    "created_at": "2026-08-14T14:07:36Z",
+    "last_commit_at": "2026-12-07T09:49:08Z",
+    "releases": 8,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.12",
+      "at": "2026-10-20T04:44:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T09:49:08Z"
+}

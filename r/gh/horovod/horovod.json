@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:369fe98d228e40c374e21a65fb2028e2a78bd0dc"
+  },
+  "id": "gh:horovod/horovod",
+  "kind": "repo",
+  "url": "https://github.com/horovod/horovod",
+  "title": "horovod",
+  "why": "Spreads a training script across many GPUs and hosts with MPI-style allreduce and few code changes; the project is archived.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "ml/training",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/horovod/horovod",
+    "sha": "369fe98d228e40c374e21a65fb2028e2a78bd0dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/horovod/horovod@369fe98d228e40c374e21a65fb2028e2a78bd0dc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 14670,
+    "size_mb": 7,
+    "created_at": "2017-08-09T19:39:59Z",
+    "last_commit_at": "2026-09-17T09:14:58Z",
+    "releases": 24,
+    "tags": 76,
+    "archived": true,
+    "release": {
+      "tag": "v0.28.1",
+      "at": "2023-06-12T09:26:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-17T09:14:58Z"
+}

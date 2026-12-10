@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:50f0aef1297574a4b29acbdb874e3a363a6d5f2e"
+  },
+  "id": "gh:lightricks/ltx-video",
+  "kind": "repo",
+  "url": "https://github.com/Lightricks/LTX-Video",
+  "title": "LTX-Video",
+  "why": "Legacy v0.9.x video diffusion weights kept for reproducing published results or running existing ComfyUI workflows.",
+  "keys": {
+    "races": [
+      "media/video",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "media/video",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lightricks/LTX-Video",
+    "sha": "50f0aef1297574a4b29acbdb874e3a363a6d5f2e",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lightricks/LTX-Video@50f0aef1297574a4b29acbdb874e3a363a6d5f2e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 11656,
+    "size_mb": 0,
+    "created_at": "2024-11-20T20:06:28Z",
+    "last_commit_at": "2026-11-02T19:25:42Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-02T19:25:42Z",
+  "papers": [
+    {
+      "id": "arxiv:2501.00103",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:chouxiaohuai/dsh-uiskin-theme",
+  "kind": "repo",
+  "url": "https://github.com/chouxiaohuai/dsh-uiskin-theme",
+  "title": "dsh-uiskin-theme",
+  "why": "Injects a sidebar sticker and sun and moon icons into the DSH web UI, keeping the theme CSS loaded last.",
+  "keys": {
+    "races": [
+      "web/css",
+      "agents/clients",
+      "agents/skills"
+    ],
+    "lanes": [
+      "web/css",
+      "agents/clients",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chouxiaohuai/dsh-uiskin-theme",
+    "sha": "a355a9b16ba692b7551ffac0a6a6a9fea1149e49",
+    "file_url": "https://cdn.jsdelivr.net/gh/chouxiaohuai/dsh-uiskin-theme@a355a9b16ba692b7551ffac0a6a6a9fea1149e49/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 45,
+    "size_mb": 3,
+    "created_at": "2026-08-17T16:38:25Z",
+    "last_commit_at": "2026-09-15T08:58:55Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-15T08:58:55Z"
+}

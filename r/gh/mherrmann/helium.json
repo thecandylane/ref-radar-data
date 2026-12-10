@@ -1,0 +1,63 @@
+{
+  "id": "gh:mherrmann/helium",
+  "kind": "repo",
+  "url": "https://github.com/mherrmann/helium",
+  "title": "helium",
+  "why": "Clicks and waits on page elements by user-visible labels instead of XPaths and IDs, and still exposes Selenium underneath.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mherrmann/helium",
+    "sha": "e8a69f9052ad75baaae4810cfa43de832081ecab",
+    "file_url": "https://cdn.jsdelivr.net/gh/mherrmann/helium@e8a69f9052ad75baaae4810cfa43de832081ecab/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 8339,
+    "size_mb": 41,
+    "created_at": "2019-11-26T16:12:28Z",
+    "last_commit_at": "2026-12-01T16:22:27Z",
+    "releases": 34,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.4",
+      "at": "2026-10-22T13:33:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-01T16:22:27Z"
+}

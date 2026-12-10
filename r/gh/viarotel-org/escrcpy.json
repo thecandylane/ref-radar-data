@@ -1,0 +1,64 @@
+{
+  "id": "gh:viarotel-org/escrcpy",
+  "kind": "repo",
+  "url": "https://github.com/viarotel-org/escrcpy",
+  "title": "escrcpy",
+  "why": "Mirrors and controls Android phones through scrcpy with a GUI, adding keyboard mapping, multi-device control and wireless ADB connections.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "mobile/android",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/viarotel-org/escrcpy",
+    "sha": "90b5b94856427b19535ab200131314a8ffc73a04",
+    "file_url": "https://raw.githubusercontent.com/viarotel-org/escrcpy/90b5b94856427b19535ab200131314a8ffc73a04/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 12626,
+    "size_mb": 403,
+    "created_at": "2023-09-15T02:42:13Z",
+    "last_commit_at": "2026-12-07T09:41:58Z",
+    "releases": 200,
+    "tags": 210,
+    "archived": false,
+    "release": {
+      "tag": "v3.3.1",
+      "at": "2026-10-10T03:43:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T09:41:58Z"
+}

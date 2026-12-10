@@ -1,0 +1,64 @@
+{
+  "id": "gh:fujiapple852/trippy",
+  "kind": "repo",
+  "url": "https://github.com/fujiapple852/trippy",
+  "title": "fujiapple852/trippy",
+  "why": "Combines traceroute and ping into one tool for diagnosing network issues, with an interactive terminal UI.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "infra/networking",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fujiapple852/trippy",
+    "sha": "837bb77a8cee5a6ec0a086aac01e37c57e186a44",
+    "file_url": "https://cdn.jsdelivr.net/gh/fujiapple852/trippy@837bb77a8cee5a6ec0a086aac01e37c57e186a44/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 8252,
+    "size_mb": 26,
+    "created_at": "2022-03-28T10:56:29Z",
+    "last_commit_at": "2026-12-08T12:24:14Z",
+    "releases": 16,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "0.13.0",
+      "at": "2025-05-05T12:35:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T12:24:14Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:omdsh-dev/dsh-browser",
+  "kind": "repo",
+  "url": "https://github.com/omdsh-dev/dsh-browser",
+  "title": "dsh-browser",
+  "why": "Pairs a browser extension with a local agent backend, gating devtools calls behind approvals and scoring runs in a benchmark harness.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "agents/tools"
+    ],
+    "lanes": [
+      "web/browsers",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/omdsh-dev/dsh-browser",
+    "sha": "305efcb28799c4fb8515d3ae6f5b53072741bec0",
+    "file_url": "https://cdn.jsdelivr.net/gh/omdsh-dev/dsh-browser@305efcb28799c4fb8515d3ae6f5b53072741bec0/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1209,
+    "size_mb": 2,
+    "created_at": "2026-08-06T09:05:10Z",
+    "last_commit_at": "2026-11-22T09:04:44Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.7",
+      "at": "2026-11-22T09:05:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-22T09:04:44Z"
+}

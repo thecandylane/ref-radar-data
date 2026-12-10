@@ -1,0 +1,69 @@
+{
+  "id": "gh:nadimisaac/spartan",
+  "kind": "repo",
+  "url": "https://github.com/nadimisaac/spartan",
+  "title": "nadimisaac/spartan",
+  "why": "Prunes an MLP's weights into block-sparse layouts, heals them with distillation, and times Triton and CUDA kernels against dense matmul.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nadimisaac/spartan",
+    "sha": "a25153028ab396c34398f522dd72921f81deda21",
+    "file_url": "https://cdn.jsdelivr.net/gh/nadimisaac/spartan@a25153028ab396c34398f522dd72921f81deda21/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-07-26T07:12:40Z",
+    "last_commit_at": "2026-12-07T04:13:12Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T04:13:12Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.12081",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

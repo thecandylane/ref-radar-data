@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:19240a658c98ece834570ff279ac93c66bc03be6"
+  },
+  "id": "gh:coastalmodellingenvironment/coastalme",
+  "kind": "repo",
+  "url": "https://github.com/CoastalModellingEnvironment/coastalme",
+  "title": "coastalme",
+  "why": "Runs decadal coastal morphological change simulations that combine soft cliff, vector evolution and cross shore models, with GIS vector output.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CoastalModellingEnvironment/coastalme",
+    "sha": "19240a658c98ece834570ff279ac93c66bc03be6",
+    "file_url": "https://raw.githubusercontent.com/CoastalModellingEnvironment/coastalme/19240a658c98ece834570ff279ac93c66bc03be6/{path}"
+  },
+  "facts": {
+    "lang": "AGS Script",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "size_mb": 845,
+    "created_at": "2024-11-18T10:36:20Z",
+    "last_commit_at": "2025-12-12T16:51:37Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2025-11-26T14:27:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-12T16:51:37Z"
+}

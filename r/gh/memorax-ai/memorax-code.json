@@ -1,0 +1,68 @@
+{
+  "id": "gh:memorax-ai/memorax-code",
+  "kind": "repo",
+  "url": "https://github.com/memorax-ai/memorax-code",
+  "title": "memorax-code",
+  "why": "Installs a memory layer into Claude, Codex and CodeBuddy as lifecycle hooks, with checks run against each host's native session.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/memorax-ai/memorax-code",
+    "sha": "f706b56b7c762152c70da22286d7be25d0adca72",
+    "file_url": "https://cdn.jsdelivr.net/gh/memorax-ai/memorax-code@f706b56b7c762152c70da22286d7be25d0adca72/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 2305,
+    "size_mb": 9,
+    "created_at": "2026-08-01T02:13:37Z",
+    "last_commit_at": "2026-12-10T02:21:43Z",
+    "releases": 24,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.28",
+      "at": "2026-12-10T02:45:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

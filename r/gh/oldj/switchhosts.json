@@ -1,0 +1,64 @@
+{
+  "id": "gh:oldj/switchhosts",
+  "kind": "repo",
+  "url": "https://github.com/oldj/SwitchHosts",
+  "title": "SwitchHosts",
+  "why": "Switches hosts files from the system tray, keeps local and remote ones in groups, and refreshes remote ones automatically.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "infra/networking",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oldj/SwitchHosts",
+    "sha": "ea0e23600d081aab824ab27a6faefeb509312b19",
+    "file_url": "https://cdn.jsdelivr.net/gh/oldj/SwitchHosts@ea0e23600d081aab824ab27a6faefeb509312b19/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 27542,
+    "size_mb": 35,
+    "created_at": "2011-09-02T09:38:09Z",
+    "last_commit_at": "2026-12-02T02:10:58Z",
+    "releases": 61,
+    "tags": 71,
+    "archived": false,
+    "release": {
+      "tag": "v5.0.3",
+      "at": "2026-10-20T14:03:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T02:10:58Z"
+}

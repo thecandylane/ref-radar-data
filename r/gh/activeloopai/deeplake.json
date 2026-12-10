@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f432041fabbf4a1fc1d342aeb550e0a7de41b0da"
+  },
+  "id": "gh:activeloopai/deeplake",
+  "kind": "repo",
+  "url": "https://github.com/activeloopai/deeplake",
+  "title": "deeplake",
+  "why": "Keeps images, audio and embeddings as chunked data that streams into PyTorch loaders and doubles as a vector store.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "llm-infra/rag",
+      "ml/training",
+      "agents/memory"
+    ],
+    "lanes": [
+      "data/databases",
+      "llm-infra/rag",
+      "ml/training",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search",
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/activeloopai/deeplake",
+    "sha": "f432041fabbf4a1fc1d342aeb550e0a7de41b0da",
+    "file_url": "https://raw.githubusercontent.com/activeloopai/deeplake/f432041fabbf4a1fc1d342aeb550e0a7de41b0da/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 9278,
+    "size_mb": 128,
+    "created_at": "2019-08-09T06:17:59Z",
+    "last_commit_at": "2026-05-21T15:27:56Z",
+    "releases": 260,
+    "tags": 293,
+    "archived": false,
+    "release": {
+      "tag": "v4.5.2",
+      "at": "2026-02-11T02:06:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-21T15:27:56Z",
+  "papers": [
+    {
+      "id": "arxiv:2209.10785",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

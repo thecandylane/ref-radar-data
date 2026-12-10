@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f8be95fee93ca065add0eb59ce3262350602077d"
+  },
+  "id": "gh:casact/covid_19_data",
+  "kind": "repo",
+  "url": "https://github.com/casact/covid_19_data",
+  "title": "covid_19_data",
+  "why": "Make runs the data scripts so COVID-19 datasets are fetched only once, cutting load on data providers for actuaries.",
+  "keys": {
+    "races": [
+      "insurance/actuarial",
+      "data/datasets"
+    ],
+    "lanes": [
+      "insurance/actuarial",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/casact/covid_19_data",
+    "sha": "f8be95fee93ca065add0eb59ce3262350602077d",
+    "file_url": "https://cdn.jsdelivr.net/gh/casact/covid_19_data@f8be95fee93ca065add0eb59ce3262350602077d/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MPL-2.0",
+    "stars": 14,
+    "size_mb": 2,
+    "created_at": "2020-03-25T15:34:47Z",
+    "last_commit_at": "2021-01-13T18:48:41Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-01-13T18:48:41Z"
+}

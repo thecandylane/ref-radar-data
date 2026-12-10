@@ -1,0 +1,59 @@
+{
+  "id": "gh:stanford-iris-lab/meta-harness-tbench2-artifact",
+  "kind": "repo",
+  "url": "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact",
+  "title": "meta-harness-tbench2-artifact",
+  "why": "Agent scaffold that bootstraps the sandbox snapshot before the loop starts, saving early ls and which calls on Terminal-Bench 2.0.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/frameworks",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/frameworks",
+      "agents/tools"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact",
+    "sha": "57fefdb2ff84af3fd81b69d67814acbe69bd0743",
+    "file_url": "https://cdn.jsdelivr.net/gh/stanford-iris-lab/meta-harness-tbench2-artifact@57fefdb2ff84af3fd81b69d67814acbe69bd0743/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 1271,
+    "size_mb": 0,
+    "created_at": "2026-03-26T18:15:54Z",
+    "last_commit_at": "2026-03-26T18:26:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-26T18:26:46Z"
+}

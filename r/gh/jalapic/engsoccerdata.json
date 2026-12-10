@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:872c5c354161ace8408f3091b758c6af4cccca94"
+  },
+  "id": "gh:jalapic/engsoccerdata",
+  "kind": "repo",
+  "url": "https://github.com/jalapic/engsoccerdata",
+  "title": "engsoccerdata",
+  "why": "League and cup results as R datasets, with maketable and games_between for building tables and listing every game between two teams.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "data/statistics"
+    ],
+    "lanes": [
+      "data/datasets",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jalapic/engsoccerdata",
+    "sha": "872c5c354161ace8408f3091b758c6af4cccca94",
+    "file_url": "https://cdn.jsdelivr.net/gh/jalapic/engsoccerdata@872c5c354161ace8408f3091b758c6af4cccca94/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 790,
+    "size_mb": 78,
+    "created_at": "2014-08-01T20:03:48Z",
+    "last_commit_at": "2026-02-08T04:52:51Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.1.8",
+      "at": "2026-02-06T00:35:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-08T04:52:51Z",
+  "papers": [
+    {
+      "id": "arxiv:2203.07364",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

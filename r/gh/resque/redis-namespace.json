@@ -1,0 +1,62 @@
+{
+  "id": "gh:resque/redis-namespace",
+  "kind": "repo",
+  "url": "https://github.com/resque/redis-namespace",
+  "title": "redis-namespace",
+  "why": "Namespaces Redis keys behind a wrapper, and the namespace can be a Proc read at runtime for per-tenant keys.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/resque/redis-namespace",
+    "sha": "5d3ce9bebeb09b90a235ea33208c53bb10630bc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/resque/redis-namespace@5d3ce9bebeb09b90a235ea33208c53bb10630bc4/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 708,
+    "size_mb": 0,
+    "created_at": "2009-10-13T21:48:43Z",
+    "last_commit_at": "2026-11-25T21:02:19Z",
+    "releases": 5,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "v1.11.0",
+      "at": "2023-06-08T15:58:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T21:02:19Z"
+}

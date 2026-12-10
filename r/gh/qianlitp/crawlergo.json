@@ -1,0 +1,67 @@
+{
+  "id": "gh:qianlitp/crawlergo",
+  "kind": "repo",
+  "url": "https://github.com/Qianlitp/crawlergo",
+  "title": "crawlergo",
+  "why": "Drives headless Chrome to fill forms and trigger events, collecting request URLs for a security scan.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "web/browsers"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Qianlitp/crawlergo",
+    "sha": "38b6364285b05eac18b4f9a23062f64ad35826f4",
+    "file_url": "https://cdn.jsdelivr.net/gh/Qianlitp/crawlergo@38b6364285b05eac18b4f9a23062f64ad35826f4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 3044,
+    "size_mb": 10,
+    "created_at": "2019-12-25T03:34:42Z",
+    "last_commit_at": "2025-03-11T14:23:23Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.4",
+      "at": "2022-12-06T07:01:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

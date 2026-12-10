@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4c042e246741cfbf680f71b96e378ded2ab8bc0d"
+  },
+  "id": "gh:hyriver/hyriver.github.io",
+  "kind": "repo",
+  "url": "https://github.com/hyriver/hyriver.github.io",
+  "title": "hyriver.github.io",
+  "why": "Pulls NHDPlus, 3DEP, Daymet and NLDAS records via web services, splitting big requests into chunks so local memory is the only limit.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hyriver/hyriver.github.io",
+    "sha": "4c042e246741cfbf680f71b96e378ded2ab8bc0d",
+    "file_url": "https://cdn.jsdelivr.net/gh/hyriver/hyriver.github.io@4c042e246741cfbf680f71b96e378ded2ab8bc0d/{path}"
+  },
+  "facts": {
+    "lang": "Makefile",
+    "license": "NOASSERTION",
+    "stars": 116,
+    "size_mb": 130,
+    "created_at": "2021-03-04T02:46:42Z",
+    "last_commit_at": "2025-05-23T23:42:47Z",
+    "releases": 1,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.11",
+      "at": "2021-10-26T23:06:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-05-23T23:42:47Z"
+}

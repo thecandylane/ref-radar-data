@@ -1,0 +1,63 @@
+{
+  "id": "gh:tubone24/midi-mcp-server",
+  "kind": "repo",
+  "url": "https://github.com/tubone24/midi-mcp-server",
+  "title": "midi-mcp-server",
+  "why": "Turns chord names and beat-based durations into a MIDI file, with a piano-roll preview and audio playback in the conversation.",
+  "keys": {
+    "races": [
+      "media/audio-production",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/audio-production",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tubone24/midi-mcp-server",
+    "sha": "fdde5a98b5adb0efc2beffceff9485f089a08f34",
+    "file_url": "https://cdn.jsdelivr.net/gh/tubone24/midi-mcp-server@fdde5a98b5adb0efc2beffceff9485f089a08f34/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 65,
+    "size_mb": 16,
+    "created_at": "2025-04-06T17:41:09Z",
+    "last_commit_at": "2026-04-12T12:51:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-12T12:51:47Z"
+}

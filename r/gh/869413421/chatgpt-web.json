@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bdc850656b6df1a8903d74492f2500b2b20831b3"
+  },
+  "id": "gh:869413421/chatgpt-web",
+  "kind": "repo",
+  "url": "https://github.com/869413421/chatgpt-web",
+  "title": "chatgpt-web",
+  "why": "Runs a private chat page on your own server, with the api_key, bot_desc, token limit and proxy all set in one config.json.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": [
+      "llm-infra/chat-apps/self-hosted-chat"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/869413421/chatgpt-web",
+    "sha": "bdc850656b6df1a8903d74492f2500b2b20831b3",
+    "file_url": "https://cdn.jsdelivr.net/gh/869413421/chatgpt-web@bdc850656b6df1a8903d74492f2500b2b20831b3/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3109,
+    "size_mb": 4,
+    "created_at": "2023-02-10T09:54:10Z",
+    "last_commit_at": "2024-03-25T06:12:37Z",
+    "releases": 13,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.4",
+      "at": "2023-03-31T06:23:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-03-25T06:12:37Z"
+}

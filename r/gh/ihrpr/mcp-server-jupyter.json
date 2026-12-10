@@ -1,0 +1,69 @@
+{
+  "id": "gh:ihrpr/mcp-server-jupyter",
+  "kind": "repo",
+  "url": "https://github.com/ihrpr/mcp-server-jupyter",
+  "title": "mcp-server-jupyter",
+  "why": "Runs shell commands for an AI assistant in tmux panes, scoring each command's risk and asking for confirmation before it executes.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ihrpr/mcp-server-jupyter",
+    "sha": "fb4427030f7cd1e6b06268e6e1c7baa1a059bce4",
+    "file_url": "https://cdn.jsdelivr.net/gh/ihrpr/mcp-server-jupyter@fb4427030f7cd1e6b06268e6e1c7baa1a059bce4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 34,
+    "size_mb": 48,
+    "created_at": "2025-01-20T11:36:16Z",
+    "last_commit_at": "2025-02-01T16:03:58Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "0.1.9",
+      "at": "2025-02-01T16:05:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-01T16:03:58Z"
+}

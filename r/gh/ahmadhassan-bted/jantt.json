@@ -1,0 +1,69 @@
+{
+  "id": "gh:ahmadhassan-bted/jantt",
+  "kind": "repo",
+  "url": "https://github.com/AhmadHassan-BTed/Jantt",
+  "title": "Jantt",
+  "why": "Schedules tasks by critical path and EVM math, and exposes the same plans to agents through an MCP endpoint.",
+  "keys": {
+    "races": [
+      "construction/project-controls",
+      "agents/tools"
+    ],
+    "lanes": [
+      "construction/project-controls",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AhmadHassan-BTed/Jantt",
+    "sha": "69df3248a57636cf53c24f25ce6dbc3f754b214d",
+    "file_url": "https://cdn.jsdelivr.net/gh/AhmadHassan-BTed/Jantt@69df3248a57636cf53c24f25ce6dbc3f754b214d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 6231,
+    "size_mb": 10,
+    "created_at": "2026-08-28T07:32:35Z",
+    "last_commit_at": "2026-12-09T09:02:38Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-11-02T09:57:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:scverse/anndata",
+  "kind": "repo",
+  "url": "https://github.com/scverse/anndata",
+  "title": "scverse/anndata",
+  "why": "Keeps a matrix with its obs and var tables in one AnnData object, with h5py and zarr backed reads for large files.",
+  "keys": {
+    "races": [
+      "biology/bioinformatics",
+      "data/serialization"
+    ],
+    "lanes": [
+      "biology/bioinformatics",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scverse/anndata",
+    "sha": "9d4529e44b8d612298d437c01449816488f2b579",
+    "file_url": "https://cdn.jsdelivr.net/gh/scverse/anndata@9d4529e44b8d612298d437c01449816488f2b579/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 791,
+    "size_mb": 11,
+    "created_at": "2017-08-11T14:10:06Z",
+    "last_commit_at": "2026-12-10T08:40:43Z",
+    "releases": 121,
+    "tags": 124,
+    "archived": false,
+    "release": {
+      "tag": "0.14.0",
+      "at": "2026-12-04T17:17:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

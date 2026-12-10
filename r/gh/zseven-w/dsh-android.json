@@ -1,0 +1,63 @@
+{
+  "id": "gh:zseven-w/dsh-android",
+  "kind": "repo",
+  "url": "https://github.com/ZSeven-W/dsh-android",
+  "title": "dsh-android",
+  "why": "Gives an agent adb control of an Android device, with UI tree dumps, OCR text lookup and row tapping for each step.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "mobile/android",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ZSeven-W/dsh-android",
+    "sha": "8f46b35203b8fb46b649d2a8ca9e2da63b2836c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/ZSeven-W/dsh-android@8f46b35203b8fb46b649d2a8ca9e2da63b2836c1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 379,
+    "size_mb": 3,
+    "created_at": "2026-08-21T12:48:38Z",
+    "last_commit_at": "2026-11-10T15:45:30Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-10T15:45:30Z"
+}

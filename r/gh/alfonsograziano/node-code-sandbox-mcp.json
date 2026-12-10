@@ -1,0 +1,64 @@
+{
+  "id": "gh:alfonsograziano/node-code-sandbox-mcp",
+  "kind": "repo",
+  "url": "https://github.com/alfonsograziano/node-code-sandbox-mcp",
+  "title": "node-code-sandbox-mcp",
+  "why": "Runs each JavaScript script in a disposable Docker container with npm packages installed per job, and returns any files it saves.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alfonsograziano/node-code-sandbox-mcp",
+    "sha": "60f3e52c239f27e1528dbdf508875da574479ba5",
+    "file_url": "https://cdn.jsdelivr.net/gh/alfonsograziano/node-code-sandbox-mcp@60f3e52c239f27e1528dbdf508875da574479ba5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 155,
+    "size_mb": 10,
+    "created_at": "2025-04-26T04:11:18Z",
+    "last_commit_at": "2025-11-24T20:00:38Z",
+    "releases": 0,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-24T20:00:38Z"
+}

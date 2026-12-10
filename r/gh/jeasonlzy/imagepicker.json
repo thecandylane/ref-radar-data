@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f7cad47b259b89bb109905e2498c228bf9c35041"
+  },
+  "id": "gh:jeasonlzy/imagepicker",
+  "kind": "repo",
+  "url": "https://github.com/jeasonlzy/ImagePicker",
+  "title": "ImagePicker",
+  "why": "Android picker that accepts any image loader such as Picasso and returns crop and rotate results, though its maintainer has stopped updates.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "media/photo-editing"
+    ],
+    "lanes": [
+      "mobile/android",
+      "media/photo-editing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jeasonlzy/ImagePicker",
+    "sha": "f7cad47b259b89bb109905e2498c228bf9c35041",
+    "file_url": "https://cdn.jsdelivr.net/gh/jeasonlzy/ImagePicker@f7cad47b259b89bb109905e2498c228bf9c35041/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4288,
+    "size_mb": 21,
+    "created_at": "2016-01-27T17:05:03Z",
+    "last_commit_at": "2017-09-14T13:04:56Z",
+    "releases": 5,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "0.5.1",
+      "at": "2017-04-05T06:38:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2017-09-14T13:04:56Z"
+}

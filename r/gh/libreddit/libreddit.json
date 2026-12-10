@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f"
+  },
+  "id": "gh:libreddit/libreddit",
+  "kind": "repo",
+  "url": "https://github.com/libreddit/libreddit",
+  "title": "libreddit",
+  "why": "Proxies Reddit pages through your own server so browsers never send requests to Reddit; the README says it is not operational since July 12th, 2023.",
+  "keys": {
+    "races": [
+      "privacy/anti-tracking",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "privacy/anti-tracking",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/libreddit/libreddit",
+    "sha": "9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f",
+    "file_url": "https://cdn.jsdelivr.net/gh/libreddit/libreddit@9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 5197,
+    "size_mb": 2,
+    "created_at": "2020-08-12T00:17:58Z",
+    "last_commit_at": "2025-02-15T19:11:02Z",
+    "releases": 113,
+    "tags": 114,
+    "archived": false,
+    "release": {
+      "tag": "v0.30.1",
+      "at": "2023-03-11T04:46:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-15T19:11:02Z"
+}

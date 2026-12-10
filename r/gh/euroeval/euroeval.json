@@ -1,0 +1,61 @@
+{
+  "id": "gh:euroeval/euroeval",
+  "kind": "repo",
+  "url": "https://github.com/EuroEval/EuroEval",
+  "title": "EuroEval",
+  "why": "Runs language model benchmarks through a config factory and records each result with contamination canary evidence alongside it.",
+  "keys": {
+    "races": [
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EuroEval/EuroEval",
+    "sha": "7bd3c1ced0f3b2096cc94d5c5dc242e7678c37e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/EuroEval/EuroEval@7bd3c1ced0f3b2096cc94d5c5dc242e7678c37e4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 206,
+    "size_mb": 95,
+    "created_at": "2021-07-17T16:50:37Z",
+    "last_commit_at": "2026-12-09T17:21:18Z",
+    "releases": 206,
+    "tags": 210,
+    "archived": false,
+    "release": {
+      "tag": "v18.5.1",
+      "at": "2026-12-02T20:30:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

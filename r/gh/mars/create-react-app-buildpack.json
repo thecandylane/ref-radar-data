@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e0678acf1272b730126fcda4886d14dcb052adb6"
+  },
+  "id": "gh:mars/create-react-app-buildpack",
+  "kind": "repo",
+  "url": "https://github.com/mars/create-react-app-buildpack",
+  "title": "create-react-app-buildpack",
+  "why": "Heroku buildpack that served create-react-app builds as static files; now end of life, with the README pointing to Next.js or Remix.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mars/create-react-app-buildpack",
+    "sha": "e0678acf1272b730126fcda4886d14dcb052adb6",
+    "file_url": "https://cdn.jsdelivr.net/gh/mars/create-react-app-buildpack@e0678acf1272b730126fcda4886d14dcb052adb6/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 3230,
+    "size_mb": 0,
+    "created_at": "2016-07-29T04:10:19Z",
+    "last_commit_at": "2022-06-10T20:19:47Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": true,
+    "release": {
+      "tag": "v9.0.2",
+      "at": "2022-06-10T20:26:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-06-10T20:19:47Z"
+}

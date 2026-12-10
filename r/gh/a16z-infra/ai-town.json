@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9a1bd4c5896a93cba8192b82c887ac1138f60294"
+  },
+  "id": "gh:a16z-infra/ai-town",
+  "kind": "repo",
+  "url": "https://github.com/a16z-infra/ai-town",
+  "title": "ai-town",
+  "why": "Starter kit for a town of AI characters that chat and socialize, with their memories kept as embeddings in Convex.",
+  "keys": {
+    "races": [
+      "games/engines",
+      "agents/memory"
+    ],
+    "lanes": [
+      "games/engines",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/a16z-infra/ai-town",
+    "sha": "9a1bd4c5896a93cba8192b82c887ac1138f60294",
+    "file_url": "https://cdn.jsdelivr.net/gh/a16z-infra/ai-town@9a1bd4c5896a93cba8192b82c887ac1138f60294/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 10913,
+    "size_mb": 19,
+    "created_at": "2023-07-16T04:27:43Z",
+    "last_commit_at": "2026-12-08T23:04:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T23:04:57Z",
+  "papers": [
+    {
+      "id": "arxiv:2304.03442",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

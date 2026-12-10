@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:909fa952d4e4cea072e860c61ecdd365764b4dce"
+  },
+  "id": "gh:gliderlabs/ssh",
+  "kind": "repo",
+  "url": "https://github.com/gliderlabs/ssh",
+  "title": "gliderlabs/ssh",
+  "why": "Builds SSH servers in Go with an API shaped like net/http, so a handler function serves each session.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gliderlabs/ssh",
+    "sha": "909fa952d4e4cea072e860c61ecdd365764b4dce",
+    "file_url": "https://cdn.jsdelivr.net/gh/gliderlabs/ssh@909fa952d4e4cea072e860c61ecdd365764b4dce/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 4201,
+    "size_mb": 2,
+    "created_at": "2016-10-03T21:53:44Z",
+    "last_commit_at": "2025-01-27T22:38:18Z",
+    "releases": 10,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.8",
+      "at": "2024-12-13T20:25:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-01-27T22:38:18Z"
+}

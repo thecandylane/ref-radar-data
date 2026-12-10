@@ -1,0 +1,65 @@
+{
+  "id": "gh:ooolabdev/ooosplat",
+  "kind": "repo",
+  "url": "https://github.com/ooolabdev/ooosplat",
+  "title": "ooosplat",
+  "why": "Desktop app that builds Gaussian splat scenes with COLMAP and runs its steps for agents through an MCP server.",
+  "keys": {
+    "races": [
+      "games/graphics",
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "lanes": [
+      "games/graphics",
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ooolabdev/ooosplat",
+    "sha": "de28d4ebd6ab98c7411bbad7a30910e4fee3ebb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/ooolabdev/ooosplat@de28d4ebd6ab98c7411bbad7a30910e4fee3ebb7/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2828,
+    "size_mb": 17,
+    "created_at": "2026-08-15T15:48:10Z",
+    "last_commit_at": "2026-12-09T10:55:11Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-09T10:55:11Z"
+}

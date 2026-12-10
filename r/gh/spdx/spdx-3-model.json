@@ -1,0 +1,59 @@
+{
+  "id": "gh:spdx/spdx-3-model",
+  "kind": "repo",
+  "url": "https://github.com/spdx/spdx-3-model",
+  "title": "spdx-3-model",
+  "why": "Source model for SPDX 3 that generates JSON-LD context and SHACL and OWL files, so tools validate SBOM documents against one definition.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "data/serialization"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spdx/spdx-3-model",
+    "sha": "93e6a0066a5c2ee7c5592040a5540eddeda9c324",
+    "file_url": "https://cdn.jsdelivr.net/gh/spdx/spdx-3-model@93e6a0066a5c2ee7c5592040a5540eddeda9c324/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 110,
+    "size_mb": 55,
+    "created_at": "2021-10-17T22:37:45Z",
+    "last_commit_at": "2026-12-08T17:37:23Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "3.0.1",
+      "at": "2024-12-12T23:26:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,57 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c769e58231538f7fd0d007938f68e8caae45608c"
+  },
+  "id": "gh:oklog/run",
+  "kind": "repo",
+  "url": "https://github.com/oklog/run",
+  "title": "run",
+  "why": "Coordinates goroutines as one unit: when the first actor exits, the interrupt functions run and Run returns after every actor has returned.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oklog/run",
+    "sha": "c769e58231538f7fd0d007938f68e8caae45608c",
+    "file_url": "https://cdn.jsdelivr.net/gh/oklog/run@c769e58231538f7fd0d007938f68e8caae45608c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1722,
+    "size_mb": 0,
+    "created_at": "2017-11-13T21:30:14Z",
+    "last_commit_at": "2025-06-27T13:52:26Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2025-06-27T14:03:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-06-27T13:52:26Z"
+}

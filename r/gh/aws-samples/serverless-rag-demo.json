@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:92982ea4744af5e78c49599cfd1dfe2883131865"
+  },
+  "id": "gh:aws-samples/serverless-rag-demo",
+  "kind": "repo",
+  "url": "https://github.com/aws-samples/serverless-rag-demo",
+  "title": "serverless-rag-demo",
+  "why": "Deploys a serverless RAG app on AWS CDK, with document upload, a websocket chat and evaluation jobs for its answers.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "infra/serverless"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws-samples/serverless-rag-demo",
+    "sha": "92982ea4744af5e78c49599cfd1dfe2883131865",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws-samples/serverless-rag-demo@92982ea4744af5e78c49599cfd1dfe2883131865/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT-0",
+    "stars": 222,
+    "size_mb": 109,
+    "created_at": "2023-08-23T04:37:07Z",
+    "last_commit_at": "2026-10-07T03:15:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-07T03:15:36Z"
+}

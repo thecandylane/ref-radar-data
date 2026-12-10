@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cc385f97a9debfe611316aabfd5d8bb30ba2dbeb"
+  },
+  "id": "gh:nagadomi/waifu2x",
+  "kind": "repo",
+  "url": "https://github.com/nagadomi/waifu2x",
+  "title": "waifu2x",
+  "why": "Reduces noise and doubles the size of anime-style art and photos with deep convolutional networks, and batch-converts image lists.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "media/photo-editing"
+    ],
+    "lanes": [
+      "ml/vision",
+      "media/photo-editing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nagadomi/waifu2x",
+    "sha": "cc385f97a9debfe611316aabfd5d8bb30ba2dbeb",
+    "file_url": "https://raw.githubusercontent.com/nagadomi/waifu2x/cc385f97a9debfe611316aabfd5d8bb30ba2dbeb/{path}"
+  },
+  "facts": {
+    "lang": "Lua",
+    "license": "MIT",
+    "stars": 28241,
+    "size_mb": 693,
+    "created_at": "2015-05-17T07:29:15Z",
+    "last_commit_at": "2023-02-23T01:32:03Z",
+    "releases": 3,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.13.2",
+      "at": "2018-11-18T11:21:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-23T01:32:03Z",
+  "papers": [
+    {
+      "id": "arxiv:1501.00092",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

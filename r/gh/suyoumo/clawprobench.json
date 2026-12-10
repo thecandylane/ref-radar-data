@@ -1,0 +1,57 @@
+{
+  "id": "gh:suyoumo/clawprobench",
+  "kind": "repo",
+  "url": "https://github.com/suyoumo/ClawProBench",
+  "title": "ClawProBench",
+  "why": "Live OpenClaw benchmark that reports pass^3 and pass@3 across repeated trials, with deterministic grading of each scenario.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/suyoumo/ClawProBench",
+    "sha": "c4b8395854fe0752eef435b44f140366efd44d8e",
+    "file_url": "https://cdn.jsdelivr.net/gh/suyoumo/ClawProBench@c4b8395854fe0752eef435b44f140366efd44d8e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 829,
+    "size_mb": 37,
+    "created_at": "2025-03-02T09:15:10Z",
+    "last_commit_at": "2026-08-25T11:47:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-25T11:47:44Z"
+}

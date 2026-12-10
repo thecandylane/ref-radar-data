@@ -1,0 +1,66 @@
+{
+  "id": "gh:nizos/tdd-guard",
+  "kind": "repo",
+  "url": "https://github.com/nizos/tdd-guard",
+  "title": "tdd-guard",
+  "why": "Blocks Claude Code edits that lack new tests, by reading Jest and Vitest reporter output and counting test definitions.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nizos/tdd-guard",
+    "sha": "3e65d779f7fa2f12cc6ac1e7eaaea79ffcf820d9",
+    "file_url": "https://cdn.jsdelivr.net/gh/nizos/tdd-guard@3e65d779f7fa2f12cc6ac1e7eaaea79ffcf820d9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2398,
+    "size_mb": 6,
+    "created_at": "2025-07-07T09:14:14Z",
+    "last_commit_at": "2026-12-06T17:14:33Z",
+    "releases": 80,
+    "tags": 80,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.0",
+      "at": "2026-06-23T18:47:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T17:14:33Z"
+}

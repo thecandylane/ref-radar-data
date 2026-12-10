@@ -1,0 +1,67 @@
+{
+  "id": "gh:omega-memory/omega-memory",
+  "kind": "repo",
+  "url": "https://github.com/omega-memory/omega-memory",
+  "title": "omega-memory",
+  "why": "Stores what an agent learns in a local SQLite store with vector search, so memories persist and recall across coding sessions.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/omega-memory/omega-memory",
+    "sha": "5d5337e6d368412daa82db45dbebc13f839fb0bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/omega-memory/omega-memory@5d5337e6d368412daa82db45dbebc13f839fb0bd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 229,
+    "size_mb": 12,
+    "created_at": "2026-02-13T03:28:56Z",
+    "last_commit_at": "2026-10-09T16:23:32Z",
+    "releases": 58,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.20",
+      "at": "2026-10-08T13:42:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-09T16:23:32Z"
+}

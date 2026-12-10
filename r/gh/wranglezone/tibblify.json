@@ -1,0 +1,64 @@
+{
+  "id": "gh:wranglezone/tibblify",
+  "kind": "repo",
+  "url": "https://github.com/wranglezone/tibblify",
+  "title": "tibblify",
+  "why": "Builds tibble data frames from nested R lists in C, filling defaults for missing fields and stopping on required ones.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wranglezone/tibblify",
+    "sha": "ffc0ecff0a1257bba6c7081f19d01ab8e5e064a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/wranglezone/tibblify@ffc0ecff0a1257bba6c7081f19d01ab8e5e064a9/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 75,
+    "size_mb": 16,
+    "created_at": "2020-08-10T12:50:07Z",
+    "last_commit_at": "2026-12-08T15:02:00Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.2",
+      "at": "2026-09-11T15:23:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T15:02:00Z"
+}

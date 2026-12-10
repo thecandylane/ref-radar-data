@@ -1,0 +1,63 @@
+{
+  "id": "gh:piqoni/vogte",
+  "kind": "repo",
+  "url": "https://github.com/piqoni/vogte",
+  "title": "vogte",
+  "why": "Asks an LLM which files it needs for a Go task, then sends them back in full so patches can be applied, with go vet run after.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "agents/coding",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/piqoni/vogte",
+    "sha": "37e9ab501aa7f803799b298ec1da00a0f257819f",
+    "file_url": "https://cdn.jsdelivr.net/gh/piqoni/vogte@37e9ab501aa7f803799b298ec1da00a0f257819f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 187,
+    "size_mb": 0,
+    "created_at": "2025-07-30T21:42:11Z",
+    "last_commit_at": "2025-10-06T19:24:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-10-06T19:24:44Z"
+}

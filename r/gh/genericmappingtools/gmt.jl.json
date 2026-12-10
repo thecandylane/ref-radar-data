@@ -1,0 +1,61 @@
+{
+  "id": "gh:genericmappingtools/gmt.jl",
+  "kind": "repo",
+  "url": "https://github.com/GenericMappingTools/GMT.jl",
+  "title": "GMT.jl",
+  "why": "Julia package wrapping GMT so you script maps and plots from Julia, with CI scripts that download coastlines and check md5.",
+  "keys": {
+    "races": [
+      "data/geospatial"
+    ],
+    "lanes": [
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GenericMappingTools/GMT.jl",
+    "sha": "eaa7a5b34e4ec0887bfdf70413f16ef39b70ad4b",
+    "file_url": "https://cdn.jsdelivr.net/gh/GenericMappingTools/GMT.jl@eaa7a5b34e4ec0887bfdf70413f16ef39b70ad4b/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "NOASSERTION",
+    "stars": 223,
+    "size_mb": 118,
+    "created_at": "2014-03-13T17:33:02Z",
+    "last_commit_at": "2026-12-09T16:21:01Z",
+    "releases": 170,
+    "tags": 175,
+    "archived": false,
+    "release": {
+      "tag": "v1.44.1",
+      "at": "2026-10-22T01:05:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

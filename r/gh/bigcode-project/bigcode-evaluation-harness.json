@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8fc5bae6479c4fbbb28c3f8b644f6a15b3f3b5bd"
+  },
+  "id": "gh:bigcode-project/bigcode-evaluation-harness",
+  "kind": "repo",
+  "url": "https://github.com/bigcode-project/bigcode-evaluation-harness",
+  "title": "bigcode-evaluation-harness",
+  "why": "Runs a code generation model on HumanEval and related Python benchmarks, with optional sandboxed execution of the generated solutions.",
+  "keys": {
+    "races": [
+      "learning/exercises",
+      "agents/optimization",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "learning/exercises",
+      "agents/optimization",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bigcode-project/bigcode-evaluation-harness",
+    "sha": "8fc5bae6479c4fbbb28c3f8b644f6a15b3f3b5bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/bigcode-project/bigcode-evaluation-harness@8fc5bae6479c4fbbb28c3f8b644f6a15b3f3b5bd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1063,
+    "size_mb": 1,
+    "created_at": "2022-08-09T12:58:56Z",
+    "last_commit_at": "2025-07-22T13:18:09Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2023-05-25T09:37:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-22T13:18:09Z",
+  "papers": [
+    {
+      "id": "arxiv:2308.07124",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2301.03988",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

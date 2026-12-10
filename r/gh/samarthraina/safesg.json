@@ -1,0 +1,69 @@
+{
+  "id": "gh:samarthraina/safesg",
+  "kind": "repo",
+  "url": "https://github.com/samarthraina/SafeSG",
+  "title": "SafeSG",
+  "why": "Rewrites prompts, runs DPO training and scores outputs with a VLM judge to test harmful image output.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/samarthraina/SafeSG",
+    "sha": "12e6b78f7249b9afeeb02fa4cf50ad95413a651b",
+    "file_url": "https://cdn.jsdelivr.net/gh/samarthraina/SafeSG@12e6b78f7249b9afeeb02fa4cf50ad95413a651b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 17,
+    "created_at": "2026-08-27T14:56:56Z",
+    "last_commit_at": "2026-12-08T10:17:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T10:17:58Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.10820",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

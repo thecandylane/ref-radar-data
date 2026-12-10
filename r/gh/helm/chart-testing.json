@@ -1,0 +1,66 @@
+{
+  "id": "gh:helm/chart-testing",
+  "kind": "repo",
+  "url": "https://github.com/helm/chart-testing",
+  "title": "chart-testing",
+  "why": "Lints and installs only the Helm charts that changed since a git branch, each tested in a kind cluster.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/helm/chart-testing",
+    "sha": "f124ccbdb538ead0a59abdcd69066fa1cd125482",
+    "file_url": "https://cdn.jsdelivr.net/gh/helm/chart-testing@f124ccbdb538ead0a59abdcd69066fa1cd125482/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1648,
+    "size_mb": 1,
+    "created_at": "2017-11-30T17:10:43Z",
+    "last_commit_at": "2026-12-06T14:58:41Z",
+    "releases": 35,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v3.15.0",
+      "at": "2026-10-06T08:33:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T14:58:41Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:hdresearch/mcp-python",
+  "kind": "repo",
+  "url": "https://github.com/hdresearch/mcp-python",
+  "title": "mcp-python",
+  "why": "Writes MATLAB scripts and functions to a folder, runs them through the MATLAB Engine, and returns output text, figures and workspace variables.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "agents/tools"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hdresearch/mcp-python",
+    "sha": "3b8436dcdeb3e4490e427daa91c8aa498478328a",
+    "file_url": "https://cdn.jsdelivr.net/gh/hdresearch/mcp-python@3b8436dcdeb3e4490e427daa91c8aa498478328a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 44,
+    "size_mb": 0,
+    "created_at": "2024-12-20T04:30:09Z",
+    "last_commit_at": "2025-12-15T18:05:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-15T18:05:01Z"
+}

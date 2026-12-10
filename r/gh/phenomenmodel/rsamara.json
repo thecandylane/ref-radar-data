@@ -1,0 +1,61 @@
+{
+  "id": "gh:phenomenmodel/rsamara",
+  "kind": "repo",
+  "url": "https://github.com/PhenomenModel/rSamara",
+  "title": "rSamara",
+  "why": "R-linked C++ crop simulation for Samara, with an optimizer that fits its parameters to observed results from station and plot files.",
+  "keys": {
+    "races": [
+      "agriculture/crop-models",
+      "sci/optimization"
+    ],
+    "lanes": [
+      "agriculture/crop-models",
+      "sci/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PhenomenModel/rSamara",
+    "sha": "c661b3f8e986c5e97fdfd2eab07a2003842a8852",
+    "file_url": "https://cdn.jsdelivr.net/gh/PhenomenModel/rSamara@c661b3f8e986c5e97fdfd2eab07a2003842a8852/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 1,
+    "size_mb": 5,
+    "created_at": "2026-01-07T11:21:46Z",
+    "last_commit_at": "2026-12-09T11:35:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-09T11:35:37Z"
+}

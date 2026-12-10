@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:11d387dab213d9a5441c8a4fe9f3a9abdd7a2f58"
+  },
+  "id": "gh:monasticacademy/httptap",
+  "kind": "repo",
+  "url": "https://github.com/monasticacademy/httptap",
+  "title": "httptap",
+  "why": "Runs a command in its own network namespace and prints each HTTP request it sends, decrypting HTTPS with a certificate authority it creates.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "netsec/capture",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "infra/networking",
+      "netsec/capture",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/monasticacademy/httptap",
+    "sha": "11d387dab213d9a5441c8a4fe9f3a9abdd7a2f58",
+    "file_url": "https://cdn.jsdelivr.net/gh/monasticacademy/httptap@11d387dab213d9a5441c8a4fe9f3a9abdd7a2f58/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 4184,
+    "size_mb": 2,
+    "created_at": "2024-10-15T13:11:47Z",
+    "last_commit_at": "2026-06-15T21:11:00Z",
+    "releases": 8,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.1",
+      "at": "2025-02-26T22:47:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-15T21:11:00Z"
+}

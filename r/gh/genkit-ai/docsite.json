@@ -1,0 +1,63 @@
+{
+  "id": "gh:genkit-ai/docsite",
+  "kind": "repo",
+  "url": "https://github.com/genkit-ai/docsite",
+  "title": "docsite",
+  "why": "Builds the Genkit docs site from source markdown, generating a bundle and llms.txt for language-specific pages.",
+  "keys": {
+    "races": [
+      "web/static-sites",
+      "dev-tools/docs",
+      "seo/llms-txt"
+    ],
+    "lanes": [
+      "web/static-sites",
+      "dev-tools/docs",
+      "seo/llms-txt"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/genkit-ai/docsite",
+    "sha": "f4a53e4de3ef0fd285b61fb1c5d67891c1a6564d",
+    "file_url": "https://cdn.jsdelivr.net/gh/genkit-ai/docsite@f4a53e4de3ef0fd285b61fb1c5d67891c1a6564d/{path}"
+  },
+  "facts": {
+    "lang": "MDX",
+    "license": "Apache-2.0",
+    "stars": 41,
+    "size_mb": 147,
+    "created_at": "2025-04-11T17:50:28Z",
+    "last_commit_at": "2026-12-03T19:39:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-03T19:39:38Z"
+}

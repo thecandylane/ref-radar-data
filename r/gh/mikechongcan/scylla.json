@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1c95cf795eafeeed3a2acf064e1786ff304fdbc4"
+  },
+  "id": "gh:mikechongcan/scylla",
+  "kind": "repo",
+  "url": "https://github.com/MikeChongCan/scylla",
+  "title": "scylla",
+  "why": "Pulls free proxy lists from many provider sites, checks each proxy for latency, anonymity and HTTPS, and serves the valid ones.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MikeChongCan/scylla",
+    "sha": "1c95cf795eafeeed3a2acf064e1786ff304fdbc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/MikeChongCan/scylla@1c95cf795eafeeed3a2acf064e1786ff304fdbc4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4019,
+    "size_mb": 1,
+    "created_at": "2018-04-10T09:55:11Z",
+    "last_commit_at": "2026-11-03T02:00:38Z",
+    "releases": 9,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "1.2.0",
+      "at": "2022-03-06T10:14:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-03T02:00:38Z"
+}

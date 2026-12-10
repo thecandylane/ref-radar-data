@@ -1,0 +1,68 @@
+{
+  "id": "gh:bubbuild/bub",
+  "kind": "repo",
+  "url": "https://github.com/bubbuild/bub",
+  "title": "bub",
+  "why": "Runs a plugin-driven agent from the command line, with tape-backed history, spilled tool output and subagents that report back.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/skills",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/skills",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bubbuild/bub",
+    "sha": "ed5dd7735873a31a61c31fefcb3ce0921554e56f",
+    "file_url": "https://cdn.jsdelivr.net/gh/bubbuild/bub@ed5dd7735873a31a61c31fefcb3ce0921554e56f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1712,
+    "size_mb": 7,
+    "created_at": "2025-07-13T06:16:21Z",
+    "last_commit_at": "2026-12-08T11:19:15Z",
+    "releases": 31,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "0.6.2",
+      "at": "2026-11-27T02:01:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T11:19:15Z"
+}

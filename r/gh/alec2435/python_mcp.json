@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9aee64bcca5b439355eb4e42b44e2c48dbf6da8c"
+  },
+  "id": "gh:alec2435/python_mcp",
+  "kind": "repo",
+  "url": "https://github.com/Alec2435/python_mcp",
+  "title": "python_mcp",
+  "why": "Keeps a Python REPL session alive across calls, so an agent's variables and execution history persist while it runs code.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Alec2435/python_mcp",
+    "sha": "9aee64bcca5b439355eb4e42b44e2c48dbf6da8c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Alec2435/python_mcp@9aee64bcca5b439355eb4e42b44e2c48dbf6da8c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 54,
+    "size_mb": 0,
+    "created_at": "2024-12-04T18:09:57Z",
+    "last_commit_at": "2024-12-04T18:12:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-12-04T18:12:17Z"
+}

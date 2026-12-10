@@ -1,7 +1,7 @@
 {
   "id": "gh:yrashid/actual-schema-gradle-plugin",
   "kind": "repo",
-  "url": "https://github.com/YRashid/actual-schema-gradle-plugin",
+  "url": "https://github.com/YRashid/actual-schema",
   "title": "actual-schema-gradle-plugin",
   "why": "Gradle task that applies Liquibase migrations in a temporary PostgreSQL container and writes the final schema to a snapshot file.",
   "keys": {
@@ -27,9 +27,9 @@
   ],
   "fetch": {
     "type": "git-sparse",
-    "repo": "https://github.com/YRashid/actual-schema-gradle-plugin",
-    "sha": "b17635188c9073abbd4d70d3fa8e2f290a804dbf",
-    "file_url": "https://cdn.jsdelivr.net/gh/YRashid/actual-schema-gradle-plugin@b17635188c9073abbd4d70d3fa8e2f290a804dbf/{path}"
+    "repo": "https://github.com/YRashid/actual-schema",
+    "sha": "5d18dfd031c90c8645d56174e07f63bde051ae6b",
+    "file_url": "https://cdn.jsdelivr.net/gh/YRashid/actual-schema@5d18dfd031c90c8645d56174e07f63bde051ae6b/{path}"
   },
   "facts": {
     "lang": "Kotlin",
@@ -37,7 +37,7 @@
     "stars": 18,
     "size_mb": 0,
     "created_at": "2026-06-20T16:18:41Z",
-    "last_commit_at": "2026-06-28T14:17:40Z",
+    "last_commit_at": "2026-12-09T22:23:45Z",
     "releases": 0,
     "tags": 0,
     "archived": false,
@@ -57,5 +57,8 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pinned_at": "2026-06-28T14:17:40Z"
+  "pins_before": [
+    "b17635188c9073abbd4d70d3fa8e2f290a804dbf"
+  ],
+  "pinned_at": "2026-12-09T22:23:45Z"
 }

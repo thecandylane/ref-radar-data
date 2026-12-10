@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bfb2b853c6d2b4de3116fceb675eb70c7913b893"
+  },
+  "id": "gh:h21lab/tsharkvm",
+  "kind": "repo",
+  "url": "https://github.com/H21lab/tsharkVM",
+  "title": "tsharkVM",
+  "why": "Packs a Vagrant VM with Elasticsearch, Logstash and Kibana preconfigured to index tshark -T ek output sent over TCP port 17570.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "data/analytics"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/H21lab/tsharkVM",
+    "sha": "bfb2b853c6d2b4de3116fceb675eb70c7913b893",
+    "file_url": "https://cdn.jsdelivr.net/gh/H21lab/tsharkVM@bfb2b853c6d2b4de3116fceb675eb70c7913b893/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 68,
+    "size_mb": 1,
+    "created_at": "2020-05-26T12:40:52Z",
+    "last_commit_at": "2026-02-27T16:53:07Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2021-04-19T05:32:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-27T16:53:07Z"
+}

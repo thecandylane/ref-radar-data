@@ -1,0 +1,65 @@
+{
+  "id": "gh:marlcplhra/intentsum",
+  "kind": "repo",
+  "url": "https://github.com/marlcplhra/IntentSum",
+  "title": "IntentSum",
+  "why": "Trains a T5 model on phone screen trajectories to predict the user's intent, scored by a fact-level judge.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/marlcplhra/IntentSum",
+    "sha": "a50cf837c9221cf8df29b0fd2180e5a6502d27f1",
+    "file_url": "https://cdn.jsdelivr.net/gh/marlcplhra/IntentSum@a50cf837c9221cf8df29b0fd2180e5a6502d27f1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 26,
+    "created_at": "2026-05-25T20:33:47Z",
+    "last_commit_at": "2026-12-07T10:20:39Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T10:20:39Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.13160",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

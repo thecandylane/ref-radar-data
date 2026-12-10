@@ -1,0 +1,64 @@
+{
+  "id": "gh:psyclyx/fix",
+  "kind": "repo",
+  "url": "https://github.com/psyclyx/fix",
+  "title": "fix",
+  "why": "Enters a dev shell through direnv with fix helpers, diffs derivations between builds, and renders benchmark wins as torn bar charts.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "practice/performance"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/psyclyx/fix",
+    "sha": "dd54841da428d5c59874c42e44b1e3574b4327fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/psyclyx/fix@dd54841da428d5c59874c42e44b1e3574b4327fa/{path}"
+  },
+  "facts": {
+    "lang": "Zig",
+    "license": "MIT",
+    "stars": 185,
+    "size_mb": 40,
+    "created_at": "2026-06-26T08:38:03Z",
+    "last_commit_at": "2026-11-29T15:48:42Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-08-03T00:36:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-29T15:48:42Z"
+}

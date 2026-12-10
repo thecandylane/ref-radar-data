@@ -1,0 +1,64 @@
+{
+  "id": "gh:harmont-dev/hyper",
+  "kind": "repo",
+  "url": "https://github.com/harmont-dev/hyper",
+  "title": "harmont-dev/hyper",
+  "why": "Runs Firecracker microVMs behind a jailer, cgroups and a privilege-dropping helper, so guests stay unprivileged on the host.",
+  "keys": {
+    "races": [
+      "infra/isolation"
+    ],
+    "lanes": [
+      "infra/isolation"
+    ],
+    "capabilities": [
+      "infra/isolation/unprivileged-sandboxes"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/harmont-dev/hyper",
+    "sha": "269b15a0611313bd168b68bdd46960a7d5da4055",
+    "file_url": "https://cdn.jsdelivr.net/gh/harmont-dev/hyper@269b15a0611313bd168b68bdd46960a7d5da4055/{path}"
+  },
+  "facts": {
+    "lang": "Elixir",
+    "license": "MIT",
+    "stars": 294,
+    "size_mb": 10,
+    "created_at": "2026-06-19T01:09:05Z",
+    "last_commit_at": "2026-12-04T05:11:55Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-07-09T08:51:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-04T05:11:55Z"
+}

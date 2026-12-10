@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2362858826cd0a63fd33691928665c60c3411361"
+  },
+  "id": "gh:cuelang/cue",
+  "kind": "repo",
+  "url": "https://github.com/cuelang/cue",
+  "title": "cuelang/cue",
+  "why": "Archived copy of the CUE language, whose source now lives in another repository, so use the new one for current work.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cuelang/cue",
+    "sha": "2362858826cd0a63fd33691928665c60c3411361",
+    "file_url": "https://cdn.jsdelivr.net/gh/cuelang/cue@2362858826cd0a63fd33691928665c60c3411361/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3050,
+    "size_mb": 16,
+    "created_at": "2019-01-28T16:44:02Z",
+    "last_commit_at": "2021-07-14T16:30:59Z",
+    "releases": 44,
+    "tags": 45,
+    "archived": true,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2021-05-25T13:11:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-07-14T16:30:59Z"
+}

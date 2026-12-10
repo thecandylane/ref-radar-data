@@ -1,0 +1,71 @@
+{
+  "id": "gh:substitutedyouth/tdsl",
+  "kind": "repo",
+  "url": "https://github.com/SubstitutedYouth/TDSL",
+  "title": "TDSL",
+  "why": "Trains a CLIP-based model via train2.py, with models2/ and a draw_tsne.py script for plotting features.",
+  "keys": {
+    "races": [
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "train2.py",
+      "kind": "path"
+    },
+    {
+      "locator": "models2",
+      "kind": "path"
+    },
+    {
+      "locator": "clip",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SubstitutedYouth/TDSL",
+    "sha": "c669fb664e560658f4c7ab145cffe2fe8f796f88",
+    "file_url": "https://cdn.jsdelivr.net/gh/SubstitutedYouth/TDSL@c669fb664e560658f4c7ab145cffe2fe8f796f88/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 2,
+    "created_at": "2026-07-17T01:58:20Z",
+    "last_commit_at": "2026-07-17T02:08:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-17T02:08:30Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.12860",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

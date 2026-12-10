@@ -1,0 +1,62 @@
+{
+  "id": "gh:nopechallc/nopecha-extension",
+  "kind": "repo",
+  "url": "https://github.com/NopeCHALLC/nopecha-extension",
+  "title": "nopecha-extension",
+  "why": "A browser extension that solves CAPTCHAs on the page automatically, usable from Selenium, Puppeteer and Playwright without code.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "web/browsers"
+    ],
+    "lanes": [
+      "agents/tools",
+      "web/browsers"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NopeCHALLC/nopecha-extension",
+    "sha": "5b198e1c256afddfc6ae4b01544d357e79ee4544",
+    "file_url": "https://cdn.jsdelivr.net/gh/NopeCHALLC/nopecha-extension@5b198e1c256afddfc6ae4b01544d357e79ee4544/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 11196,
+    "size_mb": 32,
+    "created_at": "2023-03-23T17:59:59Z",
+    "last_commit_at": "2026-10-02T18:27:34Z",
+    "releases": 32,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "0.6.1",
+      "at": "2026-06-11T13:19:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-02T18:27:34Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gh:rust-lang/book",
+  "kind": "repo",
+  "url": "https://github.com/rust-lang/book",
+  "title": "rust-lang/book",
+  "why": "Rust book built with mdBook, with code listings checked by mdbook test and a spellcheck script run in CI.",
+  "keys": {
+    "races": [
+      "learning/courses",
+      "dev-tools/docs"
+    ],
+    "lanes": [
+      "learning/courses",
+      "dev-tools/docs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rust-lang/book",
+    "sha": "c976903459e37407cfa6964530ea3469957b3549",
+    "file_url": "https://cdn.jsdelivr.net/gh/rust-lang/book@c976903459e37407cfa6964530ea3469957b3549/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 18719,
+    "size_mb": 70,
+    "created_at": "2015-12-11T22:49:49Z",
+    "last_commit_at": "2026-11-25T19:57:13Z",
+    "releases": 4,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "nostarch-third-printing",
+      "at": "2025-12-19T18:06:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-25T19:57:13Z"
+}

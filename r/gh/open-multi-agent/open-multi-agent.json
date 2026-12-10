@@ -1,0 +1,66 @@
+{
+  "id": "gh:open-multi-agent/open-multi-agent",
+  "kind": "repo",
+  "url": "https://github.com/open-multi-agent/open-multi-agent",
+  "title": "open-multi-agent",
+  "why": "Coordinates agent teams in TypeScript with token and cost budget limits, plus a routing profiler and a benchmark runner.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-multi-agent/open-multi-agent",
+    "sha": "4d2e0f56e77dffc8c138addb751a686ee1ab3613",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-multi-agent/open-multi-agent@4d2e0f56e77dffc8c138addb751a686ee1ab3613/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 7102,
+    "size_mb": 17,
+    "created_at": "2026-03-31T19:07:34Z",
+    "last_commit_at": "2026-12-08T14:54:05Z",
+    "releases": 36,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v1.27.0",
+      "at": "2026-12-04T09:03:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T14:54:05Z"
+}

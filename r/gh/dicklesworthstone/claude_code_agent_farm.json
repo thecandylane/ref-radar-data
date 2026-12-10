@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d88ba78ea5e50abed8e7f60e2cf00ce678b6375d"
+  },
+  "id": "gh:dicklesworthstone/claude_code_agent_farm",
+  "kind": "repo",
+  "url": "https://github.com/Dicklesworthstone/claude_code_agent_farm",
+  "title": "claude_code_agent_farm",
+  "why": "Launches a farm of Claude Code agents in tmux panes and restarts any that stall at a prompt, polling each pane's context percentage.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Dicklesworthstone/claude_code_agent_farm",
+    "sha": "d88ba78ea5e50abed8e7f60e2cf00ce678b6375d",
+    "file_url": "https://cdn.jsdelivr.net/gh/Dicklesworthstone/claude_code_agent_farm@d88ba78ea5e50abed8e7f60e2cf00ce678b6375d/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "NOASSERTION",
+    "stars": 924,
+    "size_mb": 1,
+    "created_at": "2025-06-28T01:46:46Z",
+    "last_commit_at": "2026-09-21T14:05:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-21T14:05:36Z"
+}

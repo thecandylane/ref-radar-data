@@ -1,0 +1,64 @@
+{
+  "id": "gh:dividebysandwich/rat-commander",
+  "kind": "repo",
+  "url": "https://github.com/dividebysandwich/rat-commander",
+  "title": "rat-commander",
+  "why": "Terminal file manager with previews and an embedded shell, reaching remote hosts over sftp and opening files in an editor.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dividebysandwich/rat-commander",
+    "sha": "eb9e7ce078a020b389fb90b2352d018d1824d51a",
+    "file_url": "https://cdn.jsdelivr.net/gh/dividebysandwich/rat-commander@eb9e7ce078a020b389fb90b2352d018d1824d51a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-2.0",
+    "stars": 161,
+    "size_mb": 10,
+    "created_at": "2026-06-26T21:08:23Z",
+    "last_commit_at": "2026-12-05T17:54:56Z",
+    "releases": 45,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v1.10.1",
+      "at": "2026-12-05T17:59:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-05T17:54:56Z"
+}

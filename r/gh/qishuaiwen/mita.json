@@ -1,0 +1,65 @@
+{
+  "id": "gh:qishuaiwen/mita",
+  "kind": "repo",
+  "url": "https://github.com/QishuaiWen/MiTA",
+  "title": "MiTA",
+  "why": "Replaces attention in DeiT vision transformers with routed MiTA attention, trained with segmentation code under MiTA-Segmenter.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/QishuaiWen/MiTA",
+    "sha": "0dfca9e0f6affdefc663b185da1a7330cd6bb892",
+    "file_url": "https://cdn.jsdelivr.net/gh/QishuaiWen/MiTA@0dfca9e0f6affdefc663b185da1a7330cd6bb892/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 80,
+    "size_mb": 3,
+    "created_at": "2026-01-30T14:04:04Z",
+    "last_commit_at": "2026-11-05T06:12:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-05T06:12:38Z",
+  "papers": [
+    {
+      "id": "arxiv:2602.01219",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

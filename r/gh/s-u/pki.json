@@ -1,0 +1,57 @@
+{
+  "id": "gh:s-u/pki",
+  "kind": "repo",
+  "url": "https://github.com/s-u/PKI",
+  "title": "PKI",
+  "why": "Decodes ASN1 and PEM blocks, signs and verifies with RSA, and parses PGP keys from C code called through R.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s-u/PKI",
+    "sha": "102a39d048130bab333ee3bb64bd8f130972e828",
+    "file_url": "https://cdn.jsdelivr.net/gh/s-u/PKI@102a39d048130bab333ee3bb64bd8f130972e828/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "size_mb": 1,
+    "created_at": "2013-02-20T00:42:27Z",
+    "last_commit_at": "2026-04-08T22:41:06Z",
+    "releases": 3,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "0.1-14",
+      "at": "2024-08-20T08:08:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

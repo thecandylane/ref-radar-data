@@ -1,0 +1,68 @@
+{
+  "id": "gh:nativedog1/dsh-boot-animation",
+  "kind": "repo",
+  "url": "https://github.com/NativeDog1/dsh-boot-animation",
+  "title": "dsh-boot-animation",
+  "why": "Plays a boot video overlay in the dsh shell, picking a clip per conversation and keeping a pinned clip for app start.",
+  "keys": {
+    "races": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NativeDog1/dsh-boot-animation",
+    "sha": "24c711296cb4af2618fef4f65e81346a660fc67b",
+    "file_url": "https://cdn.jsdelivr.net/gh/NativeDog1/dsh-boot-animation@24c711296cb4af2618fef4f65e81346a660fc67b/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 438,
+    "size_mb": 62,
+    "created_at": "2026-09-25T09:40:45Z",
+    "last_commit_at": "2026-10-21T02:46:24Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.2",
+      "at": "2026-10-02T11:42:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-21T02:46:24Z"
+}

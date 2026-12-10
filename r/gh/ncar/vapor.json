@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9250664aec645aadab5b5cc29fdbf670a7d4f080"
+  },
+  "id": "gh:ncar/vapor",
+  "kind": "repo",
+  "url": "https://github.com/NCAR/VAPOR",
+  "title": "VAPOR",
+  "why": "Interactive 3D viewer for WRF, MOM, POP and ROMS model output, with a Python interpreter for deriving new variables.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NCAR/VAPOR",
+    "sha": "9250664aec645aadab5b5cc29fdbf670a7d4f080",
+    "file_url": "https://cdn.jsdelivr.net/gh/NCAR/VAPOR@9250664aec645aadab5b5cc29fdbf670a7d4f080/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 213,
+    "size_mb": 79,
+    "created_at": "2017-06-14T19:25:05Z",
+    "last_commit_at": "2026-06-02T14:21:50Z",
+    "releases": 19,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "3.10.1",
+      "at": "2025-05-19T17:13:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-02T14:21:50Z"
+}

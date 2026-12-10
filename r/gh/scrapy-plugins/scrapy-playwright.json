@@ -1,0 +1,61 @@
+{
+  "id": "gh:scrapy-plugins/scrapy-playwright",
+  "kind": "repo",
+  "url": "https://github.com/scrapy-plugins/scrapy-playwright",
+  "title": "scrapy-playwright",
+  "why": "Scrapy download handler that renders requests in Playwright browser pages, with per-request page methods and a memory usage extension.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scrapy-plugins/scrapy-playwright",
+    "sha": "dd0fd4596ef2fe84bb916438d0059485455b2ec0",
+    "file_url": "https://cdn.jsdelivr.net/gh/scrapy-plugins/scrapy-playwright@dd0fd4596ef2fe84bb916438d0059485455b2ec0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 1473,
+    "size_mb": 1,
+    "created_at": "2020-11-10T16:14:27Z",
+    "last_commit_at": "2026-12-08T11:23:35Z",
+    "releases": 45,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.48",
+      "at": "2026-07-10T15:33:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-08T11:23:35Z"
+}

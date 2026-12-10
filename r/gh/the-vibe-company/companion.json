@@ -1,0 +1,73 @@
+{
+  "id": "gh:the-vibe-company/companion",
+  "kind": "repo",
+  "url": "https://github.com/The-Vibe-Company/companion",
+  "title": "companion",
+  "why": "Runs a coding agent on its own hosted box with desktop control, git credential brokering and app plugins over MCP.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/The-Vibe-Company/companion",
+    "sha": "c950f6f1019bbf7f670e1f069f4c58b21a0ad240",
+    "file_url": "https://cdn.jsdelivr.net/gh/The-Vibe-Company/companion@c950f6f1019bbf7f670e1f069f4c58b21a0ad240/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2412,
+    "size_mb": 25,
+    "created_at": "2026-02-07T06:45:00Z",
+    "last_commit_at": "2026-09-23T13:22:27Z",
+    "releases": 167,
+    "tags": 167,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-06-03T15:31:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-23T13:22:27Z"
+}
