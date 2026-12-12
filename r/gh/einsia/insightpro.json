@@ -1,0 +1,64 @@
+{
+  "id": "gh:einsia/insightpro",
+  "kind": "repo",
+  "url": "https://github.com/Einsia/InsightPro",
+  "title": "InsightPro",
+  "why": "Runs research-idea and reviewer benchmarks on LLM agents, with citation checks and a paper library client for grounding each claim.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/orchestration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Einsia/InsightPro",
+    "sha": "4dd79077d5bda7c8b88e2f15f1848ea10024d3f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Einsia/InsightPro@4dd79077d5bda7c8b88e2f15f1848ea10024d3f3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 77,
+    "size_mb": 8,
+    "created_at": "2026-11-12T04:51:47Z",
+    "last_commit_at": "2026-12-01T14:56:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.40962",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}
