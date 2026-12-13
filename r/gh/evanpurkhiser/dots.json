@@ -1,0 +1,57 @@
+{
+  "id": "gh:evanpurkhiser/dots",
+  "kind": "repo",
+  "url": "https://github.com/evanpurkhiser/dots",
+  "title": "dots",
+  "why": "Installs dotfiles from a lockfile by compiling templates, expanding env vars and running install scripts, with a dry-run output.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/evanpurkhiser/dots",
+    "sha": "25719b1410187536c3d1c814f855094f3a3f3ef6",
+    "file_url": "https://cdn.jsdelivr.net/gh/evanpurkhiser/dots@25719b1410187536c3d1c814f855094f3a3f3ef6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 281,
+    "size_mb": 0,
+    "created_at": "2013-12-15T11:48:12Z",
+    "last_commit_at": "2026-11-11T04:32:09Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0-alpha.1",
+      "at": "2020-03-08T10:08:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

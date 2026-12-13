@@ -1,0 +1,63 @@
+{
+  "id": "gh:dreamfactorysoftware/dreamfactory",
+  "kind": "repo",
+  "url": "https://github.com/dreamfactorysoftware/dreamfactory",
+  "title": "dreamfactory",
+  "why": "A PHP app with an installer that walks through setup phases, then seeds the database and creates the first user account.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "data/databases",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dreamfactorysoftware/dreamfactory",
+    "sha": "37d8454fca58b8858dfe06aecc7b3714465f204f",
+    "file_url": "https://cdn.jsdelivr.net/gh/dreamfactorysoftware/dreamfactory@37d8454fca58b8858dfe06aecc7b3714465f204f/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 1793,
+    "size_mb": 39,
+    "created_at": "2015-04-30T13:26:04Z",
+    "last_commit_at": "2026-11-18T16:08:02Z",
+    "releases": 75,
+    "tags": 104,
+    "archived": false,
+    "release": {
+      "tag": "7.8.0",
+      "at": "2026-11-18T17:17:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

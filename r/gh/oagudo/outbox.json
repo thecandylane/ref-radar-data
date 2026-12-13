@@ -1,0 +1,59 @@
+{
+  "id": "gh:oagudo/outbox",
+  "kind": "repo",
+  "url": "https://github.com/oagudo/outbox",
+  "title": "outbox",
+  "why": "Writer saves messages inside your own Tx, and Reader publishes them with Fixed or Exponential retry delays.",
+  "keys": {
+    "races": [
+      "data/queues",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/queues",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oagudo/outbox",
+    "sha": "28f083fa96e6ae0f73f2f6267f674dde277e585c",
+    "file_url": "https://cdn.jsdelivr.net/gh/oagudo/outbox@28f083fa96e6ae0f73f2f6267f674dde277e585c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 140,
+    "size_mb": 6,
+    "created_at": "2025-05-08T08:16:25Z",
+    "last_commit_at": "2026-11-21T16:41:18Z",
+    "releases": 23,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2026-02-01T22:41:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

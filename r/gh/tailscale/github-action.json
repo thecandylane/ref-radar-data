@@ -1,0 +1,63 @@
+{
+  "id": "gh:tailscale/github-action",
+  "kind": "repo",
+  "url": "https://github.com/tailscale/github-action",
+  "title": "github-action",
+  "why": "Puts the Tailscale client on a CI runner with a file checksum, then pings named hosts before the job goes on, and logs out at the end.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tailscale/github-action",
+    "sha": "15aab698c4bc2ba4baecf36031adbc296b594f36",
+    "file_url": "https://cdn.jsdelivr.net/gh/tailscale/github-action@15aab698c4bc2ba4baecf36031adbc296b594f36/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-3-Clause",
+    "stars": 979,
+    "size_mb": 3,
+    "created_at": "2021-04-22T14:29:54Z",
+    "last_commit_at": "2026-11-03T17:55:32Z",
+    "releases": 19,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v4.4.0",
+      "at": "2026-10-29T16:14:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

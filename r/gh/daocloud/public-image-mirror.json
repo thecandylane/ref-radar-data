@@ -1,6 +1,6 @@
 {
   "archive": {
-    "swh": "swh:1:rev:5815bbfd64bcf6e64a387907fd2deca82d175302"
+    "swh": "swh:1:rev:13d3affff1fc86e7fb149b6458ef8a567d222ad8"
   },
   "id": "gh:daocloud/public-image-mirror",
   "kind": "repo",
@@ -27,13 +27,13 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/DaoCloud/public-image-mirror",
-    "sha": "5815bbfd64bcf6e64a387907fd2deca82d175302",
-    "file_url": "https://cdn.jsdelivr.net/gh/DaoCloud/public-image-mirror@5815bbfd64bcf6e64a387907fd2deca82d175302/{path}"
+    "sha": "13d3affff1fc86e7fb149b6458ef8a567d222ad8",
+    "file_url": "https://cdn.jsdelivr.net/gh/DaoCloud/public-image-mirror@13d3affff1fc86e7fb149b6458ef8a567d222ad8/{path}"
   },
   "facts": {
     "lang": "Shell",
     "license": "Apache-2.0",
-    "stars": 15480,
+    "stars": 15485,
     "size_mb": 2,
     "created_at": "2021-09-09T02:53:40Z",
     "last_commit_at": "2026-12-11T02:47:30Z",
@@ -56,5 +56,8 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pinned_at": "2026-12-05T01:03:56Z"
+  "pins_before": [
+    "5815bbfd64bcf6e64a387907fd2deca82d175302"
+  ],
+  "pinned_at": "2026-12-11T02:47:30Z"
 }

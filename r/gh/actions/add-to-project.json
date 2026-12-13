@@ -1,0 +1,63 @@
+{
+  "id": "gh:actions/add-to-project",
+  "kind": "repo",
+  "url": "https://github.com/actions/add-to-project",
+  "title": "add-to-project",
+  "why": "Adds items to a GitHub project from a workflow, creating draft issues and tolerating items already in the project.",
+  "keys": {
+    "races": [
+      "practice/process",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "practice/process",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/actions/add-to-project",
+    "sha": "48d40730c67138c27ba05c62c0417eceec7ef727",
+    "file_url": "https://cdn.jsdelivr.net/gh/actions/add-to-project@48d40730c67138c27ba05c62c0417eceec7ef727/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 728,
+    "size_mb": 7,
+    "created_at": "2022-01-31T18:58:52Z",
+    "last_commit_at": "2026-12-09T15:04:59Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2026-11-06T22:08:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

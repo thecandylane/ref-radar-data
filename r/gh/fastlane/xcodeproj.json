@@ -1,0 +1,63 @@
+{
+  "id": "gh:fastlane/xcodeproj",
+  "kind": "repo",
+  "url": "https://github.com/fastlane/Xcodeproj",
+  "title": "Xcodeproj",
+  "why": "Opens .xcodeproj files from Ruby to script the boring management tasks, such as setting build settings across every target.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fastlane/Xcodeproj",
+    "sha": "76c0d36e29198b3433e7e415c89232da60ade9a8",
+    "file_url": "https://cdn.jsdelivr.net/gh/fastlane/Xcodeproj@76c0d36e29198b3433e7e415c89232da60ade9a8/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 2442,
+    "size_mb": 4,
+    "created_at": "2011-11-07T10:59:27Z",
+    "last_commit_at": "2026-12-08T21:59:37Z",
+    "releases": 102,
+    "tags": 145,
+    "archived": false,
+    "release": {
+      "tag": "1.28.1",
+      "at": "2026-07-06T18:05:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

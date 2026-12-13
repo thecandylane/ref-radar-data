@@ -1,0 +1,59 @@
+{
+  "id": "gh:earth-system-radiation/rte-rrtmgp",
+  "kind": "repo",
+  "url": "https://github.com/earth-system-radiation/rte-rrtmgp",
+  "title": "rte-rrtmgp",
+  "why": "Runs the RRTMGP radiation scheme in Fortran and generates C bindings from its subroutines, so models outside Fortran can call it.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/earth-system-radiation/rte-rrtmgp",
+    "sha": "fd2cfdbf0a8c1edb9cde100258e1ad6580418b35",
+    "file_url": "https://cdn.jsdelivr.net/gh/earth-system-radiation/rte-rrtmgp@fd2cfdbf0a8c1edb9cde100258e1ad6580418b35/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 91,
+    "size_mb": 127,
+    "created_at": "2018-06-28T16:14:45Z",
+    "last_commit_at": "2026-12-12T01:44:08Z",
+    "releases": 19,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v1.10",
+      "at": "2026-11-16T18:48:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:ufs-community/ufs-weather-model",
+  "kind": "repo",
+  "url": "https://github.com/ufs-community/ufs-weather-model",
+  "title": "ufs-weather-model",
+  "why": "Runs the test suite for the UFS weather model, comparing runs against baselines and writing a pass summary per machine.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ufs-community/ufs-weather-model",
+    "sha": "06bb97edb4bb328dfbc72cbb9e2e5a178a443884",
+    "file_url": "https://cdn.jsdelivr.net/gh/ufs-community/ufs-weather-model@06bb97edb4bb328dfbc72cbb9e2e5a178a443884/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 199,
+    "size_mb": 85,
+    "created_at": "2019-10-15T14:38:48Z",
+    "last_commit_at": "2026-12-10T14:06:37Z",
+    "releases": 2,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "Release/P8b",
+      "at": "2022-03-10T15:41:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

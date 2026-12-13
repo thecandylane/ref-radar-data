@@ -1,0 +1,61 @@
+{
+  "id": "gh:rstudio/httpuv",
+  "kind": "repo",
+  "url": "https://github.com/rstudio/httpuv",
+  "title": "httpuv",
+  "why": "Gives R code an embedded HTTP and WebSocket server, with callbacks run on the R main thread.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rstudio/httpuv",
+    "sha": "a103bc5c78750973fe9a62174b39b7345e3bc007",
+    "file_url": "https://cdn.jsdelivr.net/gh/rstudio/httpuv@a103bc5c78750973fe9a62174b39b7345e3bc007/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 253,
+    "size_mb": 7,
+    "created_at": "2013-02-01T16:17:25Z",
+    "last_commit_at": "2026-09-21T20:35:26Z",
+    "releases": 33,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.17",
+      "at": "2026-09-21T15:20:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

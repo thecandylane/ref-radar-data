@@ -1,0 +1,66 @@
+{
+  "id": "gh:tonf1917/claude-desktop-multiple-windows-different-api",
+  "kind": "repo",
+  "url": "https://github.com/TonF1917/claude-desktop-multiple-windows-different-api",
+  "title": "claude-desktop-multiple-windows-different-api",
+  "why": "Runs several Claude Desktop windows side by side, each with its own profile, proxy and timezone, from one small launcher.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "llm-infra/gateways/multi-account"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TonF1917/claude-desktop-multiple-windows-different-api",
+    "sha": "cf384a3f9c08598610a5be729b46ee07ec14c037",
+    "file_url": "https://cdn.jsdelivr.net/gh/TonF1917/claude-desktop-multiple-windows-different-api@cf384a3f9c08598610a5be729b46ee07ec14c037/{path}"
+  },
+  "facts": {
+    "lang": "PowerShell",
+    "license": "MIT",
+    "stars": 989,
+    "size_mb": 1,
+    "created_at": "2026-10-14T11:42:15Z",
+    "last_commit_at": "2026-11-29T05:34:38Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "macos-v1.2.0",
+      "at": "2026-10-30T08:08:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gh:portkey-ai/models",
+  "kind": "repo",
+  "url": "https://github.com/Portkey-AI/models",
+  "title": "Portkey-AI/models",
+  "why": "Syncs model pricing and provider config JSON into the gateway and fails the check on duplicate keys in those files.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/gateways"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Portkey-AI/models",
+    "sha": "74891273c7632e37a79e3b8daa3d36f0fed87460",
+    "file_url": "https://cdn.jsdelivr.net/gh/Portkey-AI/models@74891273c7632e37a79e3b8daa3d36f0fed87460/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 148,
+    "size_mb": 12,
+    "created_at": "2025-12-26T07:24:38Z",
+    "last_commit_at": "2026-12-10T12:19:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

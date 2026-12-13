@@ -1,0 +1,60 @@
+{
+  "id": "gh:thomashabets/arping",
+  "kind": "repo",
+  "url": "https://github.com/ThomasHabets/arping",
+  "title": "arping",
+  "why": "Pings hosts by MAC address on a local network, with a script that scans a whole address range.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "infra/networking"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ThomasHabets/arping",
+    "sha": "c471e00adf98e83671671ea36f97f7f6c20dc445",
+    "file_url": "https://cdn.jsdelivr.net/gh/ThomasHabets/arping@c471e00adf98e83671671ea36f97f7f6c20dc445/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 445,
+    "size_mb": 2,
+    "created_at": "2008-12-02T15:36:02Z",
+    "last_commit_at": "2026-12-01T23:26:57Z",
+    "releases": 0,
+    "tags": 24,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

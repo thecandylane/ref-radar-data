@@ -1,0 +1,63 @@
+{
+  "id": "gh:portabletext/plugin-sdk-value",
+  "kind": "repo",
+  "url": "https://github.com/portabletext/plugin-sdk-value",
+  "title": "plugin-sdk-value",
+  "why": "Editor plugins that anchor comments and draw remote cursors, turning edits into Sanity patches for shared documents.",
+  "keys": {
+    "races": [
+      "web/ui-components",
+      "data/serialization"
+    ],
+    "lanes": [
+      "web/ui-components",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/portabletext/plugin-sdk-value",
+    "sha": "acf399059251d48f8acf674a2ec5413ce13d2f9d",
+    "file_url": "https://cdn.jsdelivr.net/gh/portabletext/plugin-sdk-value@acf399059251d48f8acf674a2ec5413ce13d2f9d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-11-11T12:35:46Z",
+    "last_commit_at": "2026-12-07T23:55:53Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v8.1.21",
+      "at": "2026-11-11T12:52:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

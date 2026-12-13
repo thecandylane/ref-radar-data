@@ -1,0 +1,63 @@
+{
+  "id": "gh:redthing1/binja_minidump",
+  "kind": "repo",
+  "url": "https://github.com/redthing1/binja_minidump",
+  "title": "binja_minidump",
+  "why": "Binja plugin that parses minidump files, listing modules, threads, exceptions and memory segments from a crash dump.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/redthing1/binja_minidump",
+    "sha": "c99a7f2dc320a6848662aa81ca519657d70a2ba4",
+    "file_url": "https://cdn.jsdelivr.net/gh/redthing1/binja_minidump@c99a7f2dc320a6848662aa81ca519657d70a2ba4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2025-05-07T09:10:27Z",
+    "last_commit_at": "2025-05-22T07:55:21Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.0.2",
+      "at": "2025-05-09T18:08:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

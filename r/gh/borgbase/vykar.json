@@ -1,0 +1,63 @@
+{
+  "id": "gh:borgbase/vykar",
+  "kind": "repo",
+  "url": "https://github.com/borgbase/vykar",
+  "title": "vykar",
+  "why": "Rust backup tool with a command-line front end, a GUI crate and fuzz targets for its repository parsers.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "data/storage",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/borgbase/vykar",
+    "sha": "c0af3a4768042ad124c54e80f9bc08cba862e31f",
+    "file_url": "https://cdn.jsdelivr.net/gh/borgbase/vykar@c0af3a4768042ad124c54e80f9bc08cba862e31f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 747,
+    "size_mb": 27,
+    "created_at": "2026-02-11T20:23:32Z",
+    "last_commit_at": "2026-12-12T08:40:25Z",
+    "releases": 66,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "v0.30.0",
+      "at": "2026-12-12T09:32:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

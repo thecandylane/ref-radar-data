@@ -1,0 +1,69 @@
+{
+  "id": "gh:wangzitong42/ascor",
+  "kind": "repo",
+  "url": "https://github.com/WangZitong42/ASCoR",
+  "title": "ASCoR",
+  "why": "Adapts aerial image segmentation models to new domains with LoRA layers and a router that fuses sources, tested on ISPRS and LoveDA.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": [
+      "ml/vision/aerial-segmentation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/WangZitong42/ASCoR",
+    "sha": "e2ca9df81fa3b6711b0e7df9e38458dcf20d9b17",
+    "file_url": "https://cdn.jsdelivr.net/gh/WangZitong42/ASCoR@e2ca9df81fa3b6711b0e7df9e38458dcf20d9b17/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2026-10-23T14:16:06Z",
+    "last_commit_at": "2026-12-08T08:30:08Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "weights-v1",
+      "at": "2026-10-26T15:12:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.03382",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gh:ice3man543/malscan",
+  "kind": "repo",
+  "url": "https://github.com/Ice3man543/MalScan",
+  "title": "MalScan",
+  "why": "Flags packers, anti-debug and antivm checks, YARA matches and entry point anomalies in PE files before a sample is ever run.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Ice3man543/MalScan",
+    "sha": "773505adc32d8f55801b1964beeb37e04d9406a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/Ice3man543/MalScan@773505adc32d8f55801b1964beeb37e04d9406a7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-2-Clause",
+    "stars": 52,
+    "size_mb": 0,
+    "created_at": "2018-03-10T12:24:25Z",
+    "last_commit_at": "2018-03-11T06:57:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

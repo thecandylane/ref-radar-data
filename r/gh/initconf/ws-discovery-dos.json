@@ -1,0 +1,56 @@
+{
+  "id": "gh:initconf/ws-discovery-dos",
+  "kind": "repo",
+  "url": "https://github.com/initconf/ws-discovery-dos",
+  "title": "ws-discovery-dos",
+  "why": "Zeek script that flags WS-Discovery probes on UDP 3702 and lists the devices that answered, to spot reflection floods.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/initconf/ws-discovery-dos",
+    "sha": "9fdb37809cefdd6a502d3a1864a75691a3482df9",
+    "file_url": "https://cdn.jsdelivr.net/gh/initconf/ws-discovery-dos@9fdb37809cefdd6a502d3a1864a75691a3482df9/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 2,
+    "created_at": "2019-10-07T22:35:20Z",
+    "last_commit_at": "2026-12-07T00:11:57Z",
+    "releases": 0,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

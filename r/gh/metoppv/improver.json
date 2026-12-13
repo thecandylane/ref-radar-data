@@ -1,0 +1,59 @@
+{
+  "id": "gh:metoppv/improver",
+  "kind": "repo",
+  "url": "https://github.com/metoppv/improver",
+  "title": "improver",
+  "why": "Post-processes weather forecast cubes, blending and calibrating ensemble output with thresholds, percentiles and EMOS.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/metoppv/improver",
+    "sha": "ea174685b54aff56f8ebdcd8d7ee4b825ffd5878",
+    "file_url": "https://cdn.jsdelivr.net/gh/metoppv/improver@ea174685b54aff56f8ebdcd8d7ee4b825ffd5878/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 129,
+    "size_mb": 19,
+    "created_at": "2017-03-17T16:51:29Z",
+    "last_commit_at": "2026-12-10T10:30:37Z",
+    "releases": 81,
+    "tags": 103,
+    "archived": false,
+    "release": {
+      "tag": "1.19.0",
+      "at": "2026-10-19T09:03:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:polarsource/agent-toolkit",
+  "kind": "repo",
+  "url": "https://github.com/polarsource/agent-toolkit",
+  "title": "agent-toolkit",
+  "why": "Connects coding agents to Polar so they can set up checkouts, customer portals and webhooks, and test them in the sandbox.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "finance/payments",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/polarsource/agent-toolkit",
+    "sha": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+    "file_url": "https://cdn.jsdelivr.net/gh/polarsource/agent-toolkit@f64fea68f1b9dc576e8fbd6172b0592bab0e718b/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 10,
+    "size_mb": 0,
+    "created_at": "2026-01-26T16:29:45Z",
+    "last_commit_at": "2026-12-08T13:44:27Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.8",
+      "at": "2026-12-08T13:45:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
