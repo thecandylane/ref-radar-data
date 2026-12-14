@@ -1,0 +1,66 @@
+{
+  "id": "gh:richarvey/omnimem",
+  "kind": "repo",
+  "url": "https://github.com/richarvey/OmniMem",
+  "title": "OmniMem",
+  "why": "Gives Claude, Codex, Kiro and opencode one shared memory store, reached through their hooks and a local MCP server.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/richarvey/OmniMem",
+    "sha": "b06312a8c8670dce7eb8071f186254bbffcfd2f4",
+    "file_url": "https://cdn.jsdelivr.net/gh/richarvey/OmniMem@b06312a8c8670dce7eb8071f186254bbffcfd2f4/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 110,
+    "size_mb": 24,
+    "created_at": "2026-07-14T18:23:22Z",
+    "last_commit_at": "2026-12-10T12:37:34Z",
+    "releases": 35,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v7.1.8",
+      "at": "2026-12-01T11:56:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

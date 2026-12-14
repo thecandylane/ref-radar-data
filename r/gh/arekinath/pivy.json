@@ -1,0 +1,59 @@
+{
+  "id": "gh:arekinath/pivy",
+  "kind": "repo",
+  "url": "https://github.com/arekinath/pivy",
+  "title": "pivy",
+  "why": "Keeps PIV smart card keys behind a PIN and serves them to clients through an agent that confirms each use.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.adoc",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arekinath/pivy",
+    "sha": "9651c6c402848c0aa09280ec1ea9eb73c45a4a39",
+    "file_url": "https://cdn.jsdelivr.net/gh/arekinath/pivy@9651c6c402848c0aa09280ec1ea9eb73c45a4a39/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 235,
+    "size_mb": 1,
+    "created_at": "2018-03-28T00:21:52Z",
+    "last_commit_at": "2026-11-27T07:00:02Z",
+    "releases": 21,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.1",
+      "at": "2026-01-12T00:13:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:icalendar/icalendar",
+  "kind": "repo",
+  "url": "https://github.com/icalendar/icalendar",
+  "title": "icalendar/icalendar",
+  "why": "Parses and writes RFC-5545 calendar files in Ruby, and builds VTIMEZONE blocks from tzinfo so events keep their daylight rules.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/icalendar/icalendar",
+    "sha": "368f92a1d89efc9dbd31bc3702a06021a94adade",
+    "file_url": "https://cdn.jsdelivr.net/gh/icalendar/icalendar@368f92a1d89efc9dbd31bc3702a06021a94adade/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 1203,
+    "size_mb": 1,
+    "created_at": "2008-12-28T00:05:21Z",
+    "last_commit_at": "2026-12-05T19:13:32Z",
+    "releases": 0,
+    "tags": 62,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:paulmillr/encrypted-dns",
+  "kind": "repo",
+  "url": "https://github.com/paulmillr/encrypted-dns",
+  "title": "encrypted-dns",
+  "why": "Builds signed DNS profiles that point devices at DoH or DoT resolvers, and checks each endpoint for censorship block pages.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/paulmillr/encrypted-dns",
+    "sha": "d604aa71f21e69f12163b8f7ce40ff4338121f85",
+    "file_url": "https://cdn.jsdelivr.net/gh/paulmillr/encrypted-dns@d604aa71f21e69f12163b8f7ce40ff4338121f85/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Unlicense",
+    "stars": 4970,
+    "size_mb": 1,
+    "created_at": "2020-09-17T18:13:21Z",
+    "last_commit_at": "2026-11-18T20:07:53Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

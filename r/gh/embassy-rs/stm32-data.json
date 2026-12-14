@@ -1,0 +1,54 @@
+{
+  "id": "gh:embassy-rs/stm32-data",
+  "kind": "repo",
+  "url": "https://github.com/embassy-rs/stm32-data",
+  "title": "stm32-data",
+  "why": "Generates STM32 peripheral and register data for Rust crates from ST's XML and YAML sources, one chip at a time.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/embassy-rs/stm32-data",
+    "sha": "214ac0fcc157e43fee386ece065208b4a55393e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/embassy-rs/stm32-data@214ac0fcc157e43fee386ece065208b4a55393e5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 157,
+    "size_mb": 54,
+    "created_at": "2021-04-15T02:42:31Z",
+    "last_commit_at": "2026-12-11T11:15:38Z",
+    "releases": 0,
+    "tags": 19,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

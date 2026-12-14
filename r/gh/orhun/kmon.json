@@ -1,0 +1,65 @@
+{
+  "id": "gh:orhun/kmon",
+  "kind": "repo",
+  "url": "https://github.com/orhun/kmon",
+  "title": "kmon",
+  "why": "Terminal dashboard that lists loaded kernel modules and kernel logs, with a per-module info view for watching them live.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "desktop/terminal-ui",
+      "infra/observability"
+    ],
+    "lanes": [
+      "systems/os",
+      "desktop/terminal-ui",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/orhun/kmon",
+    "sha": "2ce6dcadf3ed1e419681050625952437b0e20cd2",
+    "file_url": "https://cdn.jsdelivr.net/gh/orhun/kmon@2ce6dcadf3ed1e419681050625952437b0e20cd2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 2972,
+    "size_mb": 2,
+    "created_at": "2019-11-05T08:54:30Z",
+    "last_commit_at": "2026-12-05T18:31:52Z",
+    "releases": 33,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.1",
+      "at": "2024-12-15T17:13:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

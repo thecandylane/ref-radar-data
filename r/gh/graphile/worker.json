@@ -1,0 +1,63 @@
+{
+  "id": "gh:graphile/worker",
+  "kind": "repo",
+  "url": "https://github.com/graphile/worker",
+  "title": "worker",
+  "why": "Queues tasks in pg with cron items and batched completions, so background jobs need no separate message broker.",
+  "keys": {
+    "races": [
+      "data/queues",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/queues",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/graphile/worker",
+    "sha": "73dda6cbf80a85372c9df0ceccc9e4c6cb83fe32",
+    "file_url": "https://cdn.jsdelivr.net/gh/graphile/worker@73dda6cbf80a85372c9df0ceccc9e4c6cb83fe32/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2463,
+    "size_mb": 10,
+    "created_at": "2019-03-01T16:17:46Z",
+    "last_commit_at": "2026-12-12T12:29:53Z",
+    "releases": 2,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.1",
+      "at": "2026-12-01T17:21:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

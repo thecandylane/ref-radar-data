@@ -1,0 +1,59 @@
+{
+  "id": "gh:ioos/compliance-checker",
+  "kind": "repo",
+  "url": "https://github.com/ioos/compliance-checker",
+  "title": "compliance-checker",
+  "why": "Checks NetCDF files against CF and IOOS conventions, from the command line or Python, and reports which attributes and units fail.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/serialization"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ioos/compliance-checker",
+    "sha": "968633f90d8d8de90c6daea76c31ed51f812c093",
+    "file_url": "https://cdn.jsdelivr.net/gh/ioos/compliance-checker@968633f90d8d8de90c6daea76c31ed51f812c093/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 138,
+    "size_mb": 10,
+    "created_at": "2013-10-02T18:49:48Z",
+    "last_commit_at": "2026-12-07T21:53:07Z",
+    "releases": 47,
+    "tags": 51,
+    "archived": false,
+    "release": {
+      "tag": "v6.1.0",
+      "at": "2026-05-08T13:11:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

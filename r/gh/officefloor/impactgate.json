@@ -1,0 +1,63 @@
+{
+  "id": "gh:officefloor/impactgate",
+  "kind": "repo",
+  "url": "https://github.com/officefloor/ImpactGate",
+  "title": "ImpactGate",
+  "why": "Grades the cognitive complexity of changed files against a stored baseline, then upserts one comment on the pull request.",
+  "keys": {
+    "races": [
+      "dev-tools/code-review",
+      "cyber/appsec",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "dev-tools/code-review",
+      "cyber/appsec",
+      "infra/ci-cd"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/officefloor/ImpactGate",
+    "sha": "9f5e098e22a62dc0bb5051895cc310a471f27468",
+    "file_url": "https://cdn.jsdelivr.net/gh/officefloor/ImpactGate@9f5e098e22a62dc0bb5051895cc310a471f27468/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 71,
+    "size_mb": 0,
+    "created_at": "2026-08-26T15:24:22Z",
+    "last_commit_at": "2026-10-01T08:41:18Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2026-09-23T09:20:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

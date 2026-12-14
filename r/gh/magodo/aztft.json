@@ -1,0 +1,61 @@
+{
+  "id": "gh:magodo/aztft",
+  "kind": "repo",
+  "url": "https://github.com/magodo/aztft",
+  "title": "aztft",
+  "why": "Maps Azure resources to TF and ARM ids, populating entries for virtual machines and load balancers.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/magodo/aztft",
+    "sha": "9e74bf39c1b2f7d9e0bd3cd469fff87b933526ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/magodo/aztft@9e74bf39c1b2f7d9e0bd3cd469fff87b933526ee/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MPL-2.0",
+    "stars": 34,
+    "size_mb": 1,
+    "created_at": "2022-05-28T04:45:53Z",
+    "last_commit_at": "2026-12-03T21:42:22Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2022-09-28T02:13:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:glmcdona/process-dump",
+  "kind": "repo",
+  "url": "https://github.com/glmcdona/Process-Dump",
+  "title": "Process-Dump",
+  "why": "Dumps running process memory to disk, rebuilding PE images with import tables and hashing code chunks, and can dump on process close.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/glmcdona/Process-Dump",
+    "sha": "e4373c687937747bf2293dd55ca09082fe4913c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/glmcdona/Process-Dump@e4373c687937747bf2293dd55ca09082fe4913c1/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 1876,
+    "size_mb": 1,
+    "created_at": "2015-11-21T19:25:28Z",
+    "last_commit_at": "2026-10-03T01:28:17Z",
+    "releases": 5,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.0",
+      "at": "2026-10-03T01:17:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

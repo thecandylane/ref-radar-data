@@ -1,0 +1,60 @@
+{
+  "id": "gh:project-osrm/osrm-frontend",
+  "kind": "repo",
+  "url": "https://github.com/Project-OSRM/osrm-frontend",
+  "title": "osrm-frontend",
+  "why": "Browser map front end for OSRM routing, with reorderable waypoints, turn counts and per-route emissions estimates.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "logistics/route-optimization"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "logistics/route-optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Project-OSRM/osrm-frontend",
+    "sha": "3481c1fe89ed2fc5d78ddbcb0b5b193ed67bdf6e",
+    "file_url": "https://cdn.jsdelivr.net/gh/Project-OSRM/osrm-frontend@3481c1fe89ed2fc5d78ddbcb0b5b193ed67bdf6e/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "BSD-2-Clause",
+    "stars": 383,
+    "size_mb": 24,
+    "created_at": "2014-09-15T14:57:50Z",
+    "last_commit_at": "2026-12-12T10:06:18Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

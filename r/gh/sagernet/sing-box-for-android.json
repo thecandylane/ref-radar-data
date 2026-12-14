@@ -1,0 +1,60 @@
+{
+  "id": "gh:sagernet/sing-box-for-android",
+  "kind": "repo",
+  "url": "https://github.com/SagerNet/sing-box-for-android",
+  "title": "sing-box-for-android",
+  "why": "Android front end that runs the sing-box core as a background service, with crash reports and a root auto-redirect mode.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SagerNet/sing-box-for-android",
+    "sha": "3ef432811fcdef5abe14ffdff78d6699e1fac8d3",
+    "file_url": "https://cdn.jsdelivr.net/gh/SagerNet/sing-box-for-android@3ef432811fcdef5abe14ffdff78d6699e1fac8d3/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "NOASSERTION",
+    "stars": 1471,
+    "size_mb": 4,
+    "created_at": "2022-12-02T06:15:42Z",
+    "last_commit_at": "2026-12-13T12:53:52Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

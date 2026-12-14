@@ -1,0 +1,71 @@
+{
+  "id": "gh:kxxt/tracexec",
+  "kind": "repo",
+  "url": "https://github.com/kxxt/tracexec",
+  "title": "tracexec",
+  "why": "Traces exec and fork calls of a program with ebpf or ptrace backends, exporting the events as JSON or Perfetto traces and a TUI.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "cyber/reversing",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "cyber/reversing",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": [
+      "cyber/reversing/debuggers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kxxt/tracexec",
+    "sha": "78e3d761a39cab27bf83f5347ee0f1482f40df7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/kxxt/tracexec@78e3d761a39cab27bf83f5347ee0f1482f40df7c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-2.0",
+    "stars": 450,
+    "size_mb": 33,
+    "created_at": "2023-10-22T14:06:18Z",
+    "last_commit_at": "2026-12-08T00:26:01Z",
+    "releases": 63,
+    "tags": 82,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-09-06T14:03:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

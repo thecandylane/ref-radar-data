@@ -1,0 +1,60 @@
+{
+  "id": "gh:meliht/mr.sip",
+  "kind": "repo",
+  "url": "https://github.com/meliht/Mr.SIP",
+  "title": "Mr.SIP",
+  "why": "Scans a network for SIP telephony servers, checks which hosts answer, and tests user and password pairs with scapy-built SIP packets.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meliht/Mr.SIP",
+    "sha": "0be6d2ed22bb38aab72d7010d8f08126b88eca42",
+    "file_url": "https://cdn.jsdelivr.net/gh/meliht/Mr.SIP@0be6d2ed22bb38aab72d7010d8f08126b88eca42/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 439,
+    "size_mb": 6,
+    "created_at": "2017-09-07T18:23:00Z",
+    "last_commit_at": "2026-09-14T23:59:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

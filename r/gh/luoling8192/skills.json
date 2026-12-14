@@ -1,0 +1,57 @@
+{
+  "id": "gh:luoling8192/skills",
+  "kind": "repo",
+  "url": "https://github.com/luoling8192/skills",
+  "title": "skills",
+  "why": "Reads agent session transcripts for costly command patterns such as fixed-cost and polling calls, and flags findings from a stop hook.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/luoling8192/skills",
+    "sha": "3ebbe3511bd0f929c8ad70d56ce9395dd2f059ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/luoling8192/skills@3ebbe3511bd0f929c8ad70d56ce9395dd2f059ea/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 25,
+    "size_mb": 0,
+    "created_at": "2026-10-27T16:18:46Z",
+    "last_commit_at": "2026-11-24T12:38:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:spider-rs/spider",
+  "kind": "repo",
+  "url": "https://github.com/spider-rs/spider",
+  "title": "spider",
+  "why": "Crawls sites with Chrome or webdriver backends and exposes the crawl to agents as an MCP server.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "agents/tools",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "agents/tools/mcp-servers",
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spider-rs/spider",
+    "sha": "3466a3900a4acb33d695d3c49d0f12e629586701",
+    "file_url": "https://cdn.jsdelivr.net/gh/spider-rs/spider@3466a3900a4acb33d695d3c49d0f12e629586701/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2891,
+    "size_mb": 15,
+    "created_at": "2018-01-07T18:49:20Z",
+    "last_commit_at": "2026-12-13T12:03:48Z",
+    "releases": 195,
+    "tags": 883,
+    "archived": false,
+    "release": {
+      "tag": "v2.54.10",
+      "at": "2026-12-13T12:04:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

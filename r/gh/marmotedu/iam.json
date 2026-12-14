@@ -1,0 +1,72 @@
+{
+  "id": "gh:marmotedu/iam",
+  "kind": "repo",
+  "url": "https://github.com/marmotedu/iam",
+  "title": "iam",
+  "why": "An identity service in Go that authorizes requests through a separate policy server and manages secrets for each caller.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam",
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/marmotedu/iam",
+    "sha": "16c723d3c1f75fe437e501ef7f22a816c48a6add",
+    "file_url": "https://cdn.jsdelivr.net/gh/marmotedu/iam@16c723d3c1f75fe437e501ef7f22a816c48a6add/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 4217,
+    "size_mb": 4,
+    "created_at": "2021-05-26T05:06:46Z",
+    "last_commit_at": "2025-03-20T06:31:43Z",
+    "releases": 7,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.2",
+      "at": "2023-12-07T11:36:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:alexey1312/snapshottestingheic",
+  "kind": "repo",
+  "url": "https://github.com/alexey1312/SnapshotTestingHEIC",
+  "title": "SnapshotTestingHEIC",
+  "why": "Stores snapshot test images as HEIC at a chosen compression quality and compares them perceptually against references.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "mobile/ios"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "mobile/ios"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alexey1312/SnapshotTestingHEIC",
+    "sha": "acfca05db2d724e8ab7ae26273a37f2b35421f9f",
+    "file_url": "https://cdn.jsdelivr.net/gh/alexey1312/SnapshotTestingHEIC@acfca05db2d724e8ab7ae26273a37f2b35421f9f/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "MIT",
+    "stars": 30,
+    "size_mb": 3,
+    "created_at": "2022-01-16T16:24:24Z",
+    "last_commit_at": "2026-09-17T09:37:20Z",
+    "releases": 12,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "1.6.0",
+      "at": "2025-12-01T08:32:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

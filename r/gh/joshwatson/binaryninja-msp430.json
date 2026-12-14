@@ -1,0 +1,59 @@
+{
+  "id": "gh:joshwatson/binaryninja-msp430",
+  "kind": "repo",
+  "url": "https://github.com/joshwatson/binaryninja-msp430",
+  "title": "binaryninja-msp430",
+  "why": "Decodes MSP430 instructions and lifts them to low-level IL, so a disassembler can follow stack-based calling conventions.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/joshwatson/binaryninja-msp430",
+    "sha": "9bc5a79b1c6232260c2abc3bb4334e5ca3478baf",
+    "file_url": "https://cdn.jsdelivr.net/gh/joshwatson/binaryninja-msp430@9bc5a79b1c6232260c2abc3bb4334e5ca3478baf/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 33,
+    "size_mb": 0,
+    "created_at": "2016-10-07T17:11:33Z",
+    "last_commit_at": "2022-02-02T22:55:16Z",
+    "releases": 4,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "0.6",
+      "at": "2022-02-02T22:56:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

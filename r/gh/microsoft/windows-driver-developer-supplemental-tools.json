@@ -1,0 +1,62 @@
+{
+  "id": "gh:microsoft/windows-driver-developer-supplemental-tools",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/Windows-Driver-Developer-Supplemental-Tools",
+  "title": "Windows-Driver-Developer-Supplemental-Tools",
+  "why": "Ships CodeQL queries for Windows driver C code, each paired with a driver snippet that shows a passing and failing case.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "embedded/drivers"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/Windows-Driver-Developer-Supplemental-Tools",
+    "sha": "a2188a83fdba3329a0ba923b2cbae670dc25a23e",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/Windows-Driver-Developer-Supplemental-Tools@a2188a83fdba3329a0ba923b2cbae670dc25a23e/{path}"
+  },
+  "facts": {
+    "lang": "CodeQL",
+    "license": "NOASSERTION",
+    "stars": 85,
+    "size_mb": 3,
+    "created_at": "2021-01-14T00:08:36Z",
+    "last_commit_at": "2026-10-01T21:31:58Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:googlecloudplatform/functions-framework-go",
+  "kind": "repo",
+  "url": "https://github.com/GoogleCloudPlatform/functions-framework-go",
+  "title": "functions-framework-go",
+  "why": "Runs Go functions with registered HTTP and event handlers, adding request logging and panic recovery around each one.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GoogleCloudPlatform/functions-framework-go",
+    "sha": "1574d0a40e29728e215e25e02f55538d38547f43",
+    "file_url": "https://cdn.jsdelivr.net/gh/GoogleCloudPlatform/functions-framework-go@1574d0a40e29728e215e25e02f55538d38547f43/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 527,
+    "size_mb": 6,
+    "created_at": "2019-10-14T20:30:34Z",
+    "last_commit_at": "2026-12-09T22:01:12Z",
+    "releases": 17,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v1.9.3",
+      "at": "2026-12-09T22:01:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

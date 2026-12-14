@@ -1,0 +1,61 @@
+{
+  "id": "gh:prometheus/statsd_exporter",
+  "kind": "repo",
+  "url": "https://github.com/prometheus/statsd_exporter",
+  "title": "statsd_exporter",
+  "why": "Accepts StatsD, DogStatsD, InfluxDB and other metric lines over UDP and TCP, rewriting names into Prometheus metrics with a mapping file.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/prometheus/statsd_exporter",
+    "sha": "fcb3f92c9a8ee8c5f9c24baeae1248dff912981d",
+    "file_url": "https://cdn.jsdelivr.net/gh/prometheus/statsd_exporter@fcb3f92c9a8ee8c5f9c24baeae1248dff912981d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 989,
+    "size_mb": 13,
+    "created_at": "2013-07-02T16:14:24Z",
+    "last_commit_at": "2026-12-09T19:15:03Z",
+    "releases": 56,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "v0.31.0",
+      "at": "2026-09-02T13:29:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:langchain-ai/social-media-agent",
+  "kind": "repo",
+  "url": "https://github.com/langchain-ai/social-media-agent",
+  "title": "social-media-agent",
+  "why": "A LangGraph supervisor that pulls links from Slack, Reddit and GitHub, then generates posts on cron-scheduled runs.",
+  "keys": {
+    "races": [
+      "marketing/social-media",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "marketing/social-media",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/langchain-ai/social-media-agent",
+    "sha": "c04b0f0d309d07dd40afafd52fd1323771bafe70",
+    "file_url": "https://cdn.jsdelivr.net/gh/langchain-ai/social-media-agent@c04b0f0d309d07dd40afafd52fd1323771bafe70/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3093,
+    "size_mb": 6,
+    "created_at": "2024-11-21T18:46:16Z",
+    "last_commit_at": "2026-12-09T16:03:42Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

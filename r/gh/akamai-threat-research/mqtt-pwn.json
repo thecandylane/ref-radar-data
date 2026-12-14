@@ -1,0 +1,56 @@
+{
+  "id": "gh:akamai-threat-research/mqtt-pwn",
+  "kind": "repo",
+  "url": "https://github.com/akamai-threat-research/mqtt-pwn",
+  "title": "mqtt-pwn",
+  "why": "Interactive shell for MQTT brokers that brute forces logins, scans for topics and pulls messages from exposed victims using Shodan results.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akamai-threat-research/mqtt-pwn",
+    "sha": "40368e531660339fca1562a6c609c35f7ae4f989",
+    "file_url": "https://cdn.jsdelivr.net/gh/akamai-threat-research/mqtt-pwn@40368e531660339fca1562a6c609c35f7ae4f989/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 458,
+    "size_mb": 0,
+    "created_at": "2018-08-02T08:36:34Z",
+    "last_commit_at": "2020-06-09T14:55:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

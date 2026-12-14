@@ -1,0 +1,63 @@
+{
+  "id": "gh:ruby/irb",
+  "kind": "repo",
+  "url": "https://github.com/ruby/irb",
+  "title": "irb",
+  "why": "Runs Ruby expressions interactively and can pause a program at binding.irb with the surrounding variables in scope.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ruby/irb",
+    "sha": "9c2e5423ead93df06bebe159535dfe4421c82ed7",
+    "file_url": "https://cdn.jsdelivr.net/gh/ruby/irb@9c2e5423ead93df06bebe159535dfe4421c82ed7/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "BSD-2-Clause",
+    "stars": 478,
+    "size_mb": 3,
+    "created_at": "2018-06-23T04:55:54Z",
+    "last_commit_at": "2026-12-07T21:23:13Z",
+    "releases": 77,
+    "tags": 77,
+    "archived": false,
+    "release": {
+      "tag": "v1.19.0",
+      "at": "2026-11-07T15:33:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

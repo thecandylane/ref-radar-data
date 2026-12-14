@@ -1,0 +1,57 @@
+{
+  "id": "gh:unidata/netcdf-fortran",
+  "kind": "repo",
+  "url": "https://github.com/Unidata/netcdf-fortran",
+  "title": "netcdf-fortran",
+  "why": "Fortran bindings for the netCDF library, generated from interface templates and tested by calling the C layer from Fortran code.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Unidata/netcdf-fortran",
+    "sha": "48d67b73cb2a671d6d27075eb7e53085d5f9538a",
+    "file_url": "https://cdn.jsdelivr.net/gh/Unidata/netcdf-fortran@48d67b73cb2a671d6d27075eb7e53085d5f9538a/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 274,
+    "size_mb": 15,
+    "created_at": "2013-08-06T20:48:29Z",
+    "last_commit_at": "2026-09-21T22:13:39Z",
+    "releases": 20,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v4.6.4",
+      "at": "2026-07-29T22:27:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

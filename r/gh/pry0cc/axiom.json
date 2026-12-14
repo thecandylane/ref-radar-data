@@ -1,0 +1,59 @@
+{
+  "id": "gh:pry0cc/axiom",
+  "kind": "repo",
+  "url": "https://github.com/pry0cc/axiom",
+  "title": "axiom",
+  "why": "Spins up scan boxes on several cloud providers from the shell, then merges nmap XML reports and loads them into MongoDB.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pry0cc/axiom",
+    "sha": "69ef336c7264cc7ca50db014559cea1562bd8dcb",
+    "file_url": "https://cdn.jsdelivr.net/gh/pry0cc/axiom@69ef336c7264cc7ca50db014559cea1562bd8dcb/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 4443,
+    "size_mb": 94,
+    "created_at": "2020-05-17T21:55:02Z",
+    "last_commit_at": "2024-09-30T17:18:52Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "0.34",
+      "at": "2021-02-12T12:26:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

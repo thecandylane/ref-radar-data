@@ -1,0 +1,63 @@
+{
+  "id": "gh:git-ai-project/git-ai",
+  "kind": "repo",
+  "url": "https://github.com/git-ai-project/git-ai",
+  "title": "git-ai",
+  "why": "Attributes each line of a commit to the AI agent or person who wrote it, by checkpointing edits as the agent makes them.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "agents/coding"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/git-ai-project/git-ai",
+    "sha": "801d0e88846a13ffc2e2f33587e55f4c17a579c2",
+    "file_url": "https://cdn.jsdelivr.net/gh/git-ai-project/git-ai@801d0e88846a13ffc2e2f33587e55f4c17a579c2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 3061,
+    "size_mb": 90,
+    "created_at": "2025-07-02T16:09:26Z",
+    "last_commit_at": "2026-12-07T23:42:19Z",
+    "releases": 239,
+    "tags": 240,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.7",
+      "at": "2026-11-30T21:58:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

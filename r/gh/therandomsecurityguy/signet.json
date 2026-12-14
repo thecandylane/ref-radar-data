@@ -1,0 +1,64 @@
+{
+  "id": "gh:therandomsecurityguy/signet",
+  "kind": "repo",
+  "url": "https://github.com/therandomsecurityguy/signet",
+  "title": "signet",
+  "why": "Signs and verifies agent skill versions against a transparency log, with detached and keyless signatures checked before publish.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "cyber/agent-security/skill-scanning",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/therandomsecurityguy/signet",
+    "sha": "0c657d12222305ff0a4991c677639ac910ee09c9",
+    "file_url": "https://cdn.jsdelivr.net/gh/therandomsecurityguy/signet@0c657d12222305ff0a4991c677639ac910ee09c9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-3-Clause",
+    "stars": 231,
+    "size_mb": 13,
+    "created_at": "2026-11-14T03:08:20Z",
+    "last_commit_at": "2026-12-12T17:26:59Z",
+    "releases": 110,
+    "tags": 112,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.119",
+      "at": "2026-12-12T15:25:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

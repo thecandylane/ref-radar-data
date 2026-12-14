@@ -1,0 +1,73 @@
+{
+  "id": "gh:neuralgcm/neuralgcm",
+  "kind": "repo",
+  "url": "https://github.com/neuralgcm/neuralgcm",
+  "title": "neuralgcm",
+  "why": "Hybrid atmosphere model in JAX that pairs learned parameterizations with a spectral primitive equations core, plus ocean and land coupling.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/sciml"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/sciml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neuralgcm/neuralgcm",
+    "sha": "2787b4cbfb271755d20914b2ffae68e02cfa1118",
+    "file_url": "https://cdn.jsdelivr.net/gh/neuralgcm/neuralgcm@2787b4cbfb271755d20914b2ffae68e02cfa1118/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1052,
+    "size_mb": 17,
+    "created_at": "2024-02-05T16:18:12Z",
+    "last_commit_at": "2026-12-03T17:54:13Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.2",
+      "at": "2025-07-31T19:08:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2412.11973",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2311.07222",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

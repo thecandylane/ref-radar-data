@@ -1,0 +1,59 @@
+{
+  "id": "gh:bluegreen-labs/ecmwfr",
+  "kind": "repo",
+  "url": "https://github.com/bluegreen-labs/ecmwfr",
+  "title": "ecmwfr",
+  "why": "R interface to the ECMWF Data Stores that sends requests with a personal access token and downloads ERA5 files.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "data/datasets",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bluegreen-labs/ecmwfr",
+    "sha": "81276ec6e69119dcd1f14eae26bb8e1b90eb4c1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/bluegreen-labs/ecmwfr@81276ec6e69119dcd1f14eae26bb8e1b90eb4c1a/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 139,
+    "size_mb": 15,
+    "created_at": "2018-11-06T04:17:38Z",
+    "last_commit_at": "2026-12-09T11:11:40Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.3",
+      "at": "2025-02-10T12:00:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

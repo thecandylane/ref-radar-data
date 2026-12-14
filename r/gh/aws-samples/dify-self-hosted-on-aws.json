@@ -1,0 +1,64 @@
+{
+  "id": "gh:aws-samples/dify-self-hosted-on-aws",
+  "kind": "repo",
+  "url": "https://github.com/aws-samples/dify-self-hosted-on-aws",
+  "title": "dify-self-hosted-on-aws",
+  "why": "Deploys a self-hosted Dify stack on AWS with CDK, including ECS services, Postgres, Redis, email and a CloudFront front.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "infra/serverless",
+      "infra/iac"
+    ],
+    "lanes": [
+      "agents/tools",
+      "infra/serverless",
+      "infra/iac"
+    ],
+    "capabilities": [
+      "agents/tools/cloud-ops"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws-samples/dify-self-hosted-on-aws",
+    "sha": "c27ecc386637fe14db7e1e2c06712f3da4eaf57a",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws-samples/dify-self-hosted-on-aws@c27ecc386637fe14db7e1e2c06712f3da4eaf57a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT-0",
+    "stars": 195,
+    "size_mb": 1,
+    "created_at": "2024-09-26T00:50:48Z",
+    "last_commit_at": "2026-11-11T11:33:13Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
