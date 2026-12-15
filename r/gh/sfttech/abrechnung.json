@@ -1,0 +1,63 @@
+{
+  "id": "gh:sfttech/abrechnung",
+  "kind": "repo",
+  "url": "https://github.com/SFTtech/abrechnung",
+  "title": "abrechnung",
+  "why": "Tracks shared group expenses with per-share splits, and computes a settlement plan that shows who pays whom in each currency.",
+  "keys": {
+    "races": [
+      "finance/accounting",
+      "finance/personal"
+    ],
+    "lanes": [
+      "finance/accounting",
+      "finance/personal"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SFTtech/abrechnung",
+    "sha": "1e753ccf12fa88d60897f11ef92b2eb3d9f18da2",
+    "file_url": "https://cdn.jsdelivr.net/gh/SFTtech/abrechnung@1e753ccf12fa88d60897f11ef92b2eb3d9f18da2/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 207,
+    "size_mb": 10,
+    "created_at": "2020-09-01T13:18:09Z",
+    "last_commit_at": "2026-12-02T21:41:35Z",
+    "releases": 30,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v1.9.0",
+      "at": "2026-11-14T16:39:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

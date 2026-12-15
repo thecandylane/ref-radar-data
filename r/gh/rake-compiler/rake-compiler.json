@@ -1,0 +1,63 @@
+{
+  "id": "gh:rake-compiler/rake-compiler",
+  "kind": "repo",
+  "url": "https://github.com/rake-compiler/rake-compiler",
+  "title": "rake-compiler",
+  "why": "Cross-compiles Windows gems from a Linux or OSX host with mingw toolchains, so one Rakefile ships native binaries for both.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rake-compiler/rake-compiler",
+    "sha": "21b421a884259cd3360d4dcee2919d4479aee074",
+    "file_url": "https://cdn.jsdelivr.net/gh/rake-compiler/rake-compiler@21b421a884259cd3360d4dcee2919d4479aee074/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 574,
+    "size_mb": 1,
+    "created_at": "2008-11-03T12:19:43Z",
+    "last_commit_at": "2026-12-10T04:54:36Z",
+    "releases": 13,
+    "tags": 66,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.4",
+      "at": "2026-12-10T04:54:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:l3yx/choccy",
+  "kind": "repo",
+  "url": "https://github.com/l3yx/Choccy",
+  "title": "Choccy",
+  "why": "Runs CodeQL queries over GitHub repository databases on cron schedules, then shows SARIF findings in a web interface.",
+  "keys": {
+    "races": [
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/l3yx/Choccy",
+    "sha": "5e74e6cf314a445734a19488880aa9017278217e",
+    "file_url": "https://cdn.jsdelivr.net/gh/l3yx/Choccy@5e74e6cf314a445734a19488880aa9017278217e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 463,
+    "size_mb": 3,
+    "created_at": "2023-11-20T13:41:42Z",
+    "last_commit_at": "2025-01-19T12:59:11Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.2",
+      "at": "2024-12-13T12:57:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

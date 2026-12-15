@@ -1,0 +1,59 @@
+{
+  "id": "gh:ai-robots-txt/ai.robots.txt",
+  "kind": "repo",
+  "url": "https://github.com/ai-robots-txt/ai.robots.txt",
+  "title": "ai.robots.txt",
+  "why": "Turns one JSON list of user agents into robots.txt and server config for htaccess, nginx, Caddy, HAProxy and lighttpd.",
+  "keys": {
+    "races": [
+      "seo/bot-traffic",
+      "seo/meta-sitemaps"
+    ],
+    "lanes": [
+      "seo/bot-traffic",
+      "seo/meta-sitemaps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ai-robots-txt/ai.robots.txt",
+    "sha": "fc9556847f224a2063a008f66fbe357977db9fbf",
+    "file_url": "https://cdn.jsdelivr.net/gh/ai-robots-txt/ai.robots.txt@fc9556847f224a2063a008f66fbe357977db9fbf/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4310,
+    "size_mb": 1,
+    "created_at": "2024-03-27T17:48:29Z",
+    "last_commit_at": "2026-12-10T19:17:37Z",
+    "releases": 57,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v2.3",
+      "at": "2026-12-06T21:10:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:findip-net/findip-mcp",
+  "kind": "repo",
+  "url": "https://github.com/findip-net/findip-mcp",
+  "title": "findip-mcp",
+  "why": "Lets an agent look up an IP address, list recent risky events and check shield install status through MCP tools.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "agents/tools",
+      "cyber/threat-intel"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/findip-net/findip-mcp",
+    "sha": "b9172230c58357fc88f929bf7b745ec3d0c162e1",
+    "file_url": "https://cdn.jsdelivr.net/gh/findip-net/findip-mcp@b9172230c58357fc88f929bf7b745ec3d0c162e1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-11T11:15:12Z",
+    "last_commit_at": "2026-11-09T14:44:18Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2026-11-09T14:44:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

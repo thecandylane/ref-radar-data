@@ -1,0 +1,63 @@
+{
+  "id": "gh:cerfacs-globc/icclim",
+  "kind": "repo",
+  "url": "https://github.com/cerfacs-globc/icclim",
+  "title": "icclim",
+  "why": "Computes climate indices with xclim and xarray, including bootstrap percentile and cftime count routines for daily data.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cerfacs-globc/icclim",
+    "sha": "d6790c4f5c2a287afeab792abc17dc858fa60656",
+    "file_url": "https://cdn.jsdelivr.net/gh/cerfacs-globc/icclim@d6790c4f5c2a287afeab792abc17dc858fa60656/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 93,
+    "size_mb": 36,
+    "created_at": "2014-01-15T14:04:03Z",
+    "last_commit_at": "2026-12-11T20:43:01Z",
+    "releases": 71,
+    "tags": 77,
+    "archived": false,
+    "release": {
+      "tag": "v7.5.1",
+      "at": "2026-11-24T10:04:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

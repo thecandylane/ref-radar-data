@@ -1,0 +1,65 @@
+{
+  "id": "gh:ruiying-ocean/cgeniepy",
+  "kind": "repo",
+  "url": "https://github.com/ruiying-ocean/cgeniepy",
+  "title": "cgeniepy",
+  "why": "Opens GENIE model output next to observations and scores the fit with rmse, mae and a Taylor diagram, using xarray and netCDF4 data.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ruiying-ocean/cgeniepy",
+    "sha": "95f5ac722243d91ca07193f5e5191c4f9079c146",
+    "file_url": "https://cdn.jsdelivr.net/gh/ruiying-ocean/cgeniepy@95f5ac722243d91ca07193f5e5191c4f9079c146/{path}"
+  },
+  "facts": {
+    "lang": "ReScript",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "size_mb": 32,
+    "created_at": "2022-08-11T21:11:17Z",
+    "last_commit_at": "2026-11-30T20:18:00Z",
+    "releases": 4,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v0.16.0",
+      "at": "2026-09-26T16:44:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

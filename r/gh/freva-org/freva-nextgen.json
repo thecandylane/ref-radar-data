@@ -1,0 +1,59 @@
+{
+  "id": "gh:freva-org/freva-nextgen",
+  "kind": "repo",
+  "url": "https://github.com/freva-org/freva-nextgen",
+  "title": "freva-nextgen",
+  "why": "Searches model output catalogues through a REST API and client, and rechunks and aggregates files into Zarr on a worker.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/freva-org/freva-nextgen",
+    "sha": "49d5fe9a846cdd18b1b5b2ad6d2e690e0fc1841e",
+    "file_url": "https://raw.githubusercontent.com/freva-org/freva-nextgen/49d5fe9a846cdd18b1b5b2ad6d2e690e0fc1841e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 5,
+    "size_mb": 168,
+    "created_at": "2023-07-26T10:53:08Z",
+    "last_commit_at": "2026-12-12T07:43:23Z",
+    "releases": 3,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "v2601.0.0",
+      "at": "2026-02-03T13:05:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

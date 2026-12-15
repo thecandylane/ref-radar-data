@@ -1,0 +1,57 @@
+{
+  "id": "gh:spectralops/netz",
+  "kind": "repo",
+  "url": "https://github.com/SpectralOps/netz",
+  "title": "netz",
+  "why": "Launches ECS clusters of EC2 instances to run a scan, streams their CloudWatch logs back, then deletes the cluster.",
+  "keys": {
+    "races": [
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SpectralOps/netz",
+    "sha": "3754e56c68f413724f8645f68b82f503c1a07233",
+    "file_url": "https://cdn.jsdelivr.net/gh/SpectralOps/netz@3754e56c68f413724f8645f68b82f503c1a07233/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 397,
+    "size_mb": 0,
+    "created_at": "2021-03-03T18:47:21Z",
+    "last_commit_at": "2021-05-11T13:00:17Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2021-05-04T16:43:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

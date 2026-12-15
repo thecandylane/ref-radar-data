@@ -1,0 +1,59 @@
+{
+  "id": "gh:szp2005/llm-prices-cn",
+  "kind": "repo",
+  "url": "https://github.com/szp2005/llm-prices-cn",
+  "title": "llm-prices-cn",
+  "why": "Serves LLM price lookups and cost estimates over MCP, with a sync script that refreshes the price table from source.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/szp2005/llm-prices-cn",
+    "sha": "880dd0449e310df06b6b447496945e5ef1c92adc",
+    "file_url": "https://cdn.jsdelivr.net/gh/szp2005/llm-prices-cn@880dd0449e310df06b6b447496945e5ef1c92adc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "CC-BY-4.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-07-07T01:05:28Z",
+    "last_commit_at": "2026-12-13T15:43:35Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-10-19T12:22:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:brandu-mos/konquest-meta-ads-mcp",
+  "kind": "repo",
+  "url": "https://github.com/brandu-mos/konquest-meta-ads-mcp",
+  "title": "konquest-meta-ads-mcp",
+  "why": "Creates and inspects Meta ad campaigns, adsets and ads for an assistant, with naming, tracking and rollback gates checked before writes.",
+  "keys": {
+    "races": [
+      "marketing/ad-tech",
+      "agents/tools",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "marketing/ad-tech",
+      "agents/tools",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/brandu-mos/konquest-meta-ads-mcp",
+    "sha": "762c224b060b233b66fb9af8a2f3865303ed757b",
+    "file_url": "https://cdn.jsdelivr.net/gh/brandu-mos/konquest-meta-ads-mcp@762c224b060b233b66fb9af8a2f3865303ed757b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 46,
+    "size_mb": 0,
+    "created_at": "2026-03-27T18:30:50Z",
+    "last_commit_at": "2026-04-23T04:04:27Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-03-28T07:27:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

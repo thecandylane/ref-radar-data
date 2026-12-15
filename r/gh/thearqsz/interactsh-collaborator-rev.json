@@ -1,0 +1,61 @@
+{
+  "id": "gh:thearqsz/interactsh-collaborator-rev",
+  "kind": "repo",
+  "url": "https://github.com/TheArqsz/interactsh-collaborator-rev",
+  "title": "interactsh-collaborator-rev",
+  "why": "Burp extension that polls interactsh servers and decodes DNS, FTP, LDAP and SMTP interactions into a table inside Burp.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TheArqsz/interactsh-collaborator-rev",
+    "sha": "97c0b678e2db0a317cfdd23c36c0d41d2cdb0a31",
+    "file_url": "https://cdn.jsdelivr.net/gh/TheArqsz/interactsh-collaborator-rev@97c0b678e2db0a317cfdd23c36c0d41d2cdb0a31/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "none",
+    "stars": 16,
+    "size_mb": 35,
+    "created_at": "2025-08-06T09:05:06Z",
+    "last_commit_at": "2026-12-06T13:22:34Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.1",
+      "at": "2026-11-20T16:50:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

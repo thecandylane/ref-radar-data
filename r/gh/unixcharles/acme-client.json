@@ -1,0 +1,60 @@
+{
+  "id": "gh:unixcharles/acme-client",
+  "kind": "repo",
+  "url": "https://github.com/unixcharles/acme-client",
+  "title": "acme-client",
+  "why": "Ruby ACME client that orders Let's Encrypt certificates, covers the DNS-Account-01 challenge and picks a forced certificate chain.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/unixcharles/acme-client",
+    "sha": "3d78457c041cd8f6e470dc95e6a12457a9b5e9c8",
+    "file_url": "https://cdn.jsdelivr.net/gh/unixcharles/acme-client@3d78457c041cd8f6e470dc95e6a12457a9b5e9c8/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 501,
+    "size_mb": 4,
+    "created_at": "2015-08-15T02:11:50Z",
+    "last_commit_at": "2026-11-12T18:07:40Z",
+    "releases": 0,
+    "tags": 47,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

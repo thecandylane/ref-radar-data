@@ -1,0 +1,63 @@
+{
+  "id": "gh:milankovo/zydisinfo",
+  "kind": "repo",
+  "url": "https://github.com/milankovo/zydisinfo",
+  "title": "zydisinfo",
+  "why": "Shows instruction prefixes in the disassembly view, decoding each line at the current address with Zydis.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/milankovo/zydisinfo",
+    "sha": "02a7f1b55feb35259e2218aa63598a6c40e5ecb3",
+    "file_url": "https://cdn.jsdelivr.net/gh/milankovo/zydisinfo@02a7f1b55feb35259e2218aa63598a6c40e5ecb3/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 35,
+    "size_mb": 1,
+    "created_at": "2025-02-12T19:32:13Z",
+    "last_commit_at": "2026-07-28T00:31:11Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.2",
+      "at": "2026-01-17T17:22:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

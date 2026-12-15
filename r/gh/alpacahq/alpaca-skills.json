@@ -1,0 +1,58 @@
+{
+  "id": "gh:alpacahq/alpaca-skills",
+  "kind": "repo",
+  "url": "https://github.com/alpacahq/alpaca-skills",
+  "title": "alpaca-skills",
+  "why": "Checks each skill's frontmatter, folder layout and name, and scans for secrets before a skill set ships.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/skills",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "cyber/agent-security/skill-scanning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alpacahq/alpaca-skills",
+    "sha": "0e7c35163ae462730de1f4a0bfafceac82b7d59b",
+    "file_url": "https://cdn.jsdelivr.net/gh/alpacahq/alpaca-skills@0e7c35163ae462730de1f4a0bfafceac82b7d59b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 179,
+    "size_mb": 0,
+    "created_at": "2026-06-16T15:51:19Z",
+    "last_commit_at": "2026-11-06T12:46:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

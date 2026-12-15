@@ -1,0 +1,61 @@
+{
+  "id": "gh:gophertools/requests",
+  "kind": "repo",
+  "url": "https://github.com/gophertools/requests",
+  "title": "gophertools/requests",
+  "why": "Chains request building, validators and response handlers in Go, and replays recorded responses in tests with reqtest.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gophertools/requests",
+    "sha": "def29dfcfeb79da0d264a922f82c130581f12028",
+    "file_url": "https://cdn.jsdelivr.net/gh/gophertools/requests@def29dfcfeb79da0d264a922f82c130581f12028/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1671,
+    "size_mb": 0,
+    "created_at": "2021-05-20T19:20:29Z",
+    "last_commit_at": "2026-11-19T21:20:53Z",
+    "releases": 12,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v2.26.0",
+      "at": "2026-11-19T21:24:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

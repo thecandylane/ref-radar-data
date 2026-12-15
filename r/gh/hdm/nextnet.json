@@ -1,0 +1,57 @@
+{
+  "id": "gh:hdm/nextnet",
+  "kind": "repo",
+  "url": "https://github.com/hdm/nextnet",
+  "title": "nextnet",
+  "why": "Probes IPv4 address ranges over NetBIOS and records each host's name and status, with a rate limit on requests.",
+  "keys": {
+    "races": [
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hdm/nextnet",
+    "sha": "9a9c02c28bed348289751a5ce23a37d09b828729",
+    "file_url": "https://cdn.jsdelivr.net/gh/hdm/nextnet@9a9c02c28bed348289751a5ce23a37d09b828729/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-2-Clause",
+    "stars": 453,
+    "size_mb": 0,
+    "created_at": "2018-02-08T05:09:54Z",
+    "last_commit_at": "2026-12-07T01:22:46Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.2",
+      "at": "2018-07-23T03:11:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gh:svinota/pyroute2",
+  "kind": "repo",
+  "url": "https://github.com/svinota/pyroute2",
+  "title": "pyroute2",
+  "why": "Python asyncio access to Linux netlink for links, routes, conntrack, ipset and a DHCP client, without shelling out to tools.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/svinota/pyroute2",
+    "sha": "74ff520314be13ce27cc8b3c3adfddc7a8abfa76",
+    "file_url": "https://cdn.jsdelivr.net/gh/svinota/pyroute2@74ff520314be13ce27cc8b3c3adfddc7a8abfa76/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1073,
+    "size_mb": 10,
+    "created_at": "2013-04-08T05:38:22Z",
+    "last_commit_at": "2026-12-12T23:56:28Z",
+    "releases": 12,
+    "tags": 129,
+    "archived": false,
+    "release": {
+      "tag": "0.9.8",
+      "at": "2026-12-12T23:57:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

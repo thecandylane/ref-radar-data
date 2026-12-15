@@ -1,0 +1,59 @@
+{
+  "id": "gh:deltares/sfincs",
+  "kind": "repo",
+  "url": "https://github.com/Deltares/SFINCS",
+  "title": "SFINCS",
+  "why": "Fortran solver whose quadtree grid numbering script and vendored netCDF bindings support its flood runs.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Deltares/SFINCS",
+    "sha": "264e7f7aa07d9af5d67023aede78d467bb6e31e2",
+    "file_url": "https://cdn.jsdelivr.net/gh/Deltares/SFINCS@264e7f7aa07d9af5d67023aede78d467bb6e31e2/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "GPL-3.0",
+    "stars": 103,
+    "size_mb": 169,
+    "created_at": "2022-06-24T15:17:40Z",
+    "last_commit_at": "2026-12-09T17:21:49Z",
+    "releases": 9,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0_Hautacam_release",
+      "at": "2026-11-02T11:02:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

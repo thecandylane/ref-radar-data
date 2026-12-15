@@ -1,0 +1,63 @@
+{
+  "id": "gh:pangeo-data/climpred",
+  "kind": "repo",
+  "url": "https://github.com/pangeo-data/climpred",
+  "title": "climpred",
+  "why": "Scores hindcast ensembles against observations with skill metrics and bootstrapping, on xarray arrays with dask chunking.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pangeo-data/climpred",
+    "sha": "4e5a06dcf4da05458792faa102a93999181f1c04",
+    "file_url": "https://cdn.jsdelivr.net/gh/pangeo-data/climpred@4e5a06dcf4da05458792faa102a93999181f1c04/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 258,
+    "size_mb": 60,
+    "created_at": "2017-09-16T18:11:33Z",
+    "last_commit_at": "2026-12-14T10:12:18Z",
+    "releases": 11,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v2.6.0",
+      "at": "2026-02-19T18:32:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:yeojz/otplib",
+  "kind": "repo",
+  "url": "https://github.com/yeojz/otplib",
+  "title": "otplib",
+  "why": "One-time password library for TOTP and HOTP codes in TypeScript, split into packages so you ship only the crypto and base32 plugins you need.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yeojz/otplib",
+    "sha": "1cb9a757e02a897a0cb9c2ee14d3bb10d2ddb3f4",
+    "file_url": "https://cdn.jsdelivr.net/gh/yeojz/otplib@1cb9a757e02a897a0cb9c2ee14d3bb10d2ddb3f4/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2318,
+    "size_mb": 6,
+    "created_at": "2014-04-13T18:11:09Z",
+    "last_commit_at": "2026-12-06T03:18:03Z",
+    "releases": 64,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "v13.6.0",
+      "at": "2026-10-31T09:40:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

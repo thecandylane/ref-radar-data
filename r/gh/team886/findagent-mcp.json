@@ -1,0 +1,60 @@
+{
+  "id": "gh:team886/findagent-mcp",
+  "kind": "repo",
+  "url": "https://github.com/team886/findagent-mcp",
+  "title": "findagent-mcp",
+  "why": "Fetches text for a slug or query through MCP tool calls, so an agent can look up a listing by name.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/api-directories"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/team886/findagent-mcp",
+    "sha": "662a0070509c59a087d3ae6b16d9f0180f42621f",
+    "file_url": "https://cdn.jsdelivr.net/gh/team886/findagent-mcp@662a0070509c59a087d3ae6b16d9f0180f42621f/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-08-30T19:54:19Z",
+    "last_commit_at": "2026-11-25T12:18:48Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-11-25T12:18:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

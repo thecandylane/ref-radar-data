@@ -1,0 +1,66 @@
+{
+  "id": "gh:haleclipse/ccometixline",
+  "kind": "repo",
+  "url": "https://github.com/Haleclipse/CCometixLine",
+  "title": "CCometixLine",
+  "why": "Draws a configurable Claude Code statusline in the terminal with model, git, context and quota figures, and installs itself as a companion.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Haleclipse/CCometixLine",
+    "sha": "1749ff85b52d8d10e67e0a04d247ceab768f380f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Haleclipse/CCometixLine@1749ff85b52d8d10e67e0a04d247ceab768f380f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 3589,
+    "size_mb": 1,
+    "created_at": "2025-08-11T16:22:53Z",
+    "last_commit_at": "2026-11-01T19:30:55Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2026-10-24T20:35:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

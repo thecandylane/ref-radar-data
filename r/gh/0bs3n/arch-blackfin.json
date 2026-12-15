@@ -1,0 +1,59 @@
+{
+  "id": "gh:0bs3n/arch-blackfin",
+  "kind": "repo",
+  "url": "https://github.com/0bs3n/arch-blackfin",
+  "title": "arch-blackfin",
+  "why": "Decodes Blackfin machine code into instructions, with register tables and calling conventions for that architecture.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0bs3n/arch-blackfin",
+    "sha": "5cd19a58b7790ab18dc5100ef8033254945329af",
+    "file_url": "https://cdn.jsdelivr.net/gh/0bs3n/arch-blackfin@5cd19a58b7790ab18dc5100ef8033254945329af/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 12,
+    "size_mb": 0,
+    "created_at": "2022-02-21T00:11:36Z",
+    "last_commit_at": "2022-05-28T05:29:30Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.1.1",
+      "at": "2022-05-28T05:46:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

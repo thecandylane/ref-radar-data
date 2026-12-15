@@ -1,0 +1,63 @@
+{
+  "id": "gh:canop/dysk",
+  "kind": "repo",
+  "url": "https://github.com/Canop/dysk",
+  "title": "dysk",
+  "why": "Shows mounted disks as a sortable, filterable table in Rust, with CSV and JSON output for scripts to parse.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "data/storage"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Canop/dysk",
+    "sha": "8a7eb1f73f853d0774866d64ce95b8e957b0696c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Canop/dysk@8a7eb1f73f853d0774866d64ce95b8e957b0696c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2911,
+    "size_mb": 5,
+    "created_at": "2020-10-09T20:42:49Z",
+    "last_commit_at": "2026-12-12T16:42:40Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v3.8.2",
+      "at": "2026-11-02T17:01:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

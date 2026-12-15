@@ -1,0 +1,54 @@
+{
+  "id": "gh:compose-spec/compose-spec",
+  "kind": "repo",
+  "url": "https://github.com/compose-spec/compose-spec",
+  "title": "compose-spec",
+  "why": "Platform-agnostic spec for multi-container apps in one Compose file, mapped to local engines, Kubernetes and cloud hosts.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/compose-spec/compose-spec",
+    "sha": "6b3a2a93e77c30ded1aa8264307e74d1208a6eae",
+    "file_url": "https://cdn.jsdelivr.net/gh/compose-spec/compose-spec@6b3a2a93e77c30ded1aa8264307e74d1208a6eae/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "Apache-2.0",
+    "stars": 2745,
+    "size_mb": 1,
+    "created_at": "2019-12-10T15:16:39Z",
+    "last_commit_at": "2026-11-17T13:01:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

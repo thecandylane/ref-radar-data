@@ -1,0 +1,66 @@
+{
+  "id": "gh:ironflowsh/mcp",
+  "kind": "repo",
+  "url": "https://github.com/ironflowsh/mcp",
+  "title": "ironflowsh/mcp",
+  "why": "Hands an agent prices, candles, funding rates, open interest and liquidations over MCP, with results trimmed to a budget.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "finance/markets"
+    ],
+    "lanes": [
+      "agents/tools",
+      "finance/markets"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "finance/markets/market-data"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ironflowsh/mcp",
+    "sha": "cc01f412895290603e9cd697a4ed6a2a3e93c0e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/ironflowsh/mcp@cc01f412895290603e9cd697a4ed6a2a3e93c0e8/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-05-02T16:44:50Z",
+    "last_commit_at": "2026-12-12T08:16:38Z",
+    "releases": 39,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.0",
+      "at": "2026-12-12T08:17:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

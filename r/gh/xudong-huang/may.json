@@ -1,0 +1,60 @@
+{
+  "id": "gh:xudong-huang/may",
+  "kind": "repo",
+  "url": "https://github.com/Xudong-Huang/may",
+  "title": "may",
+  "why": "Coroutine runtime for Rust that schedules stackful tasks over io_uring and a worker pool, so blocking-style code scales to many connections.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Xudong-Huang/may",
+    "sha": "982bc397ab49993768987fa45393a9fc7707bfd3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Xudong-Huang/may@982bc397ab49993768987fa45393a9fc7707bfd3/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2450,
+    "size_mb": 2,
+    "created_at": "2017-03-24T03:15:37Z",
+    "last_commit_at": "2026-12-14T10:13:30Z",
+    "releases": 0,
+    "tags": 73,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:unblockingapi/mcp",
+  "kind": "repo",
+  "url": "https://github.com/unblockingapi/mcp",
+  "title": "unblockingapi/mcp",
+  "why": "Lets an agent fetch web pages as markdown and call data APIs, with a device sign-in that saves the key locally.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/unblockingapi/mcp",
+    "sha": "96f5abb20a81ecc4a3cfa8b2d9e6177f3afe2b48",
+    "file_url": "https://cdn.jsdelivr.net/gh/unblockingapi/mcp@96f5abb20a81ecc4a3cfa8b2d9e6177f3afe2b48/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 0,
+    "created_at": "2026-06-09T21:25:56Z",
+    "last_commit_at": "2026-12-12T16:58:54Z",
+    "releases": 0,
+    "tags": 10,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

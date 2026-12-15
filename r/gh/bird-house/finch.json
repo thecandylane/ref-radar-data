@@ -1,0 +1,63 @@
+{
+  "id": "gh:bird-house/finch",
+  "kind": "repo",
+  "url": "https://github.com/bird-house/finch",
+  "title": "bird-house/finch",
+  "why": "Runs xclim climate indicators and bbox, point and polygon subsets over netcdf ensembles as a pywps web service.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bird-house/finch",
+    "sha": "c5ad1a5894306abeed83148b94bf812358906069",
+    "file_url": "https://cdn.jsdelivr.net/gh/bird-house/finch@c5ad1a5894306abeed83148b94bf812358906069/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 15,
+    "size_mb": 61,
+    "created_at": "2018-04-16T12:24:21Z",
+    "last_commit_at": "2026-12-06T21:20:23Z",
+    "releases": 31,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.0",
+      "at": "2026-10-22T19:49:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

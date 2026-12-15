@@ -1,0 +1,64 @@
+{
+  "id": "gh:tthanh2k6/turbo-browser-mcp",
+  "kind": "repo",
+  "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+  "title": "turbo-browser-mcp",
+  "why": "Sends only changed lines of a browser snapshot to an agent, and fills a whole form in one MCP call.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation",
+      "agents/tools/mcp-servers",
+      "agents/context/output-compression"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+    "sha": "41c16f177aa27ecdbdfe04ff7dae45b1d5d385fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/Tthanh2k6/turbo-browser-mcp@41c16f177aa27ecdbdfe04ff7dae45b1d5d385fe/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 52,
+    "size_mb": 0,
+    "created_at": "2026-11-14T12:11:07Z",
+    "last_commit_at": "2026-11-15T06:05:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

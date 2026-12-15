@@ -1,0 +1,58 @@
+{
+  "id": "gh:scoutapp/scout_apm_ruby",
+  "kind": "repo",
+  "url": "https://github.com/scoutapp/scout_apm_ruby",
+  "title": "scout_apm_ruby",
+  "why": "Adds performance monitoring to Ruby apps, reading allocation counts and resource usage through small C extensions.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.markdown",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scoutapp/scout_apm_ruby",
+    "sha": "d5f359422ae56f4ab469c91e938f1c094c94268a",
+    "file_url": "https://cdn.jsdelivr.net/gh/scoutapp/scout_apm_ruby@d5f359422ae56f4ab469c91e938f1c094c94268a/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 223,
+    "size_mb": 3,
+    "created_at": "2015-07-04T03:26:22Z",
+    "last_commit_at": "2026-12-08T17:11:25Z",
+    "releases": 0,
+    "tags": 317,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

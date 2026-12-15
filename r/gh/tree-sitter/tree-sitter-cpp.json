@@ -1,0 +1,65 @@
+{
+  "id": "gh:tree-sitter/tree-sitter-cpp",
+  "kind": "repo",
+  "url": "https://github.com/tree-sitter/tree-sitter-cpp",
+  "title": "tree-sitter-cpp",
+  "why": "Grammar that parses source files into syntax trees, with bindings for Go, Node, Python, Rust and Swift for code tools.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-graphs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tree-sitter/tree-sitter-cpp",
+    "sha": "c009222808634c1014f82438d4883753516a2c24",
+    "file_url": "https://cdn.jsdelivr.net/gh/tree-sitter/tree-sitter-cpp@c009222808634c1014f82438d4883753516a2c24/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 471,
+    "size_mb": 97,
+    "created_at": "2016-01-15T19:04:48Z",
+    "last_commit_at": "2026-09-17T20:01:52Z",
+    "releases": 3,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.4",
+      "at": "2024-11-11T06:58:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

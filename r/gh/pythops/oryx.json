@@ -1,0 +1,61 @@
+{
+  "id": "gh:pythops/oryx",
+  "kind": "repo",
+  "url": "https://github.com/pythops/oryx",
+  "title": "oryx",
+  "why": "Reads packets through an eBPF probe and shows bandwidth, stats and threat alerts in a terminal view, with firewall rules.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pythops/oryx",
+    "sha": "30ac4d2d294f7582d22a1971187eb2465ff7e7fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/pythops/oryx@30ac4d2d294f7582d22a1971187eb2465ff7e7fa/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 2617,
+    "size_mb": 0,
+    "created_at": "2024-09-01T17:28:50Z",
+    "last_commit_at": "2026-10-18T20:18:13Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.0",
+      "at": "2026-02-04T14:05:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

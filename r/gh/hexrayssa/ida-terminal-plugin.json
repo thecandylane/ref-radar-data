@@ -1,0 +1,59 @@
+{
+  "id": "gh:hexrayssa/ida-terminal-plugin",
+  "kind": "repo",
+  "url": "https://github.com/HexRaysSA/ida-terminal-plugin",
+  "title": "ida-terminal-plugin",
+  "why": "Embeds a terminal in IDA with its own escape sequence processor and separate POSIX and Windows IO backends.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HexRaysSA/ida-terminal-plugin",
+    "sha": "747718765bd0952054b73d4a56f33141b4f2e820",
+    "file_url": "https://cdn.jsdelivr.net/gh/HexRaysSA/ida-terminal-plugin@747718765bd0952054b73d4a56f33141b4f2e820/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 20,
+    "size_mb": 2,
+    "created_at": "2025-04-08T08:22:51Z",
+    "last_commit_at": "2026-02-27T15:10:45Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.6",
+      "at": "2025-10-01T11:58:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

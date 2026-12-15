@@ -1,0 +1,63 @@
+{
+  "id": "gh:dgilford/tcpypi",
+  "kind": "repo",
+  "url": "https://github.com/dgilford/tcpyPI",
+  "title": "tcpyPI",
+  "why": "Computes tropical cyclone potential intensity in numba-compiled code, with a log decomposition of the result.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dgilford/tcpyPI",
+    "sha": "7deb5c7330173a8f1a36e13496b783045836ad33",
+    "file_url": "https://raw.githubusercontent.com/dgilford/tcpyPI/7deb5c7330173a8f1a36e13496b783045836ad33/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 89,
+    "size_mb": 138,
+    "created_at": "2020-03-16T14:37:05Z",
+    "last_commit_at": "2026-12-08T16:59:13Z",
+    "releases": 7,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2026-12-08T15:53:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

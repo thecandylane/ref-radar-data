@@ -1,0 +1,63 @@
+{
+  "id": "gh:mothersphere/nikke-launcher-check",
+  "kind": "repo",
+  "url": "https://github.com/MotherSphere/NIKKE-Launcher-Check",
+  "title": "NIKKE-Launcher-Check",
+  "why": "Scans a computer's launcher data and browser profiles for exposed logins and wallets, then writes a report with secrets redacted.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MotherSphere/NIKKE-Launcher-Check",
+    "sha": "63d6e5c1dc34177f98589a91b5df1d3233b8656c",
+    "file_url": "https://cdn.jsdelivr.net/gh/MotherSphere/NIKKE-Launcher-Check@63d6e5c1dc34177f98589a91b5df1d3233b8656c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 120,
+    "size_mb": 1,
+    "created_at": "2026-11-03T19:19:24Z",
+    "last_commit_at": "2026-11-09T18:00:34Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2026-11-08T00:07:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

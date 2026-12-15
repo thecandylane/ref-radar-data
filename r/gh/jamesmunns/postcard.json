@@ -1,0 +1,59 @@
+{
+  "id": "gh:jamesmunns/postcard",
+  "kind": "repo",
+  "url": "https://github.com/jamesmunns/postcard",
+  "title": "postcard",
+  "why": "Compact serde serializer for Rust that adds COBS framing and schema tables, so embedded devices and peers can check the wire format.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jamesmunns/postcard",
+    "sha": "a78f87b528c41f9a866a4c6726418c5c33ac4370",
+    "file_url": "https://cdn.jsdelivr.net/gh/jamesmunns/postcard@a78f87b528c41f9a866a4c6726418c5c33ac4370/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1579,
+    "size_mb": 1,
+    "created_at": "2019-04-03T23:26:26Z",
+    "last_commit_at": "2026-12-13T21:23:34Z",
+    "releases": 36,
+    "tags": 101,
+    "archived": false,
+    "release": {
+      "tag": "postcard/v1.2.0",
+      "at": "2026-11-21T13:30:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
