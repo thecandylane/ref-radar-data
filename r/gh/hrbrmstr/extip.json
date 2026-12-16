@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6c0b1943513b7656ddbc047d472beeb37e7a8a4b"
+  },
+  "id": "gh:hrbrmstr/extip",
+  "kind": "repo",
+  "url": "https://github.com/hrbrmstr/extip",
+  "title": "extip",
+  "why": "Gets your public IP from DNS answers of Google, OpenDNS and Akamai, and flags on stderr when those resolvers disagree.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hrbrmstr/extip",
+    "sha": "6c0b1943513b7656ddbc047d472beeb37e7a8a4b",
+    "file_url": "https://cdn.jsdelivr.net/gh/hrbrmstr/extip@6c0b1943513b7656ddbc047d472beeb37e7a8a4b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 16,
+    "size_mb": 1,
+    "created_at": "2023-02-26T11:42:35Z",
+    "last_commit_at": "2023-03-03T11:35:21Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2023-03-03T11:28:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-03-03T11:35:21Z"
+}

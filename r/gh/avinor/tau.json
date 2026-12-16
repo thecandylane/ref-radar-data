@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:087cfee57748e8adc3c676e506117295ce3a9b5e"
+  },
+  "id": "gh:avinor/tau",
+  "kind": "repo",
+  "url": "https://github.com/avinor/tau",
+  "title": "tau",
+  "why": "Deprecated wrapper around Terraform that runs modules from tau config files, resolving dependencies between them and feeding secrets in as inputs.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/avinor/tau",
+    "sha": "087cfee57748e8adc3c676e506117295ce3a9b5e",
+    "file_url": "https://cdn.jsdelivr.net/gh/avinor/tau@087cfee57748e8adc3c676e506117295ce3a9b5e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 73,
+    "size_mb": 1,
+    "created_at": "2019-05-28T21:32:16Z",
+    "last_commit_at": "2023-10-28T17:21:55Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": true,
+    "release": {
+      "tag": "v0.5.2",
+      "at": "2021-03-09T08:10:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-10-28T17:21:55Z"
+}

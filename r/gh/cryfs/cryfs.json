@@ -1,0 +1,61 @@
+{
+  "id": "gh:cryfs/cryfs",
+  "kind": "repo",
+  "url": "https://github.com/cryfs/cryfs",
+  "title": "cryfs",
+  "why": "Encrypted filesystem in Rust that stores blobs in a vault directory, with a recover tool that checks damaged filesystems.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cryfs/cryfs",
+    "sha": "e2da97b1d6e33eefeec7f52bc8859c3ddc60e85d",
+    "file_url": "https://cdn.jsdelivr.net/gh/cryfs/cryfs@e2da97b1d6e33eefeec7f52bc8859c3ddc60e85d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "LGPL-3.0",
+    "stars": 2340,
+    "size_mb": 27,
+    "created_at": "2015-09-12T17:54:30Z",
+    "last_commit_at": "2026-10-30T01:37:33Z",
+    "releases": 37,
+    "tags": 95,
+    "archived": false,
+    "release": {
+      "tag": "1.0.3",
+      "at": "2025-12-21T22:39:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

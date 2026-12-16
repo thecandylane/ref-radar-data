@@ -1,0 +1,69 @@
+{
+  "id": "gh:roguemaster/flipperzero-firmware-wplugins",
+  "kind": "repo",
+  "url": "https://github.com/RogueMaster/flipperzero-firmware-wPlugins",
+  "title": "flipperzero-firmware-wPlugins",
+  "why": "Flipper Zero firmware fork that bundles community plugins and games into one build, with NFC and Sub-GHz updates from many contributors.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "hardware/nfc",
+      "hardware/radio"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "hardware/nfc",
+      "hardware/radio"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "ReadMe.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RogueMaster/flipperzero-firmware-wPlugins",
+    "sha": "22524ab13ba8591cd313bf7a444320c129ffa1d5",
+    "file_url": "https://raw.githubusercontent.com/RogueMaster/flipperzero-firmware-wPlugins/22524ab13ba8591cd313bf7a444320c129ffa1d5/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 6505,
+    "size_mb": 2961,
+    "created_at": "2022-05-13T18:40:32Z",
+    "last_commit_at": "2026-12-15T19:19:31Z",
+    "releases": 190,
+    "tags": 358,
+    "archived": false,
+    "release": {
+      "tag": "RM1128-1643-8b29aaa1",
+      "at": "2026-11-30T05:55:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "6ad315328a01e04d16149f967eb89e217aeb5926"
+  ],
+  "pinned_at": "2026-12-15T19:19:31Z"
+}

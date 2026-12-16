@@ -1,0 +1,65 @@
+{
+  "id": "gh:qdm12/devtainr",
+  "kind": "repo",
+  "url": "https://github.com/qdm12/devtainr",
+  "title": "devtainr",
+  "why": "Fetches a devcontainer template archive, extracts its files and renames them, so a project gets a dev container config.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qdm12/devtainr",
+    "sha": "e8a0bdd2a858074708bb493d73d3678f4769cc58",
+    "file_url": "https://cdn.jsdelivr.net/gh/qdm12/devtainr@e8a0bdd2a858074708bb493d73d3678f4769cc58/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 16,
+    "size_mb": 0,
+    "created_at": "2021-01-03T19:34:16Z",
+    "last_commit_at": "2026-10-18T01:20:19Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.0",
+      "at": "2026-10-18T02:10:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c8890b96b1f976bedd2cd280cc170dff5d655e0a"
+  },
+  "id": "gh:gpuopen-librariesandsdks/radeonrays_sdk",
+  "kind": "repo",
+  "url": "https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK",
+  "title": "RadeonRays_SDK",
+  "why": "Builds ray intersection acceleration structures for scenes on the GPU through DirectX12 or Vulkan, behind one C API.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK",
+    "sha": "c8890b96b1f976bedd2cd280cc170dff5d655e0a",
+    "file_url": "https://cdn.jsdelivr.net/gh/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK@c8890b96b1f976bedd2cd280cc170dff5d655e0a/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 1100,
+    "size_mb": 91,
+    "created_at": "2016-01-26T11:26:45Z",
+    "last_commit_at": "2021-05-17T11:40:03Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "4.1",
+      "at": "2021-05-11T14:57:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-05-17T11:40:03Z"
+}

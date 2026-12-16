@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e4f55083c576148e97c50cfdb6714b32eff224f6"
+  },
+  "id": "gh:eventmachine/eventmachine",
+  "kind": "repo",
+  "url": "https://github.com/eventmachine/eventmachine",
+  "title": "eventmachine",
+  "why": "Ruby reactor-pattern I/O for servers and clients, where one thread handles many connections through callbacks on data and disconnect.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eventmachine/eventmachine",
+    "sha": "e4f55083c576148e97c50cfdb6714b32eff224f6",
+    "file_url": "https://cdn.jsdelivr.net/gh/eventmachine/eventmachine@e4f55083c576148e97c50cfdb6714b32eff224f6/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 4282,
+    "size_mb": 3,
+    "created_at": "2008-08-17T18:35:57Z",
+    "last_commit_at": "2026-07-24T05:03:44Z",
+    "releases": 19,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.7",
+      "at": "2018-05-12T13:06:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-24T05:03:44Z"
+}

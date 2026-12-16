@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9dec53ef0adaaf68b6288ac436762e496b380245"
+  },
+  "id": "gh:go-pdf/fpdf",
+  "kind": "repo",
+  "url": "https://github.com/go-pdf/fpdf",
+  "title": "fpdf",
+  "why": "Generates PDF documents in Go from text, drawings and images, though its repo is archived and points to a Codeberg copy.",
+  "keys": {
+    "races": [
+      "media/typesetting"
+    ],
+    "lanes": [
+      "media/typesetting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-pdf/fpdf",
+    "sha": "9dec53ef0adaaf68b6288ac436762e496b380245",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-pdf/fpdf@9dec53ef0adaaf68b6288ac436762e496b380245/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 640,
+    "size_mb": 7,
+    "created_at": "2021-06-09T15:22:21Z",
+    "last_commit_at": "2025-03-04T16:46:43Z",
+    "releases": 11,
+    "tags": 12,
+    "archived": true,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2023-09-13T18:40:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-03-04T16:46:43Z"
+}

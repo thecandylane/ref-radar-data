@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:296245b24d41578266299b6124cd2bad83b800b4"
+  },
+  "id": "gh:antirez/botlib",
+  "kind": "repo",
+  "url": "https://github.com/antirez/botlib",
+  "title": "botlib",
+  "why": "Gives a C bot a Telegram event loop that runs each request on its own thread, with a SQLite key-value store built in.",
+  "keys": {
+    "races": [
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/bot-frameworks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/antirez/botlib",
+    "sha": "296245b24d41578266299b6124cd2bad83b800b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/antirez/botlib@296245b24d41578266299b6124cd2bad83b800b4/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-3-Clause",
+    "stars": 848,
+    "size_mb": 0,
+    "created_at": "2023-11-19T17:30:43Z",
+    "last_commit_at": "2026-02-02T18:22:42Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-02T18:22:42Z"
+}

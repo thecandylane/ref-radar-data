@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1c8b1c1ae85a80c343a8979046d95d0abc5ec377"
+  },
+  "id": "gh:keldenl/gpt-llama.cpp",
+  "kind": "repo",
+  "url": "https://github.com/keldenl/gpt-llama.cpp",
+  "title": "gpt-llama.cpp",
+  "why": "Exposes a local llama.cpp server behind OpenAI-style endpoints, so GPT-powered apps run on local models and avoid per-call cost.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/gateways"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/keldenl/gpt-llama.cpp",
+    "sha": "1c8b1c1ae85a80c343a8979046d95d0abc5ec377",
+    "file_url": "https://cdn.jsdelivr.net/gh/keldenl/gpt-llama.cpp@1c8b1c1ae85a80c343a8979046d95d0abc5ec377/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 588,
+    "size_mb": 4,
+    "created_at": "2023-04-17T02:07:04Z",
+    "last_commit_at": "2023-06-11T22:51:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-06-11T22:51:46Z"
+}

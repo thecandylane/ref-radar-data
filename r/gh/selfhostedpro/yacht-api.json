@@ -1,0 +1,59 @@
+{
+  "id": "gh:selfhostedpro/yacht-api",
+  "kind": "repo",
+  "url": "https://github.com/SelfhostedPro/yacht-api",
+  "title": "yacht-api",
+  "why": "Backend API that runs Docker container management for self-hosters, and serves the Vue3 frontend from the same container.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/containers"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SelfhostedPro/yacht-api",
+    "sha": "d22c32aa9b879840be03239762b4cec0cb8ba56d",
+    "file_url": "https://cdn.jsdelivr.net/gh/SelfhostedPro/yacht-api@d22c32aa9b879840be03239762b4cec0cb8ba56d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 42,
+    "size_mb": 2,
+    "created_at": "2022-11-11T19:30:30Z",
+    "last_commit_at": "2024-01-06T01:34:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-01-06T01:34:04Z"
+}

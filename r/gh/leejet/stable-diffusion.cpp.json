@@ -1,0 +1,67 @@
+{
+  "id": "gh:leejet/stable-diffusion.cpp",
+  "kind": "repo",
+  "url": "https://github.com/leejet/stable-diffusion.cpp",
+  "title": "stable-diffusion.cpp",
+  "why": "Runs Stable Diffusion, Flux and Wan checkpoints on CPU, CUDA, Vulkan or Metal without external dependencies, with a built-in web UI.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/leejet/stable-diffusion.cpp",
+    "sha": "c48ce0100162b7ee95638844b5d21602b5f7f4fc",
+    "file_url": "https://raw.githubusercontent.com/leejet/stable-diffusion.cpp/c48ce0100162b7ee95638844b5d21602b5f7f4fc/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 8349,
+    "size_mb": 180,
+    "created_at": "2023-08-13T07:36:51Z",
+    "last_commit_at": "2026-12-15T18:20:16Z",
+    "releases": 935,
+    "tags": 937,
+    "archived": false,
+    "release": {
+      "tag": "master-1248-c48ce01",
+      "at": "2026-12-15T19:27:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "999f489f3aca9cbe9f6ce93fa8cb9769a526c3be"
+  ],
+  "pinned_at": "2026-12-15T18:20:16Z"
+}

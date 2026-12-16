@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:27ad40c4feaaa2874c4b847307dc70da790835a2"
+  },
+  "id": "gh:jgcri/helios",
+  "kind": "repo",
+  "url": "https://github.com/JGCRI/helios",
+  "title": "JGCRI/helios",
+  "why": "Turns WRF and CMIP temperature data into heating and cooling degree-days, weighted by population, for GCAM's 32 global regions.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "energy/system-models"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "energy/system-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JGCRI/helios",
+    "sha": "27ad40c4feaaa2874c4b847307dc70da790835a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/JGCRI/helios@27ad40c4feaaa2874c4b847307dc70da790835a2/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "size_mb": 102,
+    "created_at": "2021-11-17T17:41:30Z",
+    "last_commit_at": "2026-05-28T16:53:45Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2024-02-14T17:13:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-28T16:53:45Z"
+}

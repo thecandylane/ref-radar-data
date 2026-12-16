@@ -1,0 +1,60 @@
+{
+  "id": "gh:xcuri0/rebaruefi",
+  "kind": "repo",
+  "url": "https://github.com/xCuri0/ReBarUEFI",
+  "title": "ReBarUEFI",
+  "why": "Adds a DXE driver to UEFI firmware that sets Resizable BAR sizes on boards without official support.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xCuri0/ReBarUEFI",
+    "sha": "9c80fdb2cd3db94bdd19c58bd00d5ecf822f6430",
+    "file_url": "https://cdn.jsdelivr.net/gh/xCuri0/ReBarUEFI@9c80fdb2cd3db94bdd19c58bd00d5ecf822f6430/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 2624,
+    "size_mb": 1,
+    "created_at": "2022-07-12T07:21:39Z",
+    "last_commit_at": "2025-12-01T18:01:48Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "0.3",
+      "at": "2023-03-02T12:57:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-01T18:01:48Z"
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3ceba0b1e115f8c50d1d045a4574d8ed643bd497"
+  },
+  "id": "gh:akopytov/sysbench",
+  "kind": "repo",
+  "url": "https://github.com/akopytov/sysbench",
+  "title": "sysbench",
+  "why": "Runs scripted Lua workloads against MySQL or PostgreSQL and reports latency percentiles, or times CPU, memory and file I/O on its own.",
+  "keys": {
+    "races": [
+      "practice/performance",
+      "data/databases"
+    ],
+    "lanes": [
+      "practice/performance",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akopytov/sysbench",
+    "sha": "3ceba0b1e115f8c50d1d045a4574d8ed643bd497",
+    "file_url": "https://cdn.jsdelivr.net/gh/akopytov/sysbench@3ceba0b1e115f8c50d1d045a4574d8ed643bd497/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 6817,
+    "size_mb": 5,
+    "created_at": "2015-03-07T08:27:40Z",
+    "last_commit_at": "2025-03-09T16:26:33Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "1.0.20",
+      "at": "2020-04-24T15:59:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-03-09T16:26:33Z"
+}

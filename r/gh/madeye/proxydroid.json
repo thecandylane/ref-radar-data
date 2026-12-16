@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:69eec81922f0ab1ffa41c43ada07ecac9e072da6"
+  },
+  "id": "gh:madeye/proxydroid",
+  "kind": "repo",
+  "url": "https://github.com/madeye/proxydroid",
+  "title": "proxydroid",
+  "why": "Sends all device traffic to a SOCKS5 or HTTP upstream without root, using a VpnService and a Rust tun2socks bridge in userspace.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/madeye/proxydroid",
+    "sha": "69eec81922f0ab1ffa41c43ada07ecac9e072da6",
+    "file_url": "https://cdn.jsdelivr.net/gh/madeye/proxydroid@69eec81922f0ab1ffa41c43ada07ecac9e072da6/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "none",
+    "stars": 2571,
+    "size_mb": 41,
+    "created_at": "2012-01-27T07:20:07Z",
+    "last_commit_at": "2026-05-12T06:00:06Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v3.4.0",
+      "at": "2026-02-06T02:02:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-12T06:00:06Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:isiahw1/mcp-server-bing-webmaster",
+  "kind": "repo",
+  "url": "https://github.com/isiahw1/mcp-server-bing-webmaster",
+  "title": "mcp-server-bing-webmaster",
+  "why": "Lets an assistant read Bing Webmaster query, traffic and crawl stats, and submit URLs, sitemaps and content for indexing.",
+  "keys": {
+    "races": [
+      "seo/site-audits",
+      "seo/meta-sitemaps",
+      "agents/tools"
+    ],
+    "lanes": [
+      "seo/site-audits",
+      "seo/meta-sitemaps",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/isiahw1/mcp-server-bing-webmaster",
+    "sha": "e2415f2e2dc4fae9582169e8695259ab47f24cf6",
+    "file_url": "https://cdn.jsdelivr.net/gh/isiahw1/mcp-server-bing-webmaster@e2415f2e2dc4fae9582169e8695259ab47f24cf6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 34,
+    "size_mb": 0,
+    "created_at": "2025-07-06T07:32:55Z",
+    "last_commit_at": "2026-02-10T01:41:49Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2026-02-10T01:42:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-10T01:41:49Z"
+}

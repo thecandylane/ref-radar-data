@@ -1,0 +1,58 @@
+{
+  "id": "hf:prism-ml/ternary-bonsai-2-2b-gguf",
+  "kind": "model",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf",
+  "title": "Ternary-Bonsai-2-2B-gguf",
+  "why": "A 2B vision-language model in ternary weights, 0.52 GB in its PQ2_0 packing, loaded by llama.cpp on Metal, CUDA or CPU.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf",
+    "sha": "a6032a5089ac27e96be3a80c7b42d1ad0bd89887",
+    "file_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/raw/a6032a5089ac27e96be3a80c7b42d1ad0bd89887/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 2529,
+    "created_at": "2026-09-23T05:51:42.000Z",
+    "last_commit_at": "2026-11-04T22:31:37.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 71,
+    "downloads_30d": 2568252
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-04T22:31:37.000Z"
+}

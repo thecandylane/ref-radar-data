@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:743410d434e49a3136ef5b10c342a37679487f85"
+  },
+  "id": "gh:kireinahoro/drivesync",
+  "kind": "repo",
+  "url": "https://github.com/KireinaHoro/DriveSync",
+  "title": "DriveSync",
+  "why": "Uploads files from a target folder to Google Drive under archive categories, scanning for new items and checking MD5 hashes.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KireinaHoro/DriveSync",
+    "sha": "743410d434e49a3136ef5b10c342a37679487f85",
+    "file_url": "https://cdn.jsdelivr.net/gh/KireinaHoro/DriveSync@743410d434e49a3136ef5b10c342a37679487f85/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 14,
+    "size_mb": 0,
+    "created_at": "2018-01-24T07:30:26Z",
+    "last_commit_at": "2018-02-28T00:31:43Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2018-02-04T14:02:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-02-28T00:31:43Z"
+}

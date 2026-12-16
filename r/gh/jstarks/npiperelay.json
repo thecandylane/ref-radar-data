@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4997d3bf5f2e512608b39b51f37412206758051b"
+  },
+  "id": "gh:jstarks/npiperelay",
+  "kind": "repo",
+  "url": "https://github.com/jstarks/npiperelay",
+  "title": "npiperelay",
+  "why": "Relays a Windows named pipe into WSL so Linux clients such as the docker CLI or mysql can reach it through socat.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jstarks/npiperelay",
+    "sha": "4997d3bf5f2e512608b39b51f37412206758051b",
+    "file_url": "https://cdn.jsdelivr.net/gh/jstarks/npiperelay@4997d3bf5f2e512608b39b51f37412206758051b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 838,
+    "size_mb": 0,
+    "created_at": "2017-09-09T17:47:14Z",
+    "last_commit_at": "2020-07-02T19:39:12Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2020-07-02T20:40:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-07-02T19:39:12Z"
+}

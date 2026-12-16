@@ -1,0 +1,61 @@
+{
+  "id": "gh:xcpretty/xcpretty",
+  "kind": "repo",
+  "url": "https://github.com/xcpretty/xcpretty",
+  "title": "xcpretty",
+  "why": "Pipe xcodebuild through it and CI still sees the build's status code, plus JUnit and HTML reports from the same log.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xcpretty/xcpretty",
+    "sha": "33d1f0a4adcbc37f4250917b3adff766c3d67b67",
+    "file_url": "https://cdn.jsdelivr.net/gh/xcpretty/xcpretty@33d1f0a4adcbc37f4250917b3adff766c3d67b67/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 4030,
+    "size_mb": 4,
+    "created_at": "2013-12-09T01:31:14Z",
+    "last_commit_at": "2025-03-26T19:42:02Z",
+    "releases": 0,
+    "tags": 33,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-03-26T19:42:02Z"
+}

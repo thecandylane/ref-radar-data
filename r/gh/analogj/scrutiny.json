@@ -1,0 +1,60 @@
+{
+  "id": "gh:analogj/scrutiny",
+  "kind": "repo",
+  "url": "https://github.com/AnalogJ/scrutiny",
+  "title": "AnalogJ/scrutiny",
+  "why": "Tracks S.M.A.R.T attribute history for each drive smartctl --scan finds, with thresholds based on real-world failure rates and webhook notifications.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AnalogJ/scrutiny",
+    "sha": "0e54f4fc3582d6ea04fe089cc1832a2f52afa2f8",
+    "file_url": "https://cdn.jsdelivr.net/gh/AnalogJ/scrutiny@0e54f4fc3582d6ea04fe089cc1832a2f52afa2f8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 8522,
+    "size_mb": 41,
+    "created_at": "2020-08-22T16:24:27Z",
+    "last_commit_at": "2026-12-05T00:13:21Z",
+    "releases": 52,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.0",
+      "at": "2026-11-01T05:38:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-05T00:13:21Z"
+}

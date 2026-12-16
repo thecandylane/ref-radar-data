@@ -1,0 +1,59 @@
+{
+  "id": "gh:datologyai/zephon",
+  "kind": "repo",
+  "url": "https://github.com/datologyai/zephon",
+  "title": "zephon",
+  "why": "Runs tokenize, mixture and shuffle steps over data shards with prefetch and checkpoints, so a training run can resume.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/datologyai/zephon",
+    "sha": "280294f39172d7e20051a3d3e7777fac84d856c0",
+    "file_url": "https://cdn.jsdelivr.net/gh/datologyai/zephon@280294f39172d7e20051a3d3e7777fac84d856c0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 99,
+    "size_mb": 16,
+    "created_at": "2026-10-07T01:59:41Z",
+    "last_commit_at": "2026-12-14T20:11:52Z",
+    "releases": 4,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-12-08T16:44:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

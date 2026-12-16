@@ -1,0 +1,68 @@
+{
+  "id": "gh:0xnyn/canary",
+  "kind": "repo",
+  "url": "https://github.com/0xnyn/canary",
+  "title": "canary",
+  "why": "Lets Claude Code test the UI flows touched by your diffs in a real browser, and captures each run as a Playwright script for CI.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "dev-tools/testing/e2e-testing",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xnyn/canary",
+    "sha": "36a29a052987aec11815422bd774368412e92b08",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xnyn/canary@36a29a052987aec11815422bd774368412e92b08/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 501,
+    "size_mb": 24,
+    "created_at": "2026-06-03T19:16:55Z",
+    "last_commit_at": "2026-06-20T23:05:11Z",
+    "releases": 0,
+    "tags": 9,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-20T23:05:11Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:xlang-ai/agenttrek",
+  "kind": "repo",
+  "url": "https://github.com/xlang-ai/AgentTrek",
+  "title": "AgentTrek",
+  "why": "Synthesizes browser agent trajectories by replaying web tutorials, then evaluates the agent on MiniWoB and WebArena.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xlang-ai/AgentTrek",
+    "sha": "a8924dc31aabf797e25230f23a6b9b723149e513",
+    "file_url": "https://cdn.jsdelivr.net/gh/xlang-ai/AgentTrek@a8924dc31aabf797e25230f23a6b9b723149e513/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 60,
+    "size_mb": 0,
+    "created_at": "2025-02-19T07:20:58Z",
+    "last_commit_at": "2025-02-21T07:31:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-21T07:31:35Z"
+}

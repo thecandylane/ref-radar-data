@@ -1,0 +1,88 @@
+{
+  "id": "gh:osu-nlp-group/hipporag",
+  "kind": "repo",
+  "url": "https://github.com/OSU-NLP-Group/HippoRAG",
+  "title": "HippoRAG",
+  "why": "Indexes documents into a graph and runs retrieval over it, with an MCP server exposing index and retrieve calls.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OSU-NLP-Group/HippoRAG",
+    "sha": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+    "file_url": "https://cdn.jsdelivr.net/gh/OSU-NLP-Group/HippoRAG@d5c8329422e0a0b834a15874545cb6a74b4f9b26/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4190,
+    "size_mb": 86,
+    "created_at": "2024-05-23T23:07:16Z",
+    "last_commit_at": "2026-10-06T21:03:48Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2025-02-27T17:29:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2502.14802",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2405.14831",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2104.08663",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

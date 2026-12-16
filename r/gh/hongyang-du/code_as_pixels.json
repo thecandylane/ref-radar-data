@@ -1,0 +1,71 @@
+{
+  "id": "gh:hongyang-du/code_as_pixels",
+  "kind": "repo",
+  "url": "https://github.com/Hongyang-Du/code_as_pixels",
+  "title": "code_as_pixels",
+  "why": "Has a model write code that edits image regions through a flow backbone, and a safety-checked runner executes it.",
+  "keys": {
+    "races": [
+      "media/photo-editing",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "media/photo-editing",
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Hongyang-Du/code_as_pixels",
+    "sha": "6df51b89b2fef8a2f7f56db870527ba1bd5cbb3b",
+    "file_url": "https://cdn.jsdelivr.net/gh/Hongyang-Du/code_as_pixels@6df51b89b2fef8a2f7f56db870527ba1bd5cbb3b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 245,
+    "size_mb": 47,
+    "created_at": "2026-12-01T18:53:39Z",
+    "last_commit_at": "2026-12-12T02:05:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.17346",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

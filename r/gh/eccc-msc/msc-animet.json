@@ -1,0 +1,65 @@
+{
+  "id": "gh:eccc-msc/msc-animet",
+  "kind": "repo",
+  "url": "https://github.com/ECCC-MSC/msc-animet",
+  "title": "msc-animet",
+  "why": "Animates ECCC WMS map layers across time steps, with a tile cache per layer and H.264 mp4 export in the browser.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial",
+      "media/video"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ECCC-MSC/msc-animet",
+    "sha": "debb12d92deecfc0753c17a4097390675e28641e",
+    "file_url": "https://cdn.jsdelivr.net/gh/ECCC-MSC/msc-animet@debb12d92deecfc0753c17a4097390675e28641e/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 28,
+    "size_mb": 19,
+    "created_at": "2022-06-09T15:31:53Z",
+    "last_commit_at": "2026-12-14T14:35:34Z",
+    "releases": 34,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "2.6.2",
+      "at": "2026-10-02T14:40:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

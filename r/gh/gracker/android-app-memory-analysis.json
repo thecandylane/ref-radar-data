@@ -1,0 +1,59 @@
+{
+  "id": "gh:gracker/android-app-memory-analysis",
+  "kind": "repo",
+  "url": "https://github.com/Gracker/Android-App-Memory-Analysis",
+  "title": "Android-App-Memory-Analysis",
+  "why": "Parses Android hprof heap dumps with smaps, meminfo and gfxinfo captures, then writes an evidence bundle an AI model can read.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "systems/memory"
+    ],
+    "lanes": [
+      "mobile/android",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Gracker/Android-App-Memory-Analysis",
+    "sha": "728d18a6ddf35e545fe2a8dfc4b5dd2bb7992337",
+    "file_url": "https://cdn.jsdelivr.net/gh/Gracker/Android-App-Memory-Analysis@728d18a6ddf35e545fe2a8dfc4b5dd2bb7992337/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 191,
+    "size_mb": 40,
+    "created_at": "2020-03-27T10:47:16Z",
+    "last_commit_at": "2026-12-03T00:14:03Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-12-03T00:15:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

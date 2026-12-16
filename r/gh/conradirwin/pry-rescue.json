@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:21e41e7e218162e7147d68ddb441391fc497c5d6"
+  },
+  "id": "gh:conradirwin/pry-rescue",
+  "kind": "repo",
+  "url": "https://github.com/ConradIrwin/pry-rescue",
+  "title": "pry-rescue",
+  "why": "Opens a Pry console on unhandled exceptions in Ruby scripts, Rails, RSpec and Minitest runs, so a failed test can be fixed and retried.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ConradIrwin/pry-rescue",
+    "sha": "21e41e7e218162e7147d68ddb441391fc497c5d6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ConradIrwin/pry-rescue@21e41e7e218162e7147d68ddb441391fc497c5d6/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 846,
+    "size_mb": 0,
+    "created_at": "2012-08-12T00:20:31Z",
+    "last_commit_at": "2024-01-10T04:04:59Z",
+    "releases": 2,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.1",
+      "at": "2020-05-25T18:51:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-01-10T04:04:59Z"
+}

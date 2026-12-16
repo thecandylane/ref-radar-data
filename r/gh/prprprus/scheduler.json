@@ -1,0 +1,60 @@
+{
+  "id": "gh:prprprus/scheduler",
+  "kind": "repo",
+  "url": "https://github.com/prprprus/scheduler",
+  "title": "scheduler",
+  "why": "Schedules Go functions with delay and periodic runs, cancel support and retry on failure, in a package with a cron-like but freer time syntax.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/prprprus/scheduler",
+    "sha": "9827c93c4af0123c13a298185d1dfc64b87f80ad",
+    "file_url": "https://cdn.jsdelivr.net/gh/prprprus/scheduler@9827c93c4af0123c13a298185d1dfc64b87f80ad/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-2-Clause",
+    "stars": 230,
+    "size_mb": 0,
+    "created_at": "2019-05-10T14:53:55Z",
+    "last_commit_at": "2021-06-22T10:33:44Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2019-05-14T07:03:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-06-22T10:33:44Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:lachy3433/contextfetch-mcp",
+  "kind": "repo",
+  "url": "https://github.com/lachy3433/contextfetch-mcp",
+  "title": "contextfetch-mcp",
+  "why": "Gives an agent search, research and map calls over the web, returning each answer as markdown with a costUsd figure for every call.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lachy3433/contextfetch-mcp",
+    "sha": "14e36a914bb5567fedd23f23f6577eff4c3bfce1",
+    "file_url": "https://cdn.jsdelivr.net/gh/lachy3433/contextfetch-mcp@14e36a914bb5567fedd23f23f6577eff4c3bfce1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2026-10-19T21:35:33Z",
+    "last_commit_at": "2026-10-26T19:08:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-26T19:08:27Z"
+}

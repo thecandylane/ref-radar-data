@@ -1,0 +1,64 @@
+{
+  "id": "gh:ricochet-im/ricochet",
+  "kind": "repo",
+  "url": "https://github.com/ricochet-im/ricochet",
+  "title": "ricochet",
+  "why": "Instant messaging that rides Tor hidden services, so contacts connect to your address directly with no server in between.",
+  "keys": {
+    "races": [
+      "privacy/anonymity",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "privacy/anonymity",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ricochet-im/ricochet",
+    "sha": "a22c729b3e912794a8af65879ed1b38573385657",
+    "file_url": "https://cdn.jsdelivr.net/gh/ricochet-im/ricochet@a22c729b3e912794a8af65879ed1b38573385657/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 3921,
+    "size_mb": 3,
+    "created_at": "2010-07-07T23:01:23Z",
+    "last_commit_at": "2017-08-16T22:11:23Z",
+    "releases": 9,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.4",
+      "at": "2016-11-07T21:27:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2017-08-16T22:11:23Z"
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7c0b514d6988ba4582f753de829450a96b943301"
+  },
+  "id": "gh:muesli/obs-cli",
+  "kind": "repo",
+  "url": "https://github.com/muesli/obs-cli",
+  "title": "obs-cli",
+  "why": "Starts and stops OBS streams and recordings, switches scenes and mutes sources from the terminal, over obs-websocket.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/muesli/obs-cli",
+    "sha": "7c0b514d6988ba4582f753de829450a96b943301",
+    "file_url": "https://cdn.jsdelivr.net/gh/muesli/obs-cli@7c0b514d6988ba4582f753de829450a96b943301/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 472,
+    "size_mb": 0,
+    "created_at": "2020-02-04T23:15:25Z",
+    "last_commit_at": "2023-03-07T10:46:27Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2022-01-28T23:43:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-03-07T10:46:27Z"
+}

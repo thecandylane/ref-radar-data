@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7c0792e08748430ebb3b6cd7c6b12e195863a880"
+  },
+  "id": "gh:dataease/sqlbot",
+  "kind": "repo",
+  "url": "https://github.com/dataease/SQLBot",
+  "title": "SQLBot",
+  "why": "Text-to-SQL over your own data sources, using an LLM with RAG, SQL examples and a terminology library to tune answers.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "llm-infra/rag",
+      "agents/tools"
+    ],
+    "lanes": [
+      "data/analytics",
+      "llm-infra/rag",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dataease/SQLBot",
+    "sha": "7c0792e08748430ebb3b6cd7c6b12e195863a880",
+    "file_url": "https://cdn.jsdelivr.net/gh/dataease/SQLBot@7c0792e08748430ebb3b6cd7c6b12e195863a880/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 7341,
+    "size_mb": 27,
+    "created_at": "2025-04-21T05:33:53Z",
+    "last_commit_at": "2026-12-16T05:47:45Z",
+    "releases": 21,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v1.10.4",
+      "at": "2026-11-26T01:11:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

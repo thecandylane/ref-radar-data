@@ -1,0 +1,61 @@
+{
+  "id": "gh:actions/labeler",
+  "kind": "repo",
+  "url": "https://github.com/actions/labeler",
+  "title": "labeler",
+  "why": "Applies labels to pull requests by matching changed file paths and branch names against a YAML config.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/actions/labeler",
+    "sha": "720a775701cf71475f3dc6170f56983c53e560da",
+    "file_url": "https://cdn.jsdelivr.net/gh/actions/labeler@720a775701cf71475f3dc6170f56983c53e560da/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2525,
+    "size_mb": 27,
+    "created_at": "2019-03-22T12:54:33Z",
+    "last_commit_at": "2026-12-14T23:29:32Z",
+    "releases": 26,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.0",
+      "at": "2026-07-21T02:40:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

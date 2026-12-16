@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:288f5e63daf6ec6c1fb96fce1f71536d4616769d"
+  },
+  "id": "gh:marocchino/validate-dependabot",
+  "kind": "repo",
+  "url": "https://github.com/marocchino/validate-dependabot",
+  "title": "validate-dependabot",
+  "why": "Catches dependabot.yml mistakes at pull request time, so a bad config doesn't wait for the next dependabot run to show an error.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/marocchino/validate-dependabot",
+    "sha": "288f5e63daf6ec6c1fb96fce1f71536d4616769d",
+    "file_url": "https://cdn.jsdelivr.net/gh/marocchino/validate-dependabot@288f5e63daf6ec6c1fb96fce1f71536d4616769d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 33,
+    "size_mb": 5,
+    "created_at": "2021-02-18T22:02:54Z",
+    "last_commit_at": "2026-03-13T05:10:02Z",
+    "releases": 7,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.0",
+      "at": "2024-03-11T04:09:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-13T05:10:02Z"
+}

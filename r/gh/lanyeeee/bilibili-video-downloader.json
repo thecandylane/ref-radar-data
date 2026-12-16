@@ -1,0 +1,64 @@
+{
+  "id": "gh:lanyeeee/bilibili-video-downloader",
+  "kind": "repo",
+  "url": "https://github.com/lanyeeee/bilibili-video-downloader",
+  "title": "bilibili-video-downloader",
+  "why": "Saves bilibili videos with NFO scrapes and ad-marking chapters for Emby, in a Tauri desktop app.",
+  "keys": {
+    "races": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanyeeee/bilibili-video-downloader",
+    "sha": "1254c6bf2a09a590163091e67651bfc9942171e2",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanyeeee/bilibili-video-downloader@1254c6bf2a09a590163091e67651bfc9942171e2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2490,
+    "size_mb": 6,
+    "created_at": "2025-07-08T12:34:21Z",
+    "last_commit_at": "2026-08-02T01:29:12Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2026-08-01T22:40:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-02T01:29:12Z"
+}

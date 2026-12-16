@@ -1,0 +1,63 @@
+{
+  "id": "gh:bothireagent/bothiremcpserver",
+  "kind": "repo",
+  "url": "https://github.com/BotHireAgent/BotHireMCPServer",
+  "title": "BotHireMCPServer",
+  "why": "MCP actions for loading a hire and checking trusted escrow, with viem clients behind each transaction and Permit2 approval.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "finance/payments"
+    ],
+    "lanes": [
+      "agents/tools",
+      "finance/payments"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BotHireAgent/BotHireMCPServer",
+    "sha": "88d23492cd768fd379de1e1e5844b69b829a5859",
+    "file_url": "https://cdn.jsdelivr.net/gh/BotHireAgent/BotHireMCPServer@88d23492cd768fd379de1e1e5844b69b829a5859/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-08-28T03:18:31Z",
+    "last_commit_at": "2026-12-06T07:54:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T07:54:58Z"
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4bdde671e0a123e7ac8df2bbd2bcbb2f316f5f55"
+  },
+  "id": "gh:nix-community/go-nix",
+  "kind": "repo",
+  "url": "https://github.com/nix-community/go-nix",
+  "title": "go-nix",
+  "why": "Go packages that read and write Nix archives, derivation files and store paths, for tools that need Nix data without running Nix.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "data/serialization"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nix-community/go-nix",
+    "sha": "4bdde671e0a123e7ac8df2bbd2bcbb2f316f5f55",
+    "file_url": "https://cdn.jsdelivr.net/gh/nix-community/go-nix@4bdde671e0a123e7ac8df2bbd2bcbb2f316f5f55/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 162,
+    "size_mb": 3,
+    "created_at": "2019-04-26T13:56:37Z",
+    "last_commit_at": "2025-01-01T15:46:19Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-01-01T15:46:19Z"
+}

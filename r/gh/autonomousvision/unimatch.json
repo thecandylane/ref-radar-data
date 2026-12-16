@@ -1,0 +1,80 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:943a99006950ab6c84ea72a72beb147fdd03c19a"
+  },
+  "id": "gh:autonomousvision/unimatch",
+  "kind": "repo",
+  "url": "https://github.com/autonomousvision/unimatch",
+  "title": "unimatch",
+  "why": "One transformer model that predicts optical flow, stereo disparity and depth, so three motion and 3D tasks share a single network.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/autonomousvision/unimatch",
+    "sha": "943a99006950ab6c84ea72a72beb147fdd03c19a",
+    "file_url": "https://cdn.jsdelivr.net/gh/autonomousvision/unimatch@943a99006950ab6c84ea72a72beb147fdd03c19a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1392,
+    "size_mb": 22,
+    "created_at": "2022-11-04T04:47:31Z",
+    "last_commit_at": "2025-01-04T22:09:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-01-04T22:09:31Z",
+  "papers": [
+    {
+      "id": "arxiv:2410.13862",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2211.05783",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2111.13680",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

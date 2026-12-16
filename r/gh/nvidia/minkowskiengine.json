@@ -1,0 +1,93 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:02fc608bea4c0549b0a7b00ca1bf15dee4a0b228"
+  },
+  "id": "gh:nvidia/minkowskiengine",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/MinkowskiEngine",
+  "title": "MinkowskiEngine",
+  "why": "Sparse convolution layers for PyTorch that compute outputs only at specified coordinates, so networks on high-dimensional point clouds stay small.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/MinkowskiEngine",
+    "sha": "02fc608bea4c0549b0a7b00ca1bf15dee4a0b228",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/MinkowskiEngine@02fc608bea4c0549b0a7b00ca1bf15dee4a0b228/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 2976,
+    "size_mb": 15,
+    "created_at": "2019-04-04T01:52:33Z",
+    "last_commit_at": "2023-03-22T19:19:25Z",
+    "releases": 6,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.4",
+      "at": "2021-05-21T19:58:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-03-22T19:19:25Z",
+  "papers": [
+    {
+      "id": "arxiv:2204.01023",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2006.12356",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2005.08144",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1904.08755",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

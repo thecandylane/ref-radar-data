@@ -1,0 +1,56 @@
+{
+  "id": "gh:nyxgeek/ntlmscan",
+  "kind": "repo",
+  "url": "https://github.com/nyxgeek/ntlmscan",
+  "title": "ntlmscan",
+  "why": "Pairs an nmap scan with a dictionary-driven request loop, feeding discovered hosts through a process queue.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nyxgeek/ntlmscan",
+    "sha": "848975653b96c9e3c0bd3988cb63cb8ae8e4a32c",
+    "file_url": "https://cdn.jsdelivr.net/gh/nyxgeek/ntlmscan@848975653b96c9e3c0bd3988cb63cb8ae8e4a32c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 397,
+    "size_mb": 0,
+    "created_at": "2019-10-23T06:02:56Z",
+    "last_commit_at": "2026-11-21T02:59:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

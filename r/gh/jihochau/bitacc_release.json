@@ -1,0 +1,68 @@
+{
+  "id": "gh:jihochau/bitacc_release",
+  "kind": "repo",
+  "url": "https://github.com/Jihochau/bitacc_release",
+  "title": "bitacc_release",
+  "why": "Generates DRAM memory traces for bitnet token generation on a Ramulator2 model and sweeps the design space to compare configurations.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Jihochau/bitacc_release",
+    "sha": "19dc8417af43632dff25fc14ac7180f2b065df4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/Jihochau/bitacc_release@19dc8417af43632dff25fc14ac7180f2b065df4a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-11-15T12:54:15Z",
+    "last_commit_at": "2026-12-13T09:05:48Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.09494",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

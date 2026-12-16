@@ -1,0 +1,63 @@
+{
+  "id": "gh:christiangenco/groove-mcp",
+  "kind": "repo",
+  "url": "https://github.com/christiangenco/groove-mcp",
+  "title": "groove-mcp",
+  "why": "Lets an agent list, read, create and close Groove support conversations and contacts over the GraphQL API v2.",
+  "keys": {
+    "races": [
+      "support/helpdesk",
+      "agents/tools"
+    ],
+    "lanes": [
+      "support/helpdesk",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/christiangenco/groove-mcp",
+    "sha": "1894a1fc060cac17c75a30ff7949ca4cffe305f5",
+    "file_url": "https://cdn.jsdelivr.net/gh/christiangenco/groove-mcp@1894a1fc060cac17c75a30ff7949ca4cffe305f5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2025-06-27T15:19:57Z",
+    "last_commit_at": "2025-07-01T21:49:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-01T21:49:30Z"
+}

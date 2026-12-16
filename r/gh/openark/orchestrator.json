@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:730db91f70344e38296dbb0fecdbc0cefd6fca79"
+  },
+  "id": "gh:openark/orchestrator",
+  "kind": "repo",
+  "url": "https://github.com/openark/orchestrator",
+  "title": "orchestrator",
+  "why": "Maps MySQL replication topologies and handles master failover, with a CLI, HTTP API and web interface.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "practice/reliability"
+    ],
+    "lanes": [
+      "data/databases",
+      "practice/reliability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openark/orchestrator",
+    "sha": "730db91f70344e38296dbb0fecdbc0cefd6fca79",
+    "file_url": "https://cdn.jsdelivr.net/gh/openark/orchestrator@730db91f70344e38296dbb0fecdbc0cefd6fca79/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 5761,
+    "size_mb": 18,
+    "created_at": "2016-11-30T13:44:24Z",
+    "last_commit_at": "2025-02-01T18:02:34Z",
+    "releases": 32,
+    "tags": 35,
+    "archived": true,
+    "release": {
+      "tag": "v3.2.6",
+      "at": "2021-07-27T08:59:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-02-01T18:02:34Z"
+}

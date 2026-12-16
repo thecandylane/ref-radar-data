@@ -1,0 +1,64 @@
+{
+  "id": "gh:avotsai/avots-mcp",
+  "kind": "repo",
+  "url": "https://github.com/avotsai/avots-mcp",
+  "title": "avots-mcp",
+  "why": "One MCP key gives an agent image, video, audio and chat calls across 300+ models, all billed from one balance.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "llm-infra/gateways",
+      "media/video",
+      "media/speech"
+    ],
+    "lanes": [
+      "agents/tools",
+      "llm-infra/gateways",
+      "media/video",
+      "media/speech"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/avotsai/avots-mcp",
+    "sha": "32fe5c1c579cae7b009b5fa1dd9de7e5b90763c8",
+    "file_url": "https://cdn.jsdelivr.net/gh/avotsai/avots-mcp@32fe5c1c579cae7b009b5fa1dd9de7e5b90763c8/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-05-26T08:40:29Z",
+    "last_commit_at": "2026-09-10T07:21:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-10T07:21:25Z"
+}

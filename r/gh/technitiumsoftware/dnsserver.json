@@ -1,0 +1,62 @@
+{
+  "id": "gh:technitiumsoftware/dnsserver",
+  "kind": "repo",
+  "url": "https://github.com/TechnitiumSoftware/DnsServer",
+  "title": "DnsServer",
+  "why": "Authoritative and recursive DNS server with an admin web console that blocks ads and malware for your entire network.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/hosting",
+      "privacy/blocklists"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/hosting",
+      "privacy/blocklists"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TechnitiumSoftware/DnsServer",
+    "sha": "9c16176002f17d88a255180d2668169411dc39e7",
+    "file_url": "https://cdn.jsdelivr.net/gh/TechnitiumSoftware/DnsServer@9c16176002f17d88a255180d2668169411dc39e7/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "GPL-3.0",
+    "stars": 10616,
+    "size_mb": 9,
+    "created_at": "2017-10-29T10:56:47Z",
+    "last_commit_at": "2026-12-05T06:40:23Z",
+    "releases": 11,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v15.6.2",
+      "at": "2026-10-17T10:47:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-05T06:40:23Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:aquacropos/aquacrop",
+  "kind": "repo",
+  "url": "https://github.com/aquacropos/aquacrop",
+  "title": "aquacrop",
+  "why": "Runs a Python model of crop growth and soil water over weather inputs, with irrigation management and groundwater tables handled at each timestep.",
+  "keys": {
+    "races": [
+      "agriculture/crop-models",
+      "agriculture/precision-ag"
+    ],
+    "lanes": [
+      "agriculture/crop-models",
+      "agriculture/precision-ag"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aquacropos/aquacrop",
+    "sha": "a1a616f97c8ea6911a9f13bdad838775a5b5841c",
+    "file_url": "https://cdn.jsdelivr.net/gh/aquacropos/aquacrop@a1a616f97c8ea6911a9f13bdad838775a5b5841c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 175,
+    "size_mb": 115,
+    "created_at": "2020-12-01T12:11:37Z",
+    "last_commit_at": "2026-11-16T15:50:04Z",
+    "releases": 30,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.2",
+      "at": "2026-11-16T15:52:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

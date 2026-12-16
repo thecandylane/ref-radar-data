@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d7a3ce27c9a1ffbee531d7850485229584db8d97"
+  },
+  "id": "gh:gorgonia/gorgonia",
+  "kind": "repo",
+  "url": "https://github.com/gorgonia/gorgonia",
+  "title": "gorgonia",
+  "why": "Builds neural networks in Go as computation graphs with automatic and symbolic differentiation and CUDA support.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "ml/training",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gorgonia/gorgonia",
+    "sha": "d7a3ce27c9a1ffbee531d7850485229584db8d97",
+    "file_url": "https://cdn.jsdelivr.net/gh/gorgonia/gorgonia@d7a3ce27c9a1ffbee531d7850485229584db8d97/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 5926,
+    "size_mb": 91,
+    "created_at": "2016-09-14T23:19:43Z",
+    "last_commit_at": "2023-10-13T09:13:05Z",
+    "releases": 29,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.18",
+      "at": "2023-12-03T23:10:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-10-13T09:13:05Z"
+}

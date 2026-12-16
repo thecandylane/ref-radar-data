@@ -1,0 +1,85 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:11680bd47d77015a7ec642047304a83c989122ca"
+  },
+  "id": "gh:nvidia/earth2mip",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/earth2mip",
+  "title": "earth2mip",
+  "why": "Runs pre-trained weather models like Pangu and DLWP from one interface, then scores them with ACC and RMSE against reference data.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/sciml",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/sciml",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/earth2mip",
+    "sha": "11680bd47d77015a7ec642047304a83c989122ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/earth2mip@11680bd47d77015a7ec642047304a83c989122ca/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 257,
+    "size_mb": 17,
+    "created_at": "2023-08-25T20:22:59Z",
+    "last_commit_at": "2026-01-28T18:37:33Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2023-11-23T01:19:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-28T18:37:33Z",
+  "papers": [
+    {
+      "id": "arxiv:2401.15305",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2306.03838",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2202.11214",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:xuhaoyang/clashforandroid",
+  "kind": "repo",
+  "url": "https://github.com/xuhaoyang/ClashForAndroid",
+  "title": "ClashForAndroid",
+  "why": "Android GUI for clash that runs its full feature set on arm64 or x86_64 phones, though the README flags it as early testing.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xuhaoyang/ClashForAndroid",
+    "sha": "b38d9ec95e3329823b39473f09042495503e7dc5",
+    "file_url": "https://cdn.jsdelivr.net/gh/xuhaoyang/ClashForAndroid@b38d9ec95e3329823b39473f09042495503e7dc5/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 2961,
+    "size_mb": 2,
+    "created_at": "2019-12-08T04:27:53Z",
+    "last_commit_at": "2019-12-08T04:22:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2019-12-08T04:22:09Z"
+}

@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0c14797b4d0e0a8ff4e183ddbd93cab35a42f0f8"
+  },
+  "id": "gh:kagami/go-face",
+  "kind": "repo",
+  "url": "https://github.com/Kagami/go-face",
+  "title": "go-face",
+  "why": "Finds faces in a Go program's images and classifies them against known samples using dlib descriptors and FaceNet-style models.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/embeddings"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/embeddings"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Kagami/go-face",
+    "sha": "0c14797b4d0e0a8ff4e183ddbd93cab35a42f0f8",
+    "file_url": "https://cdn.jsdelivr.net/gh/Kagami/go-face@0c14797b4d0e0a8ff4e183ddbd93cab35a42f0f8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "CC0-1.0",
+    "stars": 1195,
+    "size_mb": 0,
+    "created_at": "2018-04-02T16:58:01Z",
+    "last_commit_at": "2021-06-30T14:51:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-06-30T14:51:11Z",
+  "papers": [
+    {
+      "id": "arxiv:1503.03832",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

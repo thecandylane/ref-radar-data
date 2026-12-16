@@ -1,0 +1,64 @@
+{
+  "id": "gh:lostruins/koboldcpp",
+  "kind": "repo",
+  "url": "https://github.com/LostRuins/koboldcpp",
+  "title": "koboldcpp",
+  "why": "Runs GGUF models on your own CPU or GPU from one executable, and serves a web UI plus OpenAI-compatible API on localhost:5001.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LostRuins/koboldcpp",
+    "sha": "bc74893ef2ea394273bdc0a43bb4368a85d13151",
+    "file_url": "https://raw.githubusercontent.com/LostRuins/koboldcpp/bc74893ef2ea394273bdc0a43bb4368a85d13151/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "AGPL-3.0",
+    "stars": 12550,
+    "size_mb": 806,
+    "created_at": "2023-03-16T02:07:02Z",
+    "last_commit_at": "2026-12-06T15:24:43Z",
+    "releases": 139,
+    "tags": 266,
+    "archived": false,
+    "release": {
+      "tag": "v1.126.2",
+      "at": "2026-12-04T16:14:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-06T15:24:43Z"
+}

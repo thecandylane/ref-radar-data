@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:528a9301587f5fb135b25d973a87ba0a40a703a7"
+  },
+  "id": "gh:alibabapai/flashnn",
+  "kind": "repo",
+  "url": "https://github.com/AlibabaPAI/FLASHNN",
+  "title": "FLASHNN",
+  "why": "Triton GPU kernels for LLM serving, covering paged attention, int8 and int4 quantization, with an ahead-of-time kernel cache.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "practice/performance"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AlibabaPAI/FLASHNN",
+    "sha": "528a9301587f5fb135b25d973a87ba0a40a703a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/AlibabaPAI/FLASHNN@528a9301587f5fb135b25d973a87ba0a40a703a7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 108,
+    "size_mb": 0,
+    "created_at": "2024-05-15T08:02:09Z",
+    "last_commit_at": "2024-09-09T08:22:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-09-09T08:22:40Z"
+}

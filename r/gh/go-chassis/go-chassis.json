@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6bcf5150841cdb5bf45a598690d9c10bc8e29258"
+  },
+  "id": "gh:go-chassis/go-chassis",
+  "kind": "repo",
+  "url": "https://github.com/go-chassis/go-chassis",
+  "title": "go-chassis",
+  "why": "Go framework for microservices where handler chains add circuit breakers, rate limits and tracing without touching business logic.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "practice/reliability",
+      "infra/observability"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "practice/reliability",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-chassis/go-chassis",
+    "sha": "6bcf5150841cdb5bf45a598690d9c10bc8e29258",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-chassis/go-chassis@6bcf5150841cdb5bf45a598690d9c10bc8e29258/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2726,
+    "size_mb": 4,
+    "created_at": "2018-01-15T12:57:10Z",
+    "last_commit_at": "2025-12-30T09:03:12Z",
+    "releases": 60,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.0",
+      "at": "2025-12-31T15:50:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-12-30T09:03:12Z"
+}

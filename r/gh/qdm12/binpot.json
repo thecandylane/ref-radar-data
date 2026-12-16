@@ -1,0 +1,62 @@
+{
+  "id": "gh:qdm12/binpot",
+  "kind": "repo",
+  "url": "https://github.com/qdm12/binpot",
+  "title": "binpot",
+  "why": "Bumps pinned tool versions in workflow files and the README and commits each upgrade, reporting any drift first.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qdm12/binpot",
+    "sha": "498424e33d4bfd9790af591c81f798bb3e8c859c",
+    "file_url": "https://cdn.jsdelivr.net/gh/qdm12/binpot@498424e33d4bfd9790af591c81f798bb3e8c859c/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "MIT",
+    "stars": 15,
+    "size_mb": 0,
+    "created_at": "2021-06-22T17:59:33Z",
+    "last_commit_at": "2026-11-21T19:22:26Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

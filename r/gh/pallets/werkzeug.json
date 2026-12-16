@@ -1,0 +1,62 @@
+{
+  "id": "gh:pallets/werkzeug",
+  "kind": "repo",
+  "url": "https://github.com/pallets/werkzeug",
+  "title": "werkzeug",
+  "why": "Supplies the WSGI pieces a Python app needs, including request and response objects, URL routing and a test client, without forcing a framework.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pallets/werkzeug",
+    "sha": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+    "file_url": "https://cdn.jsdelivr.net/gh/pallets/werkzeug@0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 6892,
+    "size_mb": 18,
+    "created_at": "2010-10-18T11:42:40Z",
+    "last_commit_at": "2026-11-09T19:06:23Z",
+    "releases": 55,
+    "tags": 116,
+    "archived": false,
+    "release": {
+      "tag": "3.1.9",
+      "at": "2026-09-27T18:38:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-09T19:06:23Z"
+}

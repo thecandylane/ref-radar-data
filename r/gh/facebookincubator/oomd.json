@@ -1,0 +1,63 @@
+{
+  "id": "gh:facebookincubator/oomd",
+  "kind": "repo",
+  "url": "https://github.com/facebookincubator/oomd",
+  "title": "oomd",
+  "why": "Kills processes in cgroups under memory pressure, with rulesets and detector plugins compiled from config files and drop-ins.",
+  "keys": {
+    "races": [
+      "systems/memory",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "systems/memory",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/facebookincubator/oomd",
+    "sha": "492c98a6ce4de90b9718f8d06c8b4c76814bdfd3",
+    "file_url": "https://cdn.jsdelivr.net/gh/facebookincubator/oomd@492c98a6ce4de90b9718f8d06c8b4c76814bdfd3/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 2061,
+    "size_mb": 2,
+    "created_at": "2018-06-28T19:19:46Z",
+    "last_commit_at": "2026-11-25T15:29:43Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2021-06-23T19:30:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

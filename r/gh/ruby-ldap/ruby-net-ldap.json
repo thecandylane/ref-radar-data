@@ -1,0 +1,63 @@
+{
+  "id": "gh:ruby-ldap/ruby-net-ldap",
+  "kind": "repo",
+  "url": "https://github.com/ruby-ldap/ruby-net-ldap",
+  "title": "ruby-net-ldap",
+  "why": "Pure Ruby client for LDAP directories such as OpenLDAP and Active Directory, with no external libraries to install.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ruby-ldap/ruby-net-ldap",
+    "sha": "a37704e1111881382ca45f1ca8b35620975a444d",
+    "file_url": "https://cdn.jsdelivr.net/gh/ruby-ldap/ruby-net-ldap@a37704e1111881382ca45f1ca8b35620975a444d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 403,
+    "size_mb": 2,
+    "created_at": "2011-03-22T03:52:14Z",
+    "last_commit_at": "2026-11-18T01:34:41Z",
+    "releases": 8,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "0.21.0",
+      "at": "2026-10-11T14:24:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

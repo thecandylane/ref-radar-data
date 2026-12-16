@@ -1,0 +1,67 @@
+{
+  "id": "gh:mind2act/mind2act_world",
+  "kind": "repo",
+  "url": "https://github.com/Mind2Act-Benchmark/Mind2Act_World",
+  "title": "Mind2Act_World",
+  "why": "Replays robot episodes under decision budgets and seals each worker's output, so agent attempts can be checked.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Mind2Act-Benchmark/Mind2Act_World",
+    "sha": "4435343f9358964a029c73a70c6f8dd63baf38b1",
+    "file_url": "https://cdn.jsdelivr.net/gh/Mind2Act-Benchmark/Mind2Act_World@4435343f9358964a029c73a70c6f8dd63baf38b1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 61,
+    "size_mb": 5,
+    "created_at": "2026-11-12T03:32:44Z",
+    "last_commit_at": "2026-12-08T12:37:00Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.7",
+      "at": "2026-12-08T13:08:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.26444",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

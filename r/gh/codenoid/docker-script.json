@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:992fff9f2825f743f5c0625b9a205b19486fb6f5"
+  },
+  "id": "gh:codenoid/docker-script",
+  "kind": "repo",
+  "url": "https://github.com/codenoid/docker-script",
+  "title": "docker-script",
+  "why": "Inlines a project's files into a generated Dockerfile.script, honoring .dockerignore and gzip-compressing them to shrink the build.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/codenoid/docker-script",
+    "sha": "992fff9f2825f743f5c0625b9a205b19486fb6f5",
+    "file_url": "https://cdn.jsdelivr.net/gh/codenoid/docker-script@992fff9f2825f743f5c0625b9a205b19486fb6f5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 23,
+    "size_mb": 0,
+    "created_at": "2024-01-14T17:04:11Z",
+    "last_commit_at": "2024-01-18T07:05:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-01-18T07:05:06Z"
+}

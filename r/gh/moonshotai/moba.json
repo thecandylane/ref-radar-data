@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b5d58363311d3ca946f1ec444182727c15e338b5"
+  },
+  "id": "gh:moonshotai/moba",
+  "kind": "repo",
+  "url": "https://github.com/MoonshotAI/MoBA",
+  "title": "MoBA",
+  "why": "Block sparse attention for long contexts, with a top-k gate that picks which KV blocks each query attends to.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MoonshotAI/MoBA",
+    "sha": "b5d58363311d3ca946f1ec444182727c15e338b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/MoonshotAI/MoBA@b5d58363311d3ca946f1ec444182727c15e338b5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2198,
+    "size_mb": 2,
+    "created_at": "2025-02-17T13:27:30Z",
+    "last_commit_at": "2025-04-03T07:27:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-04-03T07:27:39Z",
+  "papers": [
+    {
+      "id": "arxiv:2502.13189",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

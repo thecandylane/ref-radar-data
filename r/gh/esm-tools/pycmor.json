@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:29376290973796c07d32426c708d3238367f8fb1"
+  },
+  "id": "gh:esm-tools/pycmor",
+  "kind": "repo",
+  "url": "https://github.com/esm-tools/pycmor",
+  "title": "pycmor",
+  "why": "Converts NetCDF model output into CMIP6-compliant form from a config file, through a process command with a plugin system for custom steps.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/esm-tools/pycmor",
+    "sha": "29376290973796c07d32426c708d3238367f8fb1",
+    "file_url": "https://cdn.jsdelivr.net/gh/esm-tools/pycmor@29376290973796c07d32426c708d3238367f8fb1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 11,
+    "size_mb": 221,
+    "created_at": "2024-06-24T13:22:55Z",
+    "last_commit_at": "2025-11-24T06:38:03Z",
+    "releases": 2,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2025-06-03T10:23:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-24T06:38:03Z"
+}

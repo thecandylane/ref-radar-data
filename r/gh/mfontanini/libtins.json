@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3111a90bc9d4dd0ad68f9e95b686cc03f6aa8f23"
+  },
+  "id": "gh:mfontanini/libtins",
+  "kind": "repo",
+  "url": "https://github.com/mfontanini/libtins",
+  "title": "libtins",
+  "why": "Sniffing and crafting network packets from C++ code on libpcap, with WPA2 decryption and IEEE 802.11 support.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mfontanini/libtins",
+    "sha": "3111a90bc9d4dd0ad68f9e95b686cc03f6aa8f23",
+    "file_url": "https://cdn.jsdelivr.net/gh/mfontanini/libtins@3111a90bc9d4dd0ad68f9e95b686cc03f6aa8f23/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-2-Clause",
+    "stars": 1993,
+    "size_mb": 6,
+    "created_at": "2013-11-23T19:59:46Z",
+    "last_commit_at": "2026-08-05T15:47:05Z",
+    "releases": 8,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v4.6",
+      "at": "2026-08-05T15:48:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-05T15:47:05Z"
+}

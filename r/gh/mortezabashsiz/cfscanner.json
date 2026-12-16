@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:95dca7d3766244ae72a5ad8b75db71c118980b35"
+  },
+  "id": "gh:mortezabashsiz/cfscanner",
+  "kind": "repo",
+  "url": "https://github.com/MortezaBashsiz/CFScanner",
+  "title": "CFScanner",
+  "why": "Scans millions of Cloudflare IP addresses and writes a result file of the ones that work with the CDN, using a v2ray vmess websocket TLS setup.",
+  "keys": {
+    "races": [
+      "netsec/scanning",
+      "mobile/android"
+    ],
+    "lanes": [
+      "netsec/scanning",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MortezaBashsiz/CFScanner",
+    "sha": "95dca7d3766244ae72a5ad8b75db71c118980b35",
+    "file_url": "https://raw.githubusercontent.com/MortezaBashsiz/CFScanner/95dca7d3766244ae72a5ad8b75db71c118980b35/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 1844,
+    "size_mb": 98,
+    "created_at": "2023-01-20T18:34:08Z",
+    "last_commit_at": "2026-08-11T16:44:53Z",
+    "releases": 20,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "win-v1.4.96",
+      "at": "2026-04-29T15:59:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-11T16:44:53Z"
+}

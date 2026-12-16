@@ -1,0 +1,66 @@
+{
+  "id": "gh:beihaili/get-started-with-web3",
+  "kind": "repo",
+  "url": "https://github.com/beihaili/Get-Started-with-Web3",
+  "title": "Get-Started-with-Web3",
+  "why": "Gives an agent search over Web3 lessons and glossary terms through an MCP server, read from the same generated index as the site.",
+  "keys": {
+    "races": [
+      "learning/courses",
+      "agents/tools"
+    ],
+    "lanes": [
+      "learning/courses",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/beihaili/Get-Started-with-Web3",
+    "sha": "b0423015d3ae31d36b2b7bdfcf914bcc138fff08",
+    "file_url": "https://cdn.jsdelivr.net/gh/beihaili/Get-Started-with-Web3@b0423015d3ae31d36b2b7bdfcf914bcc138fff08/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 614,
+    "size_mb": 66,
+    "created_at": "2022-08-02T01:44:15Z",
+    "last_commit_at": "2026-12-07T11:36:52Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "l2-english-ai-index-2026-05-20",
+      "at": "2026-05-20T06:47:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-07T11:36:52Z"
+}

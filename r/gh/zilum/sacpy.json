@@ -1,0 +1,60 @@
+{
+  "id": "gh:zilum/sacpy",
+  "kind": "repo",
+  "url": "https://github.com/ZiluM/sacpy",
+  "title": "sacpy",
+  "why": "Runs regression, EOF and SVD analysis on climate fields and returns a p value with each slope, 60 times faster than a for-loop.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/statistics",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ZiluM/sacpy",
+    "sha": "12ad836dab8a8413dacc412327a76396f1011820",
+    "file_url": "https://cdn.jsdelivr.net/gh/ZiluM/sacpy@12ad836dab8a8413dacc412327a76396f1011820/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 65,
+    "size_mb": 103,
+    "created_at": "2022-07-22T13:48:34Z",
+    "last_commit_at": "2026-02-02T22:45:01Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "sappy_0.20.0",
+      "at": "2024-08-05T19:48:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-02T22:45:01Z"
+}

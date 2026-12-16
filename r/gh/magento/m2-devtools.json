@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:81ca5dc8e8b8431824d0dd8dfea47c14121e66a5"
+  },
+  "id": "gh:magento/m2-devtools",
+  "kind": "repo",
+  "url": "https://github.com/magento/m2-devtools",
+  "title": "m2-devtools",
+  "why": "Adds a Chrome DevTools tab on any Magento 2 page, exposing front-end debugging utilities while you browse.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging"
+    ],
+    "lanes": [
+      "dev-tools/debugging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/magento/m2-devtools",
+    "sha": "81ca5dc8e8b8431824d0dd8dfea47c14121e66a5",
+    "file_url": "https://cdn.jsdelivr.net/gh/magento/m2-devtools@81ca5dc8e8b8431824d0dd8dfea47c14121e66a5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "OSL-3.0",
+    "stars": 171,
+    "size_mb": 1,
+    "created_at": "2018-11-30T19:25:49Z",
+    "last_commit_at": "2018-12-23T03:06:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2018-12-23T03:06:33Z"
+}

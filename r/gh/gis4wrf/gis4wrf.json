@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9b311066d97595317fac9348a2acb35b04500651"
+  },
+  "id": "gh:gis4wrf/gis4wrf",
+  "kind": "repo",
+  "url": "https://github.com/GIS4WRF/gis4wrf",
+  "title": "gis4wrf",
+  "why": "Pre-processes inputs, runs and visualizes WRF weather simulations from within QGIS, with MPI builds for Windows, macOS and Linux.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GIS4WRF/gis4wrf",
+    "sha": "9b311066d97595317fac9348a2acb35b04500651",
+    "file_url": "https://cdn.jsdelivr.net/gh/GIS4WRF/gis4wrf@9b311066d97595317fac9348a2acb35b04500651/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 185,
+    "size_mb": 0,
+    "created_at": "2018-06-13T13:03:39Z",
+    "last_commit_at": "2023-02-13T15:34:46Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "0.14.7",
+      "at": "2022-02-13T10:11:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-13T15:34:46Z",
+  "papers": [
+    {
+      "id": "arxiv:1912.02095",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:657fbb036f36ef7daa54211c8ca99340fb83758a"
+  },
+  "id": "gh:mdialog/smoke",
+  "kind": "repo",
+  "url": "https://github.com/mDialog/smoke",
+  "title": "smoke",
+  "why": "Builds HTTP services where each reply is a Future, with request extractors for pattern matching and a TestRequest class for unit tests.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mDialog/smoke",
+    "sha": "657fbb036f36ef7daa54211c8ca99340fb83758a",
+    "file_url": "https://cdn.jsdelivr.net/gh/mDialog/smoke@657fbb036f36ef7daa54211c8ca99340fb83758a/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "NOASSERTION",
+    "stars": 184,
+    "size_mb": 1,
+    "created_at": "2012-05-08T02:00:29Z",
+    "last_commit_at": "2016-02-11T20:18:11Z",
+    "releases": 0,
+    "tags": 9,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2016-02-11T20:18:11Z"
+}

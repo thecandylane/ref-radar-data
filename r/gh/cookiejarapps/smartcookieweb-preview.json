@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0da126c0dff9b39dc82704f3a6ee1477fe9fdd8b"
+  },
+  "id": "gh:cookiejarapps/smartcookieweb-preview",
+  "kind": "repo",
+  "url": "https://github.com/CookieJarApps/SmartCookieWeb-Preview",
+  "title": "SmartCookieWeb-Preview",
+  "why": "Android browser built on GeckoView that blocks ads and trackers, with a redesigned interface and a preview release channel.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "mobile/android"
+    ],
+    "lanes": [
+      "web/browsers",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CookieJarApps/SmartCookieWeb-Preview",
+    "sha": "0da126c0dff9b39dc82704f3a6ee1477fe9fdd8b",
+    "file_url": "https://cdn.jsdelivr.net/gh/CookieJarApps/SmartCookieWeb-Preview@0da126c0dff9b39dc82704f3a6ee1477fe9fdd8b/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "MPL-2.0",
+    "stars": 353,
+    "size_mb": 4,
+    "created_at": "2020-09-11T16:56:10Z",
+    "last_commit_at": "2026-07-05T23:03:52Z",
+    "releases": 34,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "29.1",
+      "at": "2025-07-03T12:26:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-05T23:03:52Z"
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:acdd7c73e7ecf9d8d79f6fcf9201a48aefaf270a"
+  },
+  "id": "gh:infinitered/reactotron",
+  "kind": "repo",
+  "url": "https://github.com/infinitered/reactotron",
+  "title": "reactotron",
+  "why": "Inspects React Native app state, network calls and Async Storage from a desktop app, installed as a dev dependency that stays out of production builds.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/infinitered/reactotron",
+    "sha": "acdd7c73e7ecf9d8d79f6fcf9201a48aefaf270a",
+    "file_url": "https://cdn.jsdelivr.net/gh/infinitered/reactotron@acdd7c73e7ecf9d8d79f6fcf9201a48aefaf270a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 15605,
+    "size_mb": 57,
+    "created_at": "2016-04-15T21:58:32Z",
+    "last_commit_at": "2026-11-11T23:07:53Z",
+    "releases": 512,
+    "tags": 734,
+    "archived": false,
+    "release": {
+      "tag": "reactotron-react-native@5.3.1",
+      "at": "2026-08-13T22:52:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-11T23:07:53Z"
+}

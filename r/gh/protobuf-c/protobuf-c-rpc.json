@@ -1,0 +1,57 @@
+{
+  "id": "gh:protobuf-c/protobuf-c-rpc",
+  "kind": "repo",
+  "url": "https://github.com/protobuf-c/protobuf-c-rpc",
+  "title": "protobuf-c-rpc",
+  "why": "Lets C code make RPC calls with protobuf-c messages, a library split out of the main protobuf-c project.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/protobuf-c/protobuf-c-rpc",
+    "sha": "44f1e875b3e2eee9cd54b94043bf9da5f942f354",
+    "file_url": "https://cdn.jsdelivr.net/gh/protobuf-c/protobuf-c-rpc@44f1e875b3e2eee9cd54b94043bf9da5f942f354/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 211,
+    "size_mb": 0,
+    "created_at": "2013-12-14T20:17:09Z",
+    "last_commit_at": "2020-05-12T04:48:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-05-12T04:48:44Z"
+}

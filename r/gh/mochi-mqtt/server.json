@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5b7f94bde4072edf6db62b69345f9454cae4936f"
+  },
+  "id": "gh:mochi-mqtt/server",
+  "kind": "repo",
+  "url": "https://github.com/mochi-mqtt/server",
+  "title": "mochi-mqtt/server",
+  "why": "Embed an MQTT v5 broker in a Go program, with hooks for auth and Redis or Badger persistence.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mochi-mqtt/server",
+    "sha": "5b7f94bde4072edf6db62b69345f9454cae4936f",
+    "file_url": "https://cdn.jsdelivr.net/gh/mochi-mqtt/server@5b7f94bde4072edf6db62b69345f9454cae4936f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1976,
+    "size_mb": 6,
+    "created_at": "2019-09-21T11:56:13Z",
+    "last_commit_at": "2025-03-01T13:52:49Z",
+    "releases": 65,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.9",
+      "at": "2025-03-01T13:56:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-03-01T13:52:49Z"
+}

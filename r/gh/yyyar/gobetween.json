@@ -1,0 +1,59 @@
+{
+  "id": "gh:yyyar/gobetween",
+  "kind": "repo",
+  "url": "https://github.com/yyyar/gobetween",
+  "title": "gobetween",
+  "why": "Load balances TCP, UDP and TLS traffic with backends found through Consul, Docker or SRV records, and changed live via a REST API.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yyyar/gobetween",
+    "sha": "e469fe460c03e3bb546844f3c56defb04b88d363",
+    "file_url": "https://cdn.jsdelivr.net/gh/yyyar/gobetween@e469fe460c03e3bb546844f3c56defb04b88d363/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 1989,
+    "size_mb": 1,
+    "created_at": "2016-06-06T10:56:03Z",
+    "last_commit_at": "2025-04-27T17:33:25Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-04-27T17:33:25Z"
+}

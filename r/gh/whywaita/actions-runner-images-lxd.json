@@ -1,0 +1,56 @@
+{
+  "id": "gh:whywaita/actions-runner-images-lxd",
+  "kind": "repo",
+  "url": "https://github.com/whywaita/actions-runner-images-lxd",
+  "title": "actions-runner-images-lxd",
+  "why": "Keeps a patch of actions/runner-images that turns the GitHub-hosted runner image into an LXD image, regenerated with git diff.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/whywaita/actions-runner-images-lxd",
+    "sha": "f71a3529f285945cfe63d4a84675aa19bb104e85",
+    "file_url": "https://cdn.jsdelivr.net/gh/whywaita/actions-runner-images-lxd@f71a3529f285945cfe63d4a84675aa19bb104e85/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 19,
+    "size_mb": 0,
+    "created_at": "2021-02-24T07:11:20Z",
+    "last_commit_at": "2026-12-11T08:30:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

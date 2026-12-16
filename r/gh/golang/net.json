@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c898d4958a2ac2bca152ffa9ae02b8908469c9e9"
+  },
+  "id": "gh:golang/net",
+  "kind": "repo",
+  "url": "https://github.com/golang/net",
+  "title": "net",
+  "why": "Adds an HTML parser and renderer, an HTTP/2 transport, and a BPF assembler with VM to Go's networking packages.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golang/net",
+    "sha": "c898d4958a2ac2bca152ffa9ae02b8908469c9e9",
+    "file_url": "https://cdn.jsdelivr.net/gh/golang/net@c898d4958a2ac2bca152ffa9ae02b8908469c9e9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 3045,
+    "size_mb": 13,
+    "created_at": "2014-12-04T04:03:57Z",
+    "last_commit_at": "2026-12-10T17:23:43Z",
+    "releases": 0,
+    "tags": 65,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-10T17:23:43Z"
+}

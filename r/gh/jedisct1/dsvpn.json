@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:06330752a31df81506ca7403b58ee58c589437e3"
+  },
+  "id": "gh:jedisct1/dsvpn",
+  "kind": "repo",
+  "url": "https://github.com/jedisct1/dsvpn",
+  "title": "dsvpn",
+  "why": "Runs a VPN over TCP on port 443 for networks where only TCP/443 is open, with one shared key file and no configuration file.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jedisct1/dsvpn",
+    "sha": "06330752a31df81506ca7403b58ee58c589437e3",
+    "file_url": "https://cdn.jsdelivr.net/gh/jedisct1/dsvpn@06330752a31df81506ca7403b58ee58c589437e3/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 5928,
+    "size_mb": 0,
+    "created_at": "2019-07-17T17:19:19Z",
+    "last_commit_at": "2026-12-02T13:14:06Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "1.0.0",
+      "at": "2026-11-23T09:24:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-02T13:14:06Z"
+}

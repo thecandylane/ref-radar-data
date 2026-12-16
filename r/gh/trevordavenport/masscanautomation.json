@@ -1,0 +1,55 @@
+{
+  "id": "gh:trevordavenport/masscanautomation",
+  "kind": "repo",
+  "url": "https://github.com/trevordavenport/MasscanAutomation",
+  "title": "MasscanAutomation",
+  "why": "Feeds masscan XML output to Shodan's service-to-port mapping, then counts services per host for an open-port review.",
+  "keys": {
+    "races": [
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/trevordavenport/MasscanAutomation",
+    "sha": "a170abc8cfe4c72d1e91ed284440979dbb45148b",
+    "file_url": "https://cdn.jsdelivr.net/gh/trevordavenport/MasscanAutomation@a170abc8cfe4c72d1e91ed284440979dbb45148b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 43,
+    "size_mb": 0,
+    "created_at": "2015-08-22T03:10:26Z",
+    "last_commit_at": "2015-12-05T10:25:19Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2015-12-05T10:25:19Z"
+}

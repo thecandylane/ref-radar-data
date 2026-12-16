@@ -1,0 +1,57 @@
+{
+  "id": "gh:claudius-ars/embedded-agent-skills",
+  "kind": "repo",
+  "url": "https://github.com/claudius-ars/embedded-agent-skills",
+  "title": "embedded-agent-skills",
+  "why": "Assigns GPIO pins for Raspberry Pi and ESP32 boards while flagging strapping pins and I2C address collision before any code is written.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "agents/skills"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/claudius-ars/embedded-agent-skills",
+    "sha": "51039fe6400b91e792ff723879a68134ceac75ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/claudius-ars/embedded-agent-skills@51039fe6400b91e792ff723879a68134ceac75ff/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 0,
+    "created_at": "2026-02-04T22:21:29Z",
+    "last_commit_at": "2026-02-08T07:09:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-08T07:09:18Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:recloudstream/cloudstream",
+  "kind": "repo",
+  "url": "https://github.com/recloudstream/cloudstream",
+  "title": "cloudstream",
+  "why": "Streams and downloads video through installable extensions on Android and TV, with no ads and no tracking.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "media/video"
+    ],
+    "lanes": [
+      "mobile/android",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/recloudstream/cloudstream",
+    "sha": "4e4ab0848b455853c198e533392cbc7e491de469",
+    "file_url": "https://cdn.jsdelivr.net/gh/recloudstream/cloudstream@4e4ab0848b455853c198e533392cbc7e491de469/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 11644,
+    "size_mb": 54,
+    "created_at": "2022-08-04T08:42:38Z",
+    "last_commit_at": "2026-12-16T01:51:31Z",
+    "releases": 17,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v4.9.1",
+      "at": "2026-11-09T12:58:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

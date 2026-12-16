@@ -1,0 +1,61 @@
+{
+  "id": "gh:vertisky/toolalize-mcp",
+  "kind": "repo",
+  "url": "https://github.com/Vertisky/toolalize-mcp",
+  "title": "toolalize-mcp",
+  "why": "Hands an agent unit and live currency conversions as tools, since models cannot know today's exchange rate or every regional unit.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Vertisky/toolalize-mcp",
+    "sha": "f6ef60fce9d2174f4e303da99a6185d57e0b45de",
+    "file_url": "https://cdn.jsdelivr.net/gh/Vertisky/toolalize-mcp@f6ef60fce9d2174f4e303da99a6185d57e0b45de/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-06-07T02:05:53Z",
+    "last_commit_at": "2026-06-07T02:06:56Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-07T02:06:56Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:docmirror/dev-sidecar",
+  "kind": "repo",
+  "url": "https://github.com/docmirror/dev-sidecar",
+  "title": "dev-sidecar",
+  "why": "Local proxy that speeds up GitHub clone and release downloads and uses DNS-optimized IPs, run as an Electron app.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "dev-tools/vcs",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "infra/networking",
+      "dev-tools/vcs",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/docmirror/dev-sidecar",
+    "sha": "f8c44b23d309ad10e171c2acc376565972b52d24",
+    "file_url": "https://cdn.jsdelivr.net/gh/docmirror/dev-sidecar@f8c44b23d309ad10e171c2acc376565972b52d24/{path}"
+  },
+  "facts": {
+    "lang": "Vue",
+    "license": "MPL-2.0",
+    "stars": 25494,
+    "size_mb": 13,
+    "created_at": "2020-09-29T10:38:20Z",
+    "last_commit_at": "2026-12-16T08:05:43Z",
+    "releases": 48,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.5",
+      "at": "2026-11-03T10:30:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

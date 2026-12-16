@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:eafed26c0beabf326440dce40867b9ee40cb84d5"
+  },
+  "id": "gh:awslabs/tecli",
+  "kind": "repo",
+  "url": "https://github.com/awslabs/tecli",
+  "title": "tecli",
+  "why": "Runs Terraform Cloud workspaces, runs and variables from a terminal or CI pipeline, printing each API response as JSON.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/awslabs/tecli",
+    "sha": "eafed26c0beabf326440dce40867b9ee40cb84d5",
+    "file_url": "https://cdn.jsdelivr.net/gh/awslabs/tecli@eafed26c0beabf326440dce40867b9ee40cb84d5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 219,
+    "size_mb": 2,
+    "created_at": "2021-02-12T18:28:58Z",
+    "last_commit_at": "2026-06-25T01:34:02Z",
+    "releases": 10,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0-alpha",
+      "at": "2026-06-06T07:06:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-25T01:34:02Z"
+}

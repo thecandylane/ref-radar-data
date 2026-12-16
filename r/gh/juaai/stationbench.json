@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ebe376214b29938667270aebb0bf728f67a8eaef"
+  },
+  "id": "gh:juaai/stationbench",
+  "kind": "repo",
+  "url": "https://github.com/juaAI/stationbench",
+  "title": "stationbench",
+  "why": "Scores weather forecasts against station observations with RMSE and bias, then compares forecast sets by region with skill scores.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juaAI/stationbench",
+    "sha": "ebe376214b29938667270aebb0bf728f67a8eaef",
+    "file_url": "https://cdn.jsdelivr.net/gh/juaAI/stationbench@ebe376214b29938667270aebb0bf728f67a8eaef/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 90,
+    "size_mb": 676,
+    "created_at": "2025-01-09T15:00:48Z",
+    "last_commit_at": "2025-07-01T11:06:21Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.1.2",
+      "at": "2025-02-26T15:50:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-07-01T11:06:21Z"
+}

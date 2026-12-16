@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5af700f5bdd155816de33cf95a41ced8393c48dc"
+  },
+  "id": "gh:h2oai/h2ogpt",
+  "kind": "repo",
+  "url": "https://github.com/h2oai/h2ogpt",
+  "title": "h2ogpt",
+  "why": "Chat with your own PDFs and other files on local models, with an OpenAI-compatible server proxy for other clients.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "llm-infra/chat-apps",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "llm-infra/chat-apps",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/h2oai/h2ogpt",
+    "sha": "5af700f5bdd155816de33cf95a41ced8393c48dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/h2oai/h2ogpt@5af700f5bdd155816de33cf95a41ced8393c48dc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 11913,
+    "size_mb": 53,
+    "created_at": "2023-03-24T21:31:25Z",
+    "last_commit_at": "2025-10-09T23:29:59Z",
+    "releases": 2,
+    "tags": 132,
+    "archived": true,
+    "release": {
+      "tag": "0.2.1",
+      "at": "2024-06-04T08:50:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-10-09T23:29:59Z",
+  "papers": [
+    {
+      "id": "arxiv:2310.13012",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2306.08161",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

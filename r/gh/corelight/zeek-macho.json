@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:85367ecec91eee906a13c244e01fb758db9a762a"
+  },
+  "id": "gh:corelight/zeek-macho",
+  "kind": "repo",
+  "url": "https://github.com/corelight/zeek-macho",
+  "title": "zeek-macho",
+  "why": "Zeek plugin that pulls Mach-O headers, universal binary architectures and load commands out of HTTP file transfers.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/corelight/zeek-macho",
+    "sha": "85367ecec91eee906a13c244e01fb758db9a762a",
+    "file_url": "https://cdn.jsdelivr.net/gh/corelight/zeek-macho@85367ecec91eee906a13c244e01fb758db9a762a/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-3-Clause",
+    "stars": 4,
+    "size_mb": 9,
+    "created_at": "2019-12-13T19:55:51Z",
+    "last_commit_at": "2020-06-30T13:43:45Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-06-30T13:43:45Z"
+}

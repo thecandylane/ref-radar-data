@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:77265da293f3d2afa0102fe020ffe0bd3d79939e"
+  },
+  "id": "gh:andreiw/raspberrypipkg",
+  "kind": "repo",
+  "url": "https://github.com/andreiw/RaspberryPiPkg",
+  "title": "RaspberryPiPkg",
+  "why": "Historical 64-bit UEFI firmware for the Raspberry Pi 3, since upstreamed to TianoCore, covering ACPI and boot options.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/andreiw/RaspberryPiPkg",
+    "sha": "77265da293f3d2afa0102fe020ffe0bd3d79939e",
+    "file_url": "https://raw.githubusercontent.com/andreiw/RaspberryPiPkg/77265da293f3d2afa0102fe020ffe0bd3d79939e/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 740,
+    "size_mb": 39,
+    "created_at": "2017-12-14T23:29:08Z",
+    "last_commit_at": "2020-02-19T04:54:03Z",
+    "releases": 0,
+    "tags": 6,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-02-19T04:54:03Z"
+}

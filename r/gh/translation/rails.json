@@ -1,0 +1,62 @@
+{
+  "id": "gh:translation/rails",
+  "kind": "repo",
+  "url": "https://github.com/translation/rails",
+  "title": "translation/rails",
+  "why": "Keeps Rails source strings in sync with a hosted translation service, reading either YAML i18n files or GetText calls.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/translation/rails",
+    "sha": "bdfa9a9ad8638652e1cd2817db76d6f11630b41d",
+    "file_url": "https://cdn.jsdelivr.net/gh/translation/rails@bdfa9a9ad8638652e1cd2817db76d6f11630b41d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 75,
+    "size_mb": 1,
+    "created_at": "2014-03-28T09:22:20Z",
+    "last_commit_at": "2026-04-29T16:18:45Z",
+    "releases": 56,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v1.41",
+      "at": "2024-06-10T11:49:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-29T16:18:45Z"
+}

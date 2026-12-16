@@ -1,0 +1,61 @@
+{
+  "id": "gh:video-dev/hls.js",
+  "kind": "repo",
+  "url": "https://github.com/video-dev/hls.js",
+  "title": "hls.js",
+  "why": "Plays HLS streams in a browser video element through MediaSource, with Low-Latency HLS and quality switching built in.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/video-dev/hls.js",
+    "sha": "b5f73919354af437c0c728f78c839828eb7c4945",
+    "file_url": "https://cdn.jsdelivr.net/gh/video-dev/hls.js@b5f73919354af437c0c728f78c839828eb7c4945/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 17102,
+    "size_mb": 235,
+    "created_at": "2015-01-30T09:06:27Z",
+    "last_commit_at": "2026-12-15T21:43:58Z",
+    "releases": 336,
+    "tags": 349,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.5",
+      "at": "2026-12-08T22:22:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:agentix-project/agentix",
+  "kind": "repo",
+  "url": "https://github.com/Agentix-Project/Agentix",
+  "title": "Agentix",
+  "why": "Runs any agent inside any sandbox and records its model calls, so one Python call covers evals and RL rollouts without touching the agent code.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/sandboxes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Agentix-Project/Agentix",
+    "sha": "e793f6e846878484754d94c1438a2e178d1036a1",
+    "file_url": "https://cdn.jsdelivr.net/gh/Agentix-Project/Agentix@e793f6e846878484754d94c1438a2e178d1036a1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 81,
+    "size_mb": 5,
+    "created_at": "2026-04-08T09:03:25Z",
+    "last_commit_at": "2026-09-07T07:40:49Z",
+    "releases": 1,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-05-19T16:59:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-07T07:40:49Z"
+}

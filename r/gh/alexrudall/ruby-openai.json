@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:62938e02bb83e9f243ad2447805bc461d5d126fe"
+  },
+  "id": "gh:alexrudall/ruby-openai",
+  "kind": "repo",
+  "url": "https://github.com/alexrudall/ruby-openai",
+  "title": "ruby-openai",
+  "why": "Ruby client for the OpenAI API with streaming chat, the Responses API and Realtime WebRTC, plus config for Azure and Ollama.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alexrudall/ruby-openai",
+    "sha": "62938e02bb83e9f243ad2447805bc461d5d126fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/alexrudall/ruby-openai@62938e02bb83e9f243ad2447805bc461d5d126fe/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 3213,
+    "size_mb": 4,
+    "created_at": "2020-08-03T22:56:25Z",
+    "last_commit_at": "2026-05-01T14:37:06Z",
+    "releases": 61,
+    "tags": 61,
+    "archived": false,
+    "release": {
+      "tag": "v8.3.0",
+      "at": "2025-08-29T15:02:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-01T14:37:06Z"
+}

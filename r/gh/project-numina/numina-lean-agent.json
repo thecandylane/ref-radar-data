@@ -1,0 +1,59 @@
+{
+  "id": "gh:project-numina/numina-lean-agent",
+  "kind": "repo",
+  "url": "https://github.com/project-numina/numina-lean-agent",
+  "title": "numina-lean-agent",
+  "why": "Points Claude Code at a Lean file inside a Lake project, with per-round JSON and logs kept for each proof task.",
+  "keys": {
+    "races": [
+      "math/formal-proofs",
+      "agents/coding"
+    ],
+    "lanes": [
+      "math/formal-proofs",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/project-numina/numina-lean-agent",
+    "sha": "1c9af8a52e715f22fede766425ba3d3b95526132",
+    "file_url": "https://cdn.jsdelivr.net/gh/project-numina/numina-lean-agent@1c9af8a52e715f22fede766425ba3d3b95526132/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 291,
+    "size_mb": 4,
+    "created_at": "2026-01-20T02:41:43Z",
+    "last_commit_at": "2026-07-08T18:06:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-08T18:06:59Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:itulo/eu-nordic-open-data-mcp",
+  "kind": "repo",
+  "url": "https://github.com/itulo/eu-nordic-open-data-mcp",
+  "title": "eu-nordic-open-data-mcp",
+  "why": "Gives an agent tools over European open data, from sanctions screening and VAT checks to port calls and vulnerability records.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "data/datasets"
+    ],
+    "lanes": [
+      "agents/tools",
+      "data/datasets"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/itulo/eu-nordic-open-data-mcp",
+    "sha": "4897c5dca87da5dc62a7f3ebf7899bdb49866165",
+    "file_url": "https://cdn.jsdelivr.net/gh/itulo/eu-nordic-open-data-mcp@4897c5dca87da5dc62a7f3ebf7899bdb49866165/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-10-27T15:21:25Z",
+    "last_commit_at": "2026-12-14T08:22:03Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-14T08:22:03Z"
+}

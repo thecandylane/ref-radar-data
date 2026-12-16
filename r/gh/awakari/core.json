@@ -1,0 +1,57 @@
+{
+  "id": "gh:awakari/core",
+  "kind": "repo",
+  "url": "https://github.com/awakari/core",
+  "title": "awakari/core",
+  "why": "Helm chart for self-hosting the Awakari event matching core on Kubernetes; subscriptions storage comes from a separate cloud service.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/queues"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/awakari/core",
+    "sha": "caed7bb1d88365ced39e2df987fc5c04e73492c0",
+    "file_url": "https://cdn.jsdelivr.net/gh/awakari/core@caed7bb1d88365ced39e2df987fc5c04e73492c0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 8,
+    "size_mb": 5,
+    "created_at": "2023-03-18T05:14:26Z",
+    "last_commit_at": "2025-08-04T06:05:40Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-08-04T06:05:40Z"
+}

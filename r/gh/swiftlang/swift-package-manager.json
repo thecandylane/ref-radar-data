@@ -1,0 +1,61 @@
+{
+  "id": "gh:swiftlang/swift-package-manager",
+  "kind": "repo",
+  "url": "https://github.com/swiftlang/swift-package-manager",
+  "title": "swift-package-manager",
+  "why": "Builds Swift packages for macOS and Linux and manages their dependencies, with Git needed at runtime.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/swiftlang/swift-package-manager",
+    "sha": "8b500f898137eaf55a74832b90a84d23992b2378",
+    "file_url": "https://cdn.jsdelivr.net/gh/swiftlang/swift-package-manager@8b500f898137eaf55a74832b90a84d23992b2378/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "Apache-2.0",
+    "stars": 10267,
+    "size_mb": 43,
+    "created_at": "2015-10-23T21:41:12Z",
+    "last_commit_at": "2026-12-15T21:25:46Z",
+    "releases": 33,
+    "tags": 3077,
+    "archived": false,
+    "release": {
+      "tag": "swift-6.4.4-RELEASE",
+      "at": "2026-12-16T01:03:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "e9609fef9f394d0cf0dfa1093f783ce4690bd04e"
+  ],
+  "pinned_at": "2026-12-15T21:25:46Z"
+}

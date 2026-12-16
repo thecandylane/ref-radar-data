@@ -1,0 +1,67 @@
+{
+  "id": "gh:johannesboyne/gofakes3",
+  "kind": "repo",
+  "url": "https://github.com/johannesboyne/gofakes3",
+  "title": "gofakes3",
+  "why": "Fake S3 server in Go that stores objects in files or bolt, so a local bucket stands in for AWS.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "data/storage",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/johannesboyne/gofakes3",
+    "sha": "ce54f7ae7a97c582dc66b788b0cfc0a7f6f74bb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/johannesboyne/gofakes3@ce54f7ae7a97c582dc66b788b0cfc0a7f6f74bb7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 945,
+    "size_mb": 1,
+    "created_at": "2016-02-24T09:13:09Z",
+    "last_commit_at": "2026-11-30T14:28:39Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-12-01T07:40:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

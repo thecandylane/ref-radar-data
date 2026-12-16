@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:049abdd789ef0f8ba2b82b6ced0d8744152de788"
+  },
+  "id": "gh:meteoswiss/pyrad",
+  "kind": "repo",
+  "url": "https://github.com/MeteoSwiss/pyrad",
+  "title": "pyrad",
+  "why": "Real-time framework that processes polar radar volumes into rainfall and attenuation-corrected products, built on Py-ART with a config-file flow.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MeteoSwiss/pyrad",
+    "sha": "049abdd789ef0f8ba2b82b6ced0d8744152de788",
+    "file_url": "https://cdn.jsdelivr.net/gh/MeteoSwiss/pyrad@049abdd789ef0f8ba2b82b6ced0d8744152de788/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 56,
+    "size_mb": 136,
+    "created_at": "2021-02-01T10:46:21Z",
+    "last_commit_at": "2026-07-21T09:20:03Z",
+    "releases": 20,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v.2.1.2",
+      "at": "2025-11-13T15:27:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-21T09:20:03Z"
+}

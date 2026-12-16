@@ -1,0 +1,75 @@
+{
+  "id": "gh:openbmb/minicpm",
+  "kind": "repo",
+  "url": "https://github.com/OpenBMB/MiniCPM",
+  "title": "MiniCPM",
+  "why": "Gives on-device agents a 15B mixture-of-experts model that runs on phones and PCs, plus deployment and fine-tuning Agent Skills.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/skills"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenBMB/MiniCPM",
+    "sha": "8f2016e2220fd2c97ac4063d7cf5579dedd69034",
+    "file_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/8f2016e2220fd2c97ac4063d7cf5579dedd69034/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 12144,
+    "size_mb": 188,
+    "created_at": "2024-01-29T08:21:15Z",
+    "last_commit_at": "2026-12-14T08:50:11Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "5.0",
+      "at": "2026-05-26T02:48:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2506.07900",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2404.06395",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

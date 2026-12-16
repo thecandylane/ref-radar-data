@@ -1,0 +1,66 @@
+{
+  "id": "gh:owenrumney/go-sarif",
+  "kind": "repo",
+  "url": "https://github.com/owenrumney/go-sarif",
+  "title": "go-sarif",
+  "why": "Go structs for building SARIF reports in both v210 and v22 layouts, with lossy conversion between them flagged and merging of result files.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "data/serialization"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "data/serialization"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis",
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/owenrumney/go-sarif",
+    "sha": "cb31ec5acfe0cc0bcc30d8c335a259dab9e3592e",
+    "file_url": "https://cdn.jsdelivr.net/gh/owenrumney/go-sarif@cb31ec5acfe0cc0bcc30d8c335a259dab9e3592e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Unlicense",
+    "stars": 85,
+    "size_mb": 0,
+    "created_at": "2020-10-22T19:42:15Z",
+    "last_commit_at": "2026-10-21T08:28:56Z",
+    "releases": 62,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "v3.3.2",
+      "at": "2026-10-21T08:35:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

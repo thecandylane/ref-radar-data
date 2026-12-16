@@ -1,0 +1,58 @@
+{
+  "id": "gh:tc-hib/go-winres",
+  "kind": "repo",
+  "url": "https://github.com/tc-hib/go-winres",
+  "title": "go-winres",
+  "why": "Embeds the icon, manifest and version info into Windows executables built with Go, generated before go build from a winres.json file.",
+  "keys": {
+    "races": [
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tc-hib/go-winres",
+    "sha": "c4d55a3dfc2e22a4a9fb95ae0280ce106daadce9",
+    "file_url": "https://cdn.jsdelivr.net/gh/tc-hib/go-winres@c4d55a3dfc2e22a4a9fb95ae0280ce106daadce9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "0BSD",
+    "stars": 412,
+    "size_mb": 0,
+    "created_at": "2021-01-23T01:04:06Z",
+    "last_commit_at": "2024-04-11T12:05:50Z",
+    "releases": 0,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.3",
+      "at": "2024-04-11T12:15:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-04-11T12:05:50Z"
+}

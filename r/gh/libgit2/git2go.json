@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4b14d29c207e9969ea62a7fe07d490b036c14722"
+  },
+  "id": "gh:libgit2/git2go",
+  "kind": "repo",
+  "url": "https://github.com/libgit2/git2go",
+  "title": "git2go",
+  "why": "Lets Go programs call libgit2 through cgo, with versioned modules that map to each libgit2 release, static or dynamic.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/libgit2/git2go",
+    "sha": "4b14d29c207e9969ea62a7fe07d490b036c14722",
+    "file_url": "https://cdn.jsdelivr.net/gh/libgit2/git2go@4b14d29c207e9969ea62a7fe07d490b036c14722/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2004,
+    "size_mb": 1,
+    "created_at": "2013-03-05T19:50:43Z",
+    "last_commit_at": "2022-10-05T01:12:23Z",
+    "releases": 1,
+    "tags": 249,
+    "archived": false,
+    "release": {
+      "tag": "v34.0.0",
+      "at": "2022-10-06T12:54:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-10-05T01:12:23Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:actions/upload-artifact",
+  "kind": "repo",
+  "url": "https://github.com/actions/upload-artifact",
+  "title": "upload-artifact",
+  "why": "Uploads build outputs from a workflow run as an artifact, and a merge step can join several uploads into one artifact.",
+  "keys": {
+    "races": [
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/actions/upload-artifact",
+    "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "file_url": "https://cdn.jsdelivr.net/gh/actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 4279,
+    "size_mb": 18,
+    "created_at": "2019-06-18T23:36:34Z",
+    "last_commit_at": "2026-10-07T10:00:52Z",
+    "releases": 48,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.2",
+      "at": "2026-10-07T10:08:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

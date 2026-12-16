@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bc8edc97a36008f1c77a3f278fcb75a6ae4a9373"
+  },
+  "id": "gh:omnivore-app/omnivore",
+  "kind": "repo",
+  "url": "https://github.com/omnivore-app/omnivore",
+  "title": "omnivore",
+  "why": "Saves web articles, newsletters and PDFs to a self-hosted library with highlights, labels and offline reading on iOS and Android.",
+  "keys": {
+    "races": [
+      "media/news",
+      "mobile/ios",
+      "mobile/android"
+    ],
+    "lanes": [
+      "media/news",
+      "mobile/ios",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/omnivore-app/omnivore",
+    "sha": "bc8edc97a36008f1c77a3f278fcb75a6ae4a9373",
+    "file_url": "https://raw.githubusercontent.com/omnivore-app/omnivore/bc8edc97a36008f1c77a3f278fcb75a6ae4a9373/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 16461,
+    "size_mb": 406,
+    "created_at": "2022-02-11T07:57:13Z",
+    "last_commit_at": "2026-11-30T12:06:41Z",
+    "releases": 34,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "android-0.230.0",
+      "at": "2026-10-14T14:42:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T12:06:41Z"
+}

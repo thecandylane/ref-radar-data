@@ -1,0 +1,60 @@
+{
+  "id": "gh:hectorg2211/jarvis",
+  "kind": "repo",
+  "url": "https://github.com/hectorg2211/jarvis",
+  "title": "hectorg2211/jarvis",
+  "why": "Detects a double clap on the microphone, then opens Chrome windows and Spotify and plays a voiced ElevenLabs greeting.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "media/speech"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "media/speech"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation",
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hectorg2211/jarvis",
+    "sha": "4d8083186ec8ba48fe65bc7cacbf68a527933a90",
+    "file_url": "https://cdn.jsdelivr.net/gh/hectorg2211/jarvis@4d8083186ec8ba48fe65bc7cacbf68a527933a90/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 448,
+    "size_mb": 0,
+    "created_at": "2026-03-31T01:07:55Z",
+    "last_commit_at": "2026-06-21T16:01:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-21T16:01:44Z"
+}

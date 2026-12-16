@@ -1,0 +1,60 @@
+{
+  "id": "gh:poisonalien/tcgamutations",
+  "kind": "repo",
+  "url": "https://github.com/PoisonAlien/TCGAmutations",
+  "title": "TCGAmutations",
+  "why": "Loads pre-compiled TCGA and CCLE mutation calls as MAF objects with clinical data, so you skip the downloading and tidying.",
+  "keys": {
+    "races": [
+      "biology/bioinformatics",
+      "data/datasets"
+    ],
+    "lanes": [
+      "biology/bioinformatics",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PoisonAlien/TCGAmutations",
+    "sha": "3474e3412cfa1490db4a84db57e4a732480990a9",
+    "file_url": "https://raw.githubusercontent.com/PoisonAlien/TCGAmutations/3474e3412cfa1490db4a84db57e4a732480990a9/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "MIT",
+    "stars": 103,
+    "size_mb": 460,
+    "created_at": "2017-10-04T06:38:23Z",
+    "last_commit_at": "2024-10-04T12:22:39Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "0.1",
+      "at": "2018-08-18T10:31:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-10-04T12:22:39Z"
+}

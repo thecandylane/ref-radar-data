@@ -1,0 +1,58 @@
+{
+  "id": "gh:nvidia/stdexec",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/stdexec",
+  "title": "stdexec",
+  "why": "Sender and receiver async algorithms in C++, with thread pool benchmarks, retry and then examples, and CUDA variants.",
+  "keys": {
+    "races": [
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/stdexec",
+    "sha": "1a1ba7e3ac1fb42e563c0bfbe893efd5e36b4115",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/stdexec@1a1ba7e3ac1fb42e563c0bfbe893efd5e36b4115/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 2514,
+    "size_mb": 18,
+    "created_at": "2021-05-10T22:13:18Z",
+    "last_commit_at": "2026-12-16T01:41:00Z",
+    "releases": 0,
+    "tags": 20,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:39b6a267d56edb23bad86b6db73a035607b119bc"
+  },
+  "id": "gh:beac0n/ruroco",
+  "kind": "repo",
+  "url": "https://github.com/beac0n/ruroco",
+  "title": "ruroco",
+  "why": "Sends one stateless UDP packet that triggers a pre-configured command on the server, with replay protection, and the server never responds.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/beac0n/ruroco",
+    "sha": "39b6a267d56edb23bad86b6db73a035607b119bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/beac0n/ruroco@39b6a267d56edb23bad86b6db73a035607b119bc/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 557,
+    "size_mb": 7,
+    "created_at": "2024-05-12T07:42:40Z",
+    "last_commit_at": "2026-07-26T14:07:27Z",
+    "releases": 49,
+    "tags": 76,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.2",
+      "at": "2026-05-30T20:01:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-26T14:07:27Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:wheems-dev/wheems",
+  "kind": "repo",
+  "url": "https://github.com/wheems-dev/wheems",
+  "title": "wheems",
+  "why": "From a workspace folder, a team of agents takes requests from Slack, with approvals, a filing queue and a launchd service.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/assistants/team-assistants",
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wheems-dev/wheems",
+    "sha": "ae72ce1987ad3f7632e2e271cc31cce7082ca29a",
+    "file_url": "https://cdn.jsdelivr.net/gh/wheems-dev/wheems@ae72ce1987ad3f7632e2e271cc31cce7082ca29a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-11-11T10:52:11Z",
+    "last_commit_at": "2026-11-19T10:14:26Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-19T10:14:26Z"
+}

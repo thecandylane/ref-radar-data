@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0e8ee72bcf97f80c8c8b2d299f94a5277fd92e9e"
+  },
+  "id": "gh:johang/btfs",
+  "kind": "repo",
+  "url": "https://github.com/johang/btfs",
+  "title": "btfs",
+  "why": "Mounts a torrent or magnet link as a read-only directory, downloading file contents only when an app reads them.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/johang/btfs",
+    "sha": "0e8ee72bcf97f80c8c8b2d299f94a5277fd92e9e",
+    "file_url": "https://cdn.jsdelivr.net/gh/johang/btfs@0e8ee72bcf97f80c8c8b2d299f94a5277fd92e9e/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 3974,
+    "size_mb": 0,
+    "created_at": "2015-07-26T08:20:49Z",
+    "last_commit_at": "2026-09-13T08:03:07Z",
+    "releases": 0,
+    "tags": 29,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-09-13T08:03:07Z"
+}

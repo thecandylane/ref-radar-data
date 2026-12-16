@@ -1,0 +1,59 @@
+{
+  "id": "gh:prestodb/presto-dev",
+  "kind": "repo",
+  "url": "https://github.com/prestodb/presto-dev",
+  "title": "presto-dev",
+  "why": "Gives you a container with Presto and Prestissimo built from source, plus cluster profiles started with one command.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "data/databases"
+    ],
+    "lanes": [
+      "infra/containers",
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/databases/distributed-sql"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/prestodb/presto-dev",
+    "sha": "2092e38fbccc52f3a3a29b4e01b9f0182f5a2d65",
+    "file_url": "https://cdn.jsdelivr.net/gh/prestodb/presto-dev@2092e38fbccc52f3a3a29b4e01b9f0182f5a2d65/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2025-10-10T20:27:14Z",
+    "last_commit_at": "2026-01-06T11:46:43Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-01-06T11:46:43Z"
+}

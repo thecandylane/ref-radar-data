@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:38a6fee42255d79110cab2ee8e90e88bcd48f278"
+  },
+  "id": "gh:lbl-eesa/teca",
+  "kind": "repo",
+  "url": "https://github.com/LBL-EESA/TECA",
+  "title": "TECA",
+  "why": "Detects extreme climate events in large datasets on supercomputers, with a C++ core and Python bindings for scripting.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LBL-EESA/TECA",
+    "sha": "38a6fee42255d79110cab2ee8e90e88bcd48f278",
+    "file_url": "https://cdn.jsdelivr.net/gh/LBL-EESA/TECA@38a6fee42255d79110cab2ee8e90e88bcd48f278/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 64,
+    "size_mb": 42,
+    "created_at": "2015-12-17T17:46:48Z",
+    "last_commit_at": "2025-11-22T02:06:08Z",
+    "releases": 5,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "6.0.0",
+      "at": "2023-11-15T06:10:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-11-22T02:06:08Z"
+}

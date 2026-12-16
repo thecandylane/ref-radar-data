@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:03f4eb388b3862b7bde55b508dceaf3d6b39d5ac"
+  },
+  "id": "gh:jihe520/mathmodelagent",
+  "kind": "repo",
+  "url": "https://github.com/jihe520/MathModelAgent",
+  "title": "MathModelAgent",
+  "why": "Runs a math-modeling competition task end to end, from problem analysis to a Typst paper, with each stage a separate skill.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jihe520/MathModelAgent",
+    "sha": "03f4eb388b3862b7bde55b508dceaf3d6b39d5ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/jihe520/MathModelAgent@03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/{path}"
+  },
+  "facts": {
+    "lang": "TeX",
+    "license": "none",
+    "stars": 6498,
+    "size_mb": 100,
+    "created_at": "2025-01-30T14:02:20Z",
+    "last_commit_at": "2026-10-02T13:41:54Z",
+    "releases": 32,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.29",
+      "at": "2026-12-10T12:11:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-02T13:41:54Z"
+}

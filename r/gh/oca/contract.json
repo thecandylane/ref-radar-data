@@ -1,0 +1,58 @@
+{
+  "id": "gh:oca/contract",
+  "kind": "repo",
+  "url": "https://github.com/OCA/contract",
+  "title": "contract",
+  "why": "Odoo module set that issues recurring invoices from customer contracts, with successor lines, refunds on stop and termination.",
+  "keys": {
+    "races": [
+      "finance/billing",
+      "finance/accounting"
+    ],
+    "lanes": [
+      "finance/billing",
+      "finance/accounting"
+    ],
+    "capabilities": [
+      "finance/accounting/erp"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OCA/contract",
+    "sha": "07aee60fec6515918d45690b375a7cae24e0b96f",
+    "file_url": "https://cdn.jsdelivr.net/gh/OCA/contract@07aee60fec6515918d45690b375a7cae24e0b96f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 228,
+    "size_mb": 27,
+    "created_at": "2014-06-16T18:42:03Z",
+    "last_commit_at": "2026-12-08T19:10:53Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

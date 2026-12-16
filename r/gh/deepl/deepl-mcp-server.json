@@ -1,0 +1,63 @@
+{
+  "id": "gh:deepl/deepl-mcp-server",
+  "kind": "repo",
+  "url": "https://github.com/DeepL/deepl-mcp-server",
+  "title": "deepl-mcp-server",
+  "why": "Lets an assistant call DeepL for text translation, keeping the language list in a cache and standardizing language codes.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DeepL/deepl-mcp-server",
+    "sha": "3bf7383410ebdfbb7ad955ebe430e359744ce62d",
+    "file_url": "https://cdn.jsdelivr.net/gh/DeepL/deepl-mcp-server@3bf7383410ebdfbb7ad955ebe430e359744ce62d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 125,
+    "size_mb": 2,
+    "created_at": "2025-04-04T12:53:37Z",
+    "last_commit_at": "2026-11-30T17:00:30Z",
+    "releases": 13,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.16",
+      "at": "2026-11-16T20:05:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

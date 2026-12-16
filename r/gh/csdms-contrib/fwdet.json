@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b47aec828bee313d373f37899e4d98d75937eb98"
+  },
+  "id": "gh:csdms-contrib/fwdet",
+  "kind": "repo",
+  "url": "https://github.com/csdms-contrib/fwdet",
+  "title": "fwdet",
+  "why": "Works out floodwater depths from a DEM and a flood extent polygon, and ships in ArcGIS, QGIS and Google Earth Engine.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/csdms-contrib/fwdet",
+    "sha": "b47aec828bee313d373f37899e4d98d75937eb98",
+    "file_url": "https://cdn.jsdelivr.net/gh/csdms-contrib/fwdet@b47aec828bee313d373f37899e4d98d75937eb98/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 74,
+    "size_mb": 54,
+    "created_at": "2017-12-19T17:30:39Z",
+    "last_commit_at": "2026-04-28T18:01:44Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2022-08-24T13:16:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-04-28T18:01:44Z"
+}

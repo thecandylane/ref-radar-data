@@ -1,0 +1,64 @@
+{
+  "id": "gh:gaul/s3proxy",
+  "kind": "repo",
+  "url": "https://github.com/gaul/s3proxy",
+  "title": "s3proxy",
+  "why": "Proxy that exposes the S3 API over Azure blob stores, checking AWS signatures and access control lists before each request.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gaul/s3proxy",
+    "sha": "bec5e5757bfb59e32c70fb58de661e60d5bdc362",
+    "file_url": "https://cdn.jsdelivr.net/gh/gaul/s3proxy@bec5e5757bfb59e32c70fb58de661e60d5bdc362/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2432,
+    "size_mb": 7,
+    "created_at": "2014-07-27T20:32:24Z",
+    "last_commit_at": "2026-12-10T06:15:47Z",
+    "releases": 38,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "s3proxy-4.3.0",
+      "at": "2026-11-28T02:13:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-12-10T06:15:47Z"
+}

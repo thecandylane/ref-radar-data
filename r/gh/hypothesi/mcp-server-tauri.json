@@ -1,0 +1,65 @@
+{
+  "id": "gh:hypothesi/mcp-server-tauri",
+  "kind": "repo",
+  "url": "https://github.com/hypothesi/mcp-server-tauri",
+  "title": "mcp-server-tauri",
+  "why": "Lets an agent inspect a running Tauri app through a bridge plugin, reading window info, IPC events and element screenshots.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hypothesi/mcp-server-tauri",
+    "sha": "1ee6f655a7126af2d459b61eceb3823c67f18a59",
+    "file_url": "https://cdn.jsdelivr.net/gh/hypothesi/mcp-server-tauri@1ee6f655a7126af2d459b61eceb3823c67f18a59/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 343,
+    "size_mb": 2,
+    "created_at": "2025-11-27T00:23:51Z",
+    "last_commit_at": "2026-12-10T01:15:11Z",
+    "releases": 38,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v0.13.3",
+      "at": "2026-12-03T23:00:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

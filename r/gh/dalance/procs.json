@@ -1,0 +1,64 @@
+{
+  "id": "gh:dalance/procs",
+  "kind": "repo",
+  "url": "https://github.com/dalance/procs",
+  "title": "procs",
+  "why": "A ps replacement that adds port, Docker container and read/write throughput columns, plus tree and watch views.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "infra/observability"
+    ],
+    "lanes": [
+      "systems/os",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dalance/procs",
+    "sha": "31039376fbc675d752a4ba3dd2971b876498bb3b",
+    "file_url": "https://cdn.jsdelivr.net/gh/dalance/procs@31039376fbc675d752a4ba3dd2971b876498bb3b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 6326,
+    "size_mb": 4,
+    "created_at": "2019-01-28T12:19:23Z",
+    "last_commit_at": "2026-11-30T20:05:36Z",
+    "releases": 111,
+    "tags": 116,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.12",
+      "at": "2026-06-25T10:12:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-30T20:05:36Z"
+}

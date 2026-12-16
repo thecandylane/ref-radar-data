@@ -1,0 +1,62 @@
+{
+  "id": "gh:virb3/wgcf",
+  "kind": "repo",
+  "url": "https://github.com/ViRb3/wgcf",
+  "title": "wgcf",
+  "why": "Creates a Cloudflare Warp account and writes a WireGuard profile file, with a trace command to confirm warp=on or warp=plus.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ViRb3/wgcf",
+    "sha": "de6bba7147dc965a1b8e4de113a709750697ccea",
+    "file_url": "https://cdn.jsdelivr.net/gh/ViRb3/wgcf@de6bba7147dc965a1b8e4de113a709750697ccea/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 8988,
+    "size_mb": 1,
+    "created_at": "2020-04-13T20:41:19Z",
+    "last_commit_at": "2026-10-11T23:39:22Z",
+    "releases": 51,
+    "tags": 51,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.1",
+      "at": "2026-10-11T23:40:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-11T23:39:22Z"
+}

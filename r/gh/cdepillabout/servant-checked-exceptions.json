@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e56870cebded3668583aefe1ac139b121479743a"
+  },
+  "id": "gh:cdepillabout/servant-checked-exceptions",
+  "kind": "repo",
+  "url": "https://github.com/cdepillabout/servant-checked-exceptions",
+  "title": "servant-checked-exceptions",
+  "why": "Puts the errors a Servant route can throw into its type, so GHC flags any handler that returns an error not declared with Throws.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "languages/type-systems"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "languages/type-systems"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cdepillabout/servant-checked-exceptions",
+    "sha": "e56870cebded3668583aefe1ac139b121479743a",
+    "file_url": "https://cdn.jsdelivr.net/gh/cdepillabout/servant-checked-exceptions@e56870cebded3668583aefe1ac139b121479743a/{path}"
+  },
+  "facts": {
+    "lang": "Haskell",
+    "license": "BSD-3-Clause",
+    "stars": 75,
+    "size_mb": 0,
+    "created_at": "2017-04-21T04:05:56Z",
+    "last_commit_at": "2023-06-27T03:55:53Z",
+    "releases": 2,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0.0",
+      "at": "2019-04-12T05:44:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-06-27T03:55:53Z"
+}

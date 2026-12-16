@@ -1,0 +1,63 @@
+{
+  "id": "gh:zleap-ai/sag",
+  "kind": "repo",
+  "url": "https://github.com/Zleap-AI/SAG",
+  "title": "Zleap-AI/SAG",
+  "why": "Runs a desktop app that starts its own API and web frontend on a stable port, with search over documents.",
+  "keys": {
+    "races": [
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Zleap-AI/SAG",
+    "sha": "cc784f54203b6b2e169cf4c3100a4f158712a888",
+    "file_url": "https://cdn.jsdelivr.net/gh/Zleap-AI/SAG@cc784f54203b6b2e169cf4c3100a4f158712a888/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3128,
+    "size_mb": 53,
+    "created_at": "2025-11-07T07:33:35Z",
+    "last_commit_at": "2026-11-13T21:37:54Z",
+    "releases": 45,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.10",
+      "at": "2026-09-22T09:21:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

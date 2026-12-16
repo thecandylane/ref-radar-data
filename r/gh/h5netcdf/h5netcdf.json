@@ -1,0 +1,59 @@
+{
+  "id": "gh:h5netcdf/h5netcdf",
+  "kind": "repo",
+  "url": "https://github.com/h5netcdf/h5netcdf",
+  "title": "h5netcdf",
+  "why": "Reads and writes netCDF4 files through the h5py HDF5 interface, without the netCDF4 C library.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/h5netcdf/h5netcdf",
+    "sha": "e890a1da525207a94d9a1f916cc5c801e8e0b4b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/h5netcdf/h5netcdf@e890a1da525207a94d9a1f916cc5c801e8e0b4b0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 231,
+    "size_mb": 8,
+    "created_at": "2015-04-07T18:44:42Z",
+    "last_commit_at": "2026-12-14T13:08:23Z",
+    "releases": 30,
+    "tags": 57,
+    "archived": false,
+    "release": {
+      "tag": "v1.9.0",
+      "at": "2026-12-14T13:09:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

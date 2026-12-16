@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d28576bc8c52fab9fc65fd36588efd2223bf9ae7"
+  },
+  "id": "gh:ewatercycle/era5cli",
+  "kind": "repo",
+  "url": "https://github.com/eWaterCycle/era5cli",
+  "title": "era5cli",
+  "why": "Downloads ERA5 and ERA5-Land from the new Climate Data Store, split by year and month, with sub-region extraction.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eWaterCycle/era5cli",
+    "sha": "d28576bc8c52fab9fc65fd36588efd2223bf9ae7",
+    "file_url": "https://cdn.jsdelivr.net/gh/eWaterCycle/era5cli@d28576bc8c52fab9fc65fd36588efd2223bf9ae7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 60,
+    "size_mb": 1,
+    "created_at": "2019-02-19T10:10:30Z",
+    "last_commit_at": "2026-07-08T12:13:22Z",
+    "releases": 23,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2026-07-08T12:14:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-08T12:13:22Z"
+}

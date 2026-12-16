@@ -1,0 +1,61 @@
+{
+  "id": "gh:pybind/scikit_build_example",
+  "kind": "repo",
+  "url": "https://github.com/pybind/scikit_build_example",
+  "title": "scikit_build_example",
+  "why": "Template showing a Python package with a compiled extension built by scikit-build, plus nox sessions for lint, tests and dev.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pybind/scikit_build_example",
+    "sha": "79490ba092772360b72cca389cf8f94c6b23abef",
+    "file_url": "https://cdn.jsdelivr.net/gh/pybind/scikit_build_example@79490ba092772360b72cca389cf8f94c6b23abef/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 148,
+    "size_mb": 0,
+    "created_at": "2020-09-22T18:54:25Z",
+    "last_commit_at": "2026-11-28T17:04:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-28T17:04:47Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:matiasalvo/hybrid-rl",
+  "kind": "repo",
+  "url": "https://github.com/MatiasAlvo/hybrid-rl",
+  "title": "hybrid-rl",
+  "why": "Trains learned ordering policies for store inventory under fixed costs, and compares them with a Riccati reference run.",
+  "keys": {
+    "races": [
+      "logistics/warehouse",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "logistics/warehouse",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MatiasAlvo/hybrid-rl",
+    "sha": "4633626d78b8d649fdaac7e6d4cae3e409b2fbd1",
+    "file_url": "https://cdn.jsdelivr.net/gh/MatiasAlvo/hybrid-rl@4633626d78b8d649fdaac7e6d4cae3e409b2fbd1/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 3800,
+    "created_at": "2024-12-06T20:30:32Z",
+    "last_commit_at": "2026-10-26T16:28:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-26T16:28:52Z",
+  "papers": [
+    {
+      "id": "arxiv:2605.14297",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

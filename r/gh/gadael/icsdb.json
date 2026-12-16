@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:be825f4eb6cee0cd80595453554157a0fe8c6e45"
+  },
+  "id": "gh:gadael/icsdb",
+  "kind": "repo",
+  "url": "https://github.com/gadael/icsdb",
+  "title": "icsdb",
+  "why": "Ready-made ICS files of non-working days for many countries, with Easter dates listed as RDATE through 2100.",
+  "keys": {
+    "races": [
+      "data/datasets"
+    ],
+    "lanes": [
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gadael/icsdb",
+    "sha": "be825f4eb6cee0cd80595453554157a0fe8c6e45",
+    "file_url": "https://cdn.jsdelivr.net/gh/gadael/icsdb@be825f4eb6cee0cd80595453554157a0fe8c6e45/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 21,
+    "size_mb": 1,
+    "created_at": "2016-01-16T15:08:36Z",
+    "last_commit_at": "2020-04-25T15:39:07Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2020-04-25T15:39:07Z"
+}

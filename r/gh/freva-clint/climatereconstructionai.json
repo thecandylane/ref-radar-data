@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:deb8582a8c390e4a72444f1787dce616f93d4d73"
+  },
+  "id": "gh:freva-clint/climatereconstructionai",
+  "kind": "repo",
+  "url": "https://github.com/FREVA-CLINT/climatereconstructionAI",
+  "title": "climatereconstructionAI",
+  "why": "Trains a partial-convolution U-Net on netCDF climate fields, then infills masked gaps where masks mark missing cells.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FREVA-CLINT/climatereconstructionAI",
+    "sha": "deb8582a8c390e4a72444f1787dce616f93d4d73",
+    "file_url": "https://cdn.jsdelivr.net/gh/FREVA-CLINT/climatereconstructionAI@deb8582a8c390e4a72444f1787dce616f93d4d73/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 88,
+    "size_mb": 391,
+    "created_at": "2020-04-26T11:23:44Z",
+    "last_commit_at": "2026-07-17T06:12:14Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2024-09-16T09:32:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-17T06:12:14Z"
+}

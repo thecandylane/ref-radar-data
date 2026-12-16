@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:93d109d330a3b212b0a61236bbfcb1959df66f06"
+  },
+  "id": "gh:lewisxhe/sensorlib",
+  "kind": "repo",
+  "url": "https://github.com/lewisxhe/SensorLib",
+  "title": "SensorLib",
+  "why": "Ships register-level drivers for motion, haptic, gauge and I/O expander chips, over I2C, SPI or a custom callback.",
+  "keys": {
+    "races": [
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lewisxhe/SensorLib",
+    "sha": "93d109d330a3b212b0a61236bbfcb1959df66f06",
+    "file_url": "https://cdn.jsdelivr.net/gh/lewisxhe/SensorLib@93d109d330a3b212b0a61236bbfcb1959df66f06/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 260,
+    "size_mb": 27,
+    "created_at": "2022-10-25T07:18:39Z",
+    "last_commit_at": "2026-11-11T07:17:52Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.2",
+      "at": "2026-11-11T07:44:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-11T07:17:52Z"
+}

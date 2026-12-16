@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a00799051d801b639910752b2347042e0e24d60e"
+  },
+  "id": "gh:hsury/bilidrive",
+  "kind": "repo",
+  "url": "https://github.com/Hsury/BiliDrive",
+  "title": "BiliDrive",
+  "why": "Uploads any file to Bilibili as encoded images and restores it from a bdrive META URL, with multithreaded transfer.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Hsury/BiliDrive",
+    "sha": "a00799051d801b639910752b2347042e0e24d60e",
+    "file_url": "https://cdn.jsdelivr.net/gh/Hsury/BiliDrive@a00799051d801b639910752b2347042e0e24d60e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1457,
+    "size_mb": 0,
+    "created_at": "2019-10-23T13:00:00Z",
+    "last_commit_at": "2019-12-22T13:00:00Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.8",
+      "at": "2019-12-22T13:02:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2019-12-22T13:00:00Z"
+}

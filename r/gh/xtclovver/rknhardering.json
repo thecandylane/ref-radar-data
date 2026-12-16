@@ -1,0 +1,64 @@
+{
+  "id": "gh:xtclovver/rknhardering",
+  "kind": "repo",
+  "url": "https://github.com/xtclovver/RKNHardering",
+  "title": "RKNHardering",
+  "why": "Android app that runs many independent checks for VPN and proxy traces, from interfaces and routes to DNS and dumpsys, then gives a verdict.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "mobile/android"
+    ],
+    "lanes": [
+      "infra/networking",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xtclovver/RKNHardering",
+    "sha": "601411712086fcbf84d8c2bc13daa6c9b1c55a76",
+    "file_url": "https://cdn.jsdelivr.net/gh/xtclovver/RKNHardering@601411712086fcbf84d8c2bc13daa6c9b1c55a76/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "AGPL-3.0",
+    "stars": 1528,
+    "size_mb": 17,
+    "created_at": "2026-04-06T21:46:23Z",
+    "last_commit_at": "2026-07-26T21:27:08Z",
+    "releases": 34,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.0",
+      "at": "2026-07-26T20:01:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-26T21:27:08Z"
+}

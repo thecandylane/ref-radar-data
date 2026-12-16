@@ -1,0 +1,62 @@
+{
+  "id": "gh:jcreekmore/pem-rs",
+  "kind": "repo",
+  "url": "https://github.com/jcreekmore/pem-rs",
+  "title": "pem-rs",
+  "why": "Parses PEM blocks such as RSA private keys and returns the tag with the body, ready to encode again.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jcreekmore/pem-rs",
+    "sha": "f3bcf613b6a923b952f9f70885826ad97716109a",
+    "file_url": "https://cdn.jsdelivr.net/gh/jcreekmore/pem-rs@f3bcf613b6a923b952f9f70885826ad97716109a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 58,
+    "size_mb": 2,
+    "created_at": "2016-02-21T17:13:36Z",
+    "last_commit_at": "2026-12-14T16:16:33Z",
+    "releases": 0,
+    "tags": 30,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pins_before": [
+    "99c15c08f1389153ed037c33750f8605bbf8bd55"
+  ],
+  "pinned_at": "2026-12-14T16:16:33Z"
+}

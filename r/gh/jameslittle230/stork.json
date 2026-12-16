@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:efa98dad15b52bd6da9c9e87d612f0913431a95e"
+  },
+  "id": "gh:jameslittle230/stork",
+  "kind": "repo",
+  "url": "https://github.com/jameslittle230/stork",
+  "title": "jameslittle230/stork",
+  "why": "Indexes static site content into a file the browser loads as WebAssembly, then gives results as the reader types.",
+  "keys": {
+    "races": [
+      "data/search",
+      "web/static-sites"
+    ],
+    "lanes": [
+      "data/search",
+      "web/static-sites"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jameslittle230/stork",
+    "sha": "efa98dad15b52bd6da9c9e87d612f0913431a95e",
+    "file_url": "https://cdn.jsdelivr.net/gh/jameslittle230/stork@efa98dad15b52bd6da9c9e87d612f0913431a95e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2761,
+    "size_mb": 3,
+    "created_at": "2019-11-20T19:01:13Z",
+    "last_commit_at": "2023-07-01T14:15:44Z",
+    "releases": 30,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2023-01-12T02:24:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-07-01T14:15:44Z"
+}

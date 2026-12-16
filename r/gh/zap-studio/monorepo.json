@@ -1,0 +1,63 @@
+{
+  "id": "gh:zap-studio/monorepo",
+  "kind": "repo",
+  "url": "https://github.com/zap-studio/monorepo",
+  "title": "monorepo",
+  "why": "Archived monorepo holding small TypeScript packages for caching, fetch, logging, retries and webhooks, each usable alone.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": [
+      "dev-tools/build/monorepo-tools"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zap-studio/monorepo",
+    "sha": "2e7ce9c20cb50669d651b14417a7fe1d71e118f7",
+    "file_url": "https://cdn.jsdelivr.net/gh/zap-studio/monorepo@2e7ce9c20cb50669d651b14417a7fe1d71e118f7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 174,
+    "size_mb": 13,
+    "created_at": "2025-03-15T10:00:37Z",
+    "last_commit_at": "2026-11-29T20:53:14Z",
+    "releases": 113,
+    "tags": 122,
+    "archived": true,
+    "release": {
+      "tag": "@zap-studio/cache@1.0.1",
+      "at": "2026-11-15T11:53:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

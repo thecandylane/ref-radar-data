@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:89a4cf49360a1fc4c10a09e9ff56deda08e922e4"
+  },
+  "id": "gh:kdrag0n/safetynet-fix",
+  "kind": "repo",
+  "url": "https://github.com/kdrag0n/safetynet-fix",
+  "title": "safetynet-fix",
+  "why": "Magisk module that works around Play Integrity and SafetyNet attestation checks, for Android versions up to 13.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kdrag0n/safetynet-fix",
+    "sha": "89a4cf49360a1fc4c10a09e9ff56deda08e922e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/kdrag0n/safetynet-fix@89a4cf49360a1fc4c10a09e9ff56deda08e922e4/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 6362,
+    "size_mb": 2,
+    "created_at": "2021-01-13T10:02:18Z",
+    "last_commit_at": "2023-02-21T05:26:47Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2023-01-09T17:49:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-21T05:26:47Z"
+}

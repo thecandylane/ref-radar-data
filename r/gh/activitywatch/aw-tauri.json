@@ -1,0 +1,56 @@
+{
+  "id": "gh:activitywatch/aw-tauri",
+  "kind": "repo",
+  "url": "https://github.com/ActivityWatch/aw-tauri",
+  "title": "aw-tauri",
+  "why": "Tray app that starts, stops and restarts aw modules, handles autostart and rotates its logs, built on Tauri.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "hr/time-tracking"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "hr/time-tracking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ActivityWatch/aw-tauri",
+    "sha": "4bd2584a0470a0aafa03b76c2775c95b46e87256",
+    "file_url": "https://cdn.jsdelivr.net/gh/ActivityWatch/aw-tauri@4bd2584a0470a0aafa03b76c2775c95b46e87256/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MPL-2.0",
+    "stars": 72,
+    "size_mb": 3,
+    "created_at": "2023-04-11T19:28:30Z",
+    "last_commit_at": "2026-12-14T16:22:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

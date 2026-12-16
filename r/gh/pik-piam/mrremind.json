@@ -1,0 +1,56 @@
+{
+  "id": "gh:pik-piam/mrremind",
+  "kind": "repo",
+  "url": "https://github.com/pik-piam/mrremind",
+  "title": "mrremind",
+  "why": "Installs R input data for the REMIND model from the pik repository, and later updates bring the inputs to version 0.281.4.",
+  "keys": {
+    "races": [
+      "energy/system-models",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "energy/system-models",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pik-piam/mrremind",
+    "sha": "317c15e2afc67d04c6782f43a79bc348293cdeac",
+    "file_url": "https://cdn.jsdelivr.net/gh/pik-piam/mrremind@317c15e2afc67d04c6782f43a79bc348293cdeac/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "LGPL-3.0",
+    "stars": 5,
+    "size_mb": 6,
+    "created_at": "2020-04-30T14:12:55Z",
+    "last_commit_at": "2026-12-15T09:33:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

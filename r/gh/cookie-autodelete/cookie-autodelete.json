@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d9e01ba4acfeee7d49ef8edcc9a64b53d3fa568e"
+  },
+  "id": "gh:cookie-autodelete/cookie-autodelete",
+  "kind": "repo",
+  "url": "https://github.com/Cookie-AutoDelete/Cookie-AutoDelete",
+  "title": "Cookie-AutoDelete",
+  "why": "Deletes cookies once a tab closes unless the site is whitelisted or greylisted, so only trusted cookies persist.",
+  "keys": {
+    "races": [
+      "privacy/anti-tracking",
+      "web/browsers"
+    ],
+    "lanes": [
+      "privacy/anti-tracking",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Cookie-AutoDelete/Cookie-AutoDelete",
+    "sha": "d9e01ba4acfeee7d49ef8edcc9a64b53d3fa568e",
+    "file_url": "https://cdn.jsdelivr.net/gh/Cookie-AutoDelete/Cookie-AutoDelete@d9e01ba4acfeee7d49ef8edcc9a64b53d3fa568e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2026,
+    "size_mb": 7,
+    "created_at": "2017-01-13T04:51:51Z",
+    "last_commit_at": "2025-04-02T08:15:20Z",
+    "releases": 50,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v3.8.2",
+      "at": "2022-12-08T03:28:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-04-02T08:15:20Z"
+}

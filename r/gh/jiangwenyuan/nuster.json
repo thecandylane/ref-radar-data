@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:2785b4bd510a7ad57204ef23999d8dc5f57b4444"
+  },
+  "id": "gh:jiangwenyuan/nuster",
+  "kind": "repo",
+  "url": "https://github.com/jiangwenyuan/nuster",
+  "title": "nuster",
+  "why": "A HAProxy-based proxy that caches HTTP responses by rule and also serves as a RESTful key-value store with disk persistence.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jiangwenyuan/nuster",
+    "sha": "2785b4bd510a7ad57204ef23999d8dc5f57b4444",
+    "file_url": "https://cdn.jsdelivr.net/gh/jiangwenyuan/nuster@2785b4bd510a7ad57204ef23999d8dc5f57b4444/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1895,
+    "size_mb": 28,
+    "created_at": "2017-11-01T11:01:37Z",
+    "last_commit_at": "2021-12-07T14:46:05Z",
+    "releases": 71,
+    "tags": 72,
+    "archived": false,
+    "release": {
+      "tag": "v5.3.0.23",
+      "at": "2020-12-19T15:14:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-12-07T14:46:05Z"
+}

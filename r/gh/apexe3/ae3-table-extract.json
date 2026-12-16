@@ -1,0 +1,70 @@
+{
+  "id": "gh:apexe3/ae3-table-extract",
+  "kind": "repo",
+  "url": "https://github.com/apexe3/ae3-table-extract",
+  "title": "ae3-table-extract",
+  "why": "Pulls tables out of PDFs and page images as markdown, CSV or HTML, and also serves them through an MCP server for agents.",
+  "keys": {
+    "races": [
+      "business-apps/document-management",
+      "agents/tools"
+    ],
+    "lanes": [
+      "business-apps/document-management",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apexe3/ae3-table-extract",
+    "sha": "fd42b9055058cdbbb6ca2a24020e7d0e46b551a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/apexe3/ae3-table-extract@fd42b9055058cdbbb6ca2a24020e7d0e46b551a9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "size_mb": 6,
+    "created_at": "2026-11-02T22:40:14Z",
+    "last_commit_at": "2026-11-05T15:41:53Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.22892",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:thinkmill/manypkg",
+  "kind": "repo",
+  "url": "https://github.com/Thinkmill/manypkg",
+  "title": "manypkg",
+  "why": "Checks package.json files across a monorepo for mismatched versions and wrong dependency fields, and fixes many with manypkg fix.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": [
+      "dev-tools/build/monorepo-tools"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Thinkmill/manypkg",
+    "sha": "97e2ab9bc64e45af099f63f25c515f3792738cfb",
+    "file_url": "https://cdn.jsdelivr.net/gh/Thinkmill/manypkg@97e2ab9bc64e45af099f63f25c515f3792738cfb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1044,
+    "size_mb": 1,
+    "created_at": "2019-08-10T22:35:22Z",
+    "last_commit_at": "2026-06-10T07:40:01Z",
+    "releases": 73,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "@manypkg/cli@0.25.1",
+      "at": "2025-08-28T16:53:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-10T07:40:01Z"
+}

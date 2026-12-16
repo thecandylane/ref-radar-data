@@ -1,0 +1,66 @@
+{
+  "id": "gh:linyqh/narratoai",
+  "kind": "repo",
+  "url": "https://github.com/linyqh/NarratoAI",
+  "title": "NarratoAI",
+  "why": "Runs a Chinese-language video narration pipeline: an LLM writes the script, then the tool clips the footage and adds voiceover and subtitles in one pass.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/skills",
+      "media/speech"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/skills",
+      "media/speech"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/linyqh/NarratoAI",
+    "sha": "29a11b6cdf61b69ba90321fc5babc160e0ca2657",
+    "file_url": "https://cdn.jsdelivr.net/gh/linyqh/NarratoAI@29a11b6cdf61b69ba90321fc5babc160e0ca2657/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 12117,
+    "size_mb": 11,
+    "created_at": "2024-08-12T13:29:01Z",
+    "last_commit_at": "2026-10-24T17:22:03Z",
+    "releases": 31,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.7",
+      "at": "2026-07-17T20:27:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-24T17:22:03Z"
+}

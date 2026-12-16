@@ -1,0 +1,63 @@
+{
+  "id": "gh:shundhammer/qdirstat",
+  "kind": "repo",
+  "url": "https://github.com/shundhammer/qdirstat",
+  "title": "qdirstat",
+  "why": "Reads a directory tree into a size tree, then finds oldest, newest and sparse files and runs cleanup commands on them.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "data/storage"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/shundhammer/qdirstat",
+    "sha": "18f88afecb9b8fa0c42a147b4647ce0860096cab",
+    "file_url": "https://cdn.jsdelivr.net/gh/shundhammer/qdirstat@18f88afecb9b8fa0c42a147b4647ce0860096cab/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 2688,
+    "size_mb": 30,
+    "created_at": "2015-11-28T12:56:05Z",
+    "last_commit_at": "2026-12-10T23:03:25Z",
+    "releases": 19,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "2.0.1",
+      "at": "2026-11-22T20:40:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:pypsa/powerplantmatching",
+  "kind": "repo",
+  "url": "https://github.com/PyPSA/powerplantmatching",
+  "title": "powerplantmatching",
+  "why": "Matches power plant records across many open datasets, then cleans and aggregates units into one table for network models.",
+  "keys": {
+    "races": [
+      "energy/grid-data",
+      "energy/system-models"
+    ],
+    "lanes": [
+      "energy/grid-data",
+      "energy/system-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PyPSA/powerplantmatching",
+    "sha": "b56b4311d2ac76d5c6e93000687f917d7549e6d5",
+    "file_url": "https://cdn.jsdelivr.net/gh/PyPSA/powerplantmatching@b56b4311d2ac76d5c6e93000687f917d7549e6d5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 238,
+    "size_mb": 94,
+    "created_at": "2016-08-15T16:36:25Z",
+    "last_commit_at": "2026-12-11T08:13:55Z",
+    "releases": 34,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.1",
+      "at": "2026-10-07T16:42:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

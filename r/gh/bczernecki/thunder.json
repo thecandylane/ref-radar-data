@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c93a34e9cb85a95401b136a1128205349b5ee63d"
+  },
+  "id": "gh:bczernecki/thunder",
+  "kind": "repo",
+  "url": "https://github.com/bczernecki/thundeR",
+  "title": "bczernecki/thundeR",
+  "why": "Computes over 200 thermodynamic and kinematic parameters from a rawinsonde profile in under 0.02s, with Skew-T plots for severe storms.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bczernecki/thundeR",
+    "sha": "c93a34e9cb85a95401b136a1128205349b5ee63d",
+    "file_url": "https://cdn.jsdelivr.net/gh/bczernecki/thundeR@c93a34e9cb85a95401b136a1128205349b5ee63d/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "MIT",
+    "stars": 55,
+    "size_mb": 47,
+    "created_at": "2021-02-07T10:51:33Z",
+    "last_commit_at": "2025-06-05T20:56:58Z",
+    "releases": 9,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.4",
+      "at": "2025-03-20T19:34:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-06-05T20:56:58Z"
+}

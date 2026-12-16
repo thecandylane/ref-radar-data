@@ -1,0 +1,93 @@
+{
+  "id": "gh:paddlepaddle/paddlespeech",
+  "kind": "repo",
+  "url": "https://github.com/PaddlePaddle/PaddleSpeech",
+  "title": "PaddleSpeech",
+  "why": "Covers recognition, synthesis and punctuation restoration in one PaddlePaddle toolkit, with a rule-based Chinese text frontend for TTS.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech",
+      "media/speech/voice-cloning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PaddlePaddle/PaddleSpeech",
+    "sha": "6b25a400008d393f9c3af837b3c692b17f29ee1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/PaddlePaddle/PaddleSpeech@6b25a400008d393f9c3af837b3c692b17f29ee1a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 12701,
+    "size_mb": 71,
+    "created_at": "2017-11-14T12:36:30Z",
+    "last_commit_at": "2026-06-12T09:15:14Z",
+    "releases": 17,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "r1.5.0",
+      "at": "2025-03-05T07:11:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-06-12T09:15:14Z",
+  "papers": [
+    {
+      "id": "arxiv:2211.03545",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2205.12007",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1907.04448",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1512.02595",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1412.5567",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

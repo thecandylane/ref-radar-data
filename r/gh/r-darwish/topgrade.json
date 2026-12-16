@@ -1,0 +1,58 @@
+{
+  "id": "gh:r-darwish/topgrade",
+  "kind": "repo",
+  "url": "https://github.com/r-darwish/topgrade",
+  "title": "topgrade",
+  "why": "Detects the package managers on your machine and runs their upgrade commands in one go, with a remote mode that runs over ssh.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/r-darwish/topgrade",
+    "sha": "cc7e607a1ab8389a2cc8ab63d442cdeda8b8f0ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/r-darwish/topgrade@cc7e607a1ab8389a2cc8ab63d442cdeda8b8f0ff/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 3300,
+    "size_mb": 3,
+    "created_at": "2018-05-29T20:48:02Z",
+    "last_commit_at": "2022-10-12T12:04:30Z",
+    "releases": 133,
+    "tags": 135,
+    "archived": true,
+    "release": {
+      "tag": "v9.0.1",
+      "at": "2022-05-28T16:43:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2022-10-12T12:04:30Z"
+}

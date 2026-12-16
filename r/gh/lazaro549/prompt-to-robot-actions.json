@@ -1,0 +1,62 @@
+{
+  "id": "gh:lazaro549/prompt-to-robot-actions",
+  "kind": "repo",
+  "url": "https://github.com/Lazaro549/prompt-to-robot-actions",
+  "title": "prompt-to-robot-actions",
+  "why": "Turns a text instruction into pick, place and move steps, then runs them on Gazebo, MoveIt or a mock simulator with recovery.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lazaro549/prompt-to-robot-actions",
+    "sha": "0935de288f97c086946bbbbeb816d463f7d9ebd0",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lazaro549/prompt-to-robot-actions@0935de288f97c086946bbbbeb816d463f7d9ebd0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 1,
+    "created_at": "2026-11-16T01:50:40Z",
+    "last_commit_at": "2026-11-22T06:39:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

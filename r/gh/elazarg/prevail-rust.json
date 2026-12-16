@@ -1,0 +1,65 @@
+{
+  "id": "gh:elazarg/prevail-rust",
+  "kind": "repo",
+  "url": "https://github.com/elazarg/prevail-rust",
+  "title": "prevail-rust",
+  "why": "Reads eBPF programs from ELF object files, runs a fixpoint analysis over their control-flow graph and pinpoints the first error.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "systems/os"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "systems/os"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elazarg/prevail-rust",
+    "sha": "b795e225b1eef19b859678fd959e71d3882c3b1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/elazarg/prevail-rust@b795e225b1eef19b859678fd959e71d3882c3b1a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 5,
+    "size_mb": 1,
+    "created_at": "2026-02-12T20:22:54Z",
+    "last_commit_at": "2026-09-30T09:36:39Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.6",
+      "at": "2026-08-03T00:27:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:79bd893d2e756e0891552c8c4787173aaf4eacfd"
+  },
+  "id": "gh:hmbsbige/shadowsocksr-android",
+  "kind": "repo",
+  "url": "https://github.com/HMBSbige/ShadowsocksR-Android",
+  "title": "ShadowsocksR-Android",
+  "why": "Archived after its last commit in September 2024, so it serves as a reading reference for an older Android proxy client.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HMBSbige/ShadowsocksR-Android",
+    "sha": "79bd893d2e756e0891552c8c4787173aaf4eacfd",
+    "file_url": "https://cdn.jsdelivr.net/gh/HMBSbige/ShadowsocksR-Android@79bd893d2e756e0891552c8c4787173aaf4eacfd/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "Apache-2.0",
+    "stars": 1814,
+    "size_mb": 53,
+    "created_at": "2018-04-19T04:05:27Z",
+    "last_commit_at": "2024-09-15T04:28:14Z",
+    "releases": 8,
+    "tags": 120,
+    "archived": true,
+    "release": {
+      "tag": "3.8.3",
+      "at": "2023-03-24T10:27:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-09-15T04:28:14Z"
+}

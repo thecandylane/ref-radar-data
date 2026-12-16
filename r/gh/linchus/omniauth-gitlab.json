@@ -1,0 +1,60 @@
+{
+  "id": "gh:linchus/omniauth-gitlab",
+  "kind": "repo",
+  "url": "https://github.com/linchus/omniauth-gitlab",
+  "title": "omniauth-gitlab",
+  "why": "Plugs GitLab OAuth2 sign-in into OmniAuth, with custom scopes and a site option that points at your own GitLab service.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/linchus/omniauth-gitlab",
+    "sha": "413c9f5109379479d3fd781e21641cfe50223954",
+    "file_url": "https://cdn.jsdelivr.net/gh/linchus/omniauth-gitlab@413c9f5109379479d3fd781e21641cfe50223954/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 51,
+    "size_mb": 0,
+    "created_at": "2013-03-06T09:12:10Z",
+    "last_commit_at": "2026-11-22T15:01:58Z",
+    "releases": 0,
+    "tags": 16,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

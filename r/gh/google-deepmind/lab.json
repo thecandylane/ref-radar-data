@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b1db91af5b4d2f3a24466f4632a3e5e1b0829cca"
+  },
+  "id": "gh:google-deepmind/lab",
+  "kind": "repo",
+  "url": "https://github.com/google-deepmind/lab",
+  "title": "lab",
+  "why": "Quake III based 3D maze and puzzle tasks where a learning agent gets observations each step, with Python and Lua hooks to define new levels.",
+  "keys": {
+    "races": [
+      "agents/optimization"
+    ],
+    "lanes": [
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google-deepmind/lab",
+    "sha": "b1db91af5b4d2f3a24466f4632a3e5e1b0829cca",
+    "file_url": "https://raw.githubusercontent.com/google-deepmind/lab/b1db91af5b4d2f3a24466f4632a3e5e1b0829cca/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 7391,
+    "size_mb": 449,
+    "created_at": "2016-11-30T13:41:26Z",
+    "last_commit_at": "2023-01-04T15:19:06Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "release-2020-12-07",
+      "at": "2020-12-07T11:26:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-01-04T15:19:06Z",
+  "papers": [
+    {
+      "id": "arxiv:1612.03801",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

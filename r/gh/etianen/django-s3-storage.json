@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:53af304502b8575390bf1b170437afe75ae79645"
+  },
+  "id": "gh:etianen/django-s3-storage",
+  "kind": "repo",
+  "url": "https://github.com/etianen/django-s3-storage",
+  "title": "django-s3-storage",
+  "why": "Stores Django uploads and static files in S3 with per-setting control over URLs, encryption, caching and file overwrites.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/etianen/django-s3-storage",
+    "sha": "53af304502b8575390bf1b170437afe75ae79645",
+    "file_url": "https://cdn.jsdelivr.net/gh/etianen/django-s3-storage@53af304502b8575390bf1b170437afe75ae79645/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 435,
+    "size_mb": 0,
+    "created_at": "2015-01-15T16:12:05Z",
+    "last_commit_at": "2024-09-08T11:49:35Z",
+    "releases": 9,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "0.15.0",
+      "at": "2023-11-04T15:50:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-09-08T11:49:35Z"
+}

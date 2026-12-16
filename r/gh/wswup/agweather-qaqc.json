@@ -1,0 +1,60 @@
+{
+  "id": "gh:wswup/agweather-qaqc",
+  "kind": "repo",
+  "url": "https://github.com/WSWUP/agweather-qaqc",
+  "title": "agweather-qaqc",
+  "why": "Command-line QAQC for daily weather station data, with plots before and after processing and reference ET by the ASCE equation.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/WSWUP/agweather-qaqc",
+    "sha": "d5d823c57833d5578cfa5b526a59baec208af411",
+    "file_url": "https://cdn.jsdelivr.net/gh/WSWUP/agweather-qaqc@d5d823c57833d5578cfa5b526a59baec208af411/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 25,
+    "size_mb": 18,
+    "created_at": "2018-06-22T16:28:16Z",
+    "last_commit_at": "2026-03-16T18:42:11Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.4",
+      "at": "2024-05-06T19:22:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-16T18:42:11Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:geospatialresearch/digital-twins",
+  "kind": "repo",
+  "url": "https://github.com/GeospatialResearch/Digital-Twins",
+  "title": "Digital-Twins",
+  "why": "Pulls geospatial layers from web APIs into a database, then publishes them as map layers for a flood model twin.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GeospatialResearch/Digital-Twins",
+    "sha": "4a216833696bbd909b08352cee21e70cf4e52aab",
+    "file_url": "https://cdn.jsdelivr.net/gh/GeospatialResearch/Digital-Twins@4a216833696bbd909b08352cee21e70cf4e52aab/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 28,
+    "size_mb": 33,
+    "created_at": "2021-07-14T04:16:57Z",
+    "last_commit_at": "2026-11-23T22:50:55Z",
+    "releases": 7,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.0",
+      "at": "2026-04-08T01:52:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

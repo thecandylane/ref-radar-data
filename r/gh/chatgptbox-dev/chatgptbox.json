@@ -1,0 +1,65 @@
+{
+  "id": "gh:chatgptbox-dev/chatgptbox",
+  "kind": "repo",
+  "url": "https://github.com/ChatGPTBox-dev/chatGPTBox",
+  "title": "chatGPTBox",
+  "why": "Summarizes any page from the right-click menu and points the chat at a Custom Model such as Ollama.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/embedded-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ChatGPTBox-dev/chatGPTBox",
+    "sha": "5ab1f9fe64b3dc5f2ccafe0cdda46ebeb72cf236",
+    "file_url": "https://cdn.jsdelivr.net/gh/ChatGPTBox-dev/chatGPTBox@5ab1f9fe64b3dc5f2ccafe0cdda46ebeb72cf236/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 10798,
+    "size_mb": 6,
+    "created_at": "2023-03-15T08:16:17Z",
+    "last_commit_at": "2026-12-14T14:51:20Z",
+    "releases": 65,
+    "tags": 66,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.2",
+      "at": "2026-11-01T05:53:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

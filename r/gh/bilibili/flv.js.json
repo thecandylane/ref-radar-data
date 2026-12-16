@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:42343088f22619cf014a057b3878fe3d320016a6"
+  },
+  "id": "gh:bilibili/flv.js",
+  "kind": "repo",
+  "url": "https://github.com/bilibili/flv.js",
+  "title": "flv.js",
+  "why": "Plays FLV streams in an HTML5 video element by transmuxing them to fragmented MP4 through Media Source Extensions, no Flash.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bilibili/flv.js",
+    "sha": "42343088f22619cf014a057b3878fe3d320016a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/bilibili/flv.js@42343088f22619cf014a057b3878fe3d320016a6/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 23168,
+    "size_mb": 2,
+    "created_at": "2016-05-12T08:34:31Z",
+    "last_commit_at": "2021-09-13T02:28:53Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.2",
+      "at": "2021-09-13T02:32:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2021-09-13T02:28:53Z"
+}

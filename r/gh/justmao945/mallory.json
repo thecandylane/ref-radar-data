@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:acabe6b26e52940fda9989a7c7e2a303a8f21c9c"
+  },
+  "id": "gh:justmao945/mallory",
+  "kind": "repo",
+  "url": "https://github.com/justmao945/mallory",
+  "title": "mallory",
+  "why": "Local HTTP proxy that sends traffic through an SSH server, routing only the domains on your blocked list via the tunnel.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/justmao945/mallory",
+    "sha": "acabe6b26e52940fda9989a7c7e2a303a8f21c9c",
+    "file_url": "https://cdn.jsdelivr.net/gh/justmao945/mallory@acabe6b26e52940fda9989a7c7e2a303a8f21c9c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 323,
+    "size_mb": 0,
+    "created_at": "2014-04-11T17:46:16Z",
+    "last_commit_at": "2023-12-20T08:23:00Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-12-20T08:23:00Z"
+}

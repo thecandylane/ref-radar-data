@@ -1,0 +1,68 @@
+{
+  "id": "gh:projectcontour/gimbal",
+  "kind": "repo",
+  "url": "https://github.com/projectcontour/gimbal",
+  "title": "gimbal",
+  "why": "Archived Envoy-based ingress tier that routed traffic into several Kubernetes and OpenStack clusters from one control point.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/projectcontour/gimbal",
+    "sha": "ef38cee8a9c6da2f9176fd63a25fd8a1660aa3ba",
+    "file_url": "https://cdn.jsdelivr.net/gh/projectcontour/gimbal@ef38cee8a9c6da2f9176fd63a25fd8a1660aa3ba/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 649,
+    "size_mb": 30,
+    "created_at": "2018-03-23T14:51:50Z",
+    "last_commit_at": "2023-02-27T23:55:42Z",
+    "releases": 7,
+    "tags": 9,
+    "archived": true,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2018-12-09T01:47:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-02-27T23:55:42Z"
+}

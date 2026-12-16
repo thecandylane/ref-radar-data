@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bd15f5d44042e84fa6a04fcb0f1d176fc804397f"
+  },
+  "id": "gh:kevinburke/ssh_config",
+  "kind": "repo",
+  "url": "https://github.com/kevinburke/ssh_config",
+  "title": "ssh_config",
+  "why": "Parses ssh_config files in Go and keeps comments intact, so a program can read or rewrite Host entries and write them back.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kevinburke/ssh_config",
+    "sha": "bd15f5d44042e84fa6a04fcb0f1d176fc804397f",
+    "file_url": "https://cdn.jsdelivr.net/gh/kevinburke/ssh_config@bd15f5d44042e84fa6a04fcb0f1d176fc804397f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 480,
+    "size_mb": 0,
+    "created_at": "2017-04-17T18:06:25Z",
+    "last_commit_at": "2026-05-04T16:40:09Z",
+    "releases": 0,
+    "tags": 14,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-05-04T16:40:09Z"
+}

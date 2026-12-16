@@ -1,0 +1,60 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4b85809fac44d157d7796234321e82920e8507ce"
+  },
+  "id": "gh:jensdebruijn/global-flood-monitor",
+  "kind": "repo",
+  "url": "https://github.com/jensdebruijn/Global-Flood-Monitor",
+  "title": "Global-Flood-Monitor",
+  "why": "Detects flood events from Twitter in 176 countries and stores them in PostGIS, so you can query historic and real-time flood records.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jensdebruijn/Global-Flood-Monitor",
+    "sha": "4b85809fac44d157d7796234321e82920e8507ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/jensdebruijn/Global-Flood-Monitor@4b85809fac44d157d7796234321e82920e8507ce/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 30,
+    "size_mb": 29,
+    "created_at": "2019-12-09T09:03:56Z",
+    "last_commit_at": "2023-06-22T07:23:26Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-06-22T07:23:26Z"
+}

@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1a2728341f02a58dd1989c303dd3158dec23f037"
+  },
+  "id": "gh:earthsystemdiagnostics/sedproxy",
+  "kind": "repo",
+  "url": "https://github.com/EarthSystemDiagnostics/sedproxy",
+  "title": "sedproxy",
+  "why": "Simulates how sediment cores record a climate signal, applying accumulation rate and seasonality to turn a climate series into proxy records.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EarthSystemDiagnostics/sedproxy",
+    "sha": "1a2728341f02a58dd1989c303dd3158dec23f037",
+    "file_url": "https://cdn.jsdelivr.net/gh/EarthSystemDiagnostics/sedproxy@1a2728341f02a58dd1989c303dd3158dec23f037/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "size_mb": 51,
+    "created_at": "2018-11-23T11:13:05Z",
+    "last_commit_at": "2025-06-15T17:31:51Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.5",
+      "at": "2023-02-26T16:55:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2025-06-15T17:31:51Z"
+}

@@ -1,0 +1,100 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:64801f1b3b367b3611cc27a3d45cc22870a36fb3"
+  },
+  "id": "gh:google-research/vision_transformer",
+  "kind": "repo",
+  "url": "https://github.com/google-research/vision_transformer",
+  "title": "vision_transformer",
+  "why": "Fine-tunes released ViT and MLP-Mixer checkpoints in JAX and Flax on your own image datasets, with a config for each model.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training",
+      "ml/open-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google-research/vision_transformer",
+    "sha": "64801f1b3b367b3611cc27a3d45cc22870a36fb3",
+    "file_url": "https://cdn.jsdelivr.net/gh/google-research/vision_transformer@64801f1b3b367b3611cc27a3d45cc22870a36fb3/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "stars": 12794,
+    "size_mb": 140,
+    "created_at": "2020-10-21T12:35:02Z",
+    "last_commit_at": "2026-08-01T21:36:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-08-01T21:36:09Z",
+  "papers": [
+    {
+      "id": "arxiv:2203.08065",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2111.07991",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2106.10270",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2106.01548",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2105.01601",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2010.11929",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

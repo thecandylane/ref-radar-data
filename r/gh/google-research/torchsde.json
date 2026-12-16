@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:eb3a00e31cbd56176270066ed2f62c394cf6acb7"
+  },
+  "id": "gh:google-research/torchsde",
+  "kind": "repo",
+  "url": "https://github.com/google-research/torchsde",
+  "title": "torchsde",
+  "why": "Solves stochastic differential equations on GPU and backpropagates through the solver, so you can fit SDE models in PyTorch.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google-research/torchsde",
+    "sha": "eb3a00e31cbd56176270066ed2f62c394cf6acb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/google-research/torchsde@eb3a00e31cbd56176270066ed2f62c394cf6acb7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1726,
+    "size_mb": 4,
+    "created_at": "2020-07-06T23:13:11Z",
+    "last_commit_at": "2024-12-30T10:52:51Z",
+    "releases": 5,
+    "tags": 7,
+    "archived": true,
+    "release": {
+      "tag": "v0.2.6",
+      "at": "2023-09-26T22:07:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2024-12-30T10:52:51Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:tamasfe/taplo",
+  "kind": "repo",
+  "url": "https://github.com/tamasfe/taplo",
+  "title": "taplo",
+  "why": "A Rust TOML toolkit for parsing and formatting, where TOML 1.0.0 decoding lacks an official compliance test suite yet.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "data/serialization",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tamasfe/taplo",
+    "sha": "08f343be02ce1b20296470396a42f0fa47820449",
+    "file_url": "https://cdn.jsdelivr.net/gh/tamasfe/taplo@08f343be02ce1b20296470396a42f0fa47820449/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2448,
+    "size_mb": 23,
+    "created_at": "2020-05-23T12:18:19Z",
+    "last_commit_at": "2026-07-28T10:01:40Z",
+    "releases": 20,
+    "tags": 226,
+    "archived": false,
+    "release": {
+      "tag": "0.10.0",
+      "at": "2025-05-23T04:06:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-07-28T10:01:40Z"
+}
