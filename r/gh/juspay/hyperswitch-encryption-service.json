@@ -1,0 +1,63 @@
+{
+  "id": "gh:juspay/hyperswitch-encryption-service",
+  "kind": "repo",
+  "url": "https://github.com/juspay/hyperswitch-encryption-service",
+  "title": "hyperswitch-encryption-service",
+  "why": "Encrypts and decrypts payloads with data keys wrapped by AWS, GCP, OCI or Vault key managers, with key rotation.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juspay/hyperswitch-encryption-service",
+    "sha": "ded0e4335a3511136eab84acc9aa8aa95ef2b861",
+    "file_url": "https://cdn.jsdelivr.net/gh/juspay/hyperswitch-encryption-service@ded0e4335a3511136eab84acc9aa8aa95ef2b861/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 30,
+    "size_mb": 1,
+    "created_at": "2024-06-06T09:22:10Z",
+    "last_commit_at": "2026-11-25T10:08:40Z",
+    "releases": 11,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.14",
+      "at": "2026-08-17T12:09:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

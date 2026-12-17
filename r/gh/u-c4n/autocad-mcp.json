@@ -1,0 +1,62 @@
+{
+  "id": "gh:u-c4n/autocad-mcp",
+  "kind": "repo",
+  "url": "https://github.com/U-C4N/Autocad-MCP",
+  "title": "Autocad-MCP",
+  "why": "Lets an agent drive AutoCAD over MCP, with a policy layer that can refuse commands and paths, plus atomic DXF writes.",
+  "keys": {
+    "races": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "lanes": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/text-to-cad"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/U-C4N/Autocad-MCP",
+    "sha": "fb2d517ed0442b3d44b3c8fe7dd6cfcc7c915896",
+    "file_url": "https://cdn.jsdelivr.net/gh/U-C4N/Autocad-MCP@fb2d517ed0442b3d44b3c8fe7dd6cfcc7c915896/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 597,
+    "size_mb": 8,
+    "created_at": "2026-04-27T09:22:46Z",
+    "last_commit_at": "2026-12-11T12:53:12Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.1",
+      "at": "2026-12-11T13:06:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gh:jupyterhub/systemdspawner",
+  "kind": "repo",
+  "url": "https://github.com/jupyterhub/systemdspawner",
+  "title": "systemdspawner",
+  "why": "Turns each JupyterHub user server into a transient systemd service, writing an environment file and checking its state on poll.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterhub/systemdspawner",
+    "sha": "4b0a447b5994a64ad2c1d957f42b04cde9acd91c",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterhub/systemdspawner@4b0a447b5994a64ad2c1d957f42b04cde9acd91c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 101,
+    "size_mb": 0,
+    "created_at": "2016-09-06T07:20:44Z",
+    "last_commit_at": "2026-11-08T13:01:50Z",
+    "releases": 0,
+    "tags": 15,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

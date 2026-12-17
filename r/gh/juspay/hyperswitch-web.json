@@ -1,0 +1,63 @@
+{
+  "id": "gh:juspay/hyperswitch-web",
+  "kind": "repo",
+  "url": "https://github.com/juspay/hyperswitch-web",
+  "title": "hyperswitch-web",
+  "why": "Hosted checkout and payment widgets for the browser, tested by a Playwright suite that replays recorded API calls through a hermetic engine.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "finance/payments",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juspay/hyperswitch-web",
+    "sha": "3d460b3ea7db6b1a0fbdf28b60b6870ce4ba15aa",
+    "file_url": "https://cdn.jsdelivr.net/gh/juspay/hyperswitch-web@3d460b3ea7db6b1a0fbdf28b60b6870ce4ba15aa/{path}"
+  },
+  "facts": {
+    "lang": "ReScript",
+    "license": "Apache-2.0",
+    "stars": 140,
+    "size_mb": 14,
+    "created_at": "2023-11-02T11:42:10Z",
+    "last_commit_at": "2026-12-16T10:39:57Z",
+    "releases": 21,
+    "tags": 1049,
+    "archived": false,
+    "release": {
+      "tag": "v0.136.0",
+      "at": "2026-11-24T13:51:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

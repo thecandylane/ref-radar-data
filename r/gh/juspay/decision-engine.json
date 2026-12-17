@@ -1,0 +1,65 @@
+{
+  "id": "gh:juspay/decision-engine",
+  "kind": "repo",
+  "url": "https://github.com/juspay/decision-engine",
+  "title": "decision-engine",
+  "why": "Chooses a gateway connector per request from routing config, with a dashboard for connector fees and volume commitments.",
+  "keys": {
+    "races": [
+      "finance/payments"
+    ],
+    "lanes": [
+      "finance/payments"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juspay/decision-engine",
+    "sha": "075fdbc43b744f080fd3a6f20702159b9ab79666",
+    "file_url": "https://cdn.jsdelivr.net/gh/juspay/decision-engine@075fdbc43b744f080fd3a6f20702159b9ab79666/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 140,
+    "size_mb": 19,
+    "created_at": "2025-03-24T12:34:52Z",
+    "last_commit_at": "2026-12-16T08:23:12Z",
+    "releases": 214,
+    "tags": 247,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.37",
+      "at": "2026-10-05T04:34:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gh:b-data/jupyterlab-mojo-docker-stack",
+  "kind": "repo",
+  "url": "https://github.com/b-data/jupyterlab-mojo-docker-stack",
+  "title": "jupyterlab-mojo-docker-stack",
+  "why": "Adds Mojo to a JupyterLab Docker image, with a start script and Jupyter server config that prepare the notebook user.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/b-data/jupyterlab-mojo-docker-stack",
+    "sha": "6d0f8a0e4f7b7d20a6259e558987f448a5e1d1ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/b-data/jupyterlab-mojo-docker-stack@6d0f8a0e4f7b7d20a6259e558987f448a5e1d1ee/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "size_mb": 11,
+    "created_at": "2024-05-08T19:52:05Z",
+    "last_commit_at": "2026-12-10T19:40:16Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

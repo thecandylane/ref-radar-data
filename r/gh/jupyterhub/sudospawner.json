@@ -1,0 +1,54 @@
+{
+  "id": "gh:jupyterhub/sudospawner",
+  "kind": "repo",
+  "url": "https://github.com/jupyterhub/sudospawner",
+  "title": "sudospawner",
+  "why": "Runs each user's notebook server under their own system account through sudo, relaying stderr and kill requests.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterhub/sudospawner",
+    "sha": "a27a067b76d56c610ce28327ef2b2c7fb13aac5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterhub/sudospawner@a27a067b76d56c610ce28327ef2b2c7fb13aac5b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 52,
+    "size_mb": 0,
+    "created_at": "2014-11-24T23:21:36Z",
+    "last_commit_at": "2026-12-04T16:33:30Z",
+    "releases": 0,
+    "tags": 9,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

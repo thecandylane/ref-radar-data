@@ -1,0 +1,68 @@
+{
+  "id": "gh:aandrew-me/tgpt",
+  "kind": "repo",
+  "url": "https://github.com/aandrew-me/tgpt",
+  "title": "tgpt",
+  "why": "Chats with many model providers from the terminal, with MCP tool servers, saved sessions and search, all from one Go program.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps",
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps",
+      "agents/clients",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients",
+      "llm-infra/gateways/free-providers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aandrew-me/tgpt",
+    "sha": "ae6f47a7d2507081b701adde7bd60ee70621e2bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/aandrew-me/tgpt@ae6f47a7d2507081b701adde7bd60ee70621e2bd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 3313,
+    "size_mb": 4,
+    "created_at": "2023-04-17T14:11:25Z",
+    "last_commit_at": "2026-12-15T16:54:09Z",
+    "releases": 89,
+    "tags": 94,
+    "archived": false,
+    "release": {
+      "tag": "v2.17.0",
+      "at": "2026-12-06T18:40:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

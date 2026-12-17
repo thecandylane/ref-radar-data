@@ -1,0 +1,56 @@
+{
+  "id": "gh:jupyterhub/kerberosauthenticator",
+  "kind": "repo",
+  "url": "https://github.com/jupyterhub/kerberosauthenticator",
+  "title": "kerberosauthenticator",
+  "why": "Checks JupyterHub users against Kerberos through pykerberos, with a login handler that raises auth required until the user is authenticated.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterhub/kerberosauthenticator",
+    "sha": "df0ae81d802f34466293fcffc16c5232153865b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterhub/kerberosauthenticator@df0ae81d802f34466293fcffc16c5232153865b4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 12,
+    "size_mb": 0,
+    "created_at": "2019-04-17T18:01:36Z",
+    "last_commit_at": "2026-12-01T10:46:15Z",
+    "releases": 0,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

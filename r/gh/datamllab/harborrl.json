@@ -1,0 +1,58 @@
+{
+  "id": "gh:datamllab/harborrl",
+  "kind": "repo",
+  "url": "https://github.com/datamllab/HarborRL",
+  "title": "HarborRL",
+  "why": "Trains models from agent rollouts using GRPO and sampled distillation, gated by a consistency check on the serving backend.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/datamllab/HarborRL",
+    "sha": "cb2dd8c997ff3af9c9f6e8cecd70f734468a910c",
+    "file_url": "https://cdn.jsdelivr.net/gh/datamllab/HarborRL@cb2dd8c997ff3af9c9f6e8cecd70f734468a910c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 518,
+    "size_mb": 3,
+    "created_at": "2026-10-12T14:40:53Z",
+    "last_commit_at": "2026-12-10T09:45:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:microsoft/autogenesis",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/AutoGenesis",
+  "title": "AutoGenesis",
+  "why": "Generates behave scenarios from feature files in VS Code, caching step matches and Python step definitions between edits.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/AutoGenesis",
+    "sha": "26d5ad42a7c1eb2274278425ac36a36de7102dba",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/AutoGenesis@26d5ad42a7c1eb2274278425ac36a36de7102dba/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 141,
+    "size_mb": 1,
+    "created_at": "2026-03-04T03:46:26Z",
+    "last_commit_at": "2026-10-28T03:50:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

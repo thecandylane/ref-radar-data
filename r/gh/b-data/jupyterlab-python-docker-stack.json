@@ -1,0 +1,54 @@
+{
+  "id": "gh:b-data/jupyterlab-python-docker-stack",
+  "kind": "repo",
+  "url": "https://github.com/b-data/jupyterlab-python-docker-stack",
+  "title": "jupyterlab-python-docker-stack",
+  "why": "Builds a JupyterLab Docker image for Python, with a Jupyter server config and a start script that prepares the user group.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/b-data/jupyterlab-python-docker-stack",
+    "sha": "d1a02805e771f5cf13d6123fba10ff99536cfa2c",
+    "file_url": "https://cdn.jsdelivr.net/gh/b-data/jupyterlab-python-docker-stack@d1a02805e771f5cf13d6123fba10ff99536cfa2c/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "NOASSERTION",
+    "stars": 41,
+    "size_mb": 19,
+    "created_at": "2022-09-09T13:31:28Z",
+    "last_commit_at": "2026-12-10T19:37:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

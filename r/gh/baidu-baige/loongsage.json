@@ -1,0 +1,61 @@
+{
+  "id": "gh:baidu-baige/loongsage",
+  "kind": "repo",
+  "url": "https://github.com/baidu-baige/LoongSage",
+  "title": "LoongSage",
+  "why": "Async agent rollouts feeding grpo, gspo and ppo losses, plus scripts that dequantize fp8 and fp4 checkpoints to bf16.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "ml/training",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/baidu-baige/LoongSage",
+    "sha": "303e5e753bac2fb7f9afdc72a76769c3a6c13cb3",
+    "file_url": "https://cdn.jsdelivr.net/gh/baidu-baige/LoongSage@303e5e753bac2fb7f9afdc72a76769c3a6c13cb3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1980,
+    "size_mb": 73,
+    "created_at": "2026-08-28T07:22:30Z",
+    "last_commit_at": "2026-12-16T08:14:49Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2026-11-24T22:19:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

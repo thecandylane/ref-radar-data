@@ -1,0 +1,59 @@
+{
+  "id": "gh:oftalmos-org/transducin",
+  "kind": "repo",
+  "url": "https://github.com/oftalmos-org/transducin",
+  "title": "transducin",
+  "why": "Reprocesses OCT eye scans in Orthanc, extracting layer thickness maps and rebuilding DICOM studies from device exports.",
+  "keys": {
+    "races": [
+      "medicine/medical-imaging",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "medicine/medical-imaging",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oftalmos-org/transducin",
+    "sha": "02c9bcc3c774268e119d102021c1c971251b8e92",
+    "file_url": "https://cdn.jsdelivr.net/gh/oftalmos-org/transducin@02c9bcc3c774268e119d102021c1c971251b8e92/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 113,
+    "created_at": "2026-11-17T04:01:02Z",
+    "last_commit_at": "2026-11-21T18:40:16Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-11-17T04:05:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

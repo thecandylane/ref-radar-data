@@ -1,0 +1,59 @@
+{
+  "id": "gh:membaseai/membase",
+  "kind": "repo",
+  "url": "https://github.com/membaseai/membase",
+  "title": "membase",
+  "why": "Gives agents long-term memory with search, save and profile tools, reachable through MCP or a local backend.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/membaseai/membase",
+    "sha": "3832d98f01e4b757b95677a710438c559036d754",
+    "file_url": "https://cdn.jsdelivr.net/gh/membaseai/membase@3832d98f01e4b757b95677a710438c559036d754/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 222,
+    "size_mb": 12,
+    "created_at": "2025-03-31T03:54:26Z",
+    "last_commit_at": "2026-12-09T09:39:21Z",
+    "releases": 0,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

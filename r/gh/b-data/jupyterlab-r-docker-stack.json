@@ -1,0 +1,54 @@
+{
+  "id": "gh:b-data/jupyterlab-r-docker-stack",
+  "kind": "repo",
+  "url": "https://github.com/b-data/jupyterlab-r-docker-stack",
+  "title": "jupyterlab-r-docker-stack",
+  "why": "Builds a JupyterLab Docker image with R, using a start script and a Jupyter server config that set up the user group.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/b-data/jupyterlab-r-docker-stack",
+    "sha": "cdd4bb4f03e10e07c0d4559ffd89c94f00517084",
+    "file_url": "https://cdn.jsdelivr.net/gh/b-data/jupyterlab-r-docker-stack@cdd4bb4f03e10e07c0d4559ffd89c94f00517084/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "NOASSERTION",
+    "stars": 36,
+    "size_mb": 42,
+    "created_at": "2022-09-09T13:31:50Z",
+    "last_commit_at": "2026-12-10T19:42:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

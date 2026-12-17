@@ -1,0 +1,65 @@
+{
+  "id": "gh:stefanprodan/timoni",
+  "kind": "repo",
+  "url": "https://github.com/stefanprodan/timoni",
+  "title": "timoni",
+  "why": "Packs K8s apps as CUE modules, pushed as artifacts and grouped into bundles that apply several instances in one go.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stefanprodan/timoni",
+    "sha": "60bafa5e568227e727c87a84e5bfd2fa313816a8",
+    "file_url": "https://cdn.jsdelivr.net/gh/stefanprodan/timoni@60bafa5e568227e727c87a84e5bfd2fa313816a8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2033,
+    "size_mb": 4,
+    "created_at": "2023-02-11T13:18:25Z",
+    "last_commit_at": "2026-12-15T10:10:47Z",
+    "releases": 59,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v0.38.0",
+      "at": "2026-11-25T10:28:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

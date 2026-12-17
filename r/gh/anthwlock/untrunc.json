@@ -1,0 +1,61 @@
+{
+  "id": "gh:anthwlock/untrunc",
+  "kind": "repo",
+  "url": "https://github.com/anthwlock/untrunc",
+  "title": "untrunc",
+  "why": "Repairs MP4 files whose moov atom is missing or truncated, using a reference healthy file to rebuild sample offsets.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anthwlock/untrunc",
+    "sha": "80844ce6412488331c51c1a831cb6ca0ee073dde",
+    "file_url": "https://cdn.jsdelivr.net/gh/anthwlock/untrunc@80844ce6412488331c51c1a831cb6ca0ee073dde/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 3596,
+    "size_mb": 1,
+    "created_at": "2018-06-05T09:59:46Z",
+    "last_commit_at": "2026-12-02T18:08:10Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "latest",
+      "at": "2020-03-24T18:30:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

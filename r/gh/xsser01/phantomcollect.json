@@ -1,0 +1,61 @@
+{
+  "id": "gh:xsser01/phantomcollect",
+  "kind": "repo",
+  "url": "https://github.com/xsser01/phantomcollect",
+  "title": "phantomcollect",
+  "why": "Serves a page that logs each visitor's location and device details to a database, printing every victim as they arrive.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xsser01/phantomcollect",
+    "sha": "a98f901b57c38f3047e233fe0b46d618b5900faf",
+    "file_url": "https://cdn.jsdelivr.net/gh/xsser01/phantomcollect@a98f901b57c38f3047e233fe0b46d618b5900faf/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 21,
+    "size_mb": 0,
+    "created_at": "2025-11-07T14:04:44Z",
+    "last_commit_at": "2025-11-21T20:16:08Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2025-11-08T14:05:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
