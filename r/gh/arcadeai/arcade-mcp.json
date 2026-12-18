@@ -1,0 +1,56 @@
+{
+  "id": "gh:arcadeai/arcade-mcp",
+  "kind": "repo",
+  "url": "https://github.com/ArcadeAI/arcade-mcp",
+  "title": "arcade-mcp",
+  "why": "CLI that creates new toolkits, deploys MCP servers and sets up gateways and OAuth clients.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ArcadeAI/arcade-mcp",
+    "sha": "ab56a07c034230b949a40911976c495d315d2668",
+    "file_url": "https://cdn.jsdelivr.net/gh/ArcadeAI/arcade-mcp@ab56a07c034230b949a40911976c495d315d2668/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1121,
+    "size_mb": 79,
+    "created_at": "2024-04-26T22:25:48Z",
+    "last_commit_at": "2026-12-15T21:47:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

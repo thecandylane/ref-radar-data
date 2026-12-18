@@ -1,0 +1,59 @@
+{
+  "id": "gh:usda-ars-acsl/maizsim",
+  "kind": "repo",
+  "url": "https://github.com/USDA-ARS-ACSL/MAIZSIM",
+  "title": "MAIZSIM",
+  "why": "Simulates maize growth and yield coupled to 2DSOIL, which moves soil water, heat and solutes in two dimensions.",
+  "keys": {
+    "races": [
+      "agriculture/crop-models",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "agriculture/crop-models",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/USDA-ARS-ACSL/MAIZSIM",
+    "sha": "94896aad875d0b5314aa4bf0190c3b66b8a0776d",
+    "file_url": "https://cdn.jsdelivr.net/gh/USDA-ARS-ACSL/MAIZSIM@94896aad875d0b5314aa4bf0190c3b66b8a0776d/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "Unlicense",
+    "stars": 17,
+    "size_mb": 106,
+    "created_at": "2013-11-07T22:16:01Z",
+    "last_commit_at": "2026-12-16T21:46:04Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "3.1.3",
+      "at": "2026-07-26T18:13:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

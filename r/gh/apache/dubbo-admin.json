@@ -1,0 +1,65 @@
+{
+  "id": "gh:apache/dubbo-admin",
+  "kind": "repo",
+  "url": "https://github.com/apache/dubbo-admin",
+  "title": "dubbo-admin",
+  "why": "Installs and manages the Dubbo admin console and its mesh sites, with preflight checks, certificates and traffic diagnostics.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/dubbo-admin",
+    "sha": "4ab7c7ae59d46252b1d8446facc0adb80b2c297d",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/dubbo-admin@4ab7c7ae59d46252b1d8446facc0adb80b2c297d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4052,
+    "size_mb": 29,
+    "created_at": "2018-01-11T05:30:17Z",
+    "last_commit_at": "2026-12-16T03:57:27Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "0.7.0-pre",
+      "at": "2026-01-12T07:47:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:alexheretic/ab-av1",
+  "kind": "repo",
+  "url": "https://github.com/alexheretic/ab-av1",
+  "title": "ab-av1",
+  "why": "Finds the CRF that hits a target VMAF or XPSNR score, then encodes with ffmpeg, using sample encodes to estimate size and time.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alexheretic/ab-av1",
+    "sha": "20e015021c8995047ae75017c5483b4b930af93d",
+    "file_url": "https://cdn.jsdelivr.net/gh/alexheretic/ab-av1@20e015021c8995047ae75017c5483b4b930af93d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 1072,
+    "size_mb": 1,
+    "created_at": "2022-01-27T00:12:12Z",
+    "last_commit_at": "2026-12-07T10:20:23Z",
+    "releases": 58,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2026-11-20T15:17:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

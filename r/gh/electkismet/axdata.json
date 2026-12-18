@@ -1,0 +1,69 @@
+{
+  "id": "gh:electkismet/axdata",
+  "kind": "repo",
+  "url": "https://github.com/electkismet/AxData",
+  "title": "AxData",
+  "why": "Collects stock market data into local DuckDB datasets and serves them through a FastAPI query layer and Python SDK.",
+  "keys": {
+    "races": [
+      "finance/markets",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "finance/markets",
+      "data/pipelines"
+    ],
+    "capabilities": [
+      "finance/markets/market-data"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/electkismet/AxData",
+    "sha": "04ffd733365ffe6270b03bdd231e55cbb7f60394",
+    "file_url": "https://cdn.jsdelivr.net/gh/electkismet/AxData@04ffd733365ffe6270b03bdd231e55cbb7f60394/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 384,
+    "size_mb": 3,
+    "created_at": "2026-07-05T23:30:52Z",
+    "last_commit_at": "2026-12-09T18:16:18Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.4",
+      "at": "2026-08-13T08:26:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

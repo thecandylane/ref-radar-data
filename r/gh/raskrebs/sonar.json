@@ -1,0 +1,71 @@
+{
+  "id": "gh:raskrebs/sonar",
+  "kind": "repo",
+  "url": "https://github.com/raskrebs/sonar",
+  "title": "sonar",
+  "why": "Lists which process holds each port, kills it or hands it a free one, and serves the same view to agents through MCP.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "infra/networking",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/raskrebs/sonar",
+    "sha": "f029f828b1b8281269c81d8ab508fa354218d53f",
+    "file_url": "https://cdn.jsdelivr.net/gh/raskrebs/sonar@f029f828b1b8281269c81d8ab508fa354218d53f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1102,
+    "size_mb": 15,
+    "created_at": "2026-03-04T10:37:00Z",
+    "last_commit_at": "2026-12-08T09:58:26Z",
+    "releases": 36,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.1",
+      "at": "2026-11-06T21:46:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

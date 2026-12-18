@@ -1,0 +1,59 @@
+{
+  "id": "gh:juspay/hyperswitch-helm",
+  "kind": "repo",
+  "url": "https://github.com/juspay/hyperswitch-helm",
+  "title": "hyperswitch-helm",
+  "why": "Copies images into an OCI registry for the hyperswitch Helm chart, logging in with docker credentials per registry.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "infra/containers"
+    ],
+    "lanes": [
+      "finance/payments",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juspay/hyperswitch-helm",
+    "sha": "51cba685449e0a912ca4dbf2e11424fd9cc78a87",
+    "file_url": "https://cdn.jsdelivr.net/gh/juspay/hyperswitch-helm@51cba685449e0a912ca4dbf2e11424fd9cc78a87/{path}"
+  },
+  "facts": {
+    "lang": "Go Template",
+    "license": "Apache-2.0",
+    "stars": 24,
+    "size_mb": 140,
+    "created_at": "2023-10-26T14:47:53Z",
+    "last_commit_at": "2026-12-15T13:28:04Z",
+    "releases": 139,
+    "tags": 1821,
+    "archived": false,
+    "release": {
+      "tag": "hyperswitch-app-1.3.13",
+      "at": "2026-12-15T13:33:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

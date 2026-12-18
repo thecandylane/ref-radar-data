@@ -1,0 +1,61 @@
+{
+  "id": "gh:rasterio/affine",
+  "kind": "repo",
+  "url": "https://github.com/rasterio/affine",
+  "title": "affine",
+  "why": "Small transform class for geographic coordinates, converting to and from GDAL ordering and checking whether a transform inverts.",
+  "keys": {
+    "races": [
+      "data/geospatial"
+    ],
+    "lanes": [
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rasterio/affine",
+    "sha": "63d1898b811956d4b38147b53ca6ef3a2314b3fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/rasterio/affine@63d1898b811956d4b38147b53ca6ef3a2314b3fd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 180,
+    "size_mb": 0,
+    "created_at": "2014-05-23T22:07:29Z",
+    "last_commit_at": "2026-10-05T16:00:45Z",
+    "releases": 10,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "3.0.1",
+      "at": "2026-08-28T18:42:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

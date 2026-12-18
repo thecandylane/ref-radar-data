@@ -1,0 +1,64 @@
+{
+  "id": "gh:noxy3301/helios",
+  "kind": "repo",
+  "url": "https://github.com/Noxy3301/helios",
+  "title": "Noxy3301/helios",
+  "why": "A MySQL storage engine that keeps rows on a remote storage server and sends analytic queries to DuckDB.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/analytics"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Noxy3301/helios",
+    "sha": "d2441b82fc291f6b2461f6b7c172588e54b9204d",
+    "file_url": "https://raw.githubusercontent.com/Noxy3301/helios/d2441b82fc291f6b2461f6b7c172588e54b9204d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 2,
+    "size_mb": 36,
+    "created_at": "2025-08-17T01:56:17Z",
+    "last_commit_at": "2026-11-20T21:56:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.25710",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

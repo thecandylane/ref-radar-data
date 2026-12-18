@@ -1,0 +1,65 @@
+{
+  "id": "gh:ssut/payload-dumper-go",
+  "kind": "repo",
+  "url": "https://github.com/ssut/payload-dumper-go",
+  "title": "payload-dumper-go",
+  "why": "Unpacks a payload into partition images, verifying blob hashes and applying bsdiff delta operations against a source image.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ssut/payload-dumper-go",
+    "sha": "c3a50ba8d784764c06143c1f82971cd81a77f9d6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ssut/payload-dumper-go@c3a50ba8d784764c06143c1f82971cd81a77f9d6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3682,
+    "size_mb": 0,
+    "created_at": "2020-10-03T17:28:44Z",
+    "last_commit_at": "2026-09-23T04:37:22Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "2.1.0",
+      "at": "2026-09-23T05:02:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

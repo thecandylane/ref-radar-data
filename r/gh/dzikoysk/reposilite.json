@@ -1,0 +1,61 @@
+{
+  "id": "gh:dzikoysk/reposilite",
+  "kind": "repo",
+  "url": "https://github.com/dzikoysk/reposilite",
+  "title": "reposilite",
+  "why": "Serves Maven artifacts from one Kotlin backend, with a web console for tokens, uploads and browsing.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "reposilite-backend",
+      "kind": "path"
+    },
+    {
+      "locator": "build.gradle.kts",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dzikoysk/reposilite",
+    "sha": "c51e6a260ecd17e0b1f85b1a55f0551732c3935b",
+    "file_url": "https://cdn.jsdelivr.net/gh/dzikoysk/reposilite@c51e6a260ecd17e0b1f85b1a55f0551732c3935b/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "Apache-2.0",
+    "stars": 1928,
+    "size_mb": 128,
+    "created_at": "2017-07-06T21:42:58Z",
+    "last_commit_at": "2026-12-16T23:06:33Z",
+    "releases": 134,
+    "tags": 226,
+    "archived": false,
+    "release": {
+      "tag": "3.6.9",
+      "at": "2026-12-08T01:51:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

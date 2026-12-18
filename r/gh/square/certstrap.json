@@ -1,0 +1,63 @@
+{
+  "id": "gh:square/certstrap",
+  "kind": "repo",
+  "url": "https://github.com/square/certstrap",
+  "title": "certstrap",
+  "why": "Creates a certificate authority, host certificates and revocation lists, keeping keys and signing requests in a local file depot.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/square/certstrap",
+    "sha": "f0b52e9b1548b6113f2c5a4587933a665c5a4774",
+    "file_url": "https://cdn.jsdelivr.net/gh/square/certstrap@f0b52e9b1548b6113f2c5a4587933a665c5a4774/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2462,
+    "size_mb": 3,
+    "created_at": "2015-03-10T13:32:38Z",
+    "last_commit_at": "2026-12-16T23:14:44Z",
+    "releases": 8,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.1",
+      "at": "2026-10-23T03:17:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

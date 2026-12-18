@@ -1,0 +1,64 @@
+{
+  "id": "gh:microsoft/retrievalattention",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/RetrievalAttention",
+  "title": "RetrievalAttention",
+  "why": "Serves long-context model decoding through retroinfer attention over a kmeans-clustered KV cache, with LongBench and RULER benchmark runs.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/RetrievalAttention",
+    "sha": "6a8d58d768d9ce1e4f2ac1481d01d11b462ea3ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/RetrievalAttention@6a8d58d768d9ce1e4f2ac1481d01d11b462ea3ca/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 161,
+    "size_mb": 7,
+    "created_at": "2024-09-26T09:51:41Z",
+    "last_commit_at": "2026-12-03T06:52:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.25912",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

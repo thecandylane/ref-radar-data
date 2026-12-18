@@ -1,0 +1,54 @@
+{
+  "id": "gh:kata-containers/community",
+  "kind": "repo",
+  "url": "https://github.com/kata-containers/community",
+  "title": "kata-containers/community",
+  "why": "Builds the electorate list for community votes by collecting project authors and keying each one by email.",
+  "keys": {
+    "races": [
+      "civic/elections"
+    ],
+    "lanes": [
+      "civic/elections"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kata-containers/community",
+    "sha": "a49613b5e28b580ccd5703696b97fffcbcf8442c",
+    "file_url": "https://cdn.jsdelivr.net/gh/kata-containers/community@a49613b5e28b580ccd5703696b97fffcbcf8442c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 227,
+    "size_mb": 1,
+    "created_at": "2017-12-05T01:05:10Z",
+    "last_commit_at": "2026-12-15T10:03:03Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:tinycc/tinycc",
+  "kind": "repo",
+  "url": "https://github.com/TinyCC/tinycc",
+  "title": "tinycc",
+  "why": "Compiles C to x86_64, arm, arm64, riscv64 and c67 targets, and libtcc lets programs embed it.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TinyCC/tinycc",
+    "sha": "6b8bc7fc03fc49d4bbf85bf675b17a3eba4ff634",
+    "file_url": "https://cdn.jsdelivr.net/gh/TinyCC/tinycc@6b8bc7fc03fc49d4bbf85bf675b17a3eba4ff634/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-2.1",
+    "stars": 3136,
+    "size_mb": 7,
+    "created_at": "2016-04-03T09:47:34Z",
+    "last_commit_at": "2026-12-15T06:25:56Z",
+    "releases": 0,
+    "tags": 10,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

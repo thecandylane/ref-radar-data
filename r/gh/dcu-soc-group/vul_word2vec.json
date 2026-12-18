@@ -1,0 +1,56 @@
+{
+  "id": "gh:dcu-soc-group/vul_word2vec",
+  "kind": "repo",
+  "url": "https://github.com/DCU-SOC-group/Vul_Word2Vec",
+  "title": "Vul_Word2Vec",
+  "why": "Word vectors trained on Vulners and CWE text, plus a similarity dataset to check how closely security terms like bug and flaw sit.",
+  "keys": {
+    "races": [
+      "ml/embeddings",
+      "data/datasets"
+    ],
+    "lanes": [
+      "ml/embeddings",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DCU-SOC-group/Vul_Word2Vec",
+    "sha": "e99e6bf6665bff6a44ad235b2bf72c6304b78987",
+    "file_url": "https://cdn.jsdelivr.net/gh/DCU-SOC-group/Vul_Word2Vec@e99e6bf6665bff6a44ad235b2bf72c6304b78987/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 16,
+    "size_mb": 0,
+    "created_at": "2019-08-09T05:48:43Z",
+    "last_commit_at": "2022-01-03T08:53:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

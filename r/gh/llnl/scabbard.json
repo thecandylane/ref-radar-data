@@ -28,8 +28,8 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/llnl/Scabbard",
-    "sha": "37c75980db5f9e246fbabb3a53ee2cecef82e4c3",
-    "file_url": "https://raw.githubusercontent.com/llnl/Scabbard/37c75980db5f9e246fbabb3a53ee2cecef82e4c3/{path}"
+    "sha": "be282e0093199c8b57994fc3cc34025eb603aef9",
+    "file_url": "https://raw.githubusercontent.com/llnl/Scabbard/be282e0093199c8b57994fc3cc34025eb603aef9/{path}"
   },
   "facts": {
     "lang": "LLVM",
@@ -37,14 +37,17 @@
     "stars": 1,
     "size_mb": 17,
     "created_at": "2026-01-29T22:07:39Z",
-    "last_commit_at": "2026-07-01T21:02:54Z",
-    "releases": 0,
-    "tags": 0,
+    "last_commit_at": "2026-12-18T00:33:00Z",
+    "releases": 1,
+    "tags": 7,
     "archived": false,
-    "release": null
+    "release": {
+      "tag": "Scabbard-v1.0",
+      "at": "2026-12-18T00:37:08.000Z"
+    }
   },
   "reuse": "copy",
-  "maturity": "unreleased",
+  "maturity": "stable",
   "status": null,
   "stats": {
     "picks": {},
@@ -57,5 +60,8 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pinned_at": "2026-07-01T21:02:54Z"
+  "pins_before": [
+    "37c75980db5f9e246fbabb3a53ee2cecef82e4c3"
+  ],
+  "pinned_at": "2026-12-18T00:33:00Z"
 }

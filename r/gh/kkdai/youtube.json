@@ -1,0 +1,61 @@
+{
+  "id": "gh:kkdai/youtube",
+  "kind": "repo",
+  "url": "https://github.com/kkdai/youtube",
+  "title": "youtube",
+  "why": "Pulls video info, playlists and transcripts from YouTube in Go, then downloads the chosen format with a progress bar.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kkdai/youtube",
+    "sha": "d3292dc6531049059bd0e907803654f105ae7227",
+    "file_url": "https://cdn.jsdelivr.net/gh/kkdai/youtube@d3292dc6531049059bd0e907803654f105ae7227/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3953,
+    "size_mb": 1,
+    "created_at": "2015-12-15T07:15:27Z",
+    "last_commit_at": "2026-11-08T12:08:00Z",
+    "releases": 48,
+    "tags": 53,
+    "archived": false,
+    "release": {
+      "tag": "v2.10.8",
+      "at": "2026-11-08T21:02:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

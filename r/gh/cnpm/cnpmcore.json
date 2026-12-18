@@ -1,0 +1,57 @@
+{
+  "id": "gh:cnpm/cnpmcore",
+  "kind": "repo",
+  "url": "https://github.com/cnpm/cnpmcore",
+  "title": "cnpmcore",
+  "why": "Serves a self-hosted package registry that syncs upstream packages into MySQL, with Redis queues and NFS-backed tarballs.",
+  "keys": {
+    "races": [],
+    "lanes": [],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cnpm/cnpmcore",
+    "sha": "5ff4faa2a8c891d9222269fcf7ca99edfece4559",
+    "file_url": "https://cdn.jsdelivr.net/gh/cnpm/cnpmcore@5ff4faa2a8c891d9222269fcf7ca99edfece4559/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 737,
+    "size_mb": 17,
+    "created_at": "2021-08-05T03:14:13Z",
+    "last_commit_at": "2026-12-16T08:15:06Z",
+    "releases": 294,
+    "tags": 345,
+    "archived": false,
+    "release": {
+      "tag": "v4.37.12",
+      "at": "2026-12-13T14:43:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

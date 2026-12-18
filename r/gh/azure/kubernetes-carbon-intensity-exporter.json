@@ -1,0 +1,67 @@
+{
+  "id": "gh:azure/kubernetes-carbon-intensity-exporter",
+  "kind": "repo",
+  "url": "https://github.com/Azure/kubernetes-carbon-intensity-exporter",
+  "title": "kubernetes-carbon-intensity-exporter",
+  "why": "Refreshes a Kubernetes ConfigMap with carbon intensity forecasts pulled from the carbon-aware API client.",
+  "keys": {
+    "races": [
+      "energy/grid-data",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "energy/grid-data",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Azure/kubernetes-carbon-intensity-exporter",
+    "sha": "52be28cc16d28a2fa8245c524be6c1668e205410",
+    "file_url": "https://cdn.jsdelivr.net/gh/Azure/kubernetes-carbon-intensity-exporter@52be28cc16d28a2fa8245c524be6c1668e205410/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 39,
+    "size_mb": 0,
+    "created_at": "2023-03-23T23:10:40Z",
+    "last_commit_at": "2026-12-05T04:54:00Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2025-03-18T23:02:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

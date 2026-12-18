@@ -1,0 +1,58 @@
+{
+  "id": "gh:fxn/zeitwerk",
+  "kind": "repo",
+  "url": "https://github.com/fxn/zeitwerk",
+  "title": "zeitwerk",
+  "why": "Autoloads a Ruby project's classes and modules from its file layout, so files need no require calls, and reloads them thread-safely.",
+  "keys": {
+    "races": [
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fxn/zeitwerk",
+    "sha": "7e6dc10fcfc0ec174bec2c7a6ec19594d1b4579e",
+    "file_url": "https://cdn.jsdelivr.net/gh/fxn/zeitwerk@7e6dc10fcfc0ec174bec2c7a6ec19594d1b4579e/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 2144,
+    "size_mb": 1,
+    "created_at": "2019-01-11T15:09:12Z",
+    "last_commit_at": "2026-10-23T11:28:25Z",
+    "releases": 0,
+    "tags": 75,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
