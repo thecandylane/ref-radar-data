@@ -1,0 +1,61 @@
+{
+  "id": "gh:lraton/flopperziro",
+  "kind": "repo",
+  "url": "https://github.com/lraton/FlopperZiro",
+  "title": "FlopperZiro",
+  "why": "Multi-tool device firmware that scans and replays IR, RF and RFID signals and runs BadUSB keystroke scripts from a menu.",
+  "keys": {
+    "races": [
+      "hardware/nfc",
+      "hardware/radio",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "hardware/nfc",
+      "hardware/radio",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lraton/FlopperZiro",
+    "sha": "226a61c6927cb0ac064e6ff1089ab79ef035f39d",
+    "file_url": "https://cdn.jsdelivr.net/gh/lraton/FlopperZiro@226a61c6927cb0ac064e6ff1089ab79ef035f39d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 2142,
+    "size_mb": 3,
+    "created_at": "2022-08-22T12:25:24Z",
+    "last_commit_at": "2026-11-04T14:20:27Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-06-01T00:38:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

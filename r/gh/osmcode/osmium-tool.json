@@ -1,0 +1,61 @@
+{
+  "id": "gh:osmcode/osmium-tool",
+  "kind": "repo",
+  "url": "https://github.com/osmcode/osmium-tool",
+  "title": "osmium-tool",
+  "why": "Osmium commands that merge, diff, extract and filter OSM files, including tag filters, time filters and changesets.",
+  "keys": {
+    "races": [
+      "data/geospatial"
+    ],
+    "lanes": [
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/osmcode/osmium-tool",
+    "sha": "d4735ea05faa68918f7c2937a53a9b1f09f45ae4",
+    "file_url": "https://cdn.jsdelivr.net/gh/osmcode/osmium-tool@d4735ea05faa68918f7c2937a53a9b1f09f45ae4/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 729,
+    "size_mb": 3,
+    "created_at": "2013-11-27T13:16:35Z",
+    "last_commit_at": "2026-12-10T22:41:32Z",
+    "releases": 26,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v1.19.0",
+      "at": "2026-01-18T15:35:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

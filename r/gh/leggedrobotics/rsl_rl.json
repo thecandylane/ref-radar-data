@@ -1,0 +1,73 @@
+{
+  "id": "gh:leggedrobotics/rsl_rl",
+  "kind": "repo",
+  "url": "https://github.com/leggedrobotics/rsl_rl",
+  "title": "rsl_rl",
+  "why": "PPO, SAC and distillation trainers for robot policies, with the trained policy exported to JIT or ONNX for deployment.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "embedded/robotics"
+    ],
+    "lanes": [
+      "ml/training",
+      "embedded/robotics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/leggedrobotics/rsl_rl",
+    "sha": "026172b0812488f79a937e567e883195624e36ff",
+    "file_url": "https://raw.githubusercontent.com/leggedrobotics/rsl_rl/026172b0812488f79a937e567e883195624e36ff/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 3206,
+    "size_mb": 1,
+    "created_at": "2021-10-18T13:00:35Z",
+    "last_commit_at": "2026-12-14T16:42:24Z",
+    "releases": 36,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "v6.1.0",
+      "at": "2026-12-07T18:26:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2403.04359",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2109.11978",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

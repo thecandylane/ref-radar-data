@@ -1,0 +1,67 @@
+{
+  "id": "gh:goodwithtech/dockle",
+  "kind": "repo",
+  "url": "https://github.com/goodwithtech/dockle",
+  "title": "dockle",
+  "why": "Scans Docker image layers and config with assessors for credentials, file permissions and suid files, writing SARIF or JSON.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "infra/containers",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/goodwithtech/dockle",
+    "sha": "676188b5d1c295de1e6c5d801859571088c20712",
+    "file_url": "https://cdn.jsdelivr.net/gh/goodwithtech/dockle@676188b5d1c295de1e6c5d801859571088c20712/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3306,
+    "size_mb": 24,
+    "created_at": "2019-05-23T14:14:05Z",
+    "last_commit_at": "2026-12-01T08:48:07Z",
+    "releases": 43,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.15",
+      "at": "2025-01-06T06:08:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

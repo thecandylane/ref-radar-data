@@ -1,0 +1,63 @@
+{
+  "id": "gh:upserve/docker-api",
+  "kind": "repo",
+  "url": "https://github.com/upserve/docker-api",
+  "title": "docker-api",
+  "why": "Lets Ruby scripts drive the Docker Engine API directly, with no state cached between calls.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "infra/containers",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/upserve/docker-api",
+    "sha": "56734b6d8aeac26866fc71643cee041089c4faa2",
+    "file_url": "https://cdn.jsdelivr.net/gh/upserve/docker-api@56734b6d8aeac26866fc71643cee041089c4faa2/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1125,
+    "size_mb": 16,
+    "created_at": "2013-06-13T19:29:58Z",
+    "last_commit_at": "2026-10-27T11:40:46Z",
+    "releases": 26,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v1.22.0",
+      "at": "2015-07-16T14:55:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

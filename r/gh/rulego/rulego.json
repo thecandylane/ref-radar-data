@@ -1,0 +1,59 @@
+{
+  "id": "gh:rulego/rulego",
+  "kind": "repo",
+  "url": "https://github.com/rulego/rulego",
+  "title": "rulego",
+  "why": "Runs rule chains in Go, passing each msg between nodes behind endpoints for MQTT, websocket and cron triggers.",
+  "keys": {
+    "races": [
+      "business-apps/bpm",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "business-apps/bpm",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rulego/rulego",
+    "sha": "3d3aa88e03488f22c56fac2d7d651e90a8188ebe",
+    "file_url": "https://cdn.jsdelivr.net/gh/rulego/rulego@3d3aa88e03488f22c56fac2d7d651e90a8188ebe/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1652,
+    "size_mb": 7,
+    "created_at": "2023-07-23T15:11:52Z",
+    "last_commit_at": "2026-12-09T08:30:26Z",
+    "releases": 26,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-10-19T10:09:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:google/turbinia",
+  "kind": "repo",
+  "url": "https://github.com/google/turbinia",
+  "title": "turbinia",
+  "why": "Runs jobs such as Plaso and Photorec on workers, with evidence state kept in Redis and output copied to GCS.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/turbinia",
+    "sha": "66c20cd927349e310f25790574f452917f323451",
+    "file_url": "https://raw.githubusercontent.com/google/turbinia/66c20cd927349e310f25790574f452917f323451/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 799,
+    "size_mb": 87,
+    "created_at": "2015-09-15T16:50:40Z",
+    "last_commit_at": "2026-12-02T08:43:44Z",
+    "releases": 56,
+    "tags": 70,
+    "archived": false,
+    "release": {
+      "tag": "20250131",
+      "at": "2025-02-05T23:01:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

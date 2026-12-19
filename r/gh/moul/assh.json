@@ -1,0 +1,61 @@
+{
+  "id": "gh:moul/assh",
+  "kind": "repo",
+  "url": "https://github.com/moul/assh",
+  "title": "assh",
+  "why": "Wraps ssh so host entries, known hosts and proxy hooks come from one config file, and reuses control sockets for connections.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/moul/assh",
+    "sha": "119d09543ebc2384540da09c4a50027fc1439be1",
+    "file_url": "https://cdn.jsdelivr.net/gh/moul/assh@119d09543ebc2384540da09c4a50027fc1439be1/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3234,
+    "size_mb": 24,
+    "created_at": "2011-12-25T21:15:04Z",
+    "last_commit_at": "2026-11-26T16:33:02Z",
+    "releases": 38,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v2.17.4",
+      "at": "2026-11-26T16:33:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

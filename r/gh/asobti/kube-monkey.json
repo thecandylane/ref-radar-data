@@ -1,0 +1,63 @@
+{
+  "id": "gh:asobti/kube-monkey",
+  "kind": "repo",
+  "url": "https://github.com/asobti/kube-monkey",
+  "title": "kube-monkey",
+  "why": "Terminates random pods on a schedule set by Mtbf, with namespace blacklists and run days limiting where it acts.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "practice/reliability"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "practice/reliability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/asobti/kube-monkey",
+    "sha": "9410ed7c5cda9ba78e05fb9780ae31e0fa2cb024",
+    "file_url": "https://cdn.jsdelivr.net/gh/asobti/kube-monkey@9410ed7c5cda9ba78e05fb9780ae31e0fa2cb024/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3082,
+    "size_mb": 32,
+    "created_at": "2016-12-08T01:06:28Z",
+    "last_commit_at": "2026-12-02T15:27:57Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.1",
+      "at": "2026-11-24T10:39:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

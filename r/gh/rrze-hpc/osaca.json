@@ -1,0 +1,73 @@
+{
+  "id": "gh:rrze-hpc/osaca",
+  "kind": "repo",
+  "url": "https://github.com/RRZE-HPC/OSACA",
+  "title": "OSACA",
+  "why": "Reports throughput and latency analysis of assembly loops for x86 and AArch64 cores, with port pressure and loop-carried dependencies.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "practice/performance"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RRZE-HPC/OSACA",
+    "sha": "8e333b1510b90809fcd435f02ff4dcfc485e5b4b",
+    "file_url": "https://raw.githubusercontent.com/RRZE-HPC/OSACA/8e333b1510b90809fcd435f02ff4dcfc485e5b4b/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "AGPL-3.0",
+    "stars": 390,
+    "size_mb": 9,
+    "created_at": "2017-03-02T13:07:31Z",
+    "last_commit_at": "2026-12-18T10:22:29Z",
+    "releases": 2,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2021-04-15T12:48:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1910.00214",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1809.00912",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

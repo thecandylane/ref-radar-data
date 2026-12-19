@@ -1,0 +1,59 @@
+{
+  "id": "gh:robusta-dev/krr",
+  "kind": "repo",
+  "url": "https://github.com/robusta-dev/krr",
+  "title": "krr",
+  "why": "Reads Prometheus history for each pod and proposes CPU and memory requests, with a severity rating per workload.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/robusta-dev/krr",
+    "sha": "cc4ad9c47c5f63600a981e7f5d5d2325caa7d122",
+    "file_url": "https://cdn.jsdelivr.net/gh/robusta-dev/krr@cc4ad9c47c5f63600a981e7f5d5d2325caa7d122/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4812,
+    "size_mb": 6,
+    "created_at": "2023-02-17T16:48:52Z",
+    "last_commit_at": "2026-12-17T11:46:57Z",
+    "releases": 58,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v1.31.3",
+      "at": "2026-11-04T16:46:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

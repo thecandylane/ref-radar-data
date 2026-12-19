@@ -1,0 +1,62 @@
+{
+  "id": "gh:software-mansion/rnrepo",
+  "kind": "repo",
+  "url": "https://github.com/software-mansion/rnrepo",
+  "title": "rnrepo",
+  "why": "Hosts prebuilds of React Native libraries for iOS and Android, built by a scheduler and wired in by an Expo config plugin.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "lanes": [
+      "mobile/cross-platform",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/software-mansion/rnrepo",
+    "sha": "d36b4099d840c88d7afdc0a48445248b611e40eb",
+    "file_url": "https://raw.githubusercontent.com/software-mansion/rnrepo/d36b4099d840c88d7afdc0a48445248b611e40eb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 443,
+    "size_mb": 6,
+    "created_at": "2025-06-06T14:38:35Z",
+    "last_commit_at": "2026-10-16T13:52:23Z",
+    "releases": 0,
+    "tags": 16,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

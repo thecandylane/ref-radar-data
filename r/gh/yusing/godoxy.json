@@ -1,0 +1,71 @@
+{
+  "id": "gh:yusing/godoxy",
+  "kind": "repo",
+  "url": "https://github.com/yusing/godoxy",
+  "title": "godoxy",
+  "why": "Sits in front of Docker containers as a reverse proxy, with autocert certificates and IP, CIDR and host matchers for access control.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yusing/godoxy",
+    "sha": "d1a5258b84ab6652bffb124fd59b8f263845205b",
+    "file_url": "https://cdn.jsdelivr.net/gh/yusing/godoxy@d1a5258b84ab6652bffb124fd59b8f263845205b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 4224,
+    "size_mb": 216,
+    "created_at": "2024-02-29T03:52:35Z",
+    "last_commit_at": "2026-12-16T05:40:08Z",
+    "releases": 184,
+    "tags": 197,
+    "archived": false,
+    "release": {
+      "tag": "v0.35.3",
+      "at": "2026-12-15T05:24:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

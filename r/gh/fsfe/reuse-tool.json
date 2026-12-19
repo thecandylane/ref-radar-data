@@ -1,0 +1,61 @@
+{
+  "id": "gh:fsfe/reuse-tool",
+  "kind": "repo",
+  "url": "https://github.com/fsfe/reuse-tool",
+  "title": "reuse-tool",
+  "why": "Checks each file in a repo for SPDX license and copyright headers, and writes the missing headers in with the reuse command line tool.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fsfe/reuse-tool",
+    "sha": "3dc7613625d82c67505bb846316808f84a84703e",
+    "file_url": "https://cdn.jsdelivr.net/gh/fsfe/reuse-tool@3dc7613625d82c67505bb846316808f84a84703e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 601,
+    "size_mb": 8,
+    "created_at": "2019-04-12T10:46:18Z",
+    "last_commit_at": "2026-11-28T09:51:24Z",
+    "releases": 25,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v6.2.0",
+      "at": "2025-10-27T15:31:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
