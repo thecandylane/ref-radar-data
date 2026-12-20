@@ -1,0 +1,67 @@
+{
+  "id": "gh:suirindo/agent-role-contracts",
+  "kind": "repo",
+  "url": "https://github.com/suirindo/agent-role-contracts",
+  "title": "agent-role-contracts",
+  "why": "Checks that role contracts between agents hold at run time, flagging boundary breaks in handoffs and task lifecycles before a crew acts on them.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/suirindo/agent-role-contracts",
+    "sha": "b5b944596c8d6a8651499181861ec9e14728d5bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/suirindo/agent-role-contracts@b5b944596c8d6a8651499181861ec9e14728d5bb/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 11,
+    "size_mb": 1,
+    "created_at": "2026-09-30T06:35:51Z",
+    "last_commit_at": "2026-12-19T01:46:55Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2026-11-04T03:51:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

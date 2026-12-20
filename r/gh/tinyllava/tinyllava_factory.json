@@ -1,0 +1,73 @@
+{
+  "id": "gh:tinyllava/tinyllava_factory",
+  "kind": "repo",
+  "url": "https://github.com/TinyLLaVA/TinyLLaVA_Factory",
+  "title": "TinyLLaVA_Factory",
+  "why": "Trains and evaluates TinyLLaVA models with LoRA and QLoRA recipes, plus eval scripts for POPE, science QA and TextVQA.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TinyLLaVA/TinyLLaVA_Factory",
+    "sha": "6c57c267383837d5fdbf1f8b943f2c00b680cefc",
+    "file_url": "https://cdn.jsdelivr.net/gh/TinyLLaVA/TinyLLaVA_Factory@6c57c267383837d5fdbf1f8b943f2c00b680cefc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1013,
+    "size_mb": 8,
+    "created_at": "2024-02-21T00:28:14Z",
+    "last_commit_at": "2026-10-18T08:29:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2026-10-18T08:29:58Z",
+  "papers": [
+    {
+      "id": "arxiv:2405.11788",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2402.14289",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

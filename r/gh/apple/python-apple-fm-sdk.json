@@ -1,0 +1,67 @@
+{
+  "id": "gh:apple/python-apple-fm-sdk",
+  "kind": "repo",
+  "url": "https://github.com/apple/python-apple-fm-sdk",
+  "title": "python-apple-fm-sdk",
+  "why": "Runs Apple's on-device language model from Python, with Generable output schemas and streamed responses through a session object.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks",
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apple/python-apple-fm-sdk",
+    "sha": "715d7e1821d264175fa0287578eee27579bf1dfc",
+    "file_url": "https://cdn.jsdelivr.net/gh/apple/python-apple-fm-sdk@715d7e1821d264175fa0287578eee27579bf1dfc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1439,
+    "size_mb": 3,
+    "created_at": "2026-02-25T19:30:46Z",
+    "last_commit_at": "2026-12-08T00:56:33Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.3",
+      "at": "2026-12-08T01:04:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2026-12-08T00:56:33Z"
+}

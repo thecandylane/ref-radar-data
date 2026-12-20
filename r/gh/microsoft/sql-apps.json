@@ -1,0 +1,56 @@
+{
+  "id": "gh:microsoft/sql-apps",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/sql-apps",
+  "title": "sql-apps",
+  "why": "Agent skill that scaffolds a SQL-backed app from templates, then runs config checks and acceptance scripts before deployment.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "agents/skills"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/sql-apps",
+    "sha": "8108d3bb95fbf47e22e044cdefd3faca3f9ca811",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/sql-apps@8108d3bb95fbf47e22e044cdefd3faca3f9ca811/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 12,
+    "size_mb": 4,
+    "created_at": "2026-10-09T15:07:06Z",
+    "last_commit_at": "2026-11-04T16:39:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

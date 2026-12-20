@@ -1,0 +1,54 @@
+{
+  "id": "gh:builderio/skills",
+  "kind": "repo",
+  "url": "https://github.com/BuilderIO/skills",
+  "title": "BuilderIO/skills",
+  "why": "Checks frontmatter in skill files and fails when a synced copy falls behind its source.",
+  "keys": {
+    "races": [
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BuilderIO/skills",
+    "sha": "82eb22d4ca9b30a6459ffc938d1ef832e52a17b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/BuilderIO/skills@82eb22d4ca9b30a6459ffc938d1ef832e52a17b0/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 4720,
+    "size_mb": 5,
+    "created_at": "2026-06-10T16:04:20Z",
+    "last_commit_at": "2026-12-18T13:42:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:git-cola/git-cola",
+  "kind": "repo",
+  "url": "https://github.com/git-cola/git-cola",
+  "title": "git-cola",
+  "why": "Git GUI that stages and unstages changes, edits patches, draws the commit dag, and offers undo.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/git-cola/git-cola",
+    "sha": "4f47b6b439d4f51b564bf49b64b096b23ea40175",
+    "file_url": "https://cdn.jsdelivr.net/gh/git-cola/git-cola@4f47b6b439d4f51b564bf49b64b096b23ea40175/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 2597,
+    "size_mb": 26,
+    "created_at": "2008-06-10T09:26:14Z",
+    "last_commit_at": "2026-12-16T03:59:57Z",
+    "releases": 83,
+    "tags": 150,
+    "archived": false,
+    "release": {
+      "tag": "v4.20.1",
+      "at": "2026-11-27T19:52:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

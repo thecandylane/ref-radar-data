@@ -1,0 +1,64 @@
+{
+  "id": "gh:zuhairhalawa/advisoryguard",
+  "kind": "repo",
+  "url": "https://github.com/zuhairhalawa/AdvisoryGuard",
+  "title": "AdvisoryGuard",
+  "why": "Checks OSV security advisory files against their schema and diffs two versions of an advisory, comparing CVSS scores and affected ranges.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zuhairhalawa/AdvisoryGuard",
+    "sha": "8ae238aa60cb50dbe4ab3348c0da37f546a82ca9",
+    "file_url": "https://cdn.jsdelivr.net/gh/zuhairhalawa/AdvisoryGuard@8ae238aa60cb50dbe4ab3348c0da37f546a82ca9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1218,
+    "size_mb": 1,
+    "created_at": "2026-10-26T17:13:00Z",
+    "last_commit_at": "2026-12-17T09:14:39Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-12-17T09:25:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2026-12-17T09:14:39Z"
+}

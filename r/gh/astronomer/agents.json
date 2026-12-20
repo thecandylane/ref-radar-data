@@ -1,0 +1,63 @@
+{
+  "id": "gh:astronomer/agents",
+  "kind": "repo",
+  "url": "https://github.com/astronomer/agents",
+  "title": "astronomer/agents",
+  "why": "Gives coding agents MCP tools to list and trigger Airflow DAGs, plus skills for migrating Dagster pipelines.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/astronomer/agents",
+    "sha": "30333d303393aa08f6b251c71998374ad5c61576",
+    "file_url": "https://cdn.jsdelivr.net/gh/astronomer/agents@30333d303393aa08f6b251c71998374ad5c61576/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 469,
+    "size_mb": 2,
+    "created_at": "2026-01-13T16:23:31Z",
+    "last_commit_at": "2026-12-18T19:27:54Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "astro-airflow-mcp-0.9.2",
+      "at": "2026-11-20T01:05:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

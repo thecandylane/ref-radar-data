@@ -1,0 +1,58 @@
+{
+  "id": "gh:eth-sri/sven",
+  "kind": "repo",
+  "url": "https://github.com/eth-sri/sven",
+  "title": "sven",
+  "why": "Trains small prefix modules that steer code models toward secure output, then scores the results with CodeQL on CWE test cases.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "ml/training",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eth-sri/sven",
+    "sha": "e8449a0d54a5ae0bbdc6bb236330b8c7ec71df57",
+    "file_url": "https://cdn.jsdelivr.net/gh/eth-sri/sven@e8449a0d54a5ae0bbdc6bb236330b8c7ec71df57/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 134,
+    "size_mb": 71,
+    "created_at": "2023-05-05T15:39:33Z",
+    "last_commit_at": "2024-07-14T12:36:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

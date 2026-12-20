@@ -1,0 +1,68 @@
+{
+  "id": "gh:xmudeeplit/self-context",
+  "kind": "repo",
+  "url": "https://github.com/XMUDeepLIT/Self-Context",
+  "title": "Self-Context",
+  "why": "Puts a gateway in front of model APIs that applies a context policy and counts tokens against each window.",
+  "keys": {
+    "races": [
+      "agents/context",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "agents/context",
+      "llm-infra/gateways"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/XMUDeepLIT/Self-Context",
+    "sha": "518cb629947543cfa4d9aef4f9f0e46b24833791",
+    "file_url": "https://cdn.jsdelivr.net/gh/XMUDeepLIT/Self-Context@518cb629947543cfa4d9aef4f9f0e46b24833791/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 20,
+    "size_mb": 10,
+    "created_at": "2026-11-19T02:51:47Z",
+    "last_commit_at": "2026-12-11T05:18:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.01681",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

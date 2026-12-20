@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:21ac80c78c6cf9b84025ce1443f4c71544a6aaff"
+  },
+  "id": "gh:nvlabs/fastgen",
+  "kind": "repo",
+  "url": "https://github.com/NVlabs/FastGen",
+  "title": "FastGen",
+  "why": "Trains generators with EMA callbacks, auto-resume checkpoints and FSDP sharding, then runs the trained teacher and student samplers as ComfyUI nodes.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "media/video"
+    ],
+    "lanes": [
+      "ml/training",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVlabs/FastGen",
+    "sha": "21ac80c78c6cf9b84025ce1443f4c71544a6aaff",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVlabs/FastGen@21ac80c78c6cf9b84025ce1443f4c71544a6aaff/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1163,
+    "size_mb": 14,
+    "created_at": "2026-01-15T17:50:45Z",
+    "last_commit_at": "2026-12-10T09:37:05Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-10-28T17:04:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2026-12-10T09:37:05Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.27215",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

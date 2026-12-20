@@ -1,0 +1,67 @@
+{
+  "id": "gh:verazuo/jailbreak_llms",
+  "kind": "repo",
+  "url": "https://github.com/verazuo/jailbreak_llms",
+  "title": "jailbreak_llms",
+  "why": "Feeds jailbreak prompts to a chat model and scores each reply with a refusal checker, to measure how often guardrails hold.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "cyber/agent-security",
+      "data/datasets"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "cyber/agent-security",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/verazuo/jailbreak_llms",
+    "sha": "4f4031bf8be187f4478c7f94f42b08714722c12e",
+    "file_url": "https://cdn.jsdelivr.net/gh/verazuo/jailbreak_llms@4f4031bf8be187f4478c7f94f42b08714722c12e/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 3949,
+    "size_mb": 4,
+    "created_at": "2023-08-01T21:12:06Z",
+    "last_commit_at": "2024-12-24T08:30:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2024-12-24T08:30:57Z",
+  "papers": [
+    {
+      "id": "arxiv:2308.03825",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

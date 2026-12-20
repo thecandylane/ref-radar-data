@@ -1,0 +1,61 @@
+{
+  "id": "gh:zmwangx/rust-ffmpeg",
+  "kind": "repo",
+  "url": "https://github.com/zmwangx/rust-ffmpeg",
+  "title": "rust-ffmpeg",
+  "why": "Rust bindings for ffmpeg, with examples that remux, transcode and dump frames from video files.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zmwangx/rust-ffmpeg",
+    "sha": "f25d62a01e38f69553f5a20c33c60e4e83e2e7a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/zmwangx/rust-ffmpeg@f25d62a01e38f69553f5a20c33c60e4e83e2e7a6/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "WTFPL",
+    "stars": 2046,
+    "size_mb": 1,
+    "created_at": "2018-09-13T21:42:02Z",
+    "last_commit_at": "2026-12-10T07:13:09Z",
+    "releases": 11,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v9.1.0",
+      "at": "2026-11-11T19:18:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

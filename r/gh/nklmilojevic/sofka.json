@@ -1,0 +1,64 @@
+{
+  "id": "gh:nklmilojevic/sofka",
+  "kind": "repo",
+  "url": "https://github.com/nklmilojevic/sofka",
+  "title": "sofka",
+  "why": "A terminal interface for browsing cluster resources, with log viewing, fuzzy filtering and pod explain views written in Rust.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nklmilojevic/sofka",
+    "sha": "f9b639edd4dfcf4b00412d9ef9da7c0118977093",
+    "file_url": "https://cdn.jsdelivr.net/gh/nklmilojevic/sofka@f9b639edd4dfcf4b00412d9ef9da7c0118977093/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2079,
+    "size_mb": 17,
+    "created_at": "2026-07-01T12:31:02Z",
+    "last_commit_at": "2026-12-09T16:54:11Z",
+    "releases": 142,
+    "tags": 142,
+    "archived": false,
+    "release": {
+      "tag": "v0.44.1",
+      "at": "2026-12-09T16:55:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pinned_at": "2026-12-09T16:54:11Z"
+}

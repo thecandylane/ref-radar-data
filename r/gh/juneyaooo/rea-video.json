@@ -1,0 +1,64 @@
+{
+  "id": "gh:juneyaooo/rea-video",
+  "kind": "repo",
+  "url": "https://github.com/JuneYaooo/rea-video",
+  "title": "rea-video",
+  "why": "Splits a video into shots and checks frame cadence, sensor noise and AIGC tags to call each one filmed, AI-generated or coded, then plans the remake.",
+  "keys": {
+    "races": [
+      "media/video",
+      "cyber/reversing",
+      "agents/skills"
+    ],
+    "lanes": [
+      "media/video",
+      "cyber/reversing",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "media/video/code-video",
+      "cyber/reversing/agentic-re"
+    ]
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JuneYaooo/rea-video",
+    "sha": "3522250b4d3e667610a175c0f188ac3d725b41cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/JuneYaooo/rea-video@3522250b4d3e667610a175c0f188ac3d725b41cd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 20490,
+    "size_mb": 74,
+    "created_at": "2026-10-29T16:15:01Z",
+    "last_commit_at": "2026-12-19T02:03:35Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-11-11T17:48:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

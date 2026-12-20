@@ -1,0 +1,64 @@
+{
+  "id": "gh:tox-dev/python-sbom",
+  "kind": "repo",
+  "url": "https://github.com/tox-dev/python-sbom",
+  "title": "python-sbom",
+  "why": "Writes an SPDX SBOM into each built wheel or sdist through Hatch, PDM and setuptools hooks, and validates existing SBOMs.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tox-dev/python-sbom",
+    "sha": "4ce1cfd9b2ab021c6deb5fb17a0162dcdf34734c",
+    "file_url": "https://cdn.jsdelivr.net/gh/tox-dev/python-sbom@4ce1cfd9b2ab021c6deb5fb17a0162dcdf34734c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6,
+    "size_mb": 1,
+    "created_at": "2026-11-07T02:34:30Z",
+    "last_commit_at": "2026-12-19T03:56:47Z",
+    "releases": 10,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "0.7.1",
+      "at": "2026-12-19T03:58:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

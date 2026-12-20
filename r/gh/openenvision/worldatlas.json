@@ -1,0 +1,65 @@
+{
+  "id": "gh:openenvision/worldatlas",
+  "kind": "repo",
+  "url": "https://github.com/OpenEnvision/WorldAtlas",
+  "title": "WorldAtlas",
+  "why": "Scores generated videos on camera alignment, optical flow, CLIP and DINOv2 metrics, then aggregates results into leaderboards.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "media/video"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenEnvision/WorldAtlas",
+    "sha": "4369cc0c39f9e3a2eb318d3248c9392c5688947f",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenEnvision/WorldAtlas@4369cc0c39f9e3a2eb318d3248c9392c5688947f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 177,
+    "size_mb": 901,
+    "created_at": "2026-03-28T13:06:37Z",
+    "last_commit_at": "2026-12-08T08:25:09Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.29238",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ]
+}

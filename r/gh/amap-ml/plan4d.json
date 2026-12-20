@@ -1,0 +1,64 @@
+{
+  "id": "gh:amap-ml/plan4d",
+  "kind": "repo",
+  "url": "https://github.com/AMAP-ML/plan4d",
+  "title": "plan4d",
+  "why": "Trains stitched depth and scene flow models, then benchmarks them on eth3d, hiroom, scannetpp and point_odyssey scenes.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AMAP-ML/plan4d",
+    "sha": "4fa195b7353ea6f126cc7da9f04e6aab71c1023d",
+    "file_url": "https://cdn.jsdelivr.net/gh/AMAP-ML/plan4d@4fa195b7353ea6f126cc7da9f04e6aab71c1023d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 28,
+    "size_mb": 1,
+    "created_at": "2026-11-19T09:26:06Z",
+    "last_commit_at": "2026-11-24T06:21:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.26516",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

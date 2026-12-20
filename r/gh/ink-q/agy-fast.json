@@ -1,0 +1,69 @@
+{
+  "id": "gh:ink-q/agy-fast",
+  "kind": "repo",
+  "url": "https://github.com/INK-Q/agy-fast",
+  "title": "agy-fast",
+  "why": "Gives a coding agent batched search, file slices, multi-hunk edits and checks over MCP, with output kept short.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/context",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/context",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/context/output-compression",
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/INK-Q/agy-fast",
+    "sha": "190a3522e669949c0855a8067ed04a4c915a4a64",
+    "file_url": "https://cdn.jsdelivr.net/gh/INK-Q/agy-fast@190a3522e669949c0855a8067ed04a4c915a4a64/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 6011,
+    "size_mb": 4,
+    "created_at": "2026-11-19T04:58:46Z",
+    "last_commit_at": "2026-12-18T05:08:48Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2026-12-18T03:02:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
