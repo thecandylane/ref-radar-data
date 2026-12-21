@@ -1,0 +1,68 @@
+{
+  "id": "gh:fenglingbai/vem-bench",
+  "kind": "repo",
+  "url": "https://github.com/fenglingbai/vEM-Bench",
+  "title": "vEM-Bench",
+  "why": "Scores submitted segmentations of neuron volumes per task, and checks submitted reports for consistency before scoring.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fenglingbai/vEM-Bench",
+    "sha": "c383f65bff0baf162b8ffe522a11a63e9b9eecd8",
+    "file_url": "https://cdn.jsdelivr.net/gh/fenglingbai/vEM-Bench@c383f65bff0baf162b8ffe522a11a63e9b9eecd8/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 5,
+    "created_at": "2026-12-07T02:49:56Z",
+    "last_commit_at": "2026-12-09T05:33:19Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2026-12-09T05:33:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.12808",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}
