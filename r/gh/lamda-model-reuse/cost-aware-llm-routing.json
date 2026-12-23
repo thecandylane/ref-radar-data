@@ -1,0 +1,67 @@
+{
+  "id": "gh:lamda-model-reuse/cost-aware-llm-routing",
+  "kind": "repo",
+  "url": "https://github.com/LAMDA-Model-Reuse/Cost-Aware-LLM-Routing",
+  "title": "Cost-Aware-LLM-Routing",
+  "why": "Trains routers that decide which LLM to call under a cost budget, then scores each decision with regret and frontier metrics.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LAMDA-Model-Reuse/Cost-Aware-LLM-Routing",
+    "sha": "b64286a45dfc6aa79eaba2a7634418ea4e74fd7c",
+    "file_url": "https://raw.githubusercontent.com/LAMDA-Model-Reuse/Cost-Aware-LLM-Routing/b64286a45dfc6aa79eaba2a7634418ea4e74fd7c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4,
+    "size_mb": 225,
+    "created_at": "2026-12-01T08:51:40Z",
+    "last_commit_at": "2026-12-07T11:37:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.07500",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

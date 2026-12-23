@@ -5,8 +5,12 @@
   "title": "altair",
   "why": "Declarative Python API that compiles charts to Vega-Lite JSON, so each chart is type-checked against the spec before rendering.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/plotting"
+    ],
+    "lanes": [
+      "data/plotting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,6 +54,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "e292e61be8b6967f45559041c132a2499e32f2d4",
+    "v": 4
+  },
   "pins_before": [
     "9c9de26803d7ff5fd1c90e85ac0eece35dbb24a6",
     "e292e61be8b6967f45559041c132a2499e32f2d4"

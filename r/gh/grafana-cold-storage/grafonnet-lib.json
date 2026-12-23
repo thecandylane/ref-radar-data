@@ -1,0 +1,57 @@
+{
+  "id": "gh:grafana-cold-storage/grafonnet-lib",
+  "kind": "repo",
+  "url": "https://github.com/grafana-cold-storage/grafonnet-lib",
+  "title": "grafonnet-lib",
+  "why": "Generates Grafana dashboard JSON from Jsonnet code, but the repo is archived and new changes go to grafana/grafonnet.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/grafana-cold-storage/grafonnet-lib",
+    "sha": "a1d61cce1da59c71409b99b5c7568511fec661ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/grafana-cold-storage/grafonnet-lib@a1d61cce1da59c71409b99b5c7568511fec661ea/{path}"
+  },
+  "facts": {
+    "lang": "Jsonnet",
+    "license": "Apache-2.0",
+    "stars": 1072,
+    "size_mb": 1,
+    "created_at": "2017-10-17T11:33:27Z",
+    "last_commit_at": "2023-06-19T13:29:43Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": true,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2020-07-30T02:25:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

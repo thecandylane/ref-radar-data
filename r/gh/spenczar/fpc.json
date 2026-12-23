@@ -1,0 +1,61 @@
+{
+  "id": "gh:spenczar/fpc",
+  "kind": "repo",
+  "url": "https://github.com/spenczar/fpc",
+  "title": "fpc",
+  "why": "Encodes and decodes streams of float64 values in Go with the FPC algorithm, exposing Reader and Writer types like the standard compression packages.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spenczar/fpc",
+    "sha": "3ae59fb43b23edd54e06637e2903076e9e6ff6e3",
+    "file_url": "https://cdn.jsdelivr.net/gh/spenczar/fpc@3ae59fb43b23edd54e06637e2903076e9e6ff6e3/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 57,
+    "size_mb": 1,
+    "created_at": "2015-12-17T17:35:30Z",
+    "last_commit_at": "2020-05-18T17:53:25Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2020-05-18T17:46:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

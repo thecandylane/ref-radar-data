@@ -1,0 +1,64 @@
+{
+  "id": "gh:openmontageinc/openmontage",
+  "kind": "repo",
+  "url": "https://github.com/OpenMontageInc/OpenMontage",
+  "title": "OpenMontage",
+  "why": "Runs agent-driven video production with a media cache, storyboard parsing and TTS, with AGENTS.md setting the rules the agent follows.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/skills",
+      "media/speech"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/skills",
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenMontageInc/OpenMontage",
+    "sha": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenMontageInc/OpenMontage@2e003e65fa99a0f329478a2c1cdcf26bc481933a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 81691,
+    "size_mb": 76,
+    "created_at": "2026-03-29T15:23:22Z",
+    "last_commit_at": "2026-11-16T06:55:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

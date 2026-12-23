@@ -1,0 +1,63 @@
+{
+  "id": "gh:sharkdp/hexyl",
+  "kind": "repo",
+  "url": "https://github.com/sharkdp/hexyl",
+  "title": "hexyl",
+  "why": "Prints a hex dump in the terminal with bytes colored by category, so nulls, printable ASCII and non-ASCII runs stand out in binary files.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sharkdp/hexyl",
+    "sha": "6ecc29b9c8c84d08a7e860f7f69c22b113b480ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/sharkdp/hexyl@6ecc29b9c8c84d08a7e860f7f69c22b113b480ea/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 10369,
+    "size_mb": 1,
+    "created_at": "2018-11-05T22:53:35Z",
+    "last_commit_at": "2026-04-30T08:24:05Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2026-02-14T12:56:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

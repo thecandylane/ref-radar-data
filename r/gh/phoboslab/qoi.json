@@ -8,8 +8,14 @@
   "title": "qoi",
   "why": "Single-file C library for lossless image encoding and decoding, with compression close to PNG and much higher throughput.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "media/image-processing",
+      "data/file-compression"
+    ],
+    "lanes": [
+      "media/image-processing",
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -44,7 +50,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 4,
+    "star_delta_7d": 1,
     "votes": {},
     "ranks": {}
   },

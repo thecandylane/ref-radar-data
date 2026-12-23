@@ -1,0 +1,63 @@
+{
+  "id": "gh:burntsushi/xsv",
+  "kind": "repo",
+  "url": "https://github.com/BurntSushi/xsv",
+  "title": "xsv",
+  "why": "Slices, counts and joins CSV files from the shell, and an index makes slices read only the rows they need.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/analytics"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BurntSushi/xsv",
+    "sha": "f4304660231d7907798e831411871d2679d335c3",
+    "file_url": "https://cdn.jsdelivr.net/gh/BurntSushi/xsv@f4304660231d7907798e831411871d2679d335c3/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Unlicense",
+    "stars": 10826,
+    "size_mb": 1,
+    "created_at": "2014-09-02T01:01:46Z",
+    "last_commit_at": "2025-04-24T13:07:36Z",
+    "releases": 65,
+    "tags": 93,
+    "archived": true,
+    "release": {
+      "tag": "0.13.0",
+      "at": "2018-05-12T14:53:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

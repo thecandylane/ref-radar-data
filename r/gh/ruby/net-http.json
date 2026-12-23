@@ -5,8 +5,12 @@
   "title": "net-http",
   "why": "Ruby HTTP client that builds requests from URI objects, with simple GET and POST helpers that do not keep connections open.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "c9cddd37d80b97d2c8942680833a3c4e00e3ae6f",
+    "v": 4
+  }
 }

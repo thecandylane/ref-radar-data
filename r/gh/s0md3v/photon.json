@@ -1,0 +1,59 @@
+{
+  "id": "gh:s0md3v/photon",
+  "kind": "repo",
+  "url": "https://github.com/s0md3v/Photon",
+  "title": "s0md3v/Photon",
+  "why": "Crawls a site and pulls out URLs, emails, files, secret keys and JavaScript endpoints, with wayback seeds for older pages.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "recon/domains"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "recon/domains"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s0md3v/Photon",
+    "sha": "c8d2566841d69a268b244609921143d84b72b0c6",
+    "file_url": "https://cdn.jsdelivr.net/gh/s0md3v/Photon@c8d2566841d69a268b244609921143d84b72b0c6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 13454,
+    "size_mb": 0,
+    "created_at": "2018-03-30T19:38:22Z",
+    "last_commit_at": "2026-10-17T22:43:19Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2019-04-05T15:15:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

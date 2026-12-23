@@ -8,8 +8,12 @@
   "title": "cnpmcore",
   "why": "Serves a self-hosted package registry that syncs upstream packages into MySQL, with Redis queues and NFS-backed tarballs.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [

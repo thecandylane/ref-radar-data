@@ -1,0 +1,57 @@
+{
+  "id": "gh:betagouv/mon-entreprise",
+  "kind": "repo",
+  "url": "https://github.com/betagouv/mon-entreprise",
+  "title": "mon-entreprise",
+  "why": "Serves publicodes rules through a REST API and a site, so the simulateur and its API share one rule set.",
+  "keys": {
+    "races": [
+      "civic/rules-as-code"
+    ],
+    "lanes": [
+      "civic/rules-as-code"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/betagouv/mon-entreprise",
+    "sha": "f1fe3bd7adf542df9d16bbcc860a6374806885a5",
+    "file_url": "https://cdn.jsdelivr.net/gh/betagouv/mon-entreprise@f1fe3bd7adf542df9d16bbcc860a6374806885a5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 337,
+    "size_mb": 87,
+    "created_at": "2016-06-15T14:04:11Z",
+    "last_commit_at": "2026-11-19T11:08:32Z",
+    "releases": 61,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v1.43",
+      "at": "2026-09-28T08:09:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

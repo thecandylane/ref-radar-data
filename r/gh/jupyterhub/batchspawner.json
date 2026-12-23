@@ -6,10 +6,12 @@
   "why": "Starts JupyterHub user servers as jobs on a batch cluster, submitting a generated script and polling the job status until it ends.",
   "keys": {
     "races": [
-      "sci/hpc"
+      "sci/hpc",
+      "infra/job-scheduling"
     ],
     "lanes": [
-      "sci/hpc"
+      "sci/hpc",
+      "infra/job-scheduling"
     ],
     "capabilities": []
   },
@@ -54,5 +56,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "7f39ec8711788b00ddeb665a632cd11f6113bcbe",
+    "v": 4
+  },
   "pinned_at": "2026-12-07T22:16:14Z"
 }

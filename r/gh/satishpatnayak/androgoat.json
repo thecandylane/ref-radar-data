@@ -1,0 +1,65 @@
+{
+  "id": "gh:satishpatnayak/androgoat",
+  "kind": "repo",
+  "url": "https://github.com/satishpatnayak/AndroGoat",
+  "title": "AndroGoat",
+  "why": "Deliberately vulnerable Kotlin Android app with 33 flaws, from insecure storage to broken cryptography, for practising app security tests.",
+  "keys": {
+    "races": [
+      "learning/security-labs",
+      "mobile/android",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "learning/security-labs",
+      "mobile/android",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/satishpatnayak/AndroGoat",
+    "sha": "77996f239587a8ed2691629777374b5f4a364589",
+    "file_url": "https://cdn.jsdelivr.net/gh/satishpatnayak/AndroGoat@77996f239587a8ed2691629777374b5f4a364589/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "none",
+    "stars": 423,
+    "size_mb": 0,
+    "created_at": "2019-08-13T06:05:05Z",
+    "last_commit_at": "2025-11-22T05:07:26Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.1",
+      "at": "2025-11-22T05:11:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

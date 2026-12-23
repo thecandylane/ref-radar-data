@@ -1,0 +1,60 @@
+{
+  "id": "gh:spoofzu/jvmxray",
+  "kind": "repo",
+  "url": "https://github.com/spoofzu/jvmxray",
+  "title": "jvmxray",
+  "why": "Java agent that hooks JVM calls like logins, sessions and crypto, and logs them through a batched log appender.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "infra/observability",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spoofzu/jvmxray",
+    "sha": "c25f5837ce96c65fd0ee268a5d5e790dd1c4211a",
+    "file_url": "https://cdn.jsdelivr.net/gh/spoofzu/jvmxray@c25f5837ce96c65fd0ee268a5d5e790dd1c4211a/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 47,
+    "size_mb": 2,
+    "created_at": "2020-02-10T17:48:14Z",
+    "last_commit_at": "2026-11-27T17:18:11Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

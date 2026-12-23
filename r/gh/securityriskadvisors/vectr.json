@@ -1,0 +1,59 @@
+{
+  "id": "gh:securityriskadvisors/vectr",
+  "kind": "repo",
+  "url": "https://github.com/SecurityRiskAdvisors/VECTR",
+  "title": "VECTR",
+  "why": "Tracks red and blue team test cases in assessment groups and campaigns, with heatmaps of resilience trending over time.",
+  "keys": {
+    "races": [
+      "exploit/adversary-emulation",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "exploit/adversary-emulation",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SecurityRiskAdvisors/VECTR",
+    "sha": "fdb88d580628b7d5cdee7e839523fcca3a140162",
+    "file_url": "https://cdn.jsdelivr.net/gh/SecurityRiskAdvisors/VECTR@fdb88d580628b7d5cdee7e839523fcca3a140162/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 1645,
+    "size_mb": 126,
+    "created_at": "2017-02-13T20:19:05Z",
+    "last_commit_at": "2025-07-08T20:10:03Z",
+    "releases": 110,
+    "tags": 113,
+    "archived": false,
+    "release": {
+      "tag": "ce-9.14.1",
+      "at": "2026-08-14T15:11:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

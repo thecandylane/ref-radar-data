@@ -1,0 +1,60 @@
+{
+  "id": "gh:abrahampaulj/tensorlens",
+  "kind": "repo",
+  "url": "https://github.com/AbrahamPaulJ/tensorlens",
+  "title": "tensorlens",
+  "why": "Scans binaries and zip files for TFLite, ONNX, NCNN and ExecuTorch models, then reports graph ops and runs as a disassembler plugin.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AbrahamPaulJ/tensorlens",
+    "sha": "58532c2d81cfd374ce348540bf41f3db798670c8",
+    "file_url": "https://cdn.jsdelivr.net/gh/AbrahamPaulJ/tensorlens@58532c2d81cfd374ce348540bf41f3db798670c8/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "size_mb": 1,
+    "created_at": "2026-11-25T22:52:53Z",
+    "last_commit_at": "2026-11-26T06:03:18Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-11-25T22:59:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

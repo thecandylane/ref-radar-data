@@ -8,8 +8,12 @@
   "title": "orijtech/arxiv",
   "why": "Queries arxiv.org from Go with field filters over several result pages, and cancels the search once a page limit is reached.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "ulid/spec",
   "why": "Monotonicity and overflow rules that any ULID port must follow, with the 48-bit timestamp and 80-bit randomness layout fixed.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/identifiers"
+    ],
+    "lanes": [
+      "data/identifiers"
+    ],
     "capabilities": []
   },
   "read": [

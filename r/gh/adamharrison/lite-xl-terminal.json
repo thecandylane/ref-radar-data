@@ -1,0 +1,67 @@
+{
+  "id": "gh:adamharrison/lite-xl-terminal",
+  "kind": "repo",
+  "url": "https://github.com/adamharrison/lite-xl-terminal",
+  "title": "lite-xl-terminal",
+  "why": "Runs a terminal inside the Lite XL editor, with scrollback paging, mouse tracking and UTF-8 decoding written in C.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/adamharrison/lite-xl-terminal",
+    "sha": "079c619a90ca3e8556f9ce4f7548f33b41e3b356",
+    "file_url": "https://cdn.jsdelivr.net/gh/adamharrison/lite-xl-terminal@079c619a90ca3e8556f9ce4f7548f33b41e3b356/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 59,
+    "size_mb": 0,
+    "created_at": "2023-07-12T23:22:54Z",
+    "last_commit_at": "2026-10-27T19:43:09Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "latest",
+      "at": "2026-10-12T17:15:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

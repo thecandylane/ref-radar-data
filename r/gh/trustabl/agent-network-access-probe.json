@@ -1,0 +1,72 @@
+{
+  "id": "gh:trustabl/agent-network-access-probe",
+  "kind": "repo",
+  "url": "https://github.com/trustabl/agent-network-access-probe",
+  "title": "agent-network-access-probe",
+  "why": "Runs a Docker sandbox to log which outbound hosts an agent's tool calls reach, then generates allow and deny policy files from that traffic.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/trustabl/agent-network-access-probe",
+    "sha": "29fc0f323c8a08e830a83b964c4e16cff7750b7d",
+    "file_url": "https://cdn.jsdelivr.net/gh/trustabl/agent-network-access-probe@29fc0f323c8a08e830a83b964c4e16cff7750b7d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 65,
+    "size_mb": 1,
+    "created_at": "2026-09-10T10:50:30Z",
+    "last_commit_at": "2026-11-20T02:39:26Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-10-27T02:24:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

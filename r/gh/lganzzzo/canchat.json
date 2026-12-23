@@ -8,8 +8,12 @@
   "title": "canchat",
   "why": "Rooms-based chat server in C++ where each room lives in memory and files stream from the host-peer machine.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "70f1368f6e27a85bf29e47889b60c34d75b3904e",
+    "v": 4
+  },
   "pinned_at": "2024-05-19T23:24:10Z"
 }

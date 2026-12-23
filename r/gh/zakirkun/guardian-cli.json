@@ -1,0 +1,64 @@
+{
+  "id": "gh:zakirkun/guardian-cli",
+  "kind": "repo",
+  "url": "https://github.com/zakirkun/guardian-cli",
+  "title": "guardian-cli",
+  "why": "Chains 50 security tools under an LLM planner, with each finding tied to the command output that produced it.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/offensive/ai-pentesting",
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zakirkun/guardian-cli",
+    "sha": "51864a81f484e2826dccd2f60fd181a040585962",
+    "file_url": "https://cdn.jsdelivr.net/gh/zakirkun/guardian-cli@51864a81f484e2826dccd2f60fd181a040585962/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1949,
+    "size_mb": 0,
+    "created_at": "2025-12-22T05:21:52Z",
+    "last_commit_at": "2026-06-27T19:20:49Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.1",
+      "at": "2026-02-27T04:21:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

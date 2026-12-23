@@ -1,0 +1,61 @@
+{
+  "id": "gh:qualcomm/geniex",
+  "kind": "repo",
+  "url": "https://github.com/qualcomm/GenieX",
+  "title": "GenieX",
+  "why": "Chat with a GGUF model or an AI Hub bundle on a Snapdragon NPU, then serve it at a local OpenAI-compatible port 18181.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qualcomm/GenieX",
+    "sha": "108f295004be4a5f821c879d3f5c645b3a736cba",
+    "file_url": "https://cdn.jsdelivr.net/gh/qualcomm/GenieX@108f295004be4a5f821c879d3f5c645b3a736cba/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 8609,
+    "size_mb": 147,
+    "created_at": "2024-08-16T20:13:07Z",
+    "last_commit_at": "2026-12-16T12:41:09Z",
+    "releases": 85,
+    "tags": 273,
+    "archived": false,
+    "release": {
+      "tag": "v0.13.0",
+      "at": "2026-12-11T19:53:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

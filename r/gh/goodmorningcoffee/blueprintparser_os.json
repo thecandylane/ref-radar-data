@@ -1,0 +1,60 @@
+{
+  "id": "gh:goodmorningcoffee/blueprintparser_os",
+  "kind": "repo",
+  "url": "https://github.com/goodmorningcoffee/BlueprintParser_OS",
+  "title": "BlueprintParser_OS",
+  "why": "Pulls tables and sheet data out of construction blueprint sets, scored against hand-labeled gold pages and a parse-engine benchmark.",
+  "keys": {
+    "races": [
+      "construction/project-controls",
+      "ml/vision"
+    ],
+    "lanes": [
+      "construction/project-controls",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/goodmorningcoffee/BlueprintParser_OS",
+    "sha": "445b56eae60380ae03726094ec2662a14b4be08f",
+    "file_url": "https://cdn.jsdelivr.net/gh/goodmorningcoffee/BlueprintParser_OS@445b56eae60380ae03726094ec2662a14b4be08f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "size_mb": 18,
+    "created_at": "2026-04-09T21:14:10Z",
+    "last_commit_at": "2026-11-03T23:51:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

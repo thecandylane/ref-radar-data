@@ -1,0 +1,58 @@
+{
+  "id": "gh:eth0izzle/shhgit",
+  "kind": "repo",
+  "url": "https://github.com/eth0izzle/shhgit",
+  "title": "shhgit",
+  "why": "Watches new public GitHub repositories, gists and comments for leaked keys using signatures and entropy checks, and writes matches to csv.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "cyber/detection"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eth0izzle/shhgit",
+    "sha": "bac0c7d39519203d230b6c9a2c6e3eba18346aba",
+    "file_url": "https://cdn.jsdelivr.net/gh/eth0izzle/shhgit@bac0c7d39519203d230b6c9a2c6e3eba18346aba/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 3997,
+    "size_mb": 4,
+    "created_at": "2019-09-06T01:46:30Z",
+    "last_commit_at": "2025-02-28T15:41:48Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:wajdiz/marsad-verifier",
+  "kind": "repo",
+  "url": "https://github.com/wajdiz/marsad-verifier",
+  "title": "marsad-verifier",
+  "why": "Recomputes sha digests of a scored CSV and reruns perturbed copies, flagging tampered tables, reversed labels and wrong rounding.",
+  "keys": {
+    "races": [
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wajdiz/marsad-verifier",
+    "sha": "6dc53619bee4dc9da29cf6e5b44b707d9354a5ad",
+    "file_url": "https://cdn.jsdelivr.net/gh/wajdiz/marsad-verifier@6dc53619bee4dc9da29cf6e5b44b707d9354a5ad/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-16T19:36:59Z",
+    "last_commit_at": "2026-12-16T20:08:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.28355",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

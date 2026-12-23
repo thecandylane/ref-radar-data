@@ -8,8 +8,12 @@
   "title": "gobwas/ws",
   "why": "Low-level Go WebSocket library that reuses I/O buffers between connections, with wsutil helpers for quicker starts.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [

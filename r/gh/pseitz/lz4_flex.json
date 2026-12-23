@@ -5,8 +5,12 @@
   "title": "lz4_flex",
   "why": "Compresses and decompresses LZ4 blocks and frames in Rust, with fuzz targets that feed corrupt blocks and frames to the decoder.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

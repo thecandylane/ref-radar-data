@@ -1,0 +1,65 @@
+{
+  "id": "gh:dani-garcia/vaultwarden",
+  "kind": "repo",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "title": "vaultwarden",
+  "why": "Serves the Bitwarden Client API from a lighter Rust server, so self-hosted vaults avoid the resource-heavy official service.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dani-garcia/vaultwarden",
+    "sha": "baff1cabae39f55fd5111d0724d1389d08d00a63",
+    "file_url": "https://cdn.jsdelivr.net/gh/dani-garcia/vaultwarden@baff1cabae39f55fd5111d0724d1389d08d00a63/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 71007,
+    "size_mb": 13,
+    "created_at": "2018-02-17T22:40:20Z",
+    "last_commit_at": "2026-11-19T14:01:35Z",
+    "releases": 89,
+    "tags": 90,
+    "archived": false,
+    "release": {
+      "tag": "1.37.5",
+      "at": "2026-11-01T22:16:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

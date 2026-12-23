@@ -5,8 +5,14 @@
   "title": "urql",
   "why": "Plug behaviour into a GraphQL client through exchanges, and add normalized caching later through the graphcache exchange for React, Vue or Svelte.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients",
+      "data/caching"
+    ],
+    "lanes": [
+      "web/http-clients",
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -48,12 +54,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": -2,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "1f9cd84e9fc28ac2022fc51fc58fd88f2de8afed",
+    "v": 4
+  },
   "pins_before": [
     "69532715fdc66e5da5a4a4bdb36b7822917c0237"
   ],

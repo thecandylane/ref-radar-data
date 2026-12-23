@@ -8,8 +8,12 @@
   "title": "simdutf",
   "why": "Validates and converts utf8 and utf16 text, picking a per-CPU implementation such as haswell, icelake or arm64 at runtime.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/text-encoding"
+    ],
+    "lanes": [
+      "data/text-encoding"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,7 +55,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 5,
+    "star_delta_7d": 4,
     "votes": {},
     "ranks": {}
   },

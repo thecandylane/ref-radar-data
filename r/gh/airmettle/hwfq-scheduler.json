@@ -8,8 +8,12 @@
   "title": "HWFQ-Scheduler",
   "why": "Divides capacity between tenants with weighted fair queueing, tracking each tenant's in-flight work and virtual time per flow.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "infra/job-scheduling"
+    ],
     "capabilities": []
   },
   "read": [

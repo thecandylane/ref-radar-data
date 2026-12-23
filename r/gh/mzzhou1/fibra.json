@@ -6,10 +6,12 @@
   "why": "Compresses FASTQ reads with Brotli and Fibonacci quality encoding, and keeps a wavelet tree index for random access to blocks.",
   "keys": {
     "races": [
-      "biology/bioinformatics"
+      "biology/bioinformatics",
+      "data/file-compression"
     ],
     "lanes": [
-      "biology/bioinformatics"
+      "biology/bioinformatics",
+      "data/file-compression"
     ],
     "capabilities": []
   },
@@ -55,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "abd5d8529df97a632b6bc26bd631ad265c3deecd",
+    "v": 4
+  },
   "pinned_at": "2026-12-06T11:22:43Z"
 }

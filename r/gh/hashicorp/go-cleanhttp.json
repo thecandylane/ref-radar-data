@@ -8,8 +8,12 @@
   "title": "go-cleanhttp",
   "why": "Go helpers that build pooled and non-shared transports and clients, so each caller gets fresh settings instead of global state.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

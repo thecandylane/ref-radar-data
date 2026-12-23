@@ -5,8 +5,12 @@
   "title": "rust-crc32fast",
   "why": "Hasher for CRC32 checksums that detects avx2 or avx512 kernels, or aarch64 ones, and checks each against a baseline.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
     "capabilities": []
   },
   "read": [

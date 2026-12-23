@@ -1,0 +1,59 @@
+{
+  "id": "gh:jborean93/ntlm-auth",
+  "kind": "repo",
+  "url": "https://github.com/jborean93/ntlm-auth",
+  "title": "ntlm-auth",
+  "why": "Builds the NTLM negotiate and authenticate messages in Python for HTTP login, with NTLMv2, channel binding, signing and sealing.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jborean93/ntlm-auth",
+    "sha": "417db8b6fb0f9b5f86f314e257b8a4893f74c057",
+    "file_url": "https://cdn.jsdelivr.net/gh/jborean93/ntlm-auth@417db8b6fb0f9b5f86f314e257b8a4893f74c057/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 55,
+    "size_mb": 0,
+    "created_at": "2016-08-28T21:23:10Z",
+    "last_commit_at": "2020-07-07T19:33:06Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0",
+      "at": "2020-06-16T06:22:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

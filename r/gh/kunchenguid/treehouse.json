@@ -1,0 +1,65 @@
+{
+  "id": "gh:kunchenguid/treehouse",
+  "kind": "repo",
+  "url": "https://github.com/kunchenguid/treehouse",
+  "title": "treehouse",
+  "why": "Hands out a leased git worktree from a pool for each job, then returns, prunes or destroys it and kills processes still running inside.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kunchenguid/treehouse",
+    "sha": "c4c4334b6e2eca5c0a56ca1dcbd828a7e87aeba6",
+    "file_url": "https://cdn.jsdelivr.net/gh/kunchenguid/treehouse@c4c4334b6e2eca5c0a56ca1dcbd828a7e87aeba6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2023,
+    "size_mb": 7,
+    "created_at": "2026-03-14T19:20:20Z",
+    "last_commit_at": "2026-12-16T20:25:15Z",
+    "releases": 37,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.8",
+      "at": "2026-10-30T13:21:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

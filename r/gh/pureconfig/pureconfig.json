@@ -9,9 +9,11 @@
   "why": "Loads config files into typed Scala values, deriving readers per case class and collecting failures by path.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
       "data/serialization"
     ],
     "lanes": [
+      "dev-tools/configuration",
       "data/serialization"
     ],
     "capabilities": []
@@ -53,5 +55,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "94eeef31fe068448d0b25de1e7d31a37527f2756",
+    "v": 4
+  }
 }

@@ -1,0 +1,63 @@
+{
+  "id": "gh:xalanq/cf-tool",
+  "kind": "repo",
+  "url": "https://github.com/xalanq/cf-tool",
+  "title": "cf-tool",
+  "why": "Fetches Codeforces samples, compiles and tests your solution locally, then submits it from the terminal.",
+  "keys": {
+    "races": [
+      "learning/exercises",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "learning/exercises",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xalanq/cf-tool",
+    "sha": "4aff8682ad0d1e14155c9744a3f27780576bb11e",
+    "file_url": "https://cdn.jsdelivr.net/gh/xalanq/cf-tool@4aff8682ad0d1e14155c9744a3f27780576bb11e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1371,
+    "size_mb": 3,
+    "created_at": "2019-04-05T09:51:39Z",
+    "last_commit_at": "2020-03-01T10:26:01Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": true,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2020-02-29T12:47:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

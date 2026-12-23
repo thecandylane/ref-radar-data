@@ -1,0 +1,57 @@
+{
+  "id": "gh:jklepsercyber/defender-detectionhistory-parser",
+  "kind": "repo",
+  "url": "https://github.com/jklepsercyber/defender-detectionhistory-parser",
+  "title": "defender-detectionhistory-parser",
+  "why": "Turns Defender DetectionHistory files into JSON with threat names, SHA-256 hashes and the spawning process, including renamed copies in greedy mode.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jklepsercyber/defender-detectionhistory-parser",
+    "sha": "c5543f2d4807ac75f830c54c3f4f1361e84c5302",
+    "file_url": "https://cdn.jsdelivr.net/gh/jklepsercyber/defender-detectionhistory-parser@c5543f2d4807ac75f830c54c3f4f1361e84c5302/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 119,
+    "size_mb": 31,
+    "created_at": "2021-12-23T19:59:05Z",
+    "last_commit_at": "2022-01-26T23:08:56Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2022-01-26T23:12:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

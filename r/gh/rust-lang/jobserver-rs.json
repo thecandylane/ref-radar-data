@@ -6,10 +6,12 @@
   "why": "Rust implementation of the GNU Make jobserver, so a build that calls other tools can respect make's parallel job limit.",
   "keys": {
     "races": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "systems/concurrency"
     ],
     "lanes": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "systems/concurrency"
     ],
     "capabilities": []
   },
@@ -55,6 +57,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "22023fac93470ba46d4e16a8408a8f274947b79e",
+    "v": 4
+  },
   "pins_before": [
     "22023fac93470ba46d4e16a8408a8f274947b79e",
     "ea6c0ac276b0506c7e229882c3bf05e7bfc5dc5d"

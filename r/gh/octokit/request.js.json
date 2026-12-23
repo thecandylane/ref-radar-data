@@ -5,8 +5,12 @@
   "title": "request.js",
   "why": "Wraps fetch with default options, parses JSON responses and builds error messages, so endpoint calls throw readable errors.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "cdc1aa1ebb41f4743809e647298fbba7a07028b9",
+    "v": 4
+  },
   "pinned_at": "2026-11-29T15:09:30Z"
 }

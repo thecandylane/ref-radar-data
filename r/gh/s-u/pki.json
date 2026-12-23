@@ -8,8 +8,12 @@
   "title": "PKI",
   "why": "Decodes ASN1 and PEM blocks, signs and verifies with RSA, and parses PGP keys from C code called through R.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "102a39d048130bab333ee3bb64bd8f130972e828",
+    "v": 4
+  },
   "pinned_at": "2026-04-08T22:41:06Z"
 }

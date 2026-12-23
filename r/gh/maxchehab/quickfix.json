@@ -8,8 +8,12 @@
   "title": "quickfix",
   "why": "Keeps hand edits to a node_modules dependency in a __quickfix__ folder and reapplies them on each install through a postinstall hook.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "bb771401bb60895cbb558eb16c25f3c6cc185151",
+    "v": 4
+  },
   "pinned_at": "2018-05-30T17:42:53Z"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "gh:conemu/conemu",
+  "kind": "repo",
+  "url": "https://github.com/ConEmu/ConEmu",
+  "title": "ConEmu",
+  "why": "Windows console emulator that shows several consoles as tabs and splits in one customizable GUI window, quake-style too.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ConEmu/ConEmu",
+    "sha": "c8cebb921e69d26fde43ba0a2af79115d1a07977",
+    "file_url": "https://cdn.jsdelivr.net/gh/ConEmu/ConEmu@c8cebb921e69d26fde43ba0a2af79115d1a07977/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 9307,
+    "size_mb": 96,
+    "created_at": "2011-11-26T19:48:52Z",
+    "last_commit_at": "2025-04-07T22:10:41Z",
+    "releases": 265,
+    "tags": 381,
+    "archived": false,
+    "release": {
+      "tag": "v23.07.24",
+      "at": "2023-07-24T00:07:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

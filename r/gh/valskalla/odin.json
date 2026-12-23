@@ -5,8 +5,12 @@
   "title": "valskalla/odin",
   "why": "Scala logger that keeps each log call as a suspended effect in any F[_], with positions traced by macro rather than reflection.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "db4444fe4efcb5c497d4e23bdf9bbcffd27269c2",
+    "v": 4
+  },
   "pinned_at": "2022-01-19T19:55:18Z"
 }

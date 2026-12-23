@@ -8,8 +8,12 @@
   "title": "configs",
   "why": "Reads config into case classes, ADTs and Java Beans, and accumulates every failing path in one Result.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "64e8ecba63ef5bb16b238cf45daeaa2fce3f12a0",
+    "v": 4
+  },
   "pinned_at": "2021-05-27T11:40:01Z"
 }

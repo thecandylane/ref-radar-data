@@ -1,0 +1,65 @@
+{
+  "id": "gh:yggdrasil-network/yggdrasil-go",
+  "kind": "repo",
+  "url": "https://github.com/yggdrasil-network/yggdrasil-go",
+  "title": "yggdrasil-go",
+  "why": "Runs a self-arranging encrypted IPv6 overlay where nodes route to each other over a spanning tree, also working over IPv4.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yggdrasil-network/yggdrasil-go",
+    "sha": "48ab6014047edafb56a21fe3d504ba7c5451840f",
+    "file_url": "https://cdn.jsdelivr.net/gh/yggdrasil-network/yggdrasil-go@48ab6014047edafb56a21fe3d504ba7c5451840f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 5655,
+    "size_mb": 4,
+    "created_at": "2017-12-29T04:03:14Z",
+    "last_commit_at": "2026-12-18T13:03:54Z",
+    "releases": 47,
+    "tags": 54,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.15",
+      "at": "2026-10-24T14:19:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

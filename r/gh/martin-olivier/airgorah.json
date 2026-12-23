@@ -1,0 +1,63 @@
+{
+  "id": "gh:martin-olivier/airgorah",
+  "kind": "repo",
+  "url": "https://github.com/martin-olivier/airgorah",
+  "title": "airgorah",
+  "why": "Runs deauthentication attacks and captures handshakes and PMKIDs to test your own WiFi networks, with a GTK4 front end on Linux.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/martin-olivier/airgorah",
+    "sha": "f5833ff068e7703fac33cc20442e2ceda190c3eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/martin-olivier/airgorah@f5833ff068e7703fac33cc20442e2ceda190c3eb/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 7144,
+    "size_mb": 3,
+    "created_at": "2022-09-30T09:06:45Z",
+    "last_commit_at": "2026-10-27T12:44:24Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2026-09-26T21:33:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

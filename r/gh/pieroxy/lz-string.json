@@ -8,8 +8,12 @@
   "title": "lz-string",
   "why": "Compresses strings into UTF16, base64, URI component or Uint8Array output, and reverses it with matching decompress calls.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,7 +55,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": -1,
     "votes": {},
     "ranks": {}
   },

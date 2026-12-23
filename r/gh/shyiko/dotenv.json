@@ -5,8 +5,12 @@
   "title": "dotenv",
   "why": "Loads a .env file from the working directory or classpath into a map, with System.getenv taking precedence and a Guice module.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "63949568297e468e1ced8ae5f34a5dd51ce14ec6",
+    "v": 4
+  },
   "pinned_at": "2018-02-07T21:02:53Z"
 }

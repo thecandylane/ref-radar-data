@@ -8,8 +8,12 @@
   "title": "p-limit",
   "why": "Wraps async functions with a concurrency limit so no more than the set number run at once, with a queue for the rest.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,7 +51,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": -2,
+    "star_delta_7d": -1,
     "votes": {},
     "ranks": {}
   },

@@ -8,8 +8,14 @@
   "title": "async-http-client",
   "why": "Sends async HTTP/1.1, HTTP/2 and WebSocket requests from Java on Netty, with connection pooling and keep-alive and filters for each stage.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients",
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "web/http-clients",
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

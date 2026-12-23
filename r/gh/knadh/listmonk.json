@@ -1,0 +1,67 @@
+{
+  "id": "gh:knadh/listmonk",
+  "kind": "repo",
+  "url": "https://github.com/knadh/listmonk",
+  "title": "listmonk",
+  "why": "Self-hosted newsletter and mailing list manager that ships as one Go binary on PostgreSQL, with a dashboard for campaigns.",
+  "keys": {
+    "races": [
+      "marketing/email",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "marketing/email",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/knadh/listmonk",
+    "sha": "e735e0b23421192a4c1b18b6221f4708b872fcd5",
+    "file_url": "https://cdn.jsdelivr.net/gh/knadh/listmonk@e735e0b23421192a4c1b18b6221f4708b872fcd5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "stars": 24385,
+    "size_mb": 54,
+    "created_at": "2019-06-26T05:08:39Z",
+    "last_commit_at": "2026-11-14T10:09:05Z",
+    "releases": 43,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.0-beta.2",
+      "at": "2026-11-10T11:03:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

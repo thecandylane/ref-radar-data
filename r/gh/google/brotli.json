@@ -8,8 +8,12 @@
   "title": "brotli",
   "why": "Reference Brotli codec with a pip-installable Python module, for scripts that want more dense compression than deflate gives.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,7 +51,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 13,
+    "star_delta_7d": 3,
     "votes": {},
     "ranks": {}
   },

@@ -5,8 +5,12 @@
   "title": "backports.zstd",
   "why": "Ports the zstd module to older Python versions, with tarfile and zipfile support and a cffi build.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,63 @@
+{
+  "id": "gh:snailyp/gemini-balance",
+  "kind": "repo",
+  "url": "https://github.com/snailyp/gemini-balance",
+  "title": "gemini-balance",
+  "why": "Rotates many Gemini API keys with retries, and disables a key after MAX_FAILURES, behind OpenAI-format endpoints.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/snailyp/gemini-balance",
+    "sha": "5512f7ff218a85970ecb643e2d04e44e7de96efd",
+    "file_url": "https://cdn.jsdelivr.net/gh/snailyp/gemini-balance@5512f7ff218a85970ecb643e2d04e44e7de96efd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 5759,
+    "size_mb": 4,
+    "created_at": "2024-12-12T05:31:53Z",
+    "last_commit_at": "2025-09-24T17:10:13Z",
+    "releases": 74,
+    "tags": 74,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.8",
+      "at": "2025-09-23T14:10:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

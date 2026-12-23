@@ -8,8 +8,12 @@
   "title": "corepack",
   "why": "Runs the package manager version a project names in package.json, and downloads it when missing.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "8dd7b42c562746e1b12ce73f771baab807b67375",
+    "v": 4
+  },
   "pinned_at": "2026-12-08T10:48:27Z"
 }

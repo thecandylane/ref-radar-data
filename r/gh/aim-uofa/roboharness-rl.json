@@ -1,0 +1,67 @@
+{
+  "id": "gh:aim-uofa/roboharness-rl",
+  "kind": "repo",
+  "url": "https://github.com/aim-uofa/RoboHarness-RL",
+  "title": "RoboHarness-RL",
+  "why": "Drives robot policy sessions through synthetic and libero environments, recording replays and validating motion and gripper actions.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aim-uofa/RoboHarness-RL",
+    "sha": "ad7e1ddad944be8c638bd0715b7edb4e919bde3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/aim-uofa/RoboHarness-RL@ad7e1ddad944be8c638bd0715b7edb4e919bde3e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "size_mb": 3,
+    "created_at": "2026-11-29T15:24:23Z",
+    "last_commit_at": "2026-11-30T03:06:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.32016",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

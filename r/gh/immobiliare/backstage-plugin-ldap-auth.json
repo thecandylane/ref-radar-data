@@ -1,0 +1,65 @@
+{
+  "id": "gh:immobiliare/backstage-plugin-ldap-auth",
+  "kind": "repo",
+  "url": "https://github.com/immobiliare/backstage-plugin-ldap-auth",
+  "title": "backstage-plugin-ldap-auth",
+  "why": "Adds an LDAP sign-in page to Backstage, with server-side checks against your directory and token handling in the backend module.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "web/frameworks"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/immobiliare/backstage-plugin-ldap-auth",
+    "sha": "19c34043f5f48f5133e695b0be695c44d4eac8ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/immobiliare/backstage-plugin-ldap-auth@19c34043f5f48f5133e695b0be695c44d4eac8ee/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 40,
+    "size_mb": 10,
+    "created_at": "2022-07-27T13:11:24Z",
+    "last_commit_at": "2026-06-26T22:18:55Z",
+    "releases": 52,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v5.2.0",
+      "at": "2026-04-15T13:29:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

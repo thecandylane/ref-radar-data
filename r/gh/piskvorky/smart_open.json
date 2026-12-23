@@ -6,10 +6,12 @@
   "why": "Opens S3, GCS, Azure, HTTP and FTP paths with the same open call, handling gzip, bz2 and xz compression transparently.",
   "keys": {
     "races": [
-      "data/storage"
+      "data/storage",
+      "web/http-clients"
     ],
     "lanes": [
-      "data/storage"
+      "data/storage",
+      "web/http-clients"
     ],
     "capabilities": [
       "data/storage/object-storage"
@@ -50,7 +52,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 1,
+    "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
   },

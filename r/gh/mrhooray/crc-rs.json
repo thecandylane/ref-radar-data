@@ -8,8 +8,12 @@
   "title": "crc-rs",
   "why": "Computes CRC-16, CRC-32 and CRC-64 checksums from standard presets or a custom algorithm, with lookup table or no-table variants.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,6 +58,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "1894aa9f184d44cf1226aeb3048a3e91fc1b8df4",
+    "v": 4
+  },
   "pins_before": [
     "1894aa9f184d44cf1226aeb3048a3e91fc1b8df4"
   ],

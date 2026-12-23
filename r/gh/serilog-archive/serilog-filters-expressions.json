@@ -5,8 +5,12 @@
   "title": "serilog-filters-expressions",
   "why": "Filters Serilog events with SQL-style expressions that also match regular expressions and collections; the package is replaced by Serilog.Expressions.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "81fdbe96bcbbafb6917bc4a876bf86fa84181316",
+    "v": 4
+  },
   "pinned_at": "2020-11-09T09:05:03Z"
 }

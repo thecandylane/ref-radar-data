@@ -1,0 +1,60 @@
+{
+  "id": "gh:laurentmazare/tch-rs",
+  "kind": "repo",
+  "url": "https://github.com/LaurentMazare/tch-rs",
+  "title": "tch-rs",
+  "why": "Rust wrappers that stay as close as possible to the libtorch C++ api, so PyTorch models can be trained from Rust.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LaurentMazare/tch-rs",
+    "sha": "b02073c9c9c878b951a1ddcc12b5056907f1457c",
+    "file_url": "https://cdn.jsdelivr.net/gh/LaurentMazare/tch-rs@b02073c9c9c878b951a1ddcc12b5056907f1457c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 5535,
+    "size_mb": 5,
+    "created_at": "2019-02-16T21:08:44Z",
+    "last_commit_at": "2026-11-10T01:10:21Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -5,8 +5,12 @@
   "title": "minimagick",
   "why": "Wraps ImageMagick's command line in Ruby and spawns it per call, so the Ruby process keeps its memory small compared with RMagick.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "media/image-processing"
+    ],
+    "lanes": [
+      "media/image-processing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "11e807342e1227a501d5265878fc8e94825dbef1",
+    "v": 4
+  },
   "pinned_at": "2026-12-06T19:33:58Z"
 }

@@ -8,8 +8,12 @@
   "title": "AEADs",
   "why": "Crates for AEAD ciphers such as aes-gcm, chacha20poly1305 and ascon-aead128, so each cipher is a separate dependency.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,65 @@
+{
+  "id": "gh:seerray-lab/av-duplexbench",
+  "kind": "repo",
+  "url": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+  "title": "AV-DuplexBench",
+  "why": "Scores duplex audio-video models on interruptions and semantic roles, with transcripts checked by a GPT judge.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "media/speech"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "media/speech"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+    "sha": "93780b632b1fa20407206e0de5d64878c0eb493a",
+    "file_url": "https://raw.githubusercontent.com/SeerRay-Lab/AV-DuplexBench/93780b632b1fa20407206e0de5d64878c0eb493a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 15,
+    "size_mb": 184,
+    "created_at": "2026-12-07T12:17:53Z",
+    "last_commit_at": "2026-12-17T05:19:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.11004",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

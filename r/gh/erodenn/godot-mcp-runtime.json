@@ -1,0 +1,65 @@
+{
+  "id": "gh:erodenn/godot-mcp-runtime",
+  "kind": "repo",
+  "url": "https://github.com/Erodenn/godot-mcp-runtime",
+  "title": "godot-mcp-runtime",
+  "why": "Gives an MCP-connected agent a running Godot project to edit and profile, with tools for the scene tree, nodes and autoloads.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "games/engines"
+    ],
+    "lanes": [
+      "agents/tools",
+      "games/engines"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Erodenn/godot-mcp-runtime",
+    "sha": "3b8a4f311d29f96af166632e710429d072a1f372",
+    "file_url": "https://cdn.jsdelivr.net/gh/Erodenn/godot-mcp-runtime@3b8a4f311d29f96af166632e710429d072a1f372/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 118,
+    "size_mb": 7,
+    "created_at": "2026-02-28T16:49:22Z",
+    "last_commit_at": "2026-11-13T07:35:33Z",
+    "releases": 35,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.1",
+      "at": "2026-11-11T08:38:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "mutex_m",
   "why": "Ruby mixin that lets an object behave like a Mutex once it extends or prepends Mutex_m, avoiding a separate lock object.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "361d7628c47b828816767cd162611a813563c38f",
+    "v": 4
+  },
   "pinned_at": "2026-12-07T21:23:26Z"
 }

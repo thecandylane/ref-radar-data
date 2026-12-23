@@ -5,8 +5,12 @@
   "title": "openssl",
   "why": "Gives Ruby code access to OpenSSL ciphers, digests, EC keys, X509 and SSL sessions through a C extension.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "1040f6d0c6cc31ea9cc4adb9e1ac134e9a85b540",
+    "v": 4
+  }
 }

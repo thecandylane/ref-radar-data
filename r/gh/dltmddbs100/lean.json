@@ -1,0 +1,71 @@
+{
+  "id": "gh:dltmddbs100/lean",
+  "kind": "repo",
+  "url": "https://github.com/dltmddbs100/LEAN",
+  "title": "dltmddbs100/LEAN",
+  "why": "Trains a sentence compressor with reinforcement learning, scored by token F1 against answers, to shorten passages before a vLLM reader answers.",
+  "keys": {
+    "races": [
+      "agents/context",
+      "ml/training"
+    ],
+    "lanes": [
+      "agents/context",
+      "ml/training"
+    ],
+    "capabilities": [
+      "agents/context/output-compression"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dltmddbs100/LEAN",
+    "sha": "5a3bb8b3917b4c12bd796ee7180f59b8e0b867f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/dltmddbs100/LEAN@5a3bb8b3917b4c12bd796ee7180f59b8e0b867f3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 1,
+    "created_at": "2026-12-02T10:04:30Z",
+    "last_commit_at": "2026-12-03T06:42:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.03679",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

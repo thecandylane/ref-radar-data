@@ -1,0 +1,57 @@
+{
+  "id": "gh:volatilityfoundation/dwarf2json",
+  "kind": "repo",
+  "url": "https://github.com/volatilityfoundation/dwarf2json",
+  "title": "dwarf2json",
+  "why": "Turns ELF and DWARF symbol and type data into intermediate JSON that Volatility3 reads for Linux and macOS analysis.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/volatilityfoundation/dwarf2json",
+    "sha": "9f14607e0d339d463ea725fbd5c08aa7b7d40f75",
+    "file_url": "https://cdn.jsdelivr.net/gh/volatilityfoundation/dwarf2json@9f14607e0d339d463ea725fbd5c08aa7b7d40f75/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 164,
+    "size_mb": 0,
+    "created_at": "2017-04-18T06:01:19Z",
+    "last_commit_at": "2024-10-08T23:53:08Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2024-10-09T00:02:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

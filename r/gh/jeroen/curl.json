@@ -5,8 +5,12 @@
   "title": "jeroen/curl",
   "why": "Binds libcurl into R, so fetch calls can pull a URL into memory or onto disk, with reusable handles and cookies.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "32c755352b9f3603794c44e8aa1421df9f8867f1",
+    "v": 4
+  },
   "pinned_at": "2026-12-04T23:27:49Z"
 }

@@ -5,8 +5,12 @@
   "title": "atomic-waker",
   "why": "Standalone AtomicWaker from the futures crate for async Rust code, so you can depend on it without pulling in all of futures.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

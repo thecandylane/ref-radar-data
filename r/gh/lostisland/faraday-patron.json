@@ -8,8 +8,12 @@
   "title": "faraday-patron",
   "why": "Plugs the Patron HTTP client into Faraday, so apps keep Faraday's interface and swap adapters without changing their calling code.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

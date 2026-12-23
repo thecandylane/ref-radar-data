@@ -1,0 +1,69 @@
+{
+  "id": "gh:el4cteo/rust-blender-mcp",
+  "kind": "repo",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "title": "rust-blender-mcp",
+  "why": "Lets an agent drive a running Blender over MCP, checking meshes, UVs and renders from a Rust bridge.",
+  "keys": {
+    "races": [
+      "media/animation-vfx",
+      "agents/tools",
+      "games/graphics"
+    ],
+    "lanes": [
+      "media/animation-vfx",
+      "agents/tools",
+      "games/graphics"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/text-to-cad"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "sha": "9feab48b0562fda7ccab701a8498ae91c248ac11",
+    "file_url": "https://cdn.jsdelivr.net/gh/EL4CTEO/rust-blender-mcp@9feab48b0562fda7ccab701a8498ae91c248ac11/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 913,
+    "size_mb": 6,
+    "created_at": "2026-12-03T19:33:16Z",
+    "last_commit_at": "2026-12-07T15:47:04Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-12-07T16:37:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

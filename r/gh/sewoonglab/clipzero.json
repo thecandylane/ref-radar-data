@@ -1,0 +1,63 @@
+{
+  "id": "gh:sewoonglab/clipzero",
+  "kind": "repo",
+  "url": "https://github.com/SewoongLab/ClipZero",
+  "title": "ClipZero",
+  "why": "Fine-tunes OPT and RoBERTa with zeroth-order steps that use only forward passes, plus a DP clipping step per update.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SewoongLab/ClipZero",
+    "sha": "df703341813ae3f1382ed0724c3aed49f01c3994",
+    "file_url": "https://cdn.jsdelivr.net/gh/SewoongLab/ClipZero@df703341813ae3f1382ed0724c3aed49f01c3994/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-11-23T22:56:33Z",
+    "last_commit_at": "2026-11-04T02:53:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.33062",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

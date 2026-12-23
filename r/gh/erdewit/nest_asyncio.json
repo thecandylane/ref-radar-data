@@ -8,8 +8,12 @@
   "title": "nest_asyncio",
   "why": "Patches asyncio so asyncio.run and run_until_complete can nest, which clears the RuntimeError in Jupyter and web servers.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

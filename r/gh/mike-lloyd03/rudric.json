@@ -1,0 +1,65 @@
+{
+  "id": "gh:mike-lloyd03/rudric",
+  "kind": "repo",
+  "url": "https://github.com/mike-lloyd03/rudric",
+  "title": "rudric",
+  "why": "Stores secrets encrypted on disk and loads them into shell variables from a .renv file, keeping cleartext only in memory.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "dev-tools/configuration"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mike-lloyd03/rudric",
+    "sha": "b5e2911889212f01537c176d3aa6f0a1a290ff23",
+    "file_url": "https://cdn.jsdelivr.net/gh/mike-lloyd03/rudric@b5e2911889212f01537c176d3aa6f0a1a290ff23/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 60,
+    "size_mb": 0,
+    "created_at": "2023-12-09T06:12:08Z",
+    "last_commit_at": "2025-08-06T21:30:02Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.7",
+      "at": "2024-06-20T21:17:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

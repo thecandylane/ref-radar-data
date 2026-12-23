@@ -1,0 +1,69 @@
+{
+  "id": "gh:lldap/lldap",
+  "kind": "repo",
+  "url": "https://github.com/lldap/lldap",
+  "title": "lldap",
+  "why": "Self-hosted LDAP directory with a web UI for users and groups, so services like Nextcloud can authenticate without running full OpenLDAP.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lldap/lldap",
+    "sha": "92e8ae2c949ba68b8008c4783128557f6e5d0a59",
+    "file_url": "https://cdn.jsdelivr.net/gh/lldap/lldap@92e8ae2c949ba68b8008c4783128557f6e5d0a59/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 6729,
+    "size_mb": 4,
+    "created_at": "2021-03-02T11:39:53Z",
+    "last_commit_at": "2026-12-05T09:30:14Z",
+    "releases": 12,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.4",
+      "at": "2026-12-05T01:27:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

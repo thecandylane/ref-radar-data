@@ -1,0 +1,54 @@
+{
+  "id": "gh:kubernetes-sigs/krew-index",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/krew-index",
+  "title": "krew-index",
+  "why": "Central index of kubectl plugins, where maintainers publish manifests so Krew users can install them by name.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/krew-index",
+    "sha": "8c37caa1376356faf1cea6d3930231308f3ccfd2",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/krew-index@8c37caa1376356faf1cea6d3930231308f3ccfd2/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 706,
+    "size_mb": 7,
+    "created_at": "2018-07-12T17:57:24Z",
+    "last_commit_at": "2026-12-20T06:49:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

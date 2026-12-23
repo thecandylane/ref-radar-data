@@ -8,8 +8,12 @@
   "title": "wsproto",
   "why": "Drives the RFC6455 handshake and frames as in-memory events, with no network or concurrency layer, so you bring your own socket code.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [

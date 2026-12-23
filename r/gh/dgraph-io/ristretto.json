@@ -8,8 +8,12 @@
   "title": "ristretto",
   "why": "Go cache that keeps hot items using TinyLFU admission and SampledLFU eviction, and weighs each item by cost when evicting.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,7 +51,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 3,
+    "star_delta_7d": 2,
     "votes": {},
     "ranks": {}
   },

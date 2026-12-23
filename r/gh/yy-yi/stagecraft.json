@@ -1,0 +1,71 @@
+{
+  "id": "gh:yy-yi/stagecraft",
+  "kind": "repo",
+  "url": "https://github.com/yy-yi/StageCraft",
+  "title": "StageCraft",
+  "why": "Exposes simulated robot arms to coding agents through an MCP server, recording each tool call to a ledger for comparing runs.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "agents/tools"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yy-yi/StageCraft",
+    "sha": "e72c5ba18ee836cc4de8e8dfbbc4ef3affff1060",
+    "file_url": "https://cdn.jsdelivr.net/gh/yy-yi/StageCraft@e72c5ba18ee836cc4de8e8dfbbc4ef3affff1060/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 50,
+    "created_at": "2026-11-30T09:34:12Z",
+    "last_commit_at": "2026-12-03T05:29:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.04330",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

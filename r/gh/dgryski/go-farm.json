@@ -8,8 +8,12 @@
   "title": "go-farm",
   "why": "Pure-Go translation of Google's FarmHash family for hashing strings and other data, without the SSE4 variants, and not for cryptography.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
     "capabilities": []
   },
   "read": [

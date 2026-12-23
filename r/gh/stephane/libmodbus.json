@@ -1,0 +1,65 @@
+{
+  "id": "gh:stephane/libmodbus",
+  "kind": "repo",
+  "url": "https://github.com/stephane/libmodbus",
+  "title": "libmodbus",
+  "why": "C implementation of the Modbus protocol that talks to devices over a serial port or Ethernet on Linux, Mac OS, FreeBSD and Windows.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "embedded/drivers",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "embedded/drivers",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stephane/libmodbus",
+    "sha": "a9b025d12289855490b10d77461c99e001abfc0f",
+    "file_url": "https://cdn.jsdelivr.net/gh/stephane/libmodbus@a9b025d12289855490b10d77461c99e001abfc0f/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-2.1",
+    "stars": 4294,
+    "size_mb": 2,
+    "created_at": "2010-01-21T10:42:06Z",
+    "last_commit_at": "2026-07-02T10:15:45Z",
+    "releases": 27,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2026-07-02T10:20:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

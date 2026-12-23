@@ -1,0 +1,63 @@
+{
+  "id": "gh:zendesk/maxwell",
+  "kind": "repo",
+  "url": "https://github.com/zendesk/maxwell",
+  "title": "maxwell",
+  "why": "Streams MySQL row changes as JSON, with a bootstrap utility to backfill existing tables and filters to pick which ones.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zendesk/maxwell",
+    "sha": "681e7aee05330eaebc7a21825388210817961c8f",
+    "file_url": "https://cdn.jsdelivr.net/gh/zendesk/maxwell@681e7aee05330eaebc7a21825388210817961c8f/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 4268,
+    "size_mb": 36,
+    "created_at": "2015-02-09T22:06:13Z",
+    "last_commit_at": "2026-12-19T00:05:55Z",
+    "releases": 219,
+    "tags": 257,
+    "archived": false,
+    "release": {
+      "tag": "v1.48.0",
+      "at": "2026-11-29T10:39:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

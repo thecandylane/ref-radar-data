@@ -1,0 +1,64 @@
+{
+  "id": "gh:aiming-lab/simplemem",
+  "kind": "repo",
+  "url": "https://github.com/aiming-lab/SimpleMem",
+  "title": "SimpleMem",
+  "why": "Stores dialogue, text, images, audio and video as compressed memory units and retrieves them by intent, over MCP or Python.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aiming-lab/SimpleMem",
+    "sha": "db80b6a7c591e0ea730a058e9f5fc4eb06572299",
+    "file_url": "https://cdn.jsdelivr.net/gh/aiming-lab/SimpleMem@db80b6a7c591e0ea730a058e9f5fc4eb06572299/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3890,
+    "size_mb": 33,
+    "created_at": "2026-01-01T23:53:40Z",
+    "last_commit_at": "2026-07-24T07:40:38Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-05-21T16:02:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

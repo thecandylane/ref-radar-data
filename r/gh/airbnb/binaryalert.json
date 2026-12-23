@@ -1,0 +1,59 @@
+{
+  "id": "gh:airbnb/binaryalert",
+  "kind": "repo",
+  "url": "https://github.com/airbnb/binaryalert",
+  "title": "binaryalert",
+  "why": "Scans every file uploaded to an S3 bucket with YARA rules inside a serverless AWS pipeline, so alerts fire in near real time.",
+  "keys": {
+    "races": [
+      "cyber/detection",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "cyber/detection",
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/airbnb/binaryalert",
+    "sha": "a9c0f06affc35e1f8e45bb77f835b92350c68a0b",
+    "file_url": "https://cdn.jsdelivr.net/gh/airbnb/binaryalert@a9c0f06affc35e1f8e45bb77f835b92350c68a0b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1454,
+    "size_mb": 39,
+    "created_at": "2017-07-12T21:27:13Z",
+    "last_commit_at": "2020-01-23T22:49:53Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2018-09-05T20:29:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "golang-lru",
   "why": "Fixed-size thread-safe LRU cache for Go, with an expirable variant that drops entries after a TTL.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [

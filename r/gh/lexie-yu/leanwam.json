@@ -1,0 +1,70 @@
+{
+  "id": "gh:lexie-yu/leanwam",
+  "kind": "repo",
+  "url": "https://github.com/Lexie-YU/LeanWAM",
+  "title": "LeanWAM",
+  "why": "Trains a robot action model from video latents and runs it in LIBERO and RoboTwin simulators, caching latents to save time.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "ml/training"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lexie-YU/LeanWAM",
+    "sha": "50501dc7e0fddabf4e65b7b331a56d587268f54b",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lexie-YU/LeanWAM@50501dc7e0fddabf4e65b7b331a56d587268f54b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "size_mb": 1,
+    "created_at": "2026-12-01T13:03:32Z",
+    "last_commit_at": "2026-12-02T18:13:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.02077",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

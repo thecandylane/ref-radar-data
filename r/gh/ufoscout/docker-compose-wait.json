@@ -1,0 +1,63 @@
+{
+  "id": "gh:ufoscout/docker-compose-wait",
+  "kind": "repo",
+  "url": "https://github.com/ufoscout/docker-compose-wait",
+  "title": "docker-compose-wait",
+  "why": "Holds a container start until TCP ports and file paths are ready, with timeouts set through environment variables.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ufoscout/docker-compose-wait",
+    "sha": "a5a3cf069a94f3f1ee7e966c81b83679f63b06ae",
+    "file_url": "https://cdn.jsdelivr.net/gh/ufoscout/docker-compose-wait@a5a3cf069a94f3f1ee7e966c81b83679f63b06ae/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1711,
+    "size_mb": 0,
+    "created_at": "2016-11-30T17:48:49Z",
+    "last_commit_at": "2026-04-10T19:18:58Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "2.12.1",
+      "at": "2023-09-27T13:01:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

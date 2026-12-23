@@ -8,8 +8,12 @@
   "title": "lazy-static.rs",
   "why": "Lets a Rust static be built on first access, using a spin lock so the initial setup runs only once across threads.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [

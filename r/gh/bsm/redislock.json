@@ -8,8 +8,12 @@
   "title": "redislock",
   "why": "Takes a distributed lock on a Redis key with a TTL, and can mint fencing tokens so a stale lock holder's writes get refused.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

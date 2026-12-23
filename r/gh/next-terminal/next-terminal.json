@@ -1,0 +1,63 @@
+{
+  "id": "gh:next-terminal/next-terminal",
+  "kind": "repo",
+  "url": "https://github.com/next-terminal/next-terminal",
+  "title": "next-terminal",
+  "why": "Gateway for RDP, SSH, VNC and Telnet logins, with each session stored so it can be played back later.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/next-terminal/next-terminal",
+    "sha": "a43c7d83519bd9af3a80e3769f96e178aff9d29c",
+    "file_url": "https://cdn.jsdelivr.net/gh/next-terminal/next-terminal@a43c7d83519bd9af3a80e3769f96e178aff9d29c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 5682,
+    "size_mb": 30,
+    "created_at": "2020-12-20T13:18:29Z",
+    "last_commit_at": "2026-10-18T10:47:46Z",
+    "releases": 85,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v3.10.3",
+      "at": "2026-10-18T10:47:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

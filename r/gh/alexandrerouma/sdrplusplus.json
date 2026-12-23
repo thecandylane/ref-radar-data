@@ -1,0 +1,63 @@
+{
+  "id": "gh:alexandrerouma/sdrplusplus",
+  "kind": "repo",
+  "url": "https://github.com/AlexandreRouma/SDRPlusPlus",
+  "title": "SDRPlusPlus",
+  "why": "Wide hardware support through SoapySDR and dedicated modules, plus a full waterfall view and plugins you can write yourself.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AlexandreRouma/SDRPlusPlus",
+    "sha": "cd06c7d19214b6c5250d9d46c21d5294f8d89fa0",
+    "file_url": "https://cdn.jsdelivr.net/gh/AlexandreRouma/SDRPlusPlus@cd06c7d19214b6c5250d9d46c21d5294f8d89fa0/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 6733,
+    "size_mb": 23,
+    "created_at": "2020-06-10T02:12:59Z",
+    "last_commit_at": "2026-12-15T08:09:34Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "nightly",
+      "at": "2022-11-22T07:27:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

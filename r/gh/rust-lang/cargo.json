@@ -9,10 +9,12 @@
   "why": "Fetches a Rust project's dependencies and builds it, with vendored OpenSSL so it can compile without system libraries.",
   "keys": {
     "races": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "dev-tools/package-managers"
     ],
     "lanes": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "dev-tools/package-managers"
     ],
     "capabilities": []
   },
@@ -56,12 +58,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 55,
+    "star_delta_7d": 49,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "ad54c705a391c13228b25c1a78223238024b267d",
+    "v": 4
+  },
   "pins_before": [
     "7e114c6d64aba690bd6e617567a6810ab3a072ff",
     "ad54c705a391c13228b25c1a78223238024b267d",

@@ -1,0 +1,67 @@
+{
+  "id": "gh:ornl/matsim-agents",
+  "kind": "repo",
+  "url": "https://github.com/ORNL/matsim-agents",
+  "title": "matsim-agents",
+  "why": "LangGraph workflow that generates structures, relaxes them with MLIP calculators through ASE, and scores runs on a Codabench benchmark.",
+  "keys": {
+    "races": [
+      "engineering/chemistry",
+      "agents/frameworks",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "engineering/chemistry",
+      "agents/frameworks",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ORNL/matsim-agents",
+    "sha": "d5f410168468f97aa8b140cbfba8e2bd978efb7e",
+    "file_url": "https://cdn.jsdelivr.net/gh/ORNL/matsim-agents@d5f410168468f97aa8b140cbfba8e2bd978efb7e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 6,
+    "size_mb": 28,
+    "created_at": "2026-04-28T20:38:28Z",
+    "last_commit_at": "2026-11-20T02:04:08Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2026-05-16T15:24:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:wrong-nebula/forma",
+  "kind": "repo",
+  "url": "https://github.com/wrong-nebula/forma",
+  "title": "forma",
+  "why": "Exposes a code-driven CAD kernel to agents over MCP, with mesh exports and a Blend bridge for Blender files.",
+  "keys": {
+    "races": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "lanes": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/tools/text-to-cad"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wrong-nebula/forma",
+    "sha": "5cecae80d791c63d0e9524996b51a3183d6f472c",
+    "file_url": "https://cdn.jsdelivr.net/gh/wrong-nebula/forma@5cecae80d791c63d0e9524996b51a3183d6f472c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 8552,
+    "size_mb": 9,
+    "created_at": "2026-12-02T18:09:07Z",
+    "last_commit_at": "2026-12-04T18:39:27Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.5",
+      "at": "2026-12-04T07:37:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

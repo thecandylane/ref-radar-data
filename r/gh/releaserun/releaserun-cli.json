@@ -1,0 +1,61 @@
+{
+  "id": "gh:releaserun/releaserun-cli",
+  "kind": "repo",
+  "url": "https://github.com/Releaserun/releaserun-cli",
+  "title": "releaserun-cli",
+  "why": "Grades a project's stack by reading its version files and checking each runtime against end-of-life dates and CVEs.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Releaserun/releaserun-cli",
+    "sha": "ffdbd7f1d5b165b97c0fabedc66d99d1cc866048",
+    "file_url": "https://cdn.jsdelivr.net/gh/Releaserun/releaserun-cli@ffdbd7f1d5b165b97c0fabedc66d99d1cc866048/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-02-23T16:46:38Z",
+    "last_commit_at": "2026-03-15T17:30:37Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2026-03-12T15:27:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:senvy-wh/lightpollutionremoval",
+  "kind": "repo",
+  "url": "https://github.com/SenVy-WH/LightPollutionRemoval",
+  "title": "LightPollutionRemoval",
+  "why": "Removes light pollution from images in one pass, merging LoRA weights into the backbone and predicting a pollution map per image.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SenVy-WH/LightPollutionRemoval",
+    "sha": "8add991db3d6cabf762baca4236e108a89d2dbe4",
+    "file_url": "https://cdn.jsdelivr.net/gh/SenVy-WH/LightPollutionRemoval@8add991db3d6cabf762baca4236e108a89d2dbe4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 34,
+    "created_at": "2026-12-09T10:11:39Z",
+    "last_commit_at": "2026-12-09T14:46:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2604.09145",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -8,8 +8,12 @@
   "title": "python-ecdsa",
   "why": "Signs and verifies ECDSA signatures and runs ECDH key exchange in Python, with DER, PEM and SSH key encodings.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

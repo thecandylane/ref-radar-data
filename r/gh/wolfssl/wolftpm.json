@@ -9,10 +9,12 @@
   "why": "Drives a TPM2 chip over SPI or I2C from C code, with WolfCrypt key handling and an fwtpm software backend.",
   "keys": {
     "races": [
-      "embedded/drivers"
+      "embedded/drivers",
+      "cyber/cryptography"
     ],
     "lanes": [
-      "embedded/drivers"
+      "embedded/drivers",
+      "cyber/cryptography"
     ],
     "capabilities": []
   },

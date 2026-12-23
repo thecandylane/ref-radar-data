@@ -8,8 +8,14 @@
   "title": "rehype-raw",
   "why": "Re-parses raw HTML nodes inside a unified syntax tree with parse5, so embedded markup from markdown becomes real nodes.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/html-parsing",
+      "dev-tools/markdown"
+    ],
+    "lanes": [
+      "web/html-parsing",
+      "dev-tools/markdown"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +62,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "839c43a2b60ff29b5f1f4ee4758551ca3dd68b6d",
+    "v": 4
+  }
 }

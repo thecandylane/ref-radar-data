@@ -1,0 +1,63 @@
+{
+  "id": "gh:form8ion/ossf-scorecard",
+  "kind": "repo",
+  "url": "https://github.com/form8ion/ossf-scorecard",
+  "title": "ossf-scorecard",
+  "why": "Calls scaffold with a project root and GitHub owner and name to drop OpenSSF Scorecard setup into a repo.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/form8ion/ossf-scorecard",
+    "sha": "d725927c8733758274e9df09d70c9bc6ec1a06c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/form8ion/ossf-scorecard@d725927c8733758274e9df09d70c9bc6ec1a06c4/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 5,
+    "created_at": "2023-06-01T04:57:34Z",
+    "last_commit_at": "2026-11-17T23:50:11Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.3",
+      "at": "2026-06-23T22:09:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

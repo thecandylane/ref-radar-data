@@ -8,8 +8,14 @@
   "title": "download",
   "why": "Fetches a URL from Node into a destination folder or a Buffer, and extracts the file when the extract option is set.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients",
+      "data/file-compression"
+    ],
+    "lanes": [
+      "web/http-clients",
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +59,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "94e9081e461719b61e62050704cdfcc6a464d6a7",
+    "v": 4
+  },
   "pinned_at": "2020-04-02T05:10:57Z"
 }

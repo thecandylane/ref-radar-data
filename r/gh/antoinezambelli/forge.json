@@ -1,0 +1,68 @@
+{
+  "id": "gh:antoinezambelli/forge",
+  "kind": "repo",
+  "url": "https://github.com/antoinezambelli/forge",
+  "title": "forge",
+  "why": "Validates each tool call against the request's tools array, then retries with a corrective message instead of returning a malformed response.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "cyber/agent-security",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "cyber/agent-security",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows",
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/antoinezambelli/forge",
+    "sha": "8871a3c1a7dcf46f6bb70ebade55b1d30bd3936c",
+    "file_url": "https://cdn.jsdelivr.net/gh/antoinezambelli/forge@8871a3c1a7dcf46f6bb70ebade55b1d30bd3936c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2270,
+    "size_mb": 5,
+    "created_at": "2026-02-16T16:59:06Z",
+    "last_commit_at": "2026-11-12T06:10:48Z",
+    "releases": 19,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.1",
+      "at": "2026-11-02T01:21:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

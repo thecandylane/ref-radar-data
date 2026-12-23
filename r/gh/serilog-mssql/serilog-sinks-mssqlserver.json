@@ -5,8 +5,12 @@
   "title": "serilog-sinks-mssqlserver",
   "why": "Writes Serilog events to SQL Server tables in batches, creating the table and columns from configuration.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "864a1a09de4415eed1e9033cf423152a04fa0ac5",
+    "v": 4
+  }
 }

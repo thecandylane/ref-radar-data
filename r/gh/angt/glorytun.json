@@ -1,0 +1,61 @@
+{
+  "id": "gh:angt/glorytun",
+  "kind": "repo",
+  "url": "https://github.com/angt/glorytun",
+  "title": "glorytun",
+  "why": "Multipath UDP tunnel with failover and aggregation across links, guessing the MTU without relying on ICMP.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/angt/glorytun",
+    "sha": "32267e86a6da05b285bb3bf2b136c105dc0af4bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/angt/glorytun@32267e86a6da05b285bb3bf2b136c105dc0af4bb/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-2-Clause",
+    "stars": 772,
+    "size_mb": 1,
+    "created_at": "2015-10-20T14:51:54Z",
+    "last_commit_at": "2020-10-30T20:43:04Z",
+    "releases": 120,
+    "tags": 120,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.4",
+      "at": "2020-03-25T20:51:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,14 @@
   "title": "requests-html",
   "why": "Renders JavaScript pages in Chromium, then queries the rendered HTML with CSS or XPath selectors inside a Requests session.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/html-parsing",
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/html-parsing",
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,11 +53,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 3,
+    "star_delta_7d": 2,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "075ac162dc62fc532037df0d98954ab840a97516",
+    "v": 4
+  },
   "pinned_at": "2023-04-03T17:09:56Z"
 }

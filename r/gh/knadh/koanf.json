@@ -8,8 +8,12 @@
   "title": "koanf",
   "why": "Loads config from files, env, flags and Vault into one Go tree, merging sources and unmarshalling into structs with pluggable providers.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "d09f0b3976aac41124a966c19a391541d8f92c3e",
+    "v": 4
+  },
   "pinned_at": "2026-11-16T18:19:04Z"
 }

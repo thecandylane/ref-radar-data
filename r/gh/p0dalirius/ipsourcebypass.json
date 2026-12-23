@@ -1,0 +1,59 @@
+{
+  "id": "gh:p0dalirius/ipsourcebypass",
+  "kind": "repo",
+  "url": "https://github.com/p0dalirius/ipsourcebypass",
+  "title": "ipsourcebypass",
+  "why": "Replays a request with 17 spoofed IP HTTP headers across threads and ranks responses by unique length to show which bypass worked.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "websec/api"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "websec/api"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/p0dalirius/ipsourcebypass",
+    "sha": "d89edb18919f6747f758be69fb4393e4fdb83605",
+    "file_url": "https://cdn.jsdelivr.net/gh/p0dalirius/ipsourcebypass@d89edb18919f6747f758be69fb4393e4fdb83605/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 405,
+    "size_mb": 0,
+    "created_at": "2021-10-10T13:41:45Z",
+    "last_commit_at": "2025-09-16T13:20:01Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "1.2",
+      "at": "2022-01-27T11:01:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

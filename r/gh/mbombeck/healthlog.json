@@ -1,0 +1,67 @@
+{
+  "id": "gh:mbombeck/healthlog",
+  "kind": "repo",
+  "url": "https://github.com/MBombeck/HealthLog",
+  "title": "HealthLog",
+  "why": "Self-hosted health log that pulls Withings, Oura and Nightscout readings into one Postgres database and builds a doctor report PDF.",
+  "keys": {
+    "races": [
+      "medicine/ehr",
+      "infra/hosting",
+      "medicine/interoperability",
+      "medicine/diabetes-tech"
+    ],
+    "lanes": [
+      "medicine/ehr",
+      "infra/hosting",
+      "medicine/interoperability",
+      "medicine/diabetes-tech"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MBombeck/HealthLog",
+    "sha": "d32036b003a7f834eb21e4bfb324036ebbfb07cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/MBombeck/HealthLog@d32036b003a7f834eb21e4bfb324036ebbfb07cc/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 315,
+    "size_mb": 118,
+    "created_at": "2026-02-19T23:09:12Z",
+    "last_commit_at": "2026-11-16T07:23:37Z",
+    "releases": 506,
+    "tags": 544,
+    "archived": false,
+    "release": {
+      "tag": "v1.47.6",
+      "at": "2026-11-15T10:58:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

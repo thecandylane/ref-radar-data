@@ -5,8 +5,12 @@
   "title": "safelz4",
   "why": "Reads and writes LZ4 frame files from Python, with fuzz targets that feed corrupt blocks and frames to the decoder.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "e3c8d384d635713619a57ad7c133616575744b4c",
+    "v": 4
+  },
   "pinned_at": "2026-12-14T01:49:42Z"
 }

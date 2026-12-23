@@ -1,0 +1,61 @@
+{
+  "id": "gh:hrbrmstr/ndjson",
+  "kind": "repo",
+  "url": "https://github.com/hrbrmstr/ndjson",
+  "title": "ndjson",
+  "why": "R streaming reader for per-line JSON files, flattening nested records into a data.table and reading gz input.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hrbrmstr/ndjson",
+    "sha": "77124f8732bfc19f513558eee6e30aa93e783fef",
+    "file_url": "https://cdn.jsdelivr.net/gh/hrbrmstr/ndjson@77124f8732bfc19f513558eee6e30aa93e783fef/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 56,
+    "size_mb": 1,
+    "created_at": "2016-09-07T11:38:38Z",
+    "last_commit_at": "2022-10-16T17:26:07Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.0",
+      "at": "2018-09-17T15:46:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

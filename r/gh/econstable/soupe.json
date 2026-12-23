@@ -1,0 +1,71 @@
+{
+  "id": "gh:econstable/soupe",
+  "kind": "repo",
+  "url": "https://github.com/econstable/SOuPE",
+  "title": "SOuPE",
+  "why": "Builds spin operator matrices from qutip with Stevens and J operators, sweeps magnetic fields, and writes the operator definitions out as LaTeX.",
+  "keys": {
+    "races": [
+      "sci/quantum",
+      "sci/symbolic"
+    ],
+    "lanes": [
+      "sci/quantum",
+      "sci/symbolic"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/econstable/SOuPE",
+    "sha": "318a5ca2d239adf30eebf04e92a6e082f5204f7e",
+    "file_url": "https://cdn.jsdelivr.net/gh/econstable/SOuPE@318a5ca2d239adf30eebf04e92a6e082f5204f7e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-30T10:52:02Z",
+    "last_commit_at": "2026-11-02T02:43:52Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-12-17T02:00:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.27800",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

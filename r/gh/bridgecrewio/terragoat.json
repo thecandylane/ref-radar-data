@@ -1,0 +1,63 @@
+{
+  "id": "gh:bridgecrewio/terragoat",
+  "kind": "repo",
+  "url": "https://github.com/bridgecrewio/terragoat",
+  "title": "terragoat",
+  "why": "Terraform stacks for AWS, Azure and GCP with planted misconfigurations, used to test policy-as-code scanners such as Checkov.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "learning/security-labs"
+    ],
+    "lanes": [
+      "infra/iac",
+      "learning/security-labs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bridgecrewio/terragoat",
+    "sha": "729f8da62c6a85ce4af5ad3d123de97776d954c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/bridgecrewio/terragoat@729f8da62c6a85ce4af5ad3d123de97776d954c4/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "Apache-2.0",
+    "stars": 1330,
+    "size_mb": 1,
+    "created_at": "2020-03-27T16:56:31Z",
+    "last_commit_at": "2023-04-27T12:48:20Z",
+    "releases": 2,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2020-07-08T14:03:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

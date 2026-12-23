@@ -8,8 +8,12 @@
   "title": "pgzip",
   "why": "Parallel gzip and zlib writers and readers in Go, where SetConcurrency sets how many blocks compress at once.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "asyncer",
   "why": "Runs async functions from sync code with syncify and wraps blocking ones with asyncify, on anyio task groups.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

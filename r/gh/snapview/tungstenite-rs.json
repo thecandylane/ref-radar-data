@@ -6,9 +6,11 @@
   "why": "Handles the WebSocket handshake and frames over plain or TLS sockets, with fuzz targets and Autobahn test scripts.",
   "keys": {
     "races": [
+      "web/websocket",
       "infra/networking"
     ],
     "lanes": [
+      "web/websocket",
       "infra/networking"
     ],
     "capabilities": []

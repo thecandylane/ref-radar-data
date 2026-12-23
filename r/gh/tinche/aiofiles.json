@@ -8,8 +8,12 @@
   "title": "aiofiles",
   "why": "Wraps blocking file calls in a thread pool so asyncio code can open, read and write files without stalling the event loop.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

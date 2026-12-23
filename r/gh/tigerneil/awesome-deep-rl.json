@@ -5,8 +5,12 @@
   "title": "awesome-deep-rl",
   "why": "Scrolls a catalog of deep RL papers by year and domain, with a live feed of arXiv candidates added as new work appears.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [
@@ -49,5 +53,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "64eccd6829330fa6a20a07bd828b8f8ba1d84e45",
+    "v": 4
+  }
 }

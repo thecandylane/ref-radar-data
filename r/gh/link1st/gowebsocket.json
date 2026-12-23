@@ -8,8 +8,12 @@
   "title": "gowebsocket",
   "why": "Chat server that tracks online users in Redis, sends messages between servers over gRPC, and drops clients who miss heartbeats.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "f5d6ef44301a87e6da28207a43b887eb7dcb696f",
+    "v": 4
+  },
   "pinned_at": "2026-09-21T04:15:49Z"
 }

@@ -1,0 +1,67 @@
+{
+  "id": "gh:rbgirshick/rcnn",
+  "kind": "repo",
+  "url": "https://github.com/rbgirshick/rcnn",
+  "title": "rcnn",
+  "why": "Object detector that caches CNN features to disk, trains SVMs on them and fine-tunes Caffe; no longer maintained, so use it as a reference.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rbgirshick/rcnn",
+    "sha": "43b0334e96e9e910bc45c94902a093b5a6f35d0a",
+    "file_url": "https://cdn.jsdelivr.net/gh/rbgirshick/rcnn@43b0334e96e9e910bc45c94902a093b5a6f35d0a/{path}"
+  },
+  "facts": {
+    "lang": "MATLAB",
+    "license": "BSD-2-Clause",
+    "stars": 2417,
+    "size_mb": 1,
+    "created_at": "2014-03-13T22:46:18Z",
+    "last_commit_at": "2017-04-03T16:16:03Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "CVPR14",
+      "at": "2014-05-23T18:05:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1311.2524",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

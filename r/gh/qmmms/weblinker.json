@@ -1,0 +1,65 @@
+{
+  "id": "gh:qmmms/weblinker",
+  "kind": "repo",
+  "url": "https://github.com/QMMMS/WebLinker",
+  "title": "WebLinker",
+  "why": "Python pipeline that generates intents, plans routes and writes instruction data from agent browsing trajectories.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/QMMMS/WebLinker",
+    "sha": "fd1978c0239495e664da0cb5473ef99854ec8a30",
+    "file_url": "https://cdn.jsdelivr.net/gh/QMMMS/WebLinker@fd1978c0239495e664da0cb5473ef99854ec8a30/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-04T08:54:19Z",
+    "last_commit_at": "2026-12-04T08:54:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.13085",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -6,10 +6,12 @@
   "why": "R client for AEMET OpenData that returns station observations as tibbles or sf objects, and draws warming stripes and wind roses.",
   "keys": {
     "races": [
-      "data/datasets"
+      "data/datasets",
+      "data/visualization"
     ],
     "lanes": [
-      "data/datasets"
+      "data/datasets",
+      "data/visualization"
     ],
     "capabilities": []
   },
@@ -53,5 +55,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "3928178960fadc965004370c94610cff5bd08775",
+    "v": 4
+  }
 }

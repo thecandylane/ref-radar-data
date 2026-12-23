@@ -9,9 +9,13 @@
   "why": "Syncs records and pub-sub events to connected clients over WebSocket, with RPC load-balancing and failover handled by the server.",
   "keys": {
     "races": [
+      "web/websocket",
+      "web/rpc-frameworks",
       "data/queues"
     ],
     "lanes": [
+      "web/websocket",
+      "web/rpc-frameworks",
       "data/queues"
     ],
     "capabilities": []

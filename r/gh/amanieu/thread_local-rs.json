@@ -8,8 +8,12 @@
   "title": "thread_local-rs",
   "why": "Gives each thread its own copy of an object, extending the standard library's static thread_local macro to per-object storage.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

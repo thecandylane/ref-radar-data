@@ -1,0 +1,61 @@
+{
+  "id": "gh:gesquive/git-user",
+  "kind": "repo",
+  "url": "https://github.com/gesquive/git-user",
+  "title": "git-user",
+  "why": "Saves several git identities as named profiles and sets one per project, so commits go out with the right email.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gesquive/git-user",
+    "sha": "9d942719ae3273e02cd15809edc7343de1c982ed",
+    "file_url": "https://cdn.jsdelivr.net/gh/gesquive/git-user@9d942719ae3273e02cd15809edc7343de1c982ed/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 50,
+    "size_mb": 0,
+    "created_at": "2016-07-20T21:43:59Z",
+    "last_commit_at": "2022-03-26T02:21:49Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.6",
+      "at": "2022-03-26T02:26:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

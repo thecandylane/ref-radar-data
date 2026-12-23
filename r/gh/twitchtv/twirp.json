@@ -1,0 +1,65 @@
+{
+  "id": "gh:twitchtv/twirp",
+  "kind": "repo",
+  "url": "https://github.com/twitchtv/twirp",
+  "title": "twirp",
+  "why": "Generates Go clients and servers from protobuf service files on plain net/http, with JSON that is easy to debug over HTTP 1.1.",
+  "keys": {
+    "races": [
+      "web/rpc-frameworks",
+      "data/serialization"
+    ],
+    "lanes": [
+      "web/rpc-frameworks",
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/twitchtv/twirp",
+    "sha": "a0979b30f911cda27c899cb5ca80de4af8ceb121",
+    "file_url": "https://cdn.jsdelivr.net/gh/twitchtv/twirp@a0979b30f911cda27c899cb5ca80de4af8ceb121/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 7533,
+    "size_mb": 4,
+    "created_at": "2018-01-16T16:37:30Z",
+    "last_commit_at": "2026-10-08T19:52:41Z",
+    "releases": 29,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v8.1.3",
+      "at": "2022-10-24T17:29:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

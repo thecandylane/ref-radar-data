@@ -8,8 +8,12 @@
   "title": "ureq",
   "why": "Makes HTTP calls from Rust with a connection pool, cookie store, proxy support and multipart bodies, using rustls or native-tls for TLS.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

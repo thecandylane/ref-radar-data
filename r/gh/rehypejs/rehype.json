@@ -5,8 +5,12 @@
   "title": "rehype",
   "why": "Separate rehype-parse and rehype-stringify packages turn text into a syntax tree and back, so transforms can sit between them.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/html-parsing"
+    ],
+    "lanes": [
+      "web/html-parsing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "f144d7f786022e28282d563571a97e6ecb91bbe6",
+    "v": 4
+  },
   "pinned_at": "2026-12-04T16:47:24Z"
 }

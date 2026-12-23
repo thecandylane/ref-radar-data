@@ -1,0 +1,57 @@
+{
+  "id": "gh:51bodila/all-uncensored-ai",
+  "kind": "repo",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "title": "all-uncensored-ai",
+  "why": "Checks VRAM, RAM and disk, then picks a quantized model that fits your machine and installs it through Ollama.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/51bodila/all-uncensored-ai",
+    "sha": "0d7c7959d86e98bacabc4623c743ae481bc9a73b",
+    "file_url": "https://cdn.jsdelivr.net/gh/51bodila/all-uncensored-ai@0d7c7959d86e98bacabc4623c743ae481bc9a73b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6053,
+    "size_mb": 5,
+    "created_at": "2026-12-10T16:25:28Z",
+    "last_commit_at": "2026-12-10T23:26:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

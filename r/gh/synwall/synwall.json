@@ -1,0 +1,59 @@
+{
+  "id": "gh:synwall/synwall",
+  "kind": "repo",
+  "url": "https://github.com/SYNwall/SYNwall",
+  "title": "SYNwall",
+  "why": "Loads as a Linux kernel module that discards any TCP or UDP traffic lacking a one-time password built from a pre-shared key, so IoT devices need no patching.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SYNwall/SYNwall",
+    "sha": "4d3ec55f6260a6604289d399c6e94e0a989d7843",
+    "file_url": "https://cdn.jsdelivr.net/gh/SYNwall/SYNwall@4d3ec55f6260a6604289d399c6e94e0a989d7843/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 260,
+    "size_mb": 0,
+    "created_at": "2019-10-22T16:21:21Z",
+    "last_commit_at": "2026-05-07T21:31:14Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.1",
+      "at": "2026-05-07T21:33:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gh:libdns/libdns",
+  "kind": "repo",
+  "url": "https://github.com/libdns/libdns",
+  "title": "libdns",
+  "why": "Go interfaces for listing, setting and deleting single DNS records, without obliterating a zone the way other DNS tools do.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/libdns/libdns",
+    "sha": "43599001f01ca904aa17a7f6f5857d0b94691bcd",
+    "file_url": "https://cdn.jsdelivr.net/gh/libdns/libdns@43599001f01ca904aa17a7f6f5857d0b94691bcd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 463,
+    "size_mb": 0,
+    "created_at": "2020-04-30T04:58:00Z",
+    "last_commit_at": "2026-06-25T19:57:21Z",
+    "releases": 5,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.1",
+      "at": "2025-08-29T17:29:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

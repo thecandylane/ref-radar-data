@@ -1,0 +1,59 @@
+{
+  "id": "gh:deliveryhero/pipeline",
+  "kind": "repo",
+  "url": "https://github.com/deliveryhero/pipeline",
+  "title": "deliveryhero/pipeline",
+  "why": "Chains processing stages over Go channels with fan-in, fan-out and batch processing, so you never manage channel concurrency by hand.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "systems/concurrency"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/deliveryhero/pipeline",
+    "sha": "b8ea372b683a1fceef7cf7203dadb94c4eaabe7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/deliveryhero/pipeline@b8ea372b683a1fceef7cf7203dadb94c4eaabe7c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 234,
+    "size_mb": 0,
+    "created_at": "2021-04-14T07:44:47Z",
+    "last_commit_at": "2024-01-24T11:53:40Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.0",
+      "at": "2024-01-24T11:56:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

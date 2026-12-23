@@ -1,0 +1,56 @@
+{
+  "id": "gh:idaholab/wavgraph",
+  "kind": "repo",
+  "url": "https://github.com/idaholab/WAVgraph",
+  "title": "WAVgraph",
+  "why": "Turns CAPEC, ATT&CK, CWE, KEV and CVE records into a Neo4j graph, with relations inferred between the entries.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "data/databases"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/idaholab/WAVgraph",
+    "sha": "6e79adcdefe13935e711098b18d587ca3fc952b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/idaholab/WAVgraph@6e79adcdefe13935e711098b18d587ca3fc952b0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-03-02T16:57:26Z",
+    "last_commit_at": "2026-03-23T21:44:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

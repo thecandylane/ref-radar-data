@@ -1,0 +1,59 @@
+{
+  "id": "gh:cloudwu/skynet",
+  "kind": "repo",
+  "url": "https://github.com/cloudwu/skynet",
+  "title": "cloudwu/skynet",
+  "why": "Lets a game server run many Lua actors that pass messages, launched from one config file per node.",
+  "keys": {
+    "races": [
+      "games/engines",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "games/engines",
+      "systems/concurrency"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudwu/skynet",
+    "sha": "868ed32441bd8e73c4e014ccafc0dbb97856a4bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudwu/skynet@868ed32441bd8e73c4e014ccafc0dbb97856a4bb/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 14224,
+    "size_mb": 5,
+    "created_at": "2012-08-01T03:30:42Z",
+    "last_commit_at": "2026-12-17T13:21:09Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.0",
+      "at": "2025-01-14T01:52:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

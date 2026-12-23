@@ -1,0 +1,67 @@
+{
+  "id": "gh:ronin-rb/ronin",
+  "kind": "repo",
+  "url": "https://github.com/ronin-rb/ronin",
+  "title": "ronin",
+  "why": "Ruby CLI toolkit whose commands cover encoding, hashing, DNS and HTTP checks, plus exploit and payload repos under one ronin command.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "exploit/development",
+      "exploit/fuzzing",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "exploit/development",
+      "exploit/fuzzing",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ronin-rb/ronin",
+    "sha": "a5c6933cebfea2c6620d3f5cf8d5a29602ed7354",
+    "file_url": "https://cdn.jsdelivr.net/gh/ronin-rb/ronin@a5c6933cebfea2c6620d3f5cf8d5a29602ed7354/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "GPL-3.0",
+    "stars": 759,
+    "size_mb": 9,
+    "created_at": "2010-01-30T02:20:14Z",
+    "last_commit_at": "2026-01-12T07:07:52Z",
+    "releases": 13,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.1",
+      "at": "2025-02-15T08:18:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

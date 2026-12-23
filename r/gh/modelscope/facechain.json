@@ -1,0 +1,91 @@
+{
+  "id": "gh:modelscope/facechain",
+  "kind": "repo",
+  "url": "https://github.com/modelscope/facechain",
+  "title": "facechain",
+  "why": "Makes personal portraits from one photo in 10 seconds with a train-free face adapter, and runs from a Gradio interface or sd webui.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/modelscope/facechain",
+    "sha": "7bc7119c54deab7de6b29f0d14bd6f51d7d98a1c",
+    "file_url": "https://cdn.jsdelivr.net/gh/modelscope/facechain@7bc7119c54deab7de6b29f0d14bd6f51d7d98a1c/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "stars": 9488,
+    "size_mb": 99,
+    "created_at": "2023-08-10T10:46:54Z",
+    "last_commit_at": "2025-06-06T09:32:00Z",
+    "releases": 4,
+    "tags": 5,
+    "archived": true,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2023-12-19T17:41:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2410.12312",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2410.10587",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2403.06775",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2403.01901",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2308.14256",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

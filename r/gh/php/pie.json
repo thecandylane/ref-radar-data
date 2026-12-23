@@ -6,9 +6,11 @@
   "why": "Builds PHP extensions with phpize, configure and make, then installs them through Composer as ordinary packages.",
   "keys": {
     "races": [
+      "dev-tools/package-managers",
       "languages/runtimes"
     ],
     "lanes": [
+      "dev-tools/package-managers",
       "languages/runtimes"
     ],
     "capabilities": []
@@ -58,5 +60,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "a195aef990a90d67bc39997301b2f69f90844a0b",
+    "v": 4
+  },
   "pinned_at": "2026-12-15T22:09:35Z"
 }

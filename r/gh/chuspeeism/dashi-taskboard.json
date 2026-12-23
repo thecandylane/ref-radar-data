@@ -1,0 +1,64 @@
+{
+  "id": "gh:chuspeeism/dashi-taskboard",
+  "kind": "repo",
+  "url": "https://github.com/chuspeeism/dashi-taskboard",
+  "title": "dashi-taskboard",
+  "why": "Tauri task board with a command-line client and a Codex injector, letting an agent create and move issues on the same board.",
+  "keys": {
+    "races": [
+      "practice/process",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "practice/process",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chuspeeism/dashi-taskboard",
+    "sha": "74ef777fb5975371814e60d2345f15332fdface5",
+    "file_url": "https://cdn.jsdelivr.net/gh/chuspeeism/dashi-taskboard@74ef777fb5975371814e60d2345f15332fdface5/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 3547,
+    "size_mb": 7,
+    "created_at": "2026-07-24T14:14:07Z",
+    "last_commit_at": "2026-11-27T05:35:18Z",
+    "releases": 76,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.27",
+      "at": "2026-10-21T06:44:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "golang/snappy",
   "why": "Snappy compression format in Go, whose encoded output is byte-for-byte identical to the C++ version.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

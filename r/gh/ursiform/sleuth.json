@@ -5,8 +5,12 @@
   "title": "sleuth",
   "why": "Lets HTTP services on one network find each other without a master, then call them through a drop-in http.Client.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/rpc-frameworks"
+    ],
+    "lanes": [
+      "web/rpc-frameworks"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "3afe97f5dd7c2b8a574f05e65e546cc265785973",
+    "v": 4
+  },
   "pinned_at": "2023-07-09T12:47:10Z"
 }

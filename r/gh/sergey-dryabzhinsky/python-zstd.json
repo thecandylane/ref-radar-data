@@ -5,8 +5,12 @@
   "title": "python-zstd",
   "why": "Compresses and decompresses zstd data from Python through a C extension, with a multi-threaded compress call and version checks.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "90e206d4fa3e1d567b76024e2c3a33792f1cdbf5",
+    "v": 4
+  },
   "pinned_at": "2026-12-06T20:39:28Z"
 }

@@ -1,0 +1,67 @@
+{
+  "id": "gh:vultr/external-dns-vultr-webhook",
+  "kind": "repo",
+  "url": "https://github.com/vultr/external-dns-vultr-webhook",
+  "title": "external-dns-vultr-webhook",
+  "why": "Talks to Vultr's DNS API on behalf of external-dns, listing zones and applying the record changes Kubernetes asks for.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vultr/external-dns-vultr-webhook",
+    "sha": "2470d95cc8cbc9f64834aad2c1e560bfc2e809a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/vultr/external-dns-vultr-webhook@2470d95cc8cbc9f64834aad2c1e560bfc2e809a6/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2024-09-20T10:53:36Z",
+    "last_commit_at": "2026-11-21T02:29:10Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2026-11-02T17:23:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

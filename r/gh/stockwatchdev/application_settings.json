@@ -6,9 +6,11 @@
   "why": "Loads typed settings from TOML, JSON or dotenv files into pydantic models, and blocks secret values from being saved in plain config.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
       "cyber/identity"
     ],
     "lanes": [
+      "dev-tools/configuration",
       "cyber/identity"
     ],
     "capabilities": [
@@ -60,5 +62,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "49594c85d7f0f2445abeac83281dff21a7e9fa40",
+    "v": 4
+  },
   "pinned_at": "2026-12-04T12:23:21Z"
 }

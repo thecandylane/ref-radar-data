@@ -8,8 +8,12 @@
   "title": "bzip2-rs",
   "why": "Streaming bzip2 compression and decompression for Rust, linking the system libbz2 or building it from C source.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

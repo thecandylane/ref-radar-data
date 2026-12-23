@@ -8,8 +8,12 @@
   "title": "chardet",
   "why": "Streams input through UniversalDetector and returns encoding, language and MIME type for each byte string in one call.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/text-encoding"
+    ],
+    "lanes": [
+      "data/text-encoding"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "yacs",
   "why": "Keeps experiment settings in YAML files with a frozen config object, so each run can be traced back to its code and config.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "32d5e4ac300eca6cd3b839097dde39c4017a1070",
+    "v": 4
+  },
   "pinned_at": "2020-08-10T16:34:18Z"
 }

@@ -1,0 +1,60 @@
+{
+  "id": "gh:blackriver-ai/deepriver-flash-server",
+  "kind": "repo",
+  "url": "https://github.com/BlackRiver-AI/DeepRiver-Flash-Server",
+  "title": "DeepRiver-Flash-Server",
+  "why": "Serves a local model with prefill and decode benchmarks, context sweeps, needle tests and GGUF inspection, plus preflight memory checks.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BlackRiver-AI/DeepRiver-Flash-Server",
+    "sha": "d63a3ea7606eb52f253d8587b001b4353ef680ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/BlackRiver-AI/DeepRiver-Flash-Server@d63a3ea7606eb52f253d8587b001b4353ef680ce/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 4,
+    "created_at": "2026-12-15T03:40:29Z",
+    "last_commit_at": "2026-12-15T08:33:34Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-12-15T03:41:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

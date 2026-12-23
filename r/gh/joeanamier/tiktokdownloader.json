@@ -1,0 +1,65 @@
+{
+  "id": "gh:joeanamier/tiktokdownloader",
+  "kind": "repo",
+  "url": "https://github.com/JoeanAmier/TikTokDownloader",
+  "title": "TikTokDownloader",
+  "why": "Downloads Douyin and TikTok works in bulk and saves account metadata to CSV, XLSX or SQLite, with a Web API mode.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/tools"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JoeanAmier/TikTokDownloader",
+    "sha": "c2028c7fb9d0ba01b047198b5cb01770ad980ab9",
+    "file_url": "https://cdn.jsdelivr.net/gh/JoeanAmier/TikTokDownloader@c2028c7fb9d0ba01b047198b5cb01770ad980ab9/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "GPL-3.0",
+    "stars": 18174,
+    "size_mb": 33,
+    "created_at": "2022-10-10T14:27:36Z",
+    "last_commit_at": "2026-12-17T10:48:48Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "5.8",
+      "at": "2026-09-13T11:10:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

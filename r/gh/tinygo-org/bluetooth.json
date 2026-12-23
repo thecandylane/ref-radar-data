@@ -1,0 +1,59 @@
+{
+  "id": "gh:tinygo-org/bluetooth",
+  "kind": "repo",
+  "url": "https://github.com/tinygo-org/bluetooth",
+  "title": "bluetooth",
+  "why": "Gives TinyGo code one Bluetooth Low Energy API across nRF, cyw43439 and espradio boards, plus Linux, Darwin and Windows adapters.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tinygo-org/bluetooth",
+    "sha": "3331a9a949a22f3a74fd30a51541559f75c64c86",
+    "file_url": "https://cdn.jsdelivr.net/gh/tinygo-org/bluetooth@3331a9a949a22f3a74fd30a51541559f75c64c86/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1031,
+    "size_mb": 2,
+    "created_at": "2019-06-02T17:25:06Z",
+    "last_commit_at": "2026-12-13T16:20:25Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2026-10-28T17:58:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

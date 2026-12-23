@@ -1,0 +1,69 @@
+{
+  "id": "gh:jing-2237/game408",
+  "kind": "repo",
+  "url": "https://github.com/Jing-2237/Game408",
+  "title": "Game408",
+  "why": "Trains a Qwen agent to play games from video frames by mixing SFT, GRPO and distillation, with a judge scoring each action.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Jing-2237/Game408",
+    "sha": "0f62dade6702940cf8863a0eb1b22f5e43c8c466",
+    "file_url": "https://cdn.jsdelivr.net/gh/Jing-2237/Game408@0f62dade6702940cf8863a0eb1b22f5e43c8c466/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "size_mb": 12,
+    "created_at": "2026-11-25T09:15:40Z",
+    "last_commit_at": "2026-12-02T03:32:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.35460",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

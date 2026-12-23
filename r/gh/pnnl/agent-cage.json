@@ -1,0 +1,66 @@
+{
+  "id": "gh:pnnl/agent-cage",
+  "kind": "repo",
+  "url": "https://github.com/pnnl/agent-cage",
+  "title": "agent-cage",
+  "why": "Gives an agent a full Ubuntu shell while a proxy whitelists domains, filters HTTP methods and keeps real-time audit logging.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pnnl/agent-cage",
+    "sha": "ea0cdb328683c3bebf977f1db3cc7df64d1a25a3",
+    "file_url": "https://cdn.jsdelivr.net/gh/pnnl/agent-cage@ea0cdb328683c3bebf977f1db3cc7df64d1a25a3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 65,
+    "size_mb": 6,
+    "created_at": "2026-05-28T21:12:52Z",
+    "last_commit_at": "2026-06-17T17:28:45Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-06-17T17:30:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

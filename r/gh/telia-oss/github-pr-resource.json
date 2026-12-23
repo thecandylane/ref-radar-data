@@ -1,0 +1,63 @@
+{
+  "id": "gh:telia-oss/github-pr-resource",
+  "kind": "repo",
+  "url": "https://github.com/telia-oss/github-pr-resource",
+  "title": "github-pr-resource",
+  "why": "Concourse resource that checks GitHub pull requests, merges each one into the latest base, and reports build status back to the PR.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "dev-tools/code-review"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "dev-tools/code-review"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/telia-oss/github-pr-resource",
+    "sha": "9ec47e2d9f28d13a4738ff48f2f40d2a570b251a",
+    "file_url": "https://cdn.jsdelivr.net/gh/telia-oss/github-pr-resource@9ec47e2d9f28d13a4738ff48f2f40d2a570b251a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 188,
+    "size_mb": 1,
+    "created_at": "2018-04-11T07:56:05Z",
+    "last_commit_at": "2021-02-06T17:59:30Z",
+    "releases": 28,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.0",
+      "at": "2021-02-06T18:06:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:tanaikech/ggsrun",
+  "kind": "repo",
+  "url": "https://github.com/tanaikech/ggsrun",
+  "title": "ggsrun",
+  "why": "Runs Google Apps Script inside a whitelisted sandbox for agents, alongside Drive transfers, all in one Go binary.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "data/storage"
+    ],
+    "lanes": [
+      "agents/tools",
+      "data/storage"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tanaikech/ggsrun",
+    "sha": "63db6b51a8dd00130a2cff483b833d21f2637fbe",
+    "file_url": "https://cdn.jsdelivr.net/gh/tanaikech/ggsrun@63db6b51a8dd00130a2cff483b833d21f2637fbe/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 174,
+    "size_mb": 5,
+    "created_at": "2017-04-24T05:35:27Z",
+    "last_commit_at": "2026-08-26T07:59:20Z",
+    "releases": 55,
+    "tags": 55,
+    "archived": false,
+    "release": {
+      "tag": "v5.3.21",
+      "at": "2026-08-26T07:59:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

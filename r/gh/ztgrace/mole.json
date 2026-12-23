@@ -1,0 +1,63 @@
+{
+  "id": "gh:ztgrace/mole",
+  "kind": "repo",
+  "url": "https://github.com/ztgrace/mole",
+  "title": "ztgrace/mole",
+  "why": "Issues tracking tokens and serves DNS and HTTP callbacks, so XSS and XXE payloads report back, then sends a notification.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ztgrace/mole",
+    "sha": "ffdf7c526aa27734af0d0b55520207fa6732ef04",
+    "file_url": "https://cdn.jsdelivr.net/gh/ztgrace/mole@ffdf7c526aa27734af0d0b55520207fa6732ef04/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 60,
+    "size_mb": 0,
+    "created_at": "2019-11-20T14:49:16Z",
+    "last_commit_at": "2020-08-06T15:14:46Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1",
+      "at": "2020-08-06T15:19:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

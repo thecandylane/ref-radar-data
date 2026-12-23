@@ -8,8 +8,12 @@
   "title": "otter",
   "why": "Go cache with a sketch-based admission policy, expiry on write or read, and a loader that shares one in-flight call per key.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -55,11 +59,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 5,
+    "star_delta_7d": 3,
     "votes": {},
     "ranks": {}
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "d280b153f762a84d38d6de9976dfbb33632eb008",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T17:42:00Z"
 }

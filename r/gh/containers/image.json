@@ -1,0 +1,67 @@
+{
+  "id": "gh:containers/image",
+  "kind": "repo",
+  "url": "https://github.com/containers/image",
+  "title": "containers/image",
+  "why": "Go library to pull, push, copy and inspect container images across registries, converting formats and verifying signatures without a pull.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "infra/containers",
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/containers/image",
+    "sha": "df7e80d2d19872b61f352a8a182ec934dc0c2346",
+    "file_url": "https://cdn.jsdelivr.net/gh/containers/image@df7e80d2d19872b61f352a8a182ec934dc0c2346/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 965,
+    "size_mb": 12,
+    "created_at": "2016-06-22T17:46:41Z",
+    "last_commit_at": "2025-08-29T16:09:24Z",
+    "releases": 100,
+    "tags": 104,
+    "archived": true,
+    "release": {
+      "tag": "v5.36.0",
+      "at": "2025-07-15T18:49:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

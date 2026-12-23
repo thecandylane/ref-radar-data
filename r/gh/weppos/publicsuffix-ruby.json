@@ -5,8 +5,12 @@
   "title": "publicsuffix-ruby",
   "why": "Splits a hostname into TLD, registrable domain and subdomain from the bundled Public Suffix List, with no HTTP requests.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/url-parsing"
+    ],
+    "lanes": [
+      "web/url-parsing"
+    ],
     "capabilities": []
   },
   "read": [

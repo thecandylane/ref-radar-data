@@ -1,0 +1,60 @@
+{
+  "id": "gh:csjywu1/h2mtp",
+  "kind": "repo",
+  "url": "https://github.com/csjywu1/H2MTP",
+  "title": "H2MTP",
+  "why": "Trains a model that predicts future positions on a road graph using Poincare geometry and matches recorded routes to roads.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "ml/training"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/csjywu1/H2MTP",
+    "sha": "8a36a6cd25f1638e6b2e00f2becd4a82c0949bb4",
+    "file_url": "https://raw.githubusercontent.com/csjywu1/H2MTP/8a36a6cd25f1638e6b2e00f2becd4a82c0949bb4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-03T03:25:34Z",
+    "last_commit_at": "2026-10-03T06:15:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

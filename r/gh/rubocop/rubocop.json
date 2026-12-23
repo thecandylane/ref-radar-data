@@ -5,8 +5,12 @@
   "title": "rubocop",
   "why": "Lints Ruby code against the community style guide and fixes many problems automatically, with an editor LSP server.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,6 +58,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "9065759f140723b39a1c9282ac6f9ed8cb319c50",
+    "v": 4
+  },
   "pins_before": [
     "9764764e6c098e62f13dc217d72292724b25a8c0",
     "9065759f140723b39a1c9282ac6f9ed8cb319c50",

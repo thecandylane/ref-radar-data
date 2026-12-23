@@ -5,8 +5,12 @@
   "title": "Extract",
   "why": "A single shell script with one extract command, for unpacking archives without picking the right tool by hand.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,5 +51,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "efe11c5caac1268641fef578888d43a2bc7cfba1",
+    "v": 4
+  },
   "pinned_at": "2026-11-21T23:41:32Z"
 }

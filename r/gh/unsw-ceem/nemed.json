@@ -1,0 +1,61 @@
+{
+  "id": "gh:unsw-ceem/nemed",
+  "kind": "repo",
+  "url": "https://github.com/UNSW-CEEM/NEMED",
+  "title": "NEMED",
+  "why": "Python package that rebuilds 5-minute total and marginal emissions intensity for each NEM region from AEMO dispatch data.",
+  "keys": {
+    "races": [
+      "energy/grid-data"
+    ],
+    "lanes": [
+      "energy/grid-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/UNSW-CEEM/NEMED",
+    "sha": "1554ba036d65968f9c844bb7702ad52221ca15f9",
+    "file_url": "https://cdn.jsdelivr.net/gh/UNSW-CEEM/NEMED@1554ba036d65968f9c844bb7702ad52221ca15f9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 15,
+    "size_mb": 27,
+    "created_at": "2022-08-12T23:05:23Z",
+    "last_commit_at": "2024-05-20T10:11:06Z",
+    "releases": 5,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.3",
+      "at": "2023-06-10T01:49:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

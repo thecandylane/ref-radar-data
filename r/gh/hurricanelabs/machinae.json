@@ -1,0 +1,61 @@
+{
+  "id": "gh:hurricanelabs/machinae",
+  "kind": "repo",
+  "url": "https://github.com/HurricaneLabs/machinae",
+  "title": "machinae",
+  "why": "Queries many threat feeds for an IP, domain, URL or file hash in one run, configured in YAML and output as JSON.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "cyber/threat-intel"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HurricaneLabs/machinae",
+    "sha": "d5deae8d231810c47b2e89a9df8a20ebe358912b",
+    "file_url": "https://cdn.jsdelivr.net/gh/HurricaneLabs/machinae@d5deae8d231810c47b2e89a9df8a20ebe358912b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 536,
+    "size_mb": 1,
+    "created_at": "2015-07-06T15:14:14Z",
+    "last_commit_at": "2026-06-03T16:43:04Z",
+    "releases": 8,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "1.4.8",
+      "at": "2019-05-09T12:46:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

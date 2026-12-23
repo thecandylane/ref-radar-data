@@ -1,0 +1,59 @@
+{
+  "id": "gh:hugsy/gef-binja",
+  "kind": "repo",
+  "url": "https://github.com/hugsy/gef-binja",
+  "title": "gef-binja",
+  "why": "Adds GEF debugger commands inside Binary Ninja, exposing breakpoints and register views through a local service.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/debuggers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hugsy/gef-binja",
+    "sha": "79ae19e26cd1051937d08a306f67c07f3cd12349",
+    "file_url": "https://cdn.jsdelivr.net/gh/hugsy/gef-binja@79ae19e26cd1051937d08a306f67c07f3cd12349/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 57,
+    "size_mb": 0,
+    "created_at": "2020-05-12T20:56:41Z",
+    "last_commit_at": "2021-03-27T17:46:35Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": true,
+    "release": {
+      "tag": "v0.2",
+      "at": "2020-05-18T15:59:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

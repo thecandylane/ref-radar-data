@@ -5,8 +5,12 @@
   "title": "re2js",
   "why": "Ports the RE2 regex engine to JavaScript, picking among DFA, Machine and Backtracker matchers for each pattern and input.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/regex-engines"
+    ],
+    "lanes": [
+      "languages/regex-engines"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,17 @@
   },
   "tier": "curated",
   "drafted": true,
-  "pinned_at": "2026-12-04T20:25:28Z"
+  "pack": {
+    "sha": "13cbbdf033c1ab2c95de3478f885d08f102b0b0f",
+    "v": 4
+  },
+  "pinned_at": "2026-12-04T20:25:28Z",
+  "papers": [
+    {
+      "id": "arxiv:2311.17620",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
 }

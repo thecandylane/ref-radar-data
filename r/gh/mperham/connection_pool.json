@@ -9,10 +9,14 @@
   "why": "Shares a fixed set of Ruby connections across threads and fibers, with timeouts and a wrapper for migrating old code to it.",
   "keys": {
     "races": [
-      "agents/frameworks"
+      "agents/frameworks",
+      "dev-tools/configuration",
+      "web/http-clients"
     ],
     "lanes": [
-      "agents/frameworks"
+      "agents/frameworks",
+      "dev-tools/configuration",
+      "web/http-clients"
     ],
     "capabilities": []
   },
@@ -58,5 +62,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "fef7eab683a861f4d3d2a09644e6c6af1344f86f",
+    "v": 4
+  },
   "pinned_at": "2026-11-16T15:16:36Z"
 }

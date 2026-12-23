@@ -8,8 +8,12 @@
   "title": "hyper-util",
   "why": "Adds connection pooling, proxy matching and graceful shutdown to hyper clients and servers, with Tokio executors.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

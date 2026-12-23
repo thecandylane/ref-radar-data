@@ -1,0 +1,61 @@
+{
+  "id": "gh:daedalus/fastbloomfilter",
+  "kind": "repo",
+  "url": "https://github.com/daedalus/fastBloomFilter",
+  "title": "fastBloomFilter",
+  "why": "Keeps a Bloom filter in a memory-mapped bit array and hashes with blake2b, sha3 or sha256, merging saved sets without loading them.",
+  "keys": {
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/daedalus/fastBloomFilter",
+    "sha": "4a346598b646e43cb3258e9f44134f4cc5274966",
+    "file_url": "https://cdn.jsdelivr.net/gh/daedalus/fastBloomFilter@4a346598b646e43cb3258e9f44134f4cc5274966/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "size_mb": 0,
+    "created_at": "2017-03-22T02:42:51Z",
+    "last_commit_at": "2026-03-25T05:09:22Z",
+    "releases": 4,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.13",
+      "at": "2026-03-25T05:10:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

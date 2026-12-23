@@ -1,0 +1,57 @@
+{
+  "id": "gh:conda/conda",
+  "kind": "repo",
+  "url": "https://github.com/conda/conda",
+  "title": "conda",
+  "why": "Creates isolated environments that each hold their own packages, and installs binary packages into them on any major operating system.",
+  "keys": {
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/conda/conda",
+    "sha": "bb3a383bb9d2b2a4e24d78702129bed864ea80c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/conda/conda@bb3a383bb9d2b2a4e24d78702129bed864ea80c1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 7565,
+    "size_mb": 96,
+    "created_at": "2012-10-15T22:08:03Z",
+    "last_commit_at": "2026-12-15T20:09:24Z",
+    "releases": 205,
+    "tags": 337,
+    "archived": false,
+    "release": {
+      "tag": "26.11.0",
+      "at": "2026-12-11T18:42:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

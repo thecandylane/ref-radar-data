@@ -6,9 +6,11 @@
   "why": "Compresses and decompresses many archive formats through one command, and restricts extraction to allowed paths with a sandbox.",
   "keys": {
     "races": [
+      "data/file-compression",
       "infra/isolation"
     ],
     "lanes": [
+      "data/file-compression",
       "infra/isolation"
     ],
     "capabilities": []
@@ -52,11 +54,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": 16,
     "votes": {},
     "ranks": {}
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "6df14b05ea6d1e600f1f3ff16bccd4a756c20c94",
+    "v": 4
+  },
   "pinned_at": "2026-09-24T22:10:04Z"
 }

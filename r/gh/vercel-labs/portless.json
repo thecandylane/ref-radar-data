@@ -6,10 +6,12 @@
   "why": "Gives each local dev server a stable named hostname through one proxy, with its own certs, hosts file sync and LAN or Tailscale sharing.",
   "keys": {
     "races": [
-      "infra/networking"
+      "infra/networking",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "infra/networking"
+      "infra/networking",
+      "dev-tools/configuration"
     ],
     "capabilities": []
   },
@@ -56,7 +58,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 22,
+    "star_delta_7d": 19,
     "votes": {},
     "ranks": {}
   },

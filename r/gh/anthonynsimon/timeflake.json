@@ -8,8 +8,12 @@
   "title": "timeflake",
   "why": "Packs a 48-bit millisecond timestamp and 80 random bits into a 128-bit ID that sorts roughly by time and converts to UUID.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/identifiers"
+    ],
+    "lanes": [
+      "data/identifiers"
+    ],
     "capabilities": []
   },
   "read": [

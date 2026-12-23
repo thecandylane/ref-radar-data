@@ -1,0 +1,59 @@
+{
+  "id": "gh:corelight/zeek-long-connections",
+  "kind": "repo",
+  "url": "https://github.com/corelight/zeek-long-connections",
+  "title": "zeek-long-connections",
+  "why": "Zeek script that logs connections still open into a separate conn_long stream, so responders see long sessions before they end.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/corelight/zeek-long-connections",
+    "sha": "781e55daeca7fb827bc66c4cef229e0e0b42208a",
+    "file_url": "https://cdn.jsdelivr.net/gh/corelight/zeek-long-connections@781e55daeca7fb827bc66c4cef229e0e0b42208a/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-3-Clause",
+    "stars": 32,
+    "size_mb": 7,
+    "created_at": "2017-02-07T22:00:57Z",
+    "last_commit_at": "2025-11-25T17:40:36Z",
+    "releases": 3,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2022-05-09T15:46:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,56 @@
+{
+  "id": "gh:lucamassarelli/yarasafe",
+  "kind": "repo",
+  "url": "https://github.com/lucamassarelli/yarasafe",
+  "title": "yarasafe",
+  "why": "Inside IDA Pro, normalizes disassembled functions into instruction ids and hashes them, so similar binary functions can be matched across builds.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "ml/embeddings"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "ml/embeddings"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lucamassarelli/yarasafe",
+    "sha": "706bd4dc7b7ec3bf4e278f1650246799be57848d",
+    "file_url": "https://cdn.jsdelivr.net/gh/lucamassarelli/yarasafe@706bd4dc7b7ec3bf4e278f1650246799be57848d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 100,
+    "size_mb": 6,
+    "created_at": "2019-04-01T12:55:10Z",
+    "last_commit_at": "2020-02-25T13:49:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

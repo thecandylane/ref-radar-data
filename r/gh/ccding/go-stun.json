@@ -1,0 +1,57 @@
+{
+  "id": "gh:ccding/go-stun",
+  "kind": "repo",
+  "url": "https://github.com/ccding/go-stun",
+  "title": "go-stun",
+  "why": "Client that asks a STUN server what NAT type sits in front of you, with a behavior test and TCP discovery.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ccding/go-stun",
+    "sha": "d006e9b0f26d0050d7e179551e89d50580bb1350",
+    "file_url": "https://cdn.jsdelivr.net/gh/ccding/go-stun@d006e9b0f26d0050d7e179551e89d50580bb1350/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 721,
+    "size_mb": 0,
+    "created_at": "2013-08-17T22:16:33Z",
+    "last_commit_at": "2026-10-12T01:56:03Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.6",
+      "at": "2026-07-19T15:13:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

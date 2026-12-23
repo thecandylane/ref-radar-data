@@ -1,0 +1,61 @@
+{
+  "id": "gh:yquake2/ref_vk",
+  "kind": "repo",
+  "url": "https://github.com/yquake2/ref_vk",
+  "title": "ref_vk",
+  "why": "A Vulkan renderer module for yquake2, built from src/vk with swapchain, command buffer, pipeline and texture code.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yquake2/ref_vk",
+    "sha": "338ba2f2e317cdc1f5346c5c8c28e56a424a3342",
+    "file_url": "https://cdn.jsdelivr.net/gh/yquake2/ref_vk@338ba2f2e317cdc1f5346c5c8c28e56a424a3342/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 63,
+    "size_mb": 1,
+    "created_at": "2021-05-28T07:30:57Z",
+    "last_commit_at": "2026-11-21T21:10:15Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.12",
+      "at": "2026-05-23T08:55:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

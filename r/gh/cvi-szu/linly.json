@@ -1,0 +1,73 @@
+{
+  "id": "gh:cvi-szu/linly",
+  "kind": "repo",
+  "url": "https://github.com/CVI-SZU/Linly",
+  "title": "Linly",
+  "why": "Chinese-language LLaMA and Falcon base models trained on Chinese corpora, with quantized inference for edge devices.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CVI-SZU/Linly",
+    "sha": "ad223a757b55cadf0440418d59bb86e6302f6410",
+    "file_url": "https://cdn.jsdelivr.net/gh/CVI-SZU/Linly@ad223a757b55cadf0440418d59bb86e6302f6410/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 3036,
+    "size_mb": 7,
+    "created_at": "2023-03-21T07:04:01Z",
+    "last_commit_at": "2024-04-14T05:19:19Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.1",
+      "at": "2023-05-15T03:04:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2405.10626",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2212.06385",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:dbos-project/apiary",
+  "kind": "repo",
+  "url": "https://github.com/DBOS-project/apiary",
+  "title": "apiary",
+  "why": "Runs plain Java functions as ACID transactions against Postgres or VoltDB, with exactly-once execution and provenance records.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "data/databases"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DBOS-project/apiary",
+    "sha": "2972992f8b42cefc5f4642850e599d7efda699b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/DBOS-project/apiary@2972992f8b42cefc5f4642850e599d7efda699b4/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 156,
+    "size_mb": 3,
+    "created_at": "2022-02-07T18:28:24Z",
+    "last_commit_at": "2023-10-13T18:50:14Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

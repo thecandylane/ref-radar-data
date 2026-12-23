@@ -1,0 +1,57 @@
+{
+  "id": "gh:eucpilots/vcredist",
+  "kind": "repo",
+  "url": "https://github.com/EUCPilots/vcredist",
+  "title": "vcredist",
+  "why": "PowerShell module that downloads Visual C++ Redistributables and builds deployment sources for MDT, ConfigMgr and Intune.",
+  "keys": {
+    "races": [
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EUCPilots/vcredist",
+    "sha": "d0c95af3ff6b14f78625b64cc9327d7a5aa6d11d",
+    "file_url": "https://cdn.jsdelivr.net/gh/EUCPilots/vcredist@d0c95af3ff6b14f78625b64cc9327d7a5aa6d11d/{path}"
+  },
+  "facts": {
+    "lang": "PowerShell",
+    "license": "MIT",
+    "stars": 161,
+    "size_mb": 38,
+    "created_at": "2017-05-02T11:22:30Z",
+    "last_commit_at": "2026-11-26T06:01:24Z",
+    "releases": 33,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v5.0.10",
+      "at": "2026-11-20T08:23:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

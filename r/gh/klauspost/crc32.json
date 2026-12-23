@@ -1,0 +1,57 @@
+{
+  "id": "gh:klauspost/crc32",
+  "kind": "repo",
+  "url": "https://github.com/klauspost/crc32",
+  "title": "crc32",
+  "why": "Swaps in for Go's hash/crc32 import and uses AVX512 on x64 for roughly 2x faster IEEE checksums.",
+  "keys": {
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/klauspost/crc32",
+    "sha": "8d0d1a33e57d58da16a93151b564849cbff783d5",
+    "file_url": "https://cdn.jsdelivr.net/gh/klauspost/crc32@8d0d1a33e57d58da16a93151b564849cbff783d5/{path}"
+  },
+  "facts": {
+    "lang": "Assembly",
+    "license": "BSD-3-Clause",
+    "stars": 84,
+    "size_mb": 0,
+    "created_at": "2015-07-23T10:50:07Z",
+    "last_commit_at": "2025-07-22T09:52:00Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2025-07-22T09:57:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

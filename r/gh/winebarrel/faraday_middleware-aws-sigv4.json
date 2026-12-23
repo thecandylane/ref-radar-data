@@ -5,8 +5,12 @@
   "title": "faraday_middleware-aws-sigv4",
   "why": "Signs Faraday requests with AWS Signature Version 4 through aws-sigv4, so Ruby code can call AWS APIs with plain Faraday connections.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "f8311bbb860159109df25e5b982757bc9d0105d2",
+    "v": 4
+  },
   "pinned_at": "2026-12-14T16:24:43Z"
 }

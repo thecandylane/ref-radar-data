@@ -5,8 +5,14 @@
   "title": "serilog-settings-appsettings",
   "why": "Lets Serilog read its minimum level, sinks and enrichers from the App.config appSettings block, mixed with code configuration.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging",
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/logging",
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +60,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "683b95a7283cdc703c6566425aa070931a23f507",
+    "v": 4
+  },
   "pinned_at": "2025-11-21T03:46:35Z"
 }

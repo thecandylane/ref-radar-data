@@ -1,0 +1,59 @@
+{
+  "id": "gh:rosenpass/rosenpass",
+  "kind": "repo",
+  "url": "https://github.com/rosenpass/rosenpass",
+  "title": "rosenpass",
+  "why": "Adds a key exchange built on ML-KEM and Kyber to WireGuard, run as a Rust daemon with a genkey and pubkey CLI.",
+  "keys": {
+    "races": [
+      "cyber/cryptography",
+      "infra/networking"
+    ],
+    "lanes": [
+      "cyber/cryptography",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rosenpass/rosenpass",
+    "sha": "e8356f657b0b2ba570dd8519e56428c7098325c7",
+    "file_url": "https://cdn.jsdelivr.net/gh/rosenpass/rosenpass@e8356f657b0b2ba570dd8519e56428c7098325c7/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1476,
+    "size_mb": 36,
+    "created_at": "2023-02-23T19:06:02Z",
+    "last_commit_at": "2026-11-26T10:35:20Z",
+    "releases": 5,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.3",
+      "at": "2026-08-03T12:43:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

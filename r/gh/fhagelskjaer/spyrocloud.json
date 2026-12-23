@@ -1,0 +1,69 @@
+{
+  "id": "gh:fhagelskjaer/spyrocloud",
+  "kind": "repo",
+  "url": "https://github.com/fhagelskjaer/spyrocloud",
+  "title": "spyrocloud",
+  "why": "Matches keypoints to an SE(3) pose grid to estimate object pose from point clouds, using a DGCNN and PointBERT backbone.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fhagelskjaer/spyrocloud",
+    "sha": "789157228bf89eeadd36f047254bb02a2df834e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/fhagelskjaer/spyrocloud@789157228bf89eeadd36f047254bb02a2df834e0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-04T14:38:31Z",
+    "last_commit_at": "2026-12-14T05:04:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.21799",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

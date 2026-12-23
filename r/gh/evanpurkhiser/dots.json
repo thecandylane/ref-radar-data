@@ -8,8 +8,12 @@
   "title": "dots",
   "why": "Installs dotfiles from a lockfile by compiling templates, expanding env vars and running install scripts, with a dry-run output.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

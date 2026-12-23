@@ -1,0 +1,65 @@
+{
+  "id": "gh:openrsi-foundation/openphysics-bench",
+  "kind": "repo",
+  "url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+  "title": "openphysics-bench",
+  "why": "Runs agents against physics tasks inside containers, runs preflight checks first and tallies rewards onto a leaderboard.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/sandboxes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+    "sha": "9a842eb4f16b91a69af855ba56f23c50eaad7a2e",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenRSI-Foundation/openphysics-bench@9a842eb4f16b91a69af855ba56f23c50eaad7a2e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 10,
+    "size_mb": 20,
+    "created_at": "2026-11-30T16:43:24Z",
+    "last_commit_at": "2026-12-14T15:40:14Z",
+    "releases": 0,
+    "tags": 4,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.18501",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

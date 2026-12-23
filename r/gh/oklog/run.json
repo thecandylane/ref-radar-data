@@ -8,8 +8,12 @@
   "title": "oklog/run",
   "why": "Coordinates goroutines as one unit: when the first actor exits, the interrupt functions run and Run returns after every actor has returned.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "c769e58231538f7fd0d007938f68e8caae45608c",
+    "v": 4
+  },
   "pinned_at": "2025-06-27T13:52:26Z"
 }

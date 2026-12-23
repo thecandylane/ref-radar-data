@@ -1,0 +1,61 @@
+{
+  "id": "gh:struppigel/jwscan",
+  "kind": "repo",
+  "url": "https://github.com/struppigel/JWScan",
+  "title": "JWScan",
+  "why": "Flags PE files wrapped by Launch4j, Exe4j, JSmooth or Jar2Exe and dumps the embedded jar or zip at a given offset.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/struppigel/JWScan",
+    "sha": "874b3a57bfcf02cd08c8035292ef7ceedb62593a",
+    "file_url": "https://cdn.jsdelivr.net/gh/struppigel/JWScan@874b3a57bfcf02cd08c8035292ef7ceedb62593a/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "Apache-2.0",
+    "stars": 37,
+    "size_mb": 10,
+    "created_at": "2014-10-27T10:47:06Z",
+    "last_commit_at": "2015-06-16T15:51:59Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2014-10-27T11:39:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

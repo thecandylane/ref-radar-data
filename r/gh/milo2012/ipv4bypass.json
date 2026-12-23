@@ -1,0 +1,59 @@
+{
+  "id": "gh:milo2012/ipv4bypass",
+  "kind": "repo",
+  "url": "https://github.com/milo2012/ipv4Bypass",
+  "title": "ipv4Bypass",
+  "why": "Finds hosts on the local network with nmap and arp-scan, then reaches them over IPv6 to get past IPv4 security controls.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/milo2012/ipv4Bypass",
+    "sha": "844d2d86592a21e8a11ac31b1a33af91686f6896",
+    "file_url": "https://cdn.jsdelivr.net/gh/milo2012/ipv4Bypass@844d2d86592a21e8a11ac31b1a33af91686f6896/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 93,
+    "size_mb": 9,
+    "created_at": "2018-06-23T05:02:18Z",
+    "last_commit_at": "2025-09-04T07:51:35Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "1.1",
+      "at": "2026-09-10T05:53:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

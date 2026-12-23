@@ -5,8 +5,12 @@
   "title": "h11",
   "why": "Turns HTTP/1.1 bytes into events and back with no I/O inside, so you can plug in any network API.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,6 +51,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "62c5068c971579d61fa1b55373390e12f25fd856",
+    "v": 4
+  },
   "pins_before": [
     "62c5068c971579d61fa1b55373390e12f25fd856"
   ],

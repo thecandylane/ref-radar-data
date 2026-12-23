@@ -9,9 +9,11 @@
   "why": "Draws which EC2 security groups reach which and marks public ingress from 0.0.0.0/0, with --fail-on-risk exit status for CI.",
   "keys": {
     "races": [
+      "data/visualization",
       "infra/networking"
     ],
     "lanes": [
+      "data/visualization",
       "infra/networking"
     ],
     "capabilities": []

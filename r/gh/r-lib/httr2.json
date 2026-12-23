@@ -5,8 +5,12 @@
   "title": "httr2",
   "why": "Builds HTTP requests as pipeable objects, retries failed calls and handles OAuth, where req_perform replaces httr's one-call functions.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "68d3c3de10b4c5ac34d73972ed10ff73cb643857",
+    "v": 4
+  },
   "pinned_at": "2026-12-04T20:24:09Z"
 }

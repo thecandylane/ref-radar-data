@@ -8,8 +8,12 @@
   "title": "europepmc",
   "why": "Searches Europe PMC from R with its query syntax and returns hits as tibbles, with citations, references and full-text links.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [

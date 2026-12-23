@@ -9,10 +9,12 @@
   "why": "Lets an existing Go HTTP server or client speak QUIC over UDP, backed by Chromium libquic built into static libraries.",
   "keys": {
     "races": [
-      "infra/networking"
+      "infra/networking",
+      "web/http-clients"
     ],
     "lanes": [
-      "infra/networking"
+      "infra/networking",
+      "web/http-clients"
     ],
     "capabilities": []
   },

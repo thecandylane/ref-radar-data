@@ -1,0 +1,63 @@
+{
+  "id": "gh:ropensci/epistraindynamics",
+  "kind": "repo",
+  "url": "https://github.com/ropensci/EpiStrainDynamics",
+  "title": "EpiStrainDynamics",
+  "why": "Fits Stan models to surveillance counts to infer trends of several pathogens at once, with splines or random walks and a day-of-week effect.",
+  "keys": {
+    "races": [
+      "medicine/health-data",
+      "data/statistics"
+    ],
+    "lanes": [
+      "medicine/health-data",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ropensci/EpiStrainDynamics",
+    "sha": "f4477f7abde425cf47180626c6de4ffc34903c00",
+    "file_url": "https://cdn.jsdelivr.net/gh/ropensci/EpiStrainDynamics@f4477f7abde425cf47180626c6de4ffc34903c00/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "Apache-2.0",
+    "stars": 8,
+    "size_mb": 349,
+    "created_at": "2024-06-17T05:09:49Z",
+    "last_commit_at": "2026-11-03T07:20:21Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-11-03T07:23:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

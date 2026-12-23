@@ -1,0 +1,65 @@
+{
+  "id": "gh:rcayre/injectable-firmware",
+  "kind": "repo",
+  "url": "https://github.com/RCayre/injectable-firmware",
+  "title": "injectable-firmware",
+  "why": "Flashes an nRF52840 dongle to eavesdrop Bluetooth Low Energy links and inject packets into an established connection.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "embedded/firmware",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "embedded/firmware",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RCayre/injectable-firmware",
+    "sha": "fc1c31001a040c21e20b2693604d93610ae8e3a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/RCayre/injectable-firmware@fc1c31001a040c21e20b2693604d93610ae8e3a9/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 76,
+    "size_mb": 0,
+    "created_at": "2021-06-14T12:38:31Z",
+    "last_commit_at": "2022-06-23T14:10:51Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2021-10-15T11:29:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

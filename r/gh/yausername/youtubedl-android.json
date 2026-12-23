@@ -1,0 +1,60 @@
+{
+  "id": "gh:yausername/youtubedl-android",
+  "kind": "repo",
+  "url": "https://github.com/yausername/youtubedl-android",
+  "title": "youtubedl-android",
+  "why": "Runs yt-dlp on Android with bundled Python and ffmpeg, so an app can fetch video info and download with progress callbacks.",
+  "keys": {
+    "races": [
+      "media/video",
+      "mobile/android"
+    ],
+    "lanes": [
+      "media/video",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yausername/youtubedl-android",
+    "sha": "d725d5c9a18c3a99a13ee0308bf78275dc310760",
+    "file_url": "https://raw.githubusercontent.com/yausername/youtubedl-android/d725d5c9a18c3a99a13ee0308bf78275dc310760/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 1401,
+    "size_mb": 1035,
+    "created_at": "2019-02-04T00:37:36Z",
+    "last_commit_at": "2025-11-16T18:39:19Z",
+    "releases": 34,
+    "tags": 36,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

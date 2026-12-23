@@ -1,0 +1,63 @@
+{
+  "id": "gh:duffey234/injectscan",
+  "kind": "repo",
+  "url": "https://github.com/Duffey234/injectscan",
+  "title": "injectscan",
+  "why": "Scans pages and MCP tool strings for hidden text and base64 or hex encoded strings before an agent reads them.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Duffey234/injectscan",
+    "sha": "a626113e50fd6c354abf9633fdbe2d9038c2a9b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/Duffey234/injectscan@a626113e50fd6c354abf9633fdbe2d9038c2a9b6/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-10-23T18:39:16Z",
+    "last_commit_at": "2026-10-23T19:59:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

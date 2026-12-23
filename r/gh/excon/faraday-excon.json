@@ -8,8 +8,12 @@
   "title": "faraday-excon",
   "why": "Plugs Excon into Faraday as an adapter, with a persistent option that keeps the connection open between requests.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

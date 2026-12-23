@@ -1,0 +1,63 @@
+{
+  "id": "gh:neuralmagic/deepsparse",
+  "kind": "repo",
+  "url": "https://github.com/neuralmagic/deepsparse",
+  "title": "deepsparse",
+  "why": "Runs ONNX models on CPUs with pruning and quantization, sparsity-aware, though the community versions ceased development in 2025.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/vision"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neuralmagic/deepsparse",
+    "sha": "eed7797714803da650582a4d0484e9dd84e24e99",
+    "file_url": "https://cdn.jsdelivr.net/gh/neuralmagic/deepsparse@eed7797714803da650582a4d0484e9dd84e24e99/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 3151,
+    "size_mb": 14,
+    "created_at": "2020-12-14T17:40:38Z",
+    "last_commit_at": "2025-06-02T16:22:02Z",
+    "releases": 42,
+    "tags": 42,
+    "archived": true,
+    "release": {
+      "tag": "v1.9.0",
+      "at": "2025-06-02T18:50:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

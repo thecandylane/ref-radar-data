@@ -1,0 +1,61 @@
+{
+  "id": "gh:nodesecure/ossf-scorecard-sdk",
+  "kind": "repo",
+  "url": "https://github.com/NodeSecure/ossf-scorecard-sdk",
+  "title": "ossf-scorecard-sdk",
+  "why": "Scores an npm package's source repository on GitHub or GitLab and renders a badge, starting from the npm registry metadata.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NodeSecure/ossf-scorecard-sdk",
+    "sha": "179eb1630713a4f35a61f715cdd14ca99daa8ab5",
+    "file_url": "https://cdn.jsdelivr.net/gh/NodeSecure/ossf-scorecard-sdk@179eb1630713a4f35a61f715cdd14ca99daa8ab5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 6,
+    "size_mb": 0,
+    "created_at": "2022-09-08T19:28:31Z",
+    "last_commit_at": "2026-11-01T09:18:05Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.1",
+      "at": "2026-03-25T14:29:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:cvlab-kaist/manyup",
+  "kind": "repo",
+  "url": "https://github.com/cvlab-kaist/ManyUp",
+  "title": "ManyUp",
+  "why": "Unifies features from several views of one scene into shared 3D geometry, using a DINOv3 backbone and depth unprojection.",
+  "keys": {
+    "races": [
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cvlab-kaist/ManyUp",
+    "sha": "87806ed87a07943b222232b0b492f04f00ae0124",
+    "file_url": "https://cdn.jsdelivr.net/gh/cvlab-kaist/ManyUp@87806ed87a07943b222232b0b492f04f00ae0124/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 19,
+    "size_mb": 75,
+    "created_at": "2026-12-01T04:28:09Z",
+    "last_commit_at": "2026-12-09T05:42:22Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2026-12-03T16:28:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.10935",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

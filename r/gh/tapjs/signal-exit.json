@@ -5,8 +5,12 @@
   "title": "signal-exit",
   "why": "Runs a callback on any process exit, including fatal signals, and reports whether the exit was a signal.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "f0c30f36828d91b2bf373c4c474b88ead8cbca6d",
+    "v": 4
+  },
   "pinned_at": "2025-10-25T19:21:33Z"
 }

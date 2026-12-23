@@ -5,8 +5,12 @@
   "title": "jdx/usage",
   "why": "Describes a CLI once in a spec, then generates completions, help pages and validation for bash, zsh, fish and nu.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/command-line-parsing"
+    ],
+    "lanes": [
+      "dev-tools/command-line-parsing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "7074937bf5e6d3d4f5fc5bc748218c5c1d99d467",
+    "v": 4
+  }
 }

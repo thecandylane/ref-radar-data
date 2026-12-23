@@ -1,0 +1,72 @@
+{
+  "id": "gh:dmtrkovalenko/fff",
+  "kind": "repo",
+  "url": "https://github.com/dmtrKovalenko/fff",
+  "title": "fff",
+  "why": "Keeps a resident index of files and content, so an agent's repeated path and grep searches stay fast across tool calls.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/tools",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/tools",
+      "dev-tools/editors"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dmtrKovalenko/fff",
+    "sha": "3a8d621eaaa938c72724d9b9c280cf9bbb749c0b",
+    "file_url": "https://cdn.jsdelivr.net/gh/dmtrKovalenko/fff@3a8d621eaaa938c72724d9b9c280cf9bbb749c0b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 11350,
+    "size_mb": 14,
+    "created_at": "2025-07-31T22:01:49Z",
+    "last_commit_at": "2026-12-15T04:16:26Z",
+    "releases": 891,
+    "tags": 893,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.1",
+      "at": "2026-12-15T01:11:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

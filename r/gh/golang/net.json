@@ -8,8 +8,14 @@
   "title": "net",
   "why": "Adds an HTML parser and renderer, an HTTP/2 transport, and a BPF assembler with VM to Go's networking packages.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/html-parsing",
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/html-parsing",
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

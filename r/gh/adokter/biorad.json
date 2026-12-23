@@ -6,10 +6,12 @@
   "why": "Pulls animal speeds and directions at each altitude out of NEXRAD and ODIM weather radar volumes, then bounds profiles into time series.",
   "keys": {
     "races": [
-      "environment/earth-data"
+      "environment/earth-data",
+      "data/visualization"
     ],
     "lanes": [
-      "environment/earth-data"
+      "environment/earth-data",
+      "data/visualization"
     ],
     "capabilities": []
   },
@@ -54,6 +56,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "e757f79dfacb17f90ae0dd0c3a4df363f60e1cbd",
+    "v": 4
+  },
   "pins_before": [
     "a2a585b6a90e9ebca7d0fef773206e2a2c623d79",
     "64152da47cc5dccba4aba1baa40be9f5bfe33b49",

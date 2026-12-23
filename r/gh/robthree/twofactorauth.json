@@ -1,0 +1,63 @@
+{
+  "id": "gh:robthree/twofactorauth",
+  "kind": "repo",
+  "url": "https://github.com/RobThree/TwoFactorAuth",
+  "title": "TwoFactorAuth",
+  "why": "Creates and verifies TOTP codes in PHP, with QR code providers and an NTPTimeProvider for servers with drifting clocks.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RobThree/TwoFactorAuth",
+    "sha": "85408c4e775dba7c0802f2d928efd921d530bc5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/RobThree/TwoFactorAuth@85408c4e775dba7c0802f2d928efd921d530bc5b/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 1188,
+    "size_mb": 0,
+    "created_at": "2014-09-18T20:05:29Z",
+    "last_commit_at": "2026-01-05T13:17:41Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.3",
+      "at": "2026-01-05T13:22:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

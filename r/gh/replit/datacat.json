@@ -6,10 +6,12 @@
   "why": "Telemetry backend that accepts OTLP traces, metrics and logs, and runs monitors that send alerts to webhooks.",
   "keys": {
     "races": [
-      "infra/observability"
+      "infra/observability",
+      "dev-tools/logging"
     ],
     "lanes": [
-      "infra/observability"
+      "infra/observability",
+      "dev-tools/logging"
     ],
     "capabilities": []
   },
@@ -54,5 +56,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "6c6c9859c0bfbb05f075479cd781df9f2cf80727",
+    "v": 4
+  }
 }

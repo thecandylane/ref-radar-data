@@ -1,0 +1,69 @@
+{
+  "id": "gh:sudomakeinstall/ftidir",
+  "kind": "repo",
+  "url": "https://github.com/sudomakeinstall/ftIDIR",
+  "title": "ftIDIR",
+  "why": "Registers time-series CT volumes with a time-aware network, then scores landmark errors and Dice overlap on the DIRLab, POPI and CCTA sets.",
+  "keys": {
+    "races": [
+      "medicine/medical-imaging",
+      "ml/vision"
+    ],
+    "lanes": [
+      "medicine/medical-imaging",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sudomakeinstall/ftIDIR",
+    "sha": "fde5db917f3edf761fb5a2bff7043e41dfaf6f9d",
+    "file_url": "https://cdn.jsdelivr.net/gh/sudomakeinstall/ftIDIR@fde5db917f3edf761fb5a2bff7043e41dfaf6f9d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-15T05:19:47Z",
+    "last_commit_at": "2026-12-15T05:19:18Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.27099",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:sassoftware/go-rpmutils",
+  "kind": "repo",
+  "url": "https://github.com/sassoftware/go-rpmutils",
+  "title": "go-rpmutils",
+  "why": "Go library to read RPM headers and CPIO payloads, and verify the PGP signatures embedded in an RPM file.",
+  "keys": {
+    "races": [
+      "dev-tools/package-managers",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "dev-tools/package-managers",
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sassoftware/go-rpmutils",
+    "sha": "3287a81e7bd7db19c336eef9e9203332aa94f53b",
+    "file_url": "https://cdn.jsdelivr.net/gh/sassoftware/go-rpmutils@3287a81e7bd7db19c336eef9e9203332aa94f53b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 58,
+    "size_mb": 0,
+    "created_at": "2016-05-24T21:00:55Z",
+    "last_commit_at": "2026-06-17T12:50:58Z",
+    "releases": 2,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2024-05-07T15:52:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

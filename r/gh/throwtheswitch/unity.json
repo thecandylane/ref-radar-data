@@ -1,0 +1,63 @@
+{
+  "id": "gh:throwtheswitch/unity",
+  "kind": "repo",
+  "url": "https://github.com/ThrowTheSwitch/Unity",
+  "title": "Unity",
+  "why": "Single-file C unit test framework with a large assertion set, built to run on microcontroller toolchains with any compiler.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ThrowTheSwitch/Unity",
+    "sha": "23baf2d889da2f49b281c8985e9a4c28cb116976",
+    "file_url": "https://cdn.jsdelivr.net/gh/ThrowTheSwitch/Unity@23baf2d889da2f49b281c8985e9a4c28cb116976/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 5489,
+    "size_mb": 7,
+    "created_at": "2012-01-26T19:52:36Z",
+    "last_commit_at": "2026-12-10T20:08:55Z",
+    "releases": 10,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.0",
+      "at": "2026-07-16T15:01:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

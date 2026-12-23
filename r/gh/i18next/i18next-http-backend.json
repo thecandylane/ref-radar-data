@@ -8,8 +8,14 @@
   "title": "i18next-http-backend",
   "why": "Loads i18next translation files over HTTP, choosing fetch or XMLHttpRequest, with reload timers and URL sanitizing for language codes.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/localization",
+      "web/http-clients"
+    ],
+    "lanes": [
+      "dev-tools/localization",
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

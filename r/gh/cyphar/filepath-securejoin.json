@@ -1,0 +1,63 @@
+{
+  "id": "gh:cyphar/filepath-securejoin",
+  "kind": "repo",
+  "url": "https://github.com/cyphar/filepath-securejoin",
+  "title": "filepath-securejoin",
+  "why": "Go library for joining paths under a root directory that expands symlinks inside it, with openat2 helpers against race attacks.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cyphar/filepath-securejoin",
+    "sha": "9e667cafd6b022fac5ae8711ace2204eeec95207",
+    "file_url": "https://cdn.jsdelivr.net/gh/cyphar/filepath-securejoin@9e667cafd6b022fac5ae8711ace2204eeec95207/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 115,
+    "size_mb": 1,
+    "created_at": "2017-05-06T04:59:53Z",
+    "last_commit_at": "2026-06-18T08:15:36Z",
+    "releases": 22,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.0",
+      "at": "2026-06-18T08:26:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

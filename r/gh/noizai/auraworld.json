@@ -1,0 +1,65 @@
+{
+  "id": "gh:noizai/auraworld",
+  "kind": "repo",
+  "url": "https://github.com/NoizAI/AuraWorld",
+  "title": "AuraWorld",
+  "why": "Drives agents through rounds that design scenes and render video, with a controller, ledgered budgets and sandboxed runs.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/orchestration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NoizAI/AuraWorld",
+    "sha": "8d4d5aee548770c620577414629444d9395ff7e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/NoizAI/AuraWorld@8d4d5aee548770c620577414629444d9395ff7e8/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 89,
+    "size_mb": 109,
+    "created_at": "2026-12-16T13:40:36Z",
+    "last_commit_at": "2026-12-17T04:24:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.26709",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:sago35/tinygo-keyboard",
+  "kind": "repo",
+  "url": "https://github.com/sago35/tinygo-keyboard",
+  "title": "tinygo-keyboard",
+  "why": "Scans matrix, rotary, expander, GPIO and UART keys on TinyGo boards and supports VIA, with one target folder for each board.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sago35/tinygo-keyboard",
+    "sha": "3529c976ca99b2c569bb83ccff8d9c99a68b8111",
+    "file_url": "https://cdn.jsdelivr.net/gh/sago35/tinygo-keyboard@3529c976ca99b2c569bb83ccff8d9c99a68b8111/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 118,
+    "size_mb": 8,
+    "created_at": "2022-12-09T13:14:11Z",
+    "last_commit_at": "2026-11-01T09:51:29Z",
+    "releases": 8,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2026-11-01T09:55:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

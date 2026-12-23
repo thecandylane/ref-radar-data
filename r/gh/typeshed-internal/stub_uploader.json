@@ -6,10 +6,12 @@
   "why": "Builds typeshed stubs into wheels and uploads them to PyPI, with versions tied to the upstream package.",
   "keys": {
     "races": [
-      "languages/type-systems"
+      "languages/type-systems",
+      "dev-tools/package-managers"
     ],
     "lanes": [
-      "languages/type-systems"
+      "languages/type-systems",
+      "dev-tools/package-managers"
     ],
     "capabilities": []
   },
@@ -50,5 +52,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "121968d7d3ed18aa63c1c77f2525fe4df6b5b851",
+    "v": 4
+  }
 }

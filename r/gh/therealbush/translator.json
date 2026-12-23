@@ -5,8 +5,12 @@
   "title": "translator",
   "why": "Calls the unofficial Google Translate endpoint over Ktor, so Kotlin and Java code can translate text with no API token.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/localization"
+    ],
+    "lanes": [
+      "dev-tools/localization"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "38788f3023be92092a6979df19feab9ac468ef66",
+    "v": 4
+  },
   "pinned_at": "2024-11-12T21:11:53Z"
 }

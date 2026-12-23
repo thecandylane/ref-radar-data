@@ -8,8 +8,12 @@
   "title": "rust-url",
   "why": "Parses URLs in Rust with IDNA host conversion and percent-encoding in one crate, so callers do not wire separate parsers together.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/url-parsing"
+    ],
+    "lanes": [
+      "web/url-parsing"
+    ],
     "capabilities": []
   },
   "read": [

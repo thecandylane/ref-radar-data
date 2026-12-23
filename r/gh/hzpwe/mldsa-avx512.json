@@ -1,0 +1,61 @@
+{
+  "id": "gh:hzpwe/mldsa-avx512",
+  "kind": "repo",
+  "url": "https://github.com/hzpwe/mldsa-avx512",
+  "title": "mldsa-avx512",
+  "why": "Verifies ML-DSA eight at a time with AVX-512 Keccak and NTT kernels, and drops to scalar code on CPUs without AVX-512.",
+  "keys": {
+    "races": [
+      "cyber/cryptography",
+      "practice/performance"
+    ],
+    "lanes": [
+      "cyber/cryptography",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hzpwe/mldsa-avx512",
+    "sha": "c204ed7e0756b4d0aea205711af95230b77a44ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/hzpwe/mldsa-avx512@c204ed7e0756b4d0aea205711af95230b77a44ac/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 2,
+    "created_at": "2026-12-19T02:04:20Z",
+    "last_commit_at": "2026-12-19T04:57:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

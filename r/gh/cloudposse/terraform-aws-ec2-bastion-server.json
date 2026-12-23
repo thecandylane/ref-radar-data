@@ -1,0 +1,63 @@
+{
+  "id": "gh:cloudposse/terraform-aws-ec2-bastion-server",
+  "kind": "repo",
+  "url": "https://github.com/cloudposse/terraform-aws-ec2-bastion-server",
+  "title": "terraform-aws-ec2-bastion-server",
+  "why": "Sets up an EC2 bastion with a Route53 hostname and encrypted volumes, reachable through SSM Session Manager and IAM auth.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudposse/terraform-aws-ec2-bastion-server",
+    "sha": "feea9e743c36fcf6bdff506f81dc6dbed34421a7",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudposse/terraform-aws-ec2-bastion-server@feea9e743c36fcf6bdff506f81dc6dbed34421a7/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "Apache-2.0",
+    "stars": 171,
+    "size_mb": 4,
+    "created_at": "2017-06-22T10:07:47Z",
+    "last_commit_at": "2026-01-01T03:40:26Z",
+    "releases": 55,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v0.31.2",
+      "at": "2025-11-25T18:07:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

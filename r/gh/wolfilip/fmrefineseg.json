@@ -1,0 +1,65 @@
+{
+  "id": "gh:wolfilip/fmrefineseg",
+  "kind": "repo",
+  "url": "https://github.com/wolfilip/FMRefineSeg",
+  "title": "FMRefineSeg",
+  "why": "Trains a segmentation model whose refinement and detail modules sharpen its output using foundation model features.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wolfilip/FMRefineSeg",
+    "sha": "a92dff49a39dc105897ead67deb65be46684b469",
+    "file_url": "https://cdn.jsdelivr.net/gh/wolfilip/FMRefineSeg@a92dff49a39dc105897ead67deb65be46684b469/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2026-12-14T10:22:40Z",
+    "last_commit_at": "2026-12-16T08:08:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.24482",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

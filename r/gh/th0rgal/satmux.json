@@ -6,10 +6,12 @@
   "why": "Runs client and server ends over several carrier connections, with derived keys and an xor keystream on each packed payload.",
   "keys": {
     "races": [
-      "infra/networking"
+      "infra/networking",
+      "cyber/cryptography"
     ],
     "lanes": [
-      "infra/networking"
+      "infra/networking",
+      "cyber/cryptography"
     ],
     "capabilities": []
   },
@@ -45,7 +47,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 5,
+    "star_delta_7d": 3,
     "votes": {},
     "ranks": {}
   },

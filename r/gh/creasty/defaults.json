@@ -8,8 +8,12 @@
   "title": "defaults",
   "why": "Sets struct fields to their tagged defaults, walking nested and promoted fields, so a Go config struct needs no hand-written constructor.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

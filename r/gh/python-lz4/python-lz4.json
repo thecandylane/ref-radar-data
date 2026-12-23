@@ -8,8 +8,12 @@
   "title": "python-lz4",
   "why": "Python bindings for LZ4 frame and block formats, a drop-in alternative to the gzip and bzip2 modules in the standard library.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

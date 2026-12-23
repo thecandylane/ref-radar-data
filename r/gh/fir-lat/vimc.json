@@ -1,0 +1,68 @@
+{
+  "id": "gh:fir-lat/vimc",
+  "kind": "repo",
+  "url": "https://github.com/Fir-lat/VIMC",
+  "title": "VIMC",
+  "why": "Trains reinforcement learning agents on grid and driving environments, with checkpoints so a long run can resume.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "ml/training"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "ml/training"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Fir-lat/VIMC",
+    "sha": "9c46d8aeed6acb0e6e4f13428d190f76fff30846",
+    "file_url": "https://raw.githubusercontent.com/Fir-lat/VIMC/9c46d8aeed6acb0e6e4f13428d190f76fff30846/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 7,
+    "size_mb": 191,
+    "created_at": "2026-12-01T06:15:09Z",
+    "last_commit_at": "2026-12-02T07:12:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.01153",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -9,10 +9,12 @@
   "why": "Sends Ruby exceptions from Rails, Sinatra, Rack and Resque to Rollbar, where occurrences are grouped into items.",
   "keys": {
     "races": [
-      "infra/observability"
+      "infra/observability",
+      "dev-tools/logging"
     ],
     "lanes": [
-      "infra/observability"
+      "infra/observability",
+      "dev-tools/logging"
     ],
     "capabilities": []
   },
@@ -61,5 +63,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "01950fc3e3a473dde45a90dd5f42d37082c1edc3",
+    "v": 4
+  },
   "pinned_at": "2026-12-11T16:36:09Z"
 }

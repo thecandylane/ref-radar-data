@@ -8,8 +8,12 @@
   "title": "event-dispatcher",
   "why": "Only the PSR-14 interfaces for event dispatchers, with no implementation of its own, so libraries can share one contract.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [
@@ -48,7 +52,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": 1,
     "votes": {},
     "ranks": {}
   },

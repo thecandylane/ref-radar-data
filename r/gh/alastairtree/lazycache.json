@@ -1,0 +1,57 @@
+{
+  "id": "gh:alastairtree/lazycache",
+  "kind": "repo",
+  "url": "https://github.com/alastairtree/LazyCache",
+  "title": "LazyCache",
+  "why": "Caches a factory delegate's result with GetOrAdd, running it only once per key even under concurrent calls.",
+  "keys": {
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alastairtree/LazyCache",
+    "sha": "88ce0498fe64ea609080d17f78bccc32f7c54505",
+    "file_url": "https://cdn.jsdelivr.net/gh/alastairtree/LazyCache@88ce0498fe64ea609080d17f78bccc32f7c54505/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 1755,
+    "size_mb": 2,
+    "created_at": "2014-02-26T15:14:51Z",
+    "last_commit_at": "2025-10-09T12:22:13Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "2.4.0.174",
+      "at": "2021-09-01T13:16:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

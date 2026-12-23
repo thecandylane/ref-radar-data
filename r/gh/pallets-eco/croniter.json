@@ -8,8 +8,12 @@
   "title": "croniter",
   "why": "Gives the next time a cron expression fires in Python, and handles time zones and leap years with dateutil.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "infra/job-scheduling"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +60,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "ddb3495cf4eb1e7b0cc33b6baa0e9c4f36fb0c60",
+    "v": 4
+  }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "gh:wasilibs/nottinygc",
+  "kind": "repo",
+  "url": "https://github.com/wasilibs/nottinygc",
+  "title": "nottinygc",
+  "why": "Replaces TinyGo's small default allocator with bdwgc and mimalloc in WASI builds, at the cost of several hundred KB of code.",
+  "keys": {
+    "races": [
+      "systems/memory",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "systems/memory",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wasilibs/nottinygc",
+    "sha": "ca4199a6466adb90e9b0a87578896ab2d4341ede",
+    "file_url": "https://cdn.jsdelivr.net/gh/wasilibs/nottinygc@ca4199a6466adb90e9b0a87578896ab2d4341ede/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 66,
+    "size_mb": 1,
+    "created_at": "2023-02-01T03:21:59Z",
+    "last_commit_at": "2024-05-16T10:44:05Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": true,
+    "release": {
+      "tag": "v0.7.1",
+      "at": "2023-11-28T03:40:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

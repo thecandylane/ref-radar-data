@@ -1,0 +1,63 @@
+{
+  "id": "gh:libbum/dice.jl",
+  "kind": "repo",
+  "url": "https://github.com/Libbum/DICE.jl",
+  "title": "DICE.jl",
+  "why": "Runs DICE climate-change economics models in Julia on the open source Ipopt solver, so the GAMS IDE is not needed.",
+  "keys": {
+    "races": [
+      "energy/system-models",
+      "sci/optimization"
+    ],
+    "lanes": [
+      "energy/system-models",
+      "sci/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Libbum/DICE.jl",
+    "sha": "62b69c66b7f4eb2bfc545e4a6ef22d30f4a9fd03",
+    "file_url": "https://cdn.jsdelivr.net/gh/Libbum/DICE.jl@62b69c66b7f4eb2bfc545e4a6ef22d30f4a9fd03/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "MIT",
+    "stars": 19,
+    "size_mb": 1,
+    "created_at": "2018-05-31T11:44:29Z",
+    "last_commit_at": "2022-04-04T08:22:38Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2022-04-04T08:24:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

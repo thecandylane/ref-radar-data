@@ -6,10 +6,12 @@
   "why": "Backend for app messaging that writes to MySQL and wires in Firebase push plus Aliyun, AWS and MinIO storage clients.",
   "keys": {
     "races": [
-      "mobile/app-backends"
+      "mobile/app-backends",
+      "web/websocket"
     ],
     "lanes": [
-      "mobile/app-backends"
+      "mobile/app-backends",
+      "web/websocket"
     ],
     "capabilities": []
   },
@@ -58,5 +60,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "01acd6147c760097ce526a3d7a2ab5e65b82c456",
+    "v": 4
+  },
   "pinned_at": "2026-12-14T17:19:36Z"
 }

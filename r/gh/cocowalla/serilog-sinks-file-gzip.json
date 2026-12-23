@@ -8,8 +8,14 @@
   "title": "serilog-sinks-file-gzip",
   "why": "Serilog file sink hook that writes log files as gzip, so each log file is compressed as it is opened for writing.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging",
+      "data/file-compression"
+    ],
+    "lanes": [
+      "dev-tools/logging",
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

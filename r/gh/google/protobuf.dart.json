@@ -9,10 +9,12 @@
   "why": "Generates Dart message and gRPC service code from proto files, with benchmarks for binary and JSON encoding and decoding.",
   "keys": {
     "races": [
-      "data/serialization"
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
     "lanes": [
-      "data/serialization"
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
     "capabilities": [
       "data/serialization/schema-formats"

@@ -1,0 +1,63 @@
+{
+  "id": "gh:googlechromelabs/comlink",
+  "kind": "repo",
+  "url": "https://github.com/GoogleChromeLabs/comlink",
+  "title": "comlink",
+  "why": "Wraps WebWorkers so calls on a proxy run in another thread, hiding postMessage behind ES6 Proxies in a 1.1kB library.",
+  "keys": {
+    "races": [
+      "web/rpc-frameworks",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "web/rpc-frameworks",
+      "systems/concurrency"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GoogleChromeLabs/comlink",
+    "sha": "114a4a6448a855a613f1cb9a7c89290606c003cf",
+    "file_url": "https://cdn.jsdelivr.net/gh/GoogleChromeLabs/comlink@114a4a6448a855a613f1cb9a7c89290606c003cf/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 12824,
+    "size_mb": 2,
+    "created_at": "2017-09-06T11:43:38Z",
+    "last_commit_at": "2025-06-18T00:01:59Z",
+    "releases": 10,
+    "tags": 51,
+    "archived": false,
+    "release": {
+      "tag": "v4.4.2",
+      "at": "2024-11-07T12:36:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

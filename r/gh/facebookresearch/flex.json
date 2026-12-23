@@ -1,0 +1,66 @@
+{
+  "id": "gh:facebookresearch/flex",
+  "kind": "repo",
+  "url": "https://github.com/facebookresearch/FLEx",
+  "title": "facebookresearch/FLEx",
+  "why": "Patches the vLLM scheduler and sampler, then checks math, code and instruction answers with sandboxed verifiers.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/facebookresearch/FLEx",
+    "sha": "a00ac13105e5945203ca5d71eb748c8746376f80",
+    "file_url": "https://cdn.jsdelivr.net/gh/facebookresearch/FLEx@a00ac13105e5945203ca5d71eb748c8746376f80/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 10,
+    "size_mb": 2,
+    "created_at": "2026-11-27T22:54:37Z",
+    "last_commit_at": "2026-12-14T23:35:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.21487",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

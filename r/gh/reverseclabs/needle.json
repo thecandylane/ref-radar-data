@@ -1,0 +1,59 @@
+{
+  "id": "gh:reverseclabs/needle",
+  "kind": "repo",
+  "url": "https://github.com/ReversecLabs/needle",
+  "title": "needle",
+  "why": "iOS security assessment framework built for iOS 10 and below, now retired, with the README pointing to Objection instead.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ReversecLabs/needle",
+    "sha": "891b6601262020bb2df98f81f6c0ef2d97ddd82c",
+    "file_url": "https://cdn.jsdelivr.net/gh/ReversecLabs/needle@891b6601262020bb2df98f81f6c0ef2d97ddd82c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1401,
+    "size_mb": 5,
+    "created_at": "2016-07-23T13:02:29Z",
+    "last_commit_at": "2020-10-25T16:17:15Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": true,
+    "release": {
+      "tag": "v1.3.2",
+      "at": "2017-07-13T09:01:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

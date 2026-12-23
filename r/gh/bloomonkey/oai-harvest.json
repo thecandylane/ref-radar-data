@@ -8,8 +8,12 @@
   "title": "oai-harvest",
   "why": "Harvests records from OAI-PMH providers by base URL or a named registry, skipping records not modified since the last harvest for cron runs.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [

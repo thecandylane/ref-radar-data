@@ -5,8 +5,12 @@
   "title": "link-rot-scanner",
   "why": "Extracts links from your files and scans each one, so rotten references get caught by a shell script.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/markdown"
+    ],
+    "lanes": [
+      "dev-tools/markdown"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "09d2b736e1310b5823b89492d9b610c9a5d28223",
+    "v": 4
+  },
   "pinned_at": "2026-11-25T19:07:03Z"
 }

@@ -8,8 +8,12 @@
   "title": "retryablehttp-go",
   "why": "Go HTTP client that retries with pluggable backoff, answers digest auth challenges, and exposes trace info per request.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -52,5 +56,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "d546b166d253d34908897539677fe53b6f281add",
+    "v": 4
+  }
 }

@@ -9,9 +9,11 @@
   "why": "Streams raw YUV frames from a V4L2 webcam over a websocket, decoded to an HTML5 canvas in the browser by JavaScript.",
   "keys": {
     "races": [
+      "web/websocket",
       "media/video"
     ],
     "lanes": [
+      "web/websocket",
       "media/video"
     ],
     "capabilities": []
@@ -61,5 +63,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "5c77d2eb5387096bbbd37035dcb9818d762c9206",
+    "v": 4
+  },
   "pinned_at": "2021-11-16T02:36:54Z"
 }

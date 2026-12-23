@@ -8,8 +8,12 @@
   "title": "flake8",
   "why": "Lints Python files by running pycodestyle and pyflakes checks, with plugins, config files and inline noqa ignores for each line.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "1a50f8923b5aec2bef0f3e5ee84cf78ffc821fd5",
+    "v": 4
+  },
   "pinned_at": "2026-11-04T21:14:33Z"
 }

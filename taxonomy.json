@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:54:10.353Z",
+  "generated_at": "2026-12-23T08:03:43.470Z",
   "nodes": [
     {
       "key": "agents",
@@ -404,11 +404,46 @@
       "discipline": "science"
     },
     {
+      "key": "biology/biodiversity",
+      "parent": "biology",
+      "level": "race",
+      "label": "Species and wildlife data",
+      "scope": "in: species records, taxonomy, occurrence data and bioacoustics / out: sequence analysis see biology/bioinformatics"
+    },
+    {
       "key": "biology/bioinformatics",
       "parent": "biology",
       "level": "race",
       "label": "Bioinformatics and genomics",
       "scope": "in: sequencing reads, gene expression, single-cell, cytometry, proteomics and phylogenetics analysis / out: molecular dynamics and quantum chemistry see engineering/chemistry"
+    },
+    {
+      "key": "biology/biomechanics",
+      "parent": "biology",
+      "level": "race",
+      "label": "Biomechanics",
+      "scope": "in: musculoskeletal models, gait and motion capture / out: structural solvers see engineering/simulation"
+    },
+    {
+      "key": "biology/ecology",
+      "parent": "biology",
+      "level": "race",
+      "label": "Ecology",
+      "scope": "in: species interaction records and ecological observation data / out: genomic sequence analysis see biology/bioinformatics"
+    },
+    {
+      "key": "biology/mass-spectrometry",
+      "parent": "biology",
+      "level": "race",
+      "label": "Mass spectrometry",
+      "scope": "in: mass spectrometry and metabolomics spectrum analysis / out: cheminformatics see engineering/chemistry"
+    },
+    {
+      "key": "biology/neuroscience",
+      "parent": "biology",
+      "level": "race",
+      "label": "Neuroscience",
+      "scope": "in: EEG, neural recordings, neuroimaging and brain models / out: genomics see biology/bioinformatics"
     },
     {
       "key": "business-apps",
@@ -432,6 +467,13 @@
       "scope": "in: document management systems, OCR document archives and invoice data extraction / out: object and file storage see data/storage"
     },
     {
+      "key": "business-apps/ecommerce",
+      "parent": "business-apps",
+      "level": "race",
+      "label": "Online stores",
+      "scope": "in: storefronts, carts, checkout and marketplace platforms / out: payment gateways see finance/payments"
+    },
+    {
       "key": "business-apps/low-code",
       "parent": "business-apps",
       "level": "race",
@@ -439,11 +481,39 @@
       "scope": "in: low-code app builders, internal tool platforms and spreadsheet-style databases / out: UI component libraries see web/ui-components"
     },
     {
+      "key": "business-apps/mail-clients",
+      "parent": "business-apps",
+      "level": "race",
+      "label": "Email clients",
+      "scope": "in: apps people read and write mail in / out: mail servers, mail libraries and newsletter campaigns see marketing/email"
+    },
+    {
+      "key": "business-apps/notes",
+      "parent": "business-apps",
+      "level": "race",
+      "label": "Note taking",
+      "scope": "in: note apps, personal wikis and knowledge bases / out: team document stores see business-apps/document-management"
+    },
+    {
+      "key": "business-apps/office",
+      "parent": "business-apps",
+      "level": "race",
+      "label": "Office documents",
+      "scope": "in: apps and libraries that read, write and edit Word, Excel, PowerPoint and PDF files / out: document management systems see business-apps/document-management"
+    },
+    {
       "key": "business-apps/scheduling",
       "parent": "business-apps",
       "level": "race",
       "label": "Appointment booking",
       "scope": "in: appointment, meeting and resource booking apps and booking widgets / out: cron and job schedulers see data/pipelines"
+    },
+    {
+      "key": "business-apps/team-chat",
+      "parent": "business-apps",
+      "level": "race",
+      "label": "Team chat",
+      "scope": "in: self-hosted team chat servers and their clients / out: chat apps for models see llm-infra/chat-apps"
     },
     {
       "key": "civic",
@@ -559,6 +629,27 @@
       "label": "Vulnerability discovery"
     },
     {
+      "key": "cyber/attestation",
+      "parent": "cyber",
+      "level": "race",
+      "label": "Attestation",
+      "scope": "in: TPM, confidential computing and remote attestation / out: isolating workloads see infra/isolation"
+    },
+    {
+      "key": "cyber/compliance",
+      "parent": "cyber",
+      "level": "race",
+      "label": "Security compliance",
+      "scope": "in: GRC platforms, compliance-as-code and audit evidence / out: finding vulnerabilities in code see cyber/appsec"
+    },
+    {
+      "key": "cyber/cryptography",
+      "parent": "cyber",
+      "level": "race",
+      "label": "Cryptography",
+      "scope": "in: pairing-based and public-key cryptography libraries and primitives / out: securing ordinary applications see cyber/appsec"
+    },
+    {
       "key": "cyber/detection",
       "parent": "cyber",
       "level": "race",
@@ -643,6 +734,13 @@
       "scope": "in: OSINT and intelligence on threats and actors / out: rules that detect attacks see cyber/detection"
     },
     {
+      "key": "cyber/tls",
+      "parent": "cyber",
+      "level": "race",
+      "label": "Certificates and TLS",
+      "scope": "in: TLS certificate issuance, verification and transparency / out: VPN tunnels see infra/networking"
+    },
+    {
       "key": "data",
       "parent": null,
       "level": "domain",
@@ -655,6 +753,27 @@
       "level": "race",
       "label": "Analytics",
       "scope": "in: BI, OLAP and dashboards over data / out: moving data between systems see data/pipelines"
+    },
+    {
+      "key": "data/barcodes",
+      "parent": "data",
+      "level": "race",
+      "label": "Barcodes and QR codes",
+      "scope": "in: encoding and decoding barcodes and QR codes / out: serialization formats see data/serialization"
+    },
+    {
+      "key": "data/caching",
+      "parent": "data",
+      "level": "race",
+      "label": "Caching",
+      "scope": "in: in-memory and disk caches with regions, listeners and group access / out: databases see data/databases"
+    },
+    {
+      "key": "data/database-clients",
+      "parent": "data",
+      "level": "race",
+      "label": "Database clients",
+      "scope": "in: drivers, query clients and desktop clients for databases / out: database engines see data/databases"
     },
     {
       "key": "data/databases",
@@ -670,6 +789,13 @@
       "label": "Distributed SQL"
     },
     {
+      "key": "data/dataframes",
+      "parent": "data",
+      "level": "race",
+      "label": "Data frames",
+      "scope": "in: data frame libraries and tools that clean and reshape tables / out: databases see data/databases"
+    },
+    {
       "key": "data/datasets",
       "parent": "data",
       "level": "race",
@@ -683,11 +809,74 @@
       "label": "Dataset lists"
     },
     {
+      "key": "data/document-parsing",
+      "parent": "data",
+      "level": "race",
+      "label": "Document parsing",
+      "scope": "in: OCR and parsers that turn PDFs and documents into text / out: vector search see llm-infra/rag"
+    },
+    {
+      "key": "data/file-compression",
+      "parent": "data",
+      "level": "race",
+      "label": "File compression",
+      "scope": "in: zip and tar archive formats, their readers, writers and extractors / out: compression of data in transit see infra/networking"
+    },
+    {
+      "key": "data/file-types",
+      "parent": "data",
+      "level": "race",
+      "label": "File type detection",
+      "scope": "in: detecting file types and MIME types from bytes or extensions / out: decoding file contents see data/serialization"
+    },
+    {
       "key": "data/geospatial",
       "parent": "data",
       "level": "race",
       "label": "Geospatial and GIS",
       "scope": "in: GIS apps, map servers, projections and spatial data libraries / out: databases in general see data/databases"
+    },
+    {
+      "key": "data/graphs",
+      "parent": "data",
+      "level": "race",
+      "label": "Graph libraries",
+      "scope": "in: graph data structures, algorithms and network analysis libraries / out: databases see data/databases"
+    },
+    {
+      "key": "data/hashing",
+      "parent": "data",
+      "level": "race",
+      "label": "Data hashing",
+      "scope": "in: hash functions and hash libraries for checksums and hash maps / out: cryptographic secrets see cyber/identity"
+    },
+    {
+      "key": "data/identifiers",
+      "parent": "data",
+      "level": "race",
+      "label": "Identifiers",
+      "scope": "in: UUID and identifier generation libraries / out: serialization formats see data/serialization"
+    },
+    {
+      "key": "data/linked-data",
+      "parent": "data",
+      "level": "race",
+      "label": "Linked data",
+      "scope": "in: RDF, SPARQL, ontologies and knowledge graphs / out: serialization formats see data/serialization"
+    },
+    {
+      "key": "data/orms",
+      "parent": "data",
+      "level": "race",
+      "label": "Object-relational mappers",
+      "scope": "in: ORMs, query builders and schema migration tools / out: database engines see data/databases"
+    },
+    {
+      "key": "data/pdf",
+      "parent": "data",
+      "level": "race",
+      "label": "PDF tools",
+      "scope": "in: libraries and apps that render, edit, merge or generate PDF files / out: document archives see business-apps/document-management"
     },
     {
       "key": "data/pipelines",
@@ -697,11 +886,25 @@
       "scope": "in: ETL, workflow and data pipeline tools / out: message queues and streams see data/queues"
     },
     {
+      "key": "data/plotting",
+      "parent": "data",
+      "level": "race",
+      "label": "Plotting",
+      "scope": "in: contour lines and filled contours for plotting libraries / out: dashboards and BI see data/analytics"
+    },
+    {
       "key": "data/queues",
       "parent": "data",
       "level": "race",
       "label": "Queues and streams",
       "scope": "in: message queues, brokers and event streaming / out: batch ETL see data/pipelines"
+    },
+    {
+      "key": "data/scholarly-metadata",
+      "parent": "data",
+      "level": "race",
+      "label": "Scholarly metadata",
+      "scope": "in: DOI lookups and bibliographic records from OpenAlex and similar indexes / out: open datasets in general see data/datasets"
     },
     {
       "key": "data/search",
@@ -744,6 +947,55 @@
       "label": "Object and file storage"
     },
     {
+      "key": "data/string-matching",
+      "parent": "data",
+      "level": "race",
+      "label": "String matching",
+      "scope": "in: fuzzy matching, edit distance and string similarity / out: full-text search engines see data/search"
+    },
+    {
+      "key": "data/structures",
+      "parent": "data",
+      "level": "race",
+      "label": "Data structures",
+      "scope": "in: in-memory collections, trees, maps and bit sets / out: databases see data/databases"
+    },
+    {
+      "key": "data/text-encoding",
+      "parent": "data",
+      "level": "race",
+      "label": "Text encoding",
+      "scope": "in: detecting the character encoding and language of raw bytes / out: serialization formats see data/serialization"
+    },
+    {
+      "key": "data/time-series",
+      "parent": "data",
+      "level": "race",
+      "label": "Time series",
+      "scope": "in: time series storage, features and forecasting / out: general model training see ml/training"
+    },
+    {
+      "key": "data/visualization",
+      "parent": "data",
+      "level": "race",
+      "label": "Data visualization",
+      "scope": "in: plotting libraries and chart toolkits for multivariate data / out: BI dashboards see data/analytics"
+    },
+    {
+      "key": "data/web-archives",
+      "parent": "data",
+      "level": "race",
+      "label": "Web archives",
+      "scope": "in: tools that capture, mirror or archive web pages / out: browsers see web/browsers"
+    },
+    {
+      "key": "data/web-scraping",
+      "parent": "data",
+      "level": "race",
+      "label": "Web scraping",
+      "scope": "in: crawlers and scrapers that pull structured data from web pages / out: SEO site audits see seo/site-audits"
+    },
+    {
       "key": "design",
       "parent": null,
       "level": "domain",
@@ -772,11 +1024,32 @@
       "discipline": "apps"
     },
     {
+      "key": "desktop/app-launchers",
+      "parent": "desktop",
+      "level": "race",
+      "label": "App launchers",
+      "scope": "in: application launchers, start menus and command palettes for the desktop / out: native GUI toolkits see desktop/native-ui"
+    },
+    {
       "key": "desktop/app-shells",
       "parent": "desktop",
       "level": "race",
       "label": "App shells",
       "scope": "in: Electron, Tauri and other shells for web-tech desktop apps / out: native GUI toolkits see desktop/native-ui"
+    },
+    {
+      "key": "desktop/clipboard",
+      "parent": "desktop",
+      "level": "race",
+      "label": "Clipboard tools",
+      "scope": "in: clipboard libraries and clipboard history managers / out: terminal UI libraries see desktop/terminal-ui"
+    },
+    {
+      "key": "desktop/input-remapping",
+      "parent": "desktop",
+      "level": "race",
+      "label": "Input remapping",
+      "scope": "in: tools that remap keys, mice, controllers and input methods / out: device drivers see embedded/drivers"
     },
     {
       "key": "desktop/native-ui",
@@ -793,11 +1066,32 @@
       "scope": "in: installers, app bundles and auto-update for desktop apps / out: building the code see dev-tools/build"
     },
     {
+      "key": "desktop/status-bars",
+      "parent": "desktop",
+      "level": "race",
+      "label": "Status bars",
+      "scope": "in: menu bars, status bars and desktop widgets / out: collecting system metrics for servers see infra/observability"
+    },
+    {
       "key": "desktop/terminal-ui",
       "parent": "desktop",
       "level": "race",
       "label": "Terminal UI",
       "scope": "in: TUI libraries and terminal apps / out: agent clients that run in a terminal see agents/clients"
+    },
+    {
+      "key": "desktop/tweaks",
+      "parent": "desktop",
+      "level": "race",
+      "label": "Desktop tweaks",
+      "scope": "in: tools that restyle, clean or tune a desktop operating system / out: installing apps see desktop/packaging"
+    },
+    {
+      "key": "desktop/window-managers",
+      "parent": "desktop",
+      "level": "race",
+      "label": "Window managers",
+      "scope": "in: tiling and stacking window managers, compositors and window placement tools / out: native GUI toolkits see desktop/native-ui"
     },
     {
       "key": "dev-tools",
@@ -820,6 +1114,20 @@
       "label": "Monorepo tools"
     },
     {
+      "key": "dev-tools/code-generation",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Code generation",
+      "scope": "in: generators that write source, types or clients from schemas and annotations / out: compilers see languages/compilers"
+    },
+    {
+      "key": "dev-tools/code-metrics",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Code metrics",
+      "scope": "in: line counts, complexity and language breakdowns of source trees / out: security scanners see cyber/appsec"
+    },
+    {
       "key": "dev-tools/code-review",
       "parent": "dev-tools",
       "level": "race",
@@ -833,11 +1141,32 @@
       "label": "AI code review"
     },
     {
+      "key": "dev-tools/command-line-parsing",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Command line parsing",
+      "scope": "in: argument and flag parsers for command-line apps, with help and shell completion output / out: terminal UI widgets see desktop/terminal-ui"
+    },
+    {
+      "key": "dev-tools/configuration",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Configuration",
+      "scope": "in: config, data and cache file locations for apps, XDG base directories / out: parsing config file formats see data/serialization"
+    },
+    {
       "key": "dev-tools/debugging",
       "parent": "dev-tools",
       "level": "race",
       "label": "Debugging",
       "scope": "in: debuggers and debugging tools for your own programs / out: debugging binaries you didn't write see cyber/reversing"
+    },
+    {
+      "key": "dev-tools/dev-environments",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Developer environments",
+      "scope": "in: reproducible shells, devcontainers and cloud workspaces / out: container runtimes see infra/containers"
     },
     {
       "key": "dev-tools/diagrams",
@@ -859,6 +1188,13 @@
       "label": "Mermaid rendering"
     },
     {
+      "key": "dev-tools/diffs",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Text diffs",
+      "scope": "in: libraries that diff text and apply patches / out: version control history see dev-tools/vcs"
+    },
+    {
       "key": "dev-tools/docs",
       "parent": "dev-tools",
       "level": "race",
@@ -871,6 +1207,118 @@
       "level": "race",
       "label": "Editors",
       "scope": "in: text editors, IDEs and their plugins / out: terminal UI libraries see desktop/terminal-ui"
+    },
+    {
+      "key": "dev-tools/event-buses",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Event buses",
+      "scope": "in: in-process event emitters and listener buses / out: message brokers see data/queues"
+    },
+    {
+      "key": "dev-tools/file-globbing",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "File globbing",
+      "scope": "in: glob pattern matching over directory trees / out: file trees on object stores see data/storage"
+    },
+    {
+      "key": "dev-tools/file-watching",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "File watching",
+      "scope": "in: watching files and folders for changes / out: build systems see dev-tools/build"
+    },
+    {
+      "key": "dev-tools/formatters",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Code formatters",
+      "scope": "in: formatters that rewrite source files / out: tools that review code changes see dev-tools/code-review"
+    },
+    {
+      "key": "dev-tools/input-validation",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Input validation",
+      "scope": "in: validator libraries that check form fields, card numbers, dates and emails / out: escaping untrusted markup see cyber/appsec"
+    },
+    {
+      "key": "dev-tools/linting",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Linting",
+      "scope": "in: linters and import formatters for source code / out: security scanners for code see cyber/appsec"
+    },
+    {
+      "key": "dev-tools/localization",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Localization",
+      "scope": "in: translation frameworks, string lookup, plurals and interpolation for apps / out: UI component libraries see web/ui-components"
+    },
+    {
+      "key": "dev-tools/logging",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Application logging",
+      "scope": "in: logging frameworks, log appenders and structured log output / out: monitoring of running systems see infra/observability"
+    },
+    {
+      "key": "dev-tools/markdown",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Markdown parsing and rendering",
+      "scope": "in: markdown parsers and renderers, including output into graphics and documents / out: documentation generators see dev-tools/docs"
+    },
+    {
+      "key": "dev-tools/notebooks",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Notebooks",
+      "scope": "in: Jupyter notebooks, kernels and notebook conversion / out: text editors see dev-tools/editors"
+    },
+    {
+      "key": "dev-tools/object-mapping",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Object mapping",
+      "scope": "in: bean mappers and deep-copy libraries that move data between objects / out: serialization formats see data/serialization"
+    },
+    {
+      "key": "dev-tools/package-managers",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Package managers",
+      "scope": "in: tools that fetch, install and update libraries for a project / out: build systems see dev-tools/build"
+    },
+    {
+      "key": "dev-tools/scaffolding",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Project scaffolding",
+      "scope": "in: project templates and generators that create new projects / out: build systems see dev-tools/build"
+    },
+    {
+      "key": "dev-tools/semver",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Version numbers",
+      "scope": "in: parsing, comparing and ranging software version strings / out: building and packaging software see dev-tools/build"
+    },
+    {
+      "key": "dev-tools/shells",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Shells",
+      "scope": "in: interactive shells, shell frameworks and shell helpers / out: terminal UI libraries see desktop/terminal-ui"
+    },
+    {
+      "key": "dev-tools/syntax-highlighting",
+      "parent": "dev-tools",
+      "level": "race",
+      "label": "Syntax highlighting",
+      "scope": "in: highlighters that color source code / out: diagrams see dev-tools/diagrams"
     },
     {
       "key": "dev-tools/testing",
@@ -926,6 +1374,13 @@
       "scope": "in: firmware for microcontrollers and boards / out: real-time OS kernels see embedded/rtos"
     },
     {
+      "key": "embedded/home-automation",
+      "parent": "embedded",
+      "level": "race",
+      "label": "Home automation",
+      "scope": "in: home automation hubs, bridges and device integrations / out: microcontroller firmware see embedded/firmware"
+    },
+    {
       "key": "embedded/robotics",
       "parent": "embedded",
       "level": "race",
@@ -938,6 +1393,13 @@
       "level": "race",
       "label": "RTOS",
       "scope": "in: real-time operating systems for microcontrollers / out: bare-metal firmware see embedded/firmware"
+    },
+    {
+      "key": "embedded/serial",
+      "parent": "embedded",
+      "level": "race",
+      "label": "Serial ports",
+      "scope": "in: serial port libraries and terminals for talking to devices / out: kernel drivers see embedded/drivers"
     },
     {
       "key": "energy",
@@ -1031,11 +1493,32 @@
       "scope": "in: schematic capture, PCB layout and circuit simulation / out: firmware for the board see embedded/firmware"
     },
     {
+      "key": "engineering/fusion",
+      "parent": "engineering",
+      "level": "race",
+      "label": "Fusion",
+      "scope": "in: fusion plasma simulation and reactor data standards / out: general physics solvers see engineering/simulation"
+    },
+    {
       "key": "engineering/hdl",
       "parent": "engineering",
       "level": "race",
       "label": "Chip and FPGA design",
       "scope": "in: hardware description languages, logic simulation, synthesis and place-and-route / out: compilers for software languages see languages/compilers"
+    },
+    {
+      "key": "engineering/labs",
+      "parent": "engineering",
+      "level": "race",
+      "label": "Lab automation",
+      "scope": "in: control of lab instruments and automated experiments / out: robot middleware see embedded/robotics"
+    },
+    {
+      "key": "engineering/optics",
+      "parent": "engineering",
+      "level": "race",
+      "label": "Optics",
+      "scope": "in: optical modelling, interferometry and wavefront analysis / out: rendering see games/graphics"
     },
     {
       "key": "engineering/process",
@@ -1052,6 +1535,13 @@
       "scope": "in: finite-element, CFD, structural and multiphysics solvers / out: profiling software rather than physics see practice/performance"
     },
     {
+      "key": "engineering/spectroscopy",
+      "parent": "engineering",
+      "level": "race",
+      "label": "Spectroscopy",
+      "scope": "in: spectral analysis of NMR, Raman, X-ray and related measurements / out: cheminformatics see engineering/chemistry"
+    },
+    {
       "key": "engineering/subsurface",
       "parent": "engineering",
       "level": "race",
@@ -1066,11 +1556,53 @@
       "discipline": "earth"
     },
     {
+      "key": "environment/climate",
+      "parent": "environment",
+      "level": "race",
+      "label": "Climate models",
+      "scope": "in: atmosphere, climate and earth-system models and their evaluation / out: weather data clients see environment/earth-data"
+    },
+    {
       "key": "environment/earth-data",
       "parent": "environment",
       "level": "race",
       "label": "Environmental data and models",
       "scope": "in: hydrology, weather, land-use, agriculture and biodiversity data clients and models / out: maps and GIS see data/geospatial"
+    },
+    {
+      "key": "environment/emissions",
+      "parent": "environment",
+      "level": "race",
+      "label": "Carbon accounting",
+      "scope": "in: greenhouse gas inventories, emission factors and carbon footprints / out: weather data see environment/earth-data"
+    },
+    {
+      "key": "environment/fisheries",
+      "parent": "environment",
+      "level": "race",
+      "label": "Fisheries",
+      "scope": "in: fish stock assessment and fisheries models / out: statistical modelling in general see data/statistics"
+    },
+    {
+      "key": "environment/forests",
+      "parent": "environment",
+      "level": "race",
+      "label": "Forests",
+      "scope": "in: forest inventory, growth models and forest planning / out: maps see data/geospatial"
+    },
+    {
+      "key": "environment/oceans",
+      "parent": "environment",
+      "level": "race",
+      "label": "Ocean models",
+      "scope": "in: ocean circulation, sea ice, waves and seawater chemistry / out: maps see data/geospatial"
+    },
+    {
+      "key": "environment/wildfire",
+      "parent": "environment",
+      "level": "race",
+      "label": "Wildfire",
+      "scope": "in: wildfire spread, danger rating and fire risk / out: physics solvers see engineering/simulation"
     },
     {
       "key": "exploit",
@@ -1258,6 +1790,13 @@
       "discipline": "cybersecurity"
     },
     {
+      "key": "forensics/disk-images",
+      "parent": "forensics",
+      "level": "race",
+      "label": "Disk images",
+      "scope": "in: disk image and filesystem forensics / out: live endpoint collection see forensics/triage"
+    },
+    {
       "key": "forensics/triage",
       "parent": "forensics",
       "level": "race",
@@ -1272,6 +1811,20 @@
       "discipline": "apps"
     },
     {
+      "key": "games/board-games",
+      "parent": "games",
+      "level": "race",
+      "label": "Board games",
+      "scope": "in: board, card and chess games, engines and servers / out: game engines see games/engines"
+    },
+    {
+      "key": "games/emulators",
+      "parent": "games",
+      "level": "race",
+      "label": "Emulators",
+      "scope": "in: console and computer emulators and their frontends / out: game engines see games/engines"
+    },
+    {
       "key": "games/engines",
       "parent": "games",
       "level": "race",
@@ -1284,6 +1837,34 @@
       "level": "race",
       "label": "Graphics",
       "scope": "in: rendering, shaders and GPU APIs / out: whole game engines see games/engines"
+    },
+    {
+      "key": "games/launchers",
+      "parent": "games",
+      "level": "race",
+      "label": "Game launchers",
+      "scope": "in: launchers, library managers and compatibility tools that install and start games / out: game engines see games/engines"
+    },
+    {
+      "key": "games/mods",
+      "parent": "games",
+      "level": "race",
+      "label": "Game mods",
+      "scope": "in: mods, mod loaders and addons for existing games / out: game engines see games/engines"
+    },
+    {
+      "key": "games/playable",
+      "parent": "games",
+      "level": "race",
+      "label": "Playable games",
+      "scope": "in: playable games, remakes and their source code / out: game engines see games/engines"
+    },
+    {
+      "key": "games/servers",
+      "parent": "games",
+      "level": "race",
+      "label": "Game servers",
+      "scope": "in: dedicated multiplayer game servers and their plugin APIs / out: game engines see games/engines"
     },
     {
       "key": "hardware",
@@ -1384,11 +1965,25 @@
       "discipline": "computing"
     },
     {
+      "key": "infra/blockchain-nodes",
+      "parent": "infra",
+      "level": "race",
+      "label": "Blockchain nodes",
+      "scope": "in: blockchain node software, validators and chain SDKs / out: trading bots see finance/trading"
+    },
+    {
       "key": "infra/ci-cd",
       "parent": "infra",
       "level": "race",
       "label": "CI/CD",
       "scope": "in: CI/CD pipelines and GitHub Actions / out: build systems see dev-tools/build"
+    },
+    {
+      "key": "infra/cloud-sdks",
+      "parent": "infra",
+      "level": "race",
+      "label": "Cloud SDKs",
+      "scope": "in: client libraries and CLIs for calling cloud provider APIs / out: infrastructure as code see infra/iac"
     },
     {
       "key": "infra/containers",
@@ -1402,6 +1997,20 @@
       "parent": "infra/containers",
       "level": "capability",
       "label": "Containers on macOS"
+    },
+    {
+      "key": "infra/dns",
+      "parent": "infra",
+      "level": "race",
+      "label": "DNS",
+      "scope": "in: DNS servers, resolvers and tools that manage DNS records / out: VPNs and tunnels see infra/networking"
+    },
+    {
+      "key": "infra/file-sharing",
+      "parent": "infra",
+      "level": "race",
+      "label": "File sharing",
+      "scope": "in: tools that send files between machines, including BitTorrent clients / out: object storage see data/storage"
     },
     {
       "key": "infra/hosting",
@@ -1443,6 +2052,13 @@
       "label": "Unprivileged sandboxes"
     },
     {
+      "key": "infra/job-scheduling",
+      "parent": "infra",
+      "level": "race",
+      "label": "Job scheduling",
+      "scope": "in: cron expression parsing that computes the next run times / out: running the scheduled jobs see data/pipelines"
+    },
+    {
       "key": "infra/kubernetes",
       "parent": "infra",
       "level": "race",
@@ -1454,6 +2070,13 @@
       "parent": "infra/kubernetes",
       "level": "capability",
       "label": "Desktop clients"
+    },
+    {
+      "key": "infra/mail-servers",
+      "parent": "infra",
+      "level": "race",
+      "label": "Mail servers and libraries",
+      "scope": "in: self-hosted mail servers, SMTP relays, spam filters and libraries that send or read mail / out: newsletter campaigns see marketing/email"
     },
     {
       "key": "infra/networking",
@@ -1470,11 +2093,39 @@
       "scope": "in: monitoring, tracing and OpenTelemetry / out: evaluating model output see llm-infra/evals"
     },
     {
+      "key": "infra/process-managers",
+      "parent": "infra",
+      "level": "race",
+      "label": "Process managers",
+      "scope": "in: supervisors and process managers that keep services running / out: operating system kernels see systems/os"
+    },
+    {
+      "key": "infra/remote-desktop",
+      "parent": "infra",
+      "level": "race",
+      "label": "Remote desktop",
+      "scope": "in: VNC, RDP and remote screen sharing servers and clients / out: running your own servers see infra/hosting"
+    },
+    {
       "key": "infra/serverless",
       "parent": "infra",
       "level": "race",
       "label": "Serverless",
       "scope": "in: serverless platforms, FaaS and edge functions / out: container runtimes see infra/containers"
+    },
+    {
+      "key": "infra/virtual-machines",
+      "parent": "infra",
+      "level": "race",
+      "label": "Virtual machines",
+      "scope": "in: hypervisors, VM managers and tools that build or run guest operating systems / out: container runtimes see infra/containers"
+    },
+    {
+      "key": "infra/web-servers",
+      "parent": "infra",
+      "level": "race",
+      "label": "Web servers",
+      "scope": "in: HTTP servers, reverse proxies and application servers / out: web application frameworks see web/frameworks"
     },
     {
       "key": "insurance",
@@ -1512,11 +2163,74 @@
       "scope": "in: compilers, parsers, code generators and compiler infrastructure / out: language runtimes and VMs see languages/runtimes"
     },
     {
+      "key": "languages/date-time",
+      "parent": "languages",
+      "level": "race",
+      "label": "Date and time",
+      "scope": "in: date, time, duration and calendar libraries and time zone handling / out: time-series storage see data/databases"
+    },
+    {
+      "key": "languages/dependency-injection",
+      "parent": "languages",
+      "level": "race",
+      "label": "Dependency injection",
+      "scope": "in: dependency injection containers and service wiring / out: web frameworks see web/frameworks"
+    },
+    {
+      "key": "languages/error-handling",
+      "parent": "languages",
+      "level": "race",
+      "label": "Error handling",
+      "scope": "in: error types and propagation for application code / out: compilers see languages/compilers"
+    },
+    {
+      "key": "languages/ffi",
+      "parent": "languages",
+      "level": "race",
+      "label": "Language bindings",
+      "scope": "in: FFI layers and bindings that call one language from another / out: language runtimes see languages/runtimes"
+    },
+    {
+      "key": "languages/nlp",
+      "parent": "languages",
+      "level": "race",
+      "label": "Natural language processing",
+      "scope": "in: tokenizers, taggers, segmenters and NLP toolkits for human language / out: text embeddings see ml/embeddings"
+    },
+    {
+      "key": "languages/reactive",
+      "parent": "languages",
+      "level": "race",
+      "label": "Reactive streams",
+      "scope": "in: reactive extensions and observable stream libraries / out: message queues see data/queues"
+    },
+    {
+      "key": "languages/regex-engines",
+      "parent": "languages",
+      "level": "race",
+      "label": "Regex engines",
+      "scope": "in: regular expression matching engines and their language bindings / out: parsers for programming languages see languages/compilers"
+    },
+    {
       "key": "languages/runtimes",
       "parent": "languages",
       "level": "race",
       "label": "Runtimes",
       "scope": "in: language runtimes, VMs and WebAssembly runtimes / out: compilers see languages/compilers"
+    },
+    {
+      "key": "languages/spell-checking",
+      "parent": "languages",
+      "level": "race",
+      "label": "Spell checking",
+      "scope": "in: spelling correction and grammar checkers / out: text search engines see data/search"
+    },
+    {
+      "key": "languages/standard-libraries",
+      "parent": "languages",
+      "level": "race",
+      "label": "Standard libraries",
+      "scope": "in: helper libraries that extend a language's standard file, stream and encoding support / out: serialization formats see data/serialization"
     },
     {
       "key": "languages/type-systems",
@@ -1724,6 +2438,13 @@
       "label": "Vector search"
     },
     {
+      "key": "llm-infra/tokenizers",
+      "parent": "llm-infra",
+      "level": "race",
+      "label": "Tokenizers",
+      "scope": "in: tokenizers and vocabularies for language models / out: training models see ml/training"
+    },
+    {
       "key": "logistics",
       "parent": null,
       "level": "domain",
@@ -1808,11 +2529,32 @@
       "discipline": "creative"
     },
     {
+      "key": "media/3d-models",
+      "parent": "media",
+      "level": "race",
+      "label": "3D modeling",
+      "scope": "in: apps and libraries for sculpting, editing and exchanging 3D models / out: real-time rendering and shaders see games/graphics"
+    },
+    {
       "key": "media/animation-vfx",
       "parent": "media",
       "level": "race",
       "label": "Animation and VFX",
       "scope": "in: 2D animation apps, compositing, and VFX file formats and libraries such as OpenEXR and OpenVDB / out: real-time rendering and shaders see games/graphics"
+    },
+    {
+      "key": "media/audio-analysis",
+      "parent": "media",
+      "level": "race",
+      "label": "Audio analysis",
+      "scope": "in: pitch, onset, fingerprint and feature extraction from audio / out: editing audio see media/audio-production"
+    },
+    {
+      "key": "media/audio-codecs",
+      "parent": "media",
+      "level": "race",
+      "label": "Audio codecs",
+      "scope": "in: encoders and decoders for audio and speech codecs / out: speech recognition and voices see media/speech"
     },
     {
       "key": "media/audio-production",
@@ -1822,6 +2564,13 @@
       "scope": "in: DAWs, audio editors, synthesizers and audio plugin formats and hosts / out: speech and voices see media/speech"
     },
     {
+      "key": "media/ebooks",
+      "parent": "media",
+      "level": "race",
+      "label": "Ebook readers",
+      "scope": "in: ebook readers and library managers for EPUB and similar formats / out: typesetting engines see media/typesetting"
+    },
+    {
       "key": "media/fonts",
       "parent": "media",
       "level": "race",
@@ -1829,11 +2578,39 @@
       "scope": "in: font editors, font compilers and QA, text shaping engines and font file libraries / out: CSS styling see web/css"
     },
     {
+      "key": "media/image-generation",
+      "parent": "media",
+      "level": "race",
+      "label": "Image generation",
+      "scope": "in: diffusion and other models and apps that generate or edit images from text / out: training general models see ml/training"
+    },
+    {
+      "key": "media/image-processing",
+      "parent": "media",
+      "level": "race",
+      "label": "Image processing",
+      "scope": "in: reading, writing and converting image files in Java / out: photo editing apps see media/photo-editing"
+    },
+    {
+      "key": "media/media-servers",
+      "parent": "media",
+      "level": "race",
+      "label": "Media servers",
+      "scope": "in: self-hosted servers and clients for video and music libraries / out: video editing see media/video"
+    },
+    {
       "key": "media/music-notation",
       "parent": "media",
       "level": "race",
       "label": "Music notation",
       "scope": "in: score editors, notation renderers, MusicXML and MEI formats and optical music recognition / out: speech and voices see media/speech"
+    },
+    {
+      "key": "media/music-players",
+      "parent": "media",
+      "level": "race",
+      "label": "Music players",
+      "scope": "in: apps and clients for playing a music library or a streaming service / out: DAWs and audio editors see media/audio-production"
     },
     {
       "key": "media/news",
@@ -1856,6 +2633,13 @@
       "scope": "in: RAW developers, raster photo editors and film scan tools / out: drawing and interface design apps see design/tools"
     },
     {
+      "key": "media/photos",
+      "parent": "media",
+      "level": "race",
+      "label": "Photo libraries",
+      "scope": "in: photo galleries, library sync and image viewers / out: editing photos see media/photo-editing"
+    },
+    {
       "key": "media/speech",
       "parent": "media",
       "level": "race",
@@ -1875,6 +2659,13 @@
       "label": "Voice cloning"
     },
     {
+      "key": "media/translation",
+      "parent": "media",
+      "level": "race",
+      "label": "Machine translation",
+      "scope": "in: apps, models and servers that translate text between human languages / out: running general LLMs see llm-infra/inference"
+    },
+    {
       "key": "media/typesetting",
       "parent": "media",
       "level": "race",
@@ -1887,6 +2678,13 @@
       "level": "race",
       "label": "Video",
       "scope": "in: video editing, processing and video made in code / out: speech and voices see media/speech"
+    },
+    {
+      "key": "media/video-calls",
+      "parent": "media",
+      "level": "race",
+      "label": "Video calls",
+      "scope": "in: WebRTC media servers and apps for live audio and video calls / out: editing video files see media/video"
     },
     {
       "key": "media/video/code-video",
@@ -1951,6 +2749,20 @@
       "discipline": "ai"
     },
     {
+      "key": "ml/adversarial",
+      "parent": "ml",
+      "level": "race",
+      "label": "Adversarial robustness",
+      "scope": "in: adversarial examples and defences for machine learning models / out: finding bugs in application code see cyber/appsec"
+    },
+    {
+      "key": "ml/classical",
+      "parent": "ml",
+      "level": "race",
+      "label": "Classical machine learning",
+      "scope": "in: classical learners such as trees, clustering and scikit-learn style libraries / out: neural training see ml/training"
+    },
+    {
       "key": "ml/embeddings",
       "parent": "ml",
       "level": "race",
@@ -1958,11 +2770,25 @@
       "scope": "in: embedding models and libraries / out: vector search over embeddings see llm-infra/rag"
     },
     {
+      "key": "ml/explainability",
+      "parent": "ml",
+      "level": "race",
+      "label": "Model explainability",
+      "scope": "in: attribution, interpretability and explanation of model predictions / out: training models see ml/training"
+    },
+    {
       "key": "ml/open-models",
       "parent": "ml",
       "level": "race",
       "label": "Open models",
       "scope": "in: open-weight models and their releases / out: running them see llm-infra/inference"
+    },
+    {
+      "key": "ml/recommenders",
+      "parent": "ml",
+      "level": "race",
+      "label": "Recommender systems",
+      "scope": "in: recommendation and ranking models / out: vector search see llm-infra/rag"
     },
     {
       "key": "ml/training",
@@ -2195,6 +3021,20 @@
       "discipline": "science"
     },
     {
+      "key": "sci/arbitrary-precision",
+      "parent": "sci",
+      "level": "race",
+      "label": "Arbitrary-precision arithmetic",
+      "scope": "in: big integers, decimals and rationals with exact or arbitrary precision / out: numerical solvers see sci/numerics"
+    },
+    {
+      "key": "sci/geometry",
+      "parent": "sci",
+      "level": "race",
+      "label": "Computational geometry",
+      "scope": "in: geometry algorithms, meshes, hulls and triangulations / out: FEA and CFD see engineering/simulation"
+    },
+    {
       "key": "sci/hpc",
       "parent": "sci",
       "level": "race",
@@ -2216,11 +3056,25 @@
       "scope": "in: LP, MIP, NLP and convex modelling languages, solvers and operations research toolkits / out: ML training optimizers see ml/training"
     },
     {
+      "key": "sci/particle-physics",
+      "parent": "sci",
+      "level": "race",
+      "label": "Particle physics",
+      "scope": "in: event generators, detector simulation and particle transport for high-energy physics / out: general physics solvers see engineering/simulation"
+    },
+    {
       "key": "sci/quantum",
       "parent": "sci",
       "level": "race",
       "label": "Quantum computing",
       "scope": "in: quantum circuit SDKs, simulators, error correction and quantum ML / out: quantum chemistry codes see engineering/chemistry"
+    },
+    {
+      "key": "sci/random",
+      "parent": "sci",
+      "level": "race",
+      "label": "Random numbers",
+      "scope": "in: pseudorandom generators and random sampling / out: numerical solvers see sci/numerics"
     },
     {
       "key": "sci/sciml",
@@ -2286,6 +3140,34 @@
       "scope": "in: schema.org vocabularies, JSON-LD builders, microdata and RDFa extractors for rich results / out: retrieval and knowledge bases for LLMs see llm-infra/rag"
     },
     {
+      "key": "social",
+      "parent": null,
+      "level": "domain",
+      "label": "Social networks",
+      "discipline": "apps"
+    },
+    {
+      "key": "social/fediverse",
+      "parent": "social",
+      "level": "race",
+      "label": "Federated social networks",
+      "scope": "in: ActivityPub, AT Protocol and other federated social servers and clients / out: posting to one account see marketing/social-media"
+    },
+    {
+      "key": "social/forums",
+      "parent": "social",
+      "level": "race",
+      "label": "Forums",
+      "scope": "in: forum, community and Q&A platforms / out: content management systems see web/cms"
+    },
+    {
+      "key": "social/messaging",
+      "parent": "social",
+      "level": "race",
+      "label": "Messaging",
+      "scope": "in: chat clients, bridges and libraries for messaging networks / out: chat apps for models see llm-infra/chat-apps"
+    },
+    {
       "key": "space",
       "parent": null,
       "level": "domain",
@@ -2328,6 +3210,27 @@
       "discipline": "computing"
     },
     {
+      "key": "systems/boot",
+      "parent": "systems",
+      "level": "race",
+      "label": "Boot and install media",
+      "scope": "in: bootloaders, OS installers and bootable USB tools / out: microcontroller firmware see embedded/firmware"
+    },
+    {
+      "key": "systems/concurrency",
+      "parent": "systems",
+      "level": "race",
+      "label": "Concurrency primitives",
+      "scope": "in: lock-free swapping of shared pointers and atomic reference handling / out: allocators and memory managers see systems/memory"
+    },
+    {
+      "key": "systems/machine-emulators",
+      "parent": "systems",
+      "level": "race",
+      "label": "Machine emulators",
+      "scope": "in: CPU and whole-machine emulators that run operating systems / out: kernels and operating systems see systems/os"
+    },
+    {
       "key": "systems/memory",
       "parent": "systems",
       "level": "race",
@@ -2342,11 +3245,32 @@
       "scope": "in: kernels and whole operating systems, teaching OSes included / out: real-time OSes for microcontrollers see embedded/rtos"
     },
     {
+      "key": "systems/processes",
+      "parent": "systems",
+      "level": "race",
+      "label": "Processes",
+      "scope": "in: spawning, listing, signalling and supervising processes / out: kernels see systems/os"
+    },
+    {
       "key": "web",
       "parent": null,
       "level": "domain",
       "label": "Web",
       "discipline": "apps"
+    },
+    {
+      "key": "web/animation",
+      "parent": "web",
+      "level": "race",
+      "label": "Web animation",
+      "scope": "in: libraries that animate pages and interface elements / out: CSS styling see web/css"
+    },
+    {
+      "key": "web/browser-extensions",
+      "parent": "web",
+      "level": "race",
+      "label": "Browser extensions",
+      "scope": "in: browser extensions and userscripts / out: browser engines see web/browsers"
     },
     {
       "key": "web/browsers",
@@ -2377,6 +3301,48 @@
       "scope": "in: web application frameworks / out: static site generators see web/static-sites"
     },
     {
+      "key": "web/html-parsing",
+      "parent": "web",
+      "level": "race",
+      "label": "HTML parsing",
+      "scope": "in: HTML and XML parsers, cleaners and DOM libraries / out: browser engines see web/browsers"
+    },
+    {
+      "key": "web/http",
+      "parent": "web",
+      "level": "race",
+      "label": "HTTP messages",
+      "scope": "in: HTTP parsers, headers, cookies and message objects / out: web servers and app frameworks see web/frameworks"
+    },
+    {
+      "key": "web/http-clients",
+      "parent": "web",
+      "level": "race",
+      "label": "HTTP clients",
+      "scope": "in: HTTP client libraries for making requests from code / out: web application frameworks see web/frameworks"
+    },
+    {
+      "key": "web/openapi",
+      "parent": "web",
+      "level": "race",
+      "label": "OpenAPI",
+      "scope": "in: OpenAPI descriptions, validators and loaders / out: API security testing see websec/api"
+    },
+    {
+      "key": "web/rpc-frameworks",
+      "parent": "web",
+      "level": "race",
+      "label": "RPC frameworks",
+      "scope": "in: RPC frameworks and HTTP/2 transports for services / out: HTTP request routers see web/frameworks"
+    },
+    {
+      "key": "web/state-management",
+      "parent": "web",
+      "level": "race",
+      "label": "State management",
+      "scope": "in: stores and reducers that hold app state in JavaScript apps / out: web application frameworks see web/frameworks"
+    },
+    {
       "key": "web/static-sites",
       "parent": "web",
       "level": "race",
@@ -2384,11 +3350,32 @@
       "scope": "in: static site generators / out: full web frameworks see web/frameworks"
     },
     {
+      "key": "web/template-engines",
+      "parent": "web",
+      "level": "race",
+      "label": "Template engines",
+      "scope": "in: templating engines that render text from data / out: web application frameworks see web/frameworks"
+    },
+    {
       "key": "web/ui-components",
       "parent": "web",
       "level": "race",
       "label": "UI components",
       "scope": "in: component libraries, design systems and UI kits in code / out: styling and CSS frameworks see web/css"
+    },
+    {
+      "key": "web/url-parsing",
+      "parent": "web",
+      "level": "race",
+      "label": "URL parsing",
+      "scope": "in: parsing, building and filling URLs and URI templates / out: web application frameworks see web/frameworks"
+    },
+    {
+      "key": "web/websocket",
+      "parent": "web",
+      "level": "race",
+      "label": "WebSocket",
+      "scope": "in: WebSocket protocol libraries for Go servers and clients / out: web application frameworks see web/frameworks"
     },
     {
       "key": "websec",
@@ -2408,19 +3395,25 @@
   "aliases": {
     "1-bit": "llm-infra/inference/low-bit",
     "2d-animation": "media/animation-vfx",
+    "3d-modeling": "media/3d-models",
     "3d-printer": "industrial/3d-printing",
     "3d-printing": "industrial/3d-printing",
     "a11y": "design/accessibility",
     "a2a": "agents/orchestration/agent-networks",
     "a2a-protocol": "agents/orchestration/agent-networks",
+    "aac": "media/audio-codecs",
     "access-to-justice": "legal/document-assembly",
     "accessibility": "design/accessibility",
     "accounting": "finance/accounting",
+    "acme": "cyber/tls",
+    "activitypub": "social/fediverse",
     "actuarial": "insurance/actuarial",
     "actuarial-science": "insurance/actuarial",
     "ad-blocking": "privacy/anti-tracking",
     "additive-manufacturing": "industrial/3d-printing",
     "adtech": "marketing/ad-tech",
+    "adversarial-examples": "ml/adversarial",
+    "adversarial-ml": "ml/adversarial",
     "advertising": "marketing/ad-tech",
     "aeo": "seo/ai-visibility",
     "agent-client-protocol": "agents/clients",
@@ -2457,16 +3450,19 @@
     "allocator": "systems/memory",
     "android": "mobile/android",
     "anki": "learning/spaced-repetition",
+    "annotation-processors": "dev-tools/code-generation",
     "anns": "llm-infra/rag/vector-search",
     "anonymity": "privacy/anonymity",
     "answer-engine-optimization": "seo/ai-visibility",
     "anti-fingerprinting": "privacy/fingerprinting",
+    "api-descriptions": "web/openapi",
     "api-directory": "agents/tools/api-directories",
     "api-list": "agents/tools/api-directories",
     "api-testing": "websec/api",
     "appimage": "desktop/packaging",
     "apple-silicon": "llm-infra/inference/apple-silicon",
     "applicant-tracking-system": "hr/recruiting",
+    "application-logging": "dev-tools/logging",
     "application-security": "cyber/appsec",
     "appointment-booking": "business-apps/scheduling",
     "appointment-scheduling": "business-apps/scheduling",
@@ -2479,26 +3475,39 @@
     "ats": "hr/recruiting",
     "attack-simulation": "exploit/adversary-emulation",
     "attack-surface": "recon/domains",
+    "audio-fingerprinting": "media/audio-analysis",
+    "audio-players": "media/music-players",
     "audio-plugin": "media/audio-production",
     "auto-update": "desktop/packaging",
     "autograder": "learning/autograding",
     "autograding": "learning/autograding",
     "automated-insulin-delivery": "medicine/diabetes-tech",
     "autonomous-agents": "agents/assistants",
+    "aws-sdk": "infra/cloud-sdks",
     "baas": "mobile/app-backends",
     "backend-as-a-service": "mobile/app-backends",
     "backtest": "finance/trading/backtesting",
+    "bash": "dev-tools/shells",
     "bayesian-statistics": "data/statistics",
+    "bean-mapping": "dev-tools/object-mapping",
+    "big-integers": "sci/arbitrary-precision",
+    "bigdecimal": "sci/arbitrary-precision",
+    "bignum": "sci/arbitrary-precision",
     "billing": "finance/billing",
     "bim": "engineering/bim",
     "binary-analysis": "cyber/reversing",
     "binary-ninja": "cyber/reversing/disassemblers",
+    "bioacoustics": "biology/biodiversity",
     "biodiversity": "environment/earth-data",
     "bioinformatics": "biology/bioinformatics",
+    "biology-ecology": "biology/ecology",
     "bitnet-cpp": "llm-infra/inference/low-bit",
+    "bittorrent": "infra/file-sharing",
     "block-storage": "data/storage",
     "booking-system": "business-apps/scheduling",
+    "bootloaders": "systems/boot",
     "bot-detection": "seo/bot-traffic",
+    "bpe": "llm-infra/tokenizers",
     "bpm": "business-apps/bpm",
     "bpmn": "business-apps/bpm",
     "breach-simulation": "exploit/adversary-emulation",
@@ -2517,19 +3526,25 @@
     "building-performance": "energy/building-energy",
     "business-intelligence": "data/analytics",
     "c2-frameworks": "exploit/c2",
+    "caching": "data/caching",
     "cad-kernel": "engineering/cad",
     "cadastre": "real-estate/property-data",
     "calendly-alternative": "business-apps/scheduling",
+    "calibre": "media/ebooks",
     "capacity-expansion": "energy/system-models",
     "capture-the-flag": "learning/security-labs",
+    "carbon-accounting": "environment/emissions",
     "carbon-intensity": "energy/grid-data",
+    "card-games": "games/board-games",
     "cartography": "data/geospatial",
     "cas": "sci/symbolic",
     "case-law": "legal/case-law",
     "cat-modeling": "insurance/catastrophe-risk",
     "catastrophe-modeling": "insurance/catastrophe-risk",
     "certificate-management": "cyber/identity/secrets-management",
+    "certificates": "cyber/tls",
     "cfd": "engineering/simulation",
+    "cgal": "sci/geometry",
     "cgm": "medicine/diabetes-tech",
     "chaos-engineering": "practice/reliability",
     "charging-station": "energy/ev-charging",
@@ -2537,23 +3552,33 @@
     "chatui": "llm-infra/chat-apps",
     "chemical-kinetics": "engineering/process",
     "cheminformatics": "engineering/chemistry",
+    "chess-engines": "games/board-games",
+    "chokidar": "dev-tools/file-watching",
+    "chrome-extensions": "web/browser-extensions",
     "chromedriver": "agents/tools/browser-automation",
     "circuit-simulation": "engineering/eda",
     "citizen-participation": "civic/participation",
+    "classical-ml": "ml/classical",
     "claude-code-hooks": "agents/skills/agent-configs",
     "claude-code-skill": "agents/skills",
     "claude-skills": "agents/skills",
     "cli-proxy-api": "llm-infra/gateways/api-proxy",
+    "climate-models": "environment/climate",
     "climate-risk": "insurance/catastrophe-risk",
     "clinical-data": "medicine/health-data",
     "clinical-ml": "medicine/clinical-ml",
     "clinical-nlp": "medicine/clinical-ml",
+    "clipboard-history": "desktop/clipboard",
+    "clipboard-managers": "desktop/clipboard",
     "cloud": "infra",
+    "cloud-client-libraries": "infra/cloud-sdks",
     "cloudflare-bypass": "agents/tools/browser-automation",
     "cloudflare-mcp": "agents/tools/cloud-ops",
+    "clustering": "ml/classical",
     "cms": "web/cms",
     "cnc": "industrial/cnc",
     "cnc-controller": "industrial/cnc",
+    "code-formatters": "dev-tools/formatters",
     "code-intelligence": "agents/code-intel/code-graphs",
     "code-interpreter": "agents/sandboxes",
     "code-review": "dev-tools/code-review",
@@ -2566,16 +3591,26 @@
     "coding-assistant": "agents/coding",
     "coding-challenges": "learning/exercises",
     "cold-email": "sales/prospecting",
+    "collections": "data/structures",
     "combustion": "engineering/process",
     "command-and-control": "exploit/c2",
+    "command-line-parsing": "dev-tools/command-line-parsing",
+    "command-palettes": "desktop/app-launchers",
+    "communities": "social/forums",
     "compiler": "languages/compilers",
+    "complexity": "dev-tools/code-metrics",
     "component-library": "web/ui-components",
     "compositing": "media/animation-vfx",
     "compression": "agents/context/output-compression",
     "computational-biology": "biology/bioinformatics",
+    "computational-geometry": "sci/geometry",
     "computational-law": "civic/rules-as-code",
     "computer-algebra": "sci/symbolic",
     "computer-vision": "ml/vision",
+    "concurrency": "systems/concurrency",
+    "concurrency-primitives": "systems/concurrency",
+    "confidential-computing": "cyber/attestation",
+    "configuration": "dev-tools/configuration",
     "congress": "civic/legislative-data",
     "construction-estimating": "construction/project-controls",
     "containerd": "infra/containers",
@@ -2591,17 +3626,21 @@
     "contract-review": "legal/legal-ai",
     "control-panel": "infra/hosting/control-panels",
     "convex-optimization": "sci/optimization",
+    "cookiecutter": "dev-tools/scaffolding",
     "cost-reduction": "agents/context/output-compression",
     "course": "learning/courses",
     "court-data": "legal/case-law",
     "coverage-guided-fuzzing": "exploit/fuzzing",
     "cppcheck": "cyber/appsec/static-analysis",
+    "cpu-emulation": "systems/machine-emulators",
     "crawler-detection": "seo/bot-traffic",
+    "crawlers": "data/web-scraping",
     "crm": "sales/crm",
     "crm-system": "sales/crm",
     "crop-model": "agriculture/crop-models",
     "crop-simulation": "agriculture/crop-models",
     "crypto-trading": "finance/trading/trading-bots",
+    "cryptography": "cyber/cryptography",
     "css": "web/css",
     "ctf": "learning/security-labs",
     "curriculum": "learning/courses",
@@ -2610,10 +3649,22 @@
     "customer-relationship-management": "sales/crm",
     "cutter": "cyber/reversing/disassemblers",
     "cvrp": "logistics/route-optimization",
+    "cyber-cryptography": "cyber/cryptography",
+    "daemon-managers": "infra/process-managers",
     "daily-digest": "media/news/news-digests",
+    "data-caching": "data/caching",
+    "data-file-compression": "data/file-compression",
+    "data-hashing": "data/hashing",
+    "data-identifiers": "data/identifiers",
     "data-pipeline": "data/pipelines",
+    "data-plotting": "data/plotting",
+    "data-scholarly-metadata": "data/scholarly-metadata",
+    "data-structures": "data/structures",
+    "data-text-encoding": "data/text-encoding",
+    "data-visualization": "data/visualization",
     "database": "data/databases",
     "datasets": "data/datasets",
+    "dates-and-times": "languages/date-time",
     "daw": "media/audio-production",
     "dbms": "data/databases",
     "debug-adapter-protocol": "dev-tools/debugging",
@@ -2625,18 +3676,31 @@
     "deliberative-democracy": "civic/participation",
     "design-system": "web/ui-components",
     "design-tool": "design/tools",
+    "desktop-tweaks": "desktop/tweaks",
+    "desktop-widgets": "desktop/status-bars",
     "detection-engineering": "cyber/detection",
+    "dev-tools-command-line-parsing": "dev-tools/command-line-parsing",
+    "dev-tools-configuration": "dev-tools/configuration",
+    "dev-tools-file-globbing": "dev-tools/file-globbing",
+    "dev-tools-input-validation": "dev-tools/input-validation",
+    "dev-tools-linting": "dev-tools/linting",
+    "dev-tools-localization": "dev-tools/localization",
+    "dev-tools-package-managers": "dev-tools/package-managers",
+    "devcontainers": "dev-tools/dev-environments",
     "developer-productivity": "practice/process",
     "device-drivers": "embedded/drivers",
     "device-fingerprinting": "privacy/fingerprinting",
     "devtools": "dev-tools",
     "dfir": "forensics/triage",
+    "di-containers": "languages/dependency-injection",
     "diabetes": "medicine/diabetes-tech",
     "diagramming": "dev-tools/diagrams",
     "diagrams": "dev-tools/diagrams",
     "dicom": "medicine/medical-imaging",
+    "diff-libraries": "dev-tools/diffs",
     "differentiable-programming": "sci/sciml",
     "disassembler": "cyber/reversing/disassemblers",
+    "discourse": "social/forums",
     "distributed-database": "data/databases",
     "distributed-file-system": "data/storage/object-storage",
     "distributed-sql": "data/databases/distributed-sql",
@@ -2644,6 +3708,7 @@
     "distributed-storage": "data/storage",
     "dms": "business-apps/document-management",
     "dns-filtering": "privacy/blocklists",
+    "dns-servers": "infra/dns",
     "docassemble": "legal/document-assembly",
     "docs-as-code": "dev-tools/docs",
     "document-assembly": "legal/document-assembly",
@@ -2653,9 +3718,11 @@
     "documentation": "dev-tools/docs",
     "documentation-generator": "dev-tools/docs",
     "docusign-alternative": "legal/e-signature",
+    "docx": "business-apps/office",
     "double-entry": "finance/accounting/bookkeeping",
     "dspy": "agents/optimization/prompt-optimization",
     "dssat": "agriculture/crop-models",
+    "dynamic-dns": "infra/dns",
     "e-government": "civic/service-delivery",
     "e-invoicing": "finance/e-invoicing",
     "e-participation": "civic/participation",
@@ -2663,10 +3730,14 @@
     "e-voting": "civic/elections",
     "e2e": "dev-tools/testing/e2e-testing",
     "e2e-testing": "dev-tools/testing/e2e-testing",
+    "earth-system-models": "environment/climate",
+    "ebook-readers": "media/ebooks",
+    "ecology": "biology/ecology",
     "econometrics": "data/statistics",
     "eda": "engineering/eda",
     "edge-functions": "infra/serverless",
     "edms": "business-apps/document-management",
+    "eeg": "biology/neuroscience",
     "ehr": "medicine/ehr",
     "election-data": "civic/elections",
     "elections": "civic/elections",
@@ -2675,6 +3746,7 @@
     "electron": "desktop/app-shells",
     "electronic-health-record": "medicine/ehr",
     "electronic-signature": "legal/e-signature",
+    "email-clients": "business-apps/mail-clients",
     "email-marketing": "marketing/email",
     "email-verification": "sales/prospecting",
     "embedded-ai": "agents/frameworks/embedded-agents",
@@ -2691,14 +3763,18 @@
     "enterprise-search": "llm-infra/rag/knowledge-platforms",
     "entso-e": "energy/grid-data",
     "epidemiology": "medicine/health-data",
+    "epub": "media/ebooks",
+    "error-handling": "languages/error-handling",
     "esp32": "embedded/firmware",
     "ethercat": "industrial/protocols",
     "ethical-hacking": "cyber/offensive",
     "etl": "data/pipelines",
     "ev-charging": "energy/ev-charging",
     "evals": "llm-infra/evals",
+    "event-emitters": "dev-tools/event-buses",
     "event-streaming": "data/queues",
     "eventsourcing": "agents/frameworks/agent-workflows",
+    "ewf": "forensics/disk-images",
     "exercises": "learning/exercises",
     "exploit-development": "exploit/development",
     "exploit-frameworks": "exploit/development",
@@ -2714,19 +3790,31 @@
     "feature-request": "support/feedback",
     "feedback": "support/feedback",
     "fhir": "medicine/interoperability",
+    "file-compression": "data/file-compression",
+    "file-globbing": "dev-tools/file-globbing",
+    "file-transfer": "infra/file-sharing",
+    "filesystem-forensics": "forensics/disk-images",
     "filter-lists": "privacy/blocklists",
     "financial-analysis": "finance/markets/research-terminals",
     "financial-data": "finance/markets/market-data",
     "fine-tuning": "ml/training",
     "finite-element": "engineering/simulation",
     "finrl": "finance/quant/quant-ml",
+    "fire-danger": "environment/wildfire",
+    "fire-spread": "environment/wildfire",
     "firmware": "embedded/firmware",
+    "fishery-models": "environment/fisheries",
+    "flac": "media/audio-codecs",
     "flashcards": "learning/spaced-repetition",
     "fleet-management": "logistics/fleet-freight",
     "flutter": "mobile/cross-platform",
+    "fmri": "biology/neuroscience",
     "font-editor": "media/fonts",
     "fonts": "media/fonts",
     "food-hub": "agriculture/farm-management",
+    "forecasting": "data/time-series",
+    "forest-inventory": "environment/forests",
+    "forestry": "environment/forests",
     "form-builder": "support/feedback",
     "formal-proofs": "math/formal-proofs",
     "formalized-math": "math/formal-proofs",
@@ -2735,43 +3823,63 @@
     "freedom-of-information": "civic/service-delivery",
     "freertos": "embedded/rtos",
     "fsrs": "learning/spaced-repetition",
+    "full-nodes": "infra/blockchain-nodes",
     "full-text-search": "data/search",
     "fuzzer": "exploit/fuzzing",
     "fuzzers": "exploit/fuzzing",
+    "fuzzy-search": "data/string-matching",
     "gadget-hunting": "exploit/rop",
+    "gait": "biology/biomechanics",
     "game-engine": "games/engines",
+    "game-launchers": "games/launchers",
+    "game-mods": "games/mods",
+    "game-servers": "games/servers",
+    "game-source": "games/playable",
     "gamedev": "games/engines",
+    "gcm": "environment/climate",
     "gcode": "industrial/cnc",
     "gdb": "cyber/reversing/debuggers",
+    "geant4": "sci/particle-physics",
     "gef": "cyber/reversing/debuggers",
     "generative-engine-optimization": "seo/ai-visibility",
     "genomics": "biology/bioinformatics",
     "geoscience": "engineering/subsurface",
     "geospatial": "data/geospatial",
     "gepa": "agents/optimization/prompt-optimization",
+    "ghg": "environment/emissions",
     "ghidra": "cyber/reversing/disassemblers",
     "gis": "data/geospatial",
     "git": "dev-tools/vcs",
     "git-client": "dev-tools/vcs",
     "github-actions": "infra/ci-cd",
+    "gltf": "media/3d-models",
     "govtech": "civic/service-delivery",
     "gps-tracking": "logistics/fleet-freight",
+    "grammar-checking": "languages/spell-checking",
+    "graph-libraries": "data/graphs",
     "graphql-testing": "websec/api",
     "grbl": "industrial/cnc",
+    "grc": "cyber/compliance",
     "grid-simulation": "energy/power-grid",
+    "gsap": "web/animation",
     "gui": "desktop/native-ui",
     "gui-library": "desktop/native-ui",
     "gui-toolkit": "desktop/native-ui",
+    "hash-maps": "data/structures",
+    "hashing": "data/hashing",
     "hdl": "engineering/hdl",
     "headless-cms": "web/cms",
     "health-data": "medicine/health-data",
     "healthcare-ai": "medicine/clinical-ml",
     "healthcare-interoperability": "medicine/interoperability",
     "helpdesk": "support/helpdesk",
+    "hep": "sci/particle-physics",
     "hl7": "medicine/interoperability",
     "hl7v2": "medicine/interoperability",
     "hmi": "industrial/scada",
+    "home-assistant": "embedded/home-automation",
     "home-energy-management": "energy/home-energy",
+    "home-media": "media/media-servers",
     "homelab": "infra/hosting",
     "honeypot-frameworks": "netsec/honeypot",
     "hospital-management": "medicine/ehr",
@@ -2781,43 +3889,71 @@
     "hpc": "sci/hpc",
     "hris": "hr/hris",
     "hrms": "hr/hris",
+    "html-parsing": "web/html-parsing",
+    "http-client": "web/http-clients",
+    "http-headers": "web/http",
+    "http-messages": "web/http",
+    "http-parsing": "web/http",
+    "http-servers": "infra/web-servers",
+    "hunspell": "languages/spell-checking",
     "hydrology": "environment/earth-data",
+    "hypervisors": "infra/virtual-machines",
     "iam": "cyber/identity",
     "ida-pro": "cyber/reversing/disassemblers",
+    "identifiers": "data/identifiers",
     "identity-management": "cyber/identity",
     "iec-61131-3": "industrial/protocols",
     "ifc": "engineering/bim",
+    "igraph": "data/graphs",
     "iiot": "industrial/scada",
     "image-editor": "media/photo-editing",
+    "image-processing": "media/image-processing",
+    "image-viewers": "media/photos",
+    "imap-servers": "infra/mail-servers",
+    "ime": "desktop/input-remapping",
     "implant": "exploit/c2",
+    "in-process-events": "dev-tools/event-buses",
     "incident-response": "forensics/triage",
     "industrial-iot": "industrial/scada",
     "infer": "cyber/appsec/static-analysis",
     "inference": "llm-infra/inference",
+    "infra-job-scheduling": "infra/job-scheduling",
     "infrastructure-as-code": "infra/iac",
+    "inotify": "dev-tools/file-watching",
+    "input-validation": "dev-tools/input-validation",
     "installer": "desktop/packaging",
+    "instrument-control": "engineering/labs",
+    "interferometry": "engineering/optics",
     "internal-tools": "business-apps/low-code",
+    "interpretability": "ml/explainability",
     "intrusion-detection": "netsec/ids",
     "inventory-management": "logistics/warehouse",
     "inverter": "energy/home-energy",
     "investment-research": "finance/markets/research-terminals",
     "invoicing": "finance/accounting/bookkeeping",
+    "ioc": "languages/dependency-injection",
     "ios": "mobile/ios",
+    "ipython": "dev-tools/notebooks",
+    "irc": "social/messaging",
     "irrigation": "agriculture/precision-ag",
     "iso20022": "finance/payments",
     "isobus": "agriculture/precision-ag",
     "itsm": "support/helpdesk",
     "jadx": "cyber/reversing/disassemblers",
     "javascript-runtime": "languages/runtimes",
+    "jellyfin": "media/media-servers",
     "jetpack-compose": "mobile/android",
+    "job-scheduling": "infra/job-scheduling",
     "joern": "cyber/appsec/static-analysis",
     "json-ld": "seo/structured-data",
+    "jupyter": "dev-tools/notebooks",
     "k8s": "infra/kubernetes",
     "kafka": "data/queues",
     "kanban": "practice/process",
     "kata": "learning/exercises",
     "kernel": "systems/os",
     "kernel-module": "embedded/drivers",
+    "keyboard-remapping": "desktop/input-remapping",
     "keycloak": "cyber/identity/iam",
     "keyword-research": "seo/site-audits",
     "klipper": "industrial/3d-printing",
@@ -2827,8 +3963,13 @@
     "kubernetes-client": "infra/kubernetes/desktop-clients",
     "kubernetes-dashboard": "infra/kubernetes/desktop-clients",
     "kubernetes-gui": "infra/kubernetes/desktop-clients",
+    "lab-automation": "engineering/labs",
     "land-use": "environment/earth-data",
     "landlord": "real-estate/property-management",
+    "language-bindings": "languages/ffi",
+    "languages-date-time": "languages/date-time",
+    "languages-error-handling": "languages/error-handling",
+    "languages-standard-libraries": "languages/standard-libraries",
     "latex": "media/typesetting",
     "lead-generation": "sales/prospecting",
     "leakage-analysis": "hardware/side-channel",
@@ -2844,11 +3985,15 @@
     "legal-research": "legal/case-law",
     "legislation": "civic/legislative-data",
     "legislation-as-code": "civic/rules-as-code",
+    "levenshtein": "data/string-matching",
+    "libretro": "games/emulators",
     "life-contingencies": "insurance/actuarial",
     "lilypond": "media/music-notation",
     "lima": "infra/containers",
+    "line-counters": "dev-tools/code-metrics",
     "linear-algebra": "sci/numerics",
     "linear-programming": "sci/optimization",
+    "linting": "dev-tools/linting",
     "linux-driver": "embedded/drivers",
     "live-chat": "support/helpdesk",
     "live-response": "forensics/triage",
@@ -2870,23 +4015,36 @@
     "load-flow": "energy/power-grid",
     "local-ai": "llm-infra/inference",
     "local-privilege-escalation": "exploit/privilege-escalation",
+    "localization": "dev-tools/localization",
+    "logging": "dev-tools/logging",
     "long-term-memory": "agents/memory/long-term-memory",
     "lora": "ml/training",
     "loss-reserving": "insurance/actuarial",
     "low-code": "business-apps/low-code",
     "lti": "learning/lms",
+    "machine-translation": "media/translation",
+    "magic-numbers": "data/file-types",
     "mailing-list": "marketing/email",
     "malloc": "systems/memory",
     "malware-analysis": "cyber/reversing",
+    "mapstruct": "dev-tools/object-mapping",
+    "markdown": "dev-tools/markdown",
+    "markdown-parsing-and-rendering": "dev-tools/markdown",
+    "markdown-rendering": "dev-tools/markdown",
     "market-making": "finance/trading/trading-bots",
     "marketing-attribution": "marketing/mmm",
     "marketing-automation": "marketing/email",
     "marketing-mix-modeling": "marketing/mmm",
     "marketing-science": "marketing/mmm",
     "mass-appraisal": "real-estate/property-data",
+    "mass-spec": "biology/mass-spectrometry",
+    "mastodon": "social/fediverse",
     "mathematical-programming": "sci/optimization",
+    "matrix-bridges": "social/messaging",
+    "mattermost": "business-apps/team-chat",
     "mcp-server": "agents/tools/mcp-servers",
     "mcp-servers": "agents/tools/mcp-servers",
+    "media-image-processing": "media/image-processing",
     "media-mix-modeling": "marketing/mmm",
     "medical-imaging": "medicine/medical-imaging",
     "medical-llm": "medicine/clinical-ml",
@@ -2894,20 +4052,29 @@
     "memory": "agents/memory/long-term-memory",
     "memory-allocator": "systems/memory",
     "memory-safety": "systems/memory",
+    "menu-bar": "desktop/status-bars",
     "mermaid": "dev-tools/diagrams/mermaid-rendering",
     "mermaid-diagrams": "dev-tools/diagrams/mermaid-rendering",
     "mermaidjs": "dev-tools/diagrams/mermaid-rendering",
+    "mesh-editing": "media/3d-models",
+    "meshes": "sci/geometry",
     "message-queue": "data/queues",
     "meta-tags": "seo/meta-sitemaps",
+    "metabolomics": "biology/mass-spectrometry",
     "metal": "llm-infra/inference/apple-silicon",
     "meteorology": "environment/earth-data",
     "microcontroller": "embedded/firmware",
     "microsimulation": "civic/rules-as-code",
     "mifare": "hardware/nfc",
+    "migrations": "data/orms",
+    "mime-types": "data/file-types",
+    "minecraft-mods": "games/mods",
+    "minecraft-servers": "games/servers",
     "mixed-integer-programming": "sci/optimization",
     "mjml": "marketing/email",
     "mlx": "llm-infra/inference/apple-silicon",
     "mobile-testing": "dev-tools/testing/e2e-testing",
+    "mod-loaders": "games/mods",
     "modbus": "industrial/protocols",
     "model-context-protocol": "agents/tools/mcp-servers",
     "molecular-dynamics": "engineering/chemistry",
@@ -2916,6 +4083,8 @@
     "monitoring": "infra/observability",
     "monorepo": "dev-tools/build/monorepo-tools",
     "monorepo-tooling": "dev-tools/build/monorepo-tools",
+    "motion-capture": "biology/biomechanics",
+    "mpd-clients": "media/music-players",
     "mpi": "sci/hpc",
     "multi-agent": "agents/orchestration",
     "multi-agent-systems": "agents/orchestration",
@@ -2930,6 +4099,7 @@
     "neovim": "dev-tools/editors",
     "nerdctl": "infra/containers",
     "net-worth": "finance/personal/wealth-tracking",
+    "network-analysis": "data/graphs",
     "network-discovery": "netsec/scanning",
     "network-security-monitoring": "netsec/ids",
     "neural-operator": "sci/sciml",
@@ -2940,24 +4110,35 @@
     "nextjs": "web/frameworks",
     "nfc": "hardware/nfc",
     "nightscout": "medicine/diabetes-tech",
+    "nix-shells": "dev-tools/dev-environments",
+    "nmr": "engineering/spectroscopy",
     "no-code": "business-apps/low-code",
+    "note-taking": "business-apps/notes",
     "nsm": "netsec/ids",
     "numerical-methods": "sci/numerics",
     "objdump": "cyber/reversing/disassemblers",
     "object-detection": "ml/vision",
+    "object-relational-mapping": "data/orms",
     "object-storage": "data/storage/object-storage",
+    "occurrence-data": "biology/biodiversity",
+    "ocean-models": "environment/oceans",
+    "oceanography": "environment/oceans",
     "ocpp": "energy/ev-charging",
+    "ocr": "data/document-parsing",
     "octoprint": "industrial/3d-printing",
     "ode-solver": "sci/numerics",
     "offensive-security": "cyber/offensive",
+    "office-documents": "business-apps/office",
     "oidc": "cyber/identity/iam",
     "olap": "data/analytics",
     "online-judge": "learning/autograding",
+    "online-stores": "business-apps/ecommerce",
     "opc-ua": "industrial/protocols",
     "open-source-llm": "ml/open-models",
     "open-weights": "ml/open-models",
     "open311": "civic/service-delivery",
     "openai-compatible": "llm-infra/gateways",
+    "openapi-codegen": "dev-tools/code-generation",
     "openbim": "engineering/bim",
     "opendata": "data/datasets",
     "opengraph": "seo/meta-sitemaps",
@@ -2968,13 +4149,20 @@
     "opentype": "media/fonts",
     "operating-system": "systems/os",
     "operations-research": "sci/optimization",
+    "orm": "data/orms",
+    "os-installers": "systems/boot",
     "os-kernel": "systems/os",
+    "oscal": "cyber/compliance",
     "osdev": "systems/os",
     "osint": "cyber/threat-intel",
     "p2p-network": "agents/orchestration/agent-networks",
+    "package-manager": "dev-tools/package-managers",
     "packet-analysis": "netsec/capture",
     "pacs": "medicine/medical-imaging",
+    "page-capture": "data/web-archives",
+    "page-transitions": "web/animation",
     "paged-media": "media/typesetting",
+    "pandas": "data/dataframes",
     "parallel-agents": "agents/orchestration",
     "parallel-computing": "sci/hpc",
     "parametric-cad": "engineering/cad",
@@ -2982,6 +4170,7 @@
     "parliament": "civic/legislative-data",
     "participatory-democracy": "civic/participation",
     "patch-diffing": "exploit/development",
+    "patches": "dev-tools/diffs",
     "payment-gateway": "finance/payments",
     "payment-processing": "finance/payments",
     "payments": "finance/payments",
@@ -2989,20 +4178,32 @@
     "pcap": "netsec/capture",
     "pcb": "engineering/eda",
     "pde-solver": "sci/numerics",
+    "pdf-libraries": "data/pdf",
+    "pdf-parsing": "data/document-parsing",
     "pdf-signing": "legal/e-signature",
+    "pdf-tools": "data/pdf",
     "penetration-testing": "cyber/offensive/ai-pentesting",
     "pentesting-tools": "cyber/offensive/ai-pentesting",
     "peppol": "finance/e-invoicing",
     "performance-optimization": "practice/performance",
     "personal-assistant": "agents/assistants",
     "personal-finance": "finance/personal",
+    "personal-wikis": "business-apps/notes",
     "petroleum-engineering": "engineering/subsurface",
     "photo-editor": "media/photo-editing",
+    "photo-galleries": "media/photos",
+    "photo-libraries": "media/photos",
     "photography": "media/photo-editing",
+    "photonics": "engineering/optics",
     "photovoltaic": "energy/renewables",
     "physics-informed-neural-networks": "sci/sciml",
+    "pitch-detection": "media/audio-analysis",
     "pki": "cyber/identity/secrets-management",
+    "plasma": "engineering/fusion",
+    "playable-games": "games/playable",
     "plc": "industrial/protocols",
+    "plotting": "data/plotting",
+    "polars": "data/dataframes",
     "port-scanning": "netsec/scanning",
     "portfolio-management": "finance/quant/portfolio-optimization",
     "portfolio-tracker": "finance/personal/wealth-tracking",
@@ -3012,8 +4213,11 @@
     "power-systems": "energy/power-grid",
     "prebid": "marketing/ad-tech",
     "precision-agriculture": "agriculture/precision-ag",
+    "prettier": "dev-tools/formatters",
     "primavera-p6": "construction/project-controls",
+    "prism": "dev-tools/syntax-highlighting",
     "privesc": "exploit/privilege-escalation",
+    "prng": "sci/random",
     "process-engineering": "engineering/process",
     "process-mining": "business-apps/bpm",
     "process-simulation": "engineering/process",
@@ -3023,6 +4227,7 @@
     "project-management": "practice/process",
     "project-memory": "agents/memory/project-memory",
     "project-scheduling": "construction/project-controls",
+    "project-templates": "dev-tools/scaffolding",
     "prompt-injection": "cyber/agent-security",
     "prompt-optimization": "agents/optimization",
     "proof-assistant": "math/formal-proofs",
@@ -3039,9 +4244,12 @@
     "pulumi": "infra/iac",
     "purple-team": "exploit/adversary-emulation",
     "pwndbg": "cyber/reversing/debuggers",
+    "pybind": "languages/ffi",
+    "pygments": "dev-tools/syntax-highlighting",
     "pyomo": "sci/optimization",
     "pypsa": "energy/system-models",
     "qiskit": "sci/quantum",
+    "qr-codes": "data/barcodes",
     "quant": "finance/quant/quant-ml",
     "quantitative-finance": "finance/quant/quant-ml",
     "quantitative-research": "finance/quant",
@@ -3057,12 +4265,20 @@
     "radio-frequency": "hardware/radio",
     "radiomics": "medicine/medical-imaging",
     "rag": "llm-infra/rag/knowledge-platforms",
+    "random-numbers": "sci/random",
     "rank-tracker": "seo/site-audits",
     "raw-processing": "media/photo-editing",
+    "rdf": "data/linked-data",
+    "rdp": "infra/remote-desktop",
     "react-native": "mobile/cross-platform",
     "real-estate-listings": "real-estate/listings",
+    "recommendation-engines": "ml/recommenders",
+    "recommendation-systems": "ml/recommenders",
     "recruitment": "hr/recruiting",
     "reddit-scraper": "agents/tools/web-access",
+    "redis-clients": "data/database-clients",
+    "regex": "languages/regex-engines",
+    "regex-engines": "languages/regex-engines",
     "renewable-energy": "energy/renewables",
     "rental-management": "real-estate/property-management",
     "reservoir-simulation": "engineering/subsurface",
@@ -3070,24 +4286,33 @@
     "rest-api-testing": "websec/api",
     "resume": "hr/recruiting",
     "retdec": "cyber/reversing/disassemblers",
+    "retro-emulation": "games/emulators",
     "rets": "real-estate/listings",
     "return-oriented-programming": "exploit/rop",
     "reverse-engineering": "cyber/reversing",
+    "reverse-proxies": "infra/web-servers",
     "rfid": "hardware/nfc",
     "rich-results": "seo/structured-data",
     "risk-management": "finance/quant/portfolio-optimization",
     "rizin": "cyber/reversing/disassemblers",
+    "rng": "sci/random",
     "roadmap": "learning/courses",
     "robotics": "embedded/robotics",
     "robots-txt": "seo/meta-sitemaps",
+    "rofi": "desktop/app-launchers",
+    "rom-managers": "games/launchers",
     "rop-gadgets": "exploit/rop",
     "ros": "embedded/robotics",
     "ros2": "embedded/robotics",
+    "rpc": "web/rpc-frameworks",
+    "rpc-frameworks": "web/rpc-frameworks",
     "rss-reader": "media/news",
     "rtl": "engineering/hdl",
     "rtos": "embedded/rtos",
     "rules-as-code": "civic/rules-as-code",
     "runtime-security": "cyber/agent-security/runtime-guardrails",
+    "rxjava": "languages/reactive",
+    "rxjs": "languages/reactive",
     "s3-storage": "data/storage/object-storage",
     "sales-automation": "sales/prospecting",
     "sales-pipeline": "sales/crm",
@@ -3098,10 +4323,13 @@
     "scada": "industrial/scada",
     "schema-org": "seo/structured-data",
     "schematic": "engineering/eda",
+    "scholarly-metadata": "data/scholarly-metadata",
     "scientific-machine-learning": "sci/sciml",
     "scorm": "learning/lms",
+    "scrapy": "data/web-scraping",
     "screen-reader": "design/accessibility",
     "sdr": "hardware/radio",
+    "sea-ice": "environment/oceans",
     "search-engine": "data/search",
     "seccomp": "infra/isolation",
     "secret-management": "cyber/identity/secrets-management",
@@ -3116,17 +4344,21 @@
     "sentence-embeddings": "ml/embeddings",
     "seo-audit": "seo/site-audits",
     "seo-log-analysis": "seo/bot-traffic",
+    "serial-ports": "embedded/serial",
     "serialization": "data/serialization",
     "serializer": "data/serialization",
     "server-management": "infra/hosting/control-panels",
     "serverless": "infra/serverless",
     "service-discovery": "netsec/scanning",
     "shaders": "games/graphics",
+    "shap": "ml/explainability",
     "sheet-music": "media/music-notation",
     "shipping-api": "logistics/fleet-freight",
+    "shopping-carts": "business-apps/ecommerce",
     "siem": "cyber/detection",
     "sigma-rules": "cyber/detection",
     "signal-analysis": "hardware/radio",
+    "signals": "systems/processes",
     "similarity-search": "llm-infra/rag/vector-search",
     "single-cell": "biology/bioinformatics",
     "sitemap": "seo/meta-sitemaps",
@@ -3134,6 +4366,8 @@
     "skills": "agents/skills",
     "slsa": "cyber/supply-chain",
     "slurm": "sci/hpc",
+    "smtp-clients": "business-apps/mail-clients",
+    "smtp-servers": "infra/mail-servers",
     "social-media-management": "marketing/social-media",
     "social-media-scheduler": "marketing/social-media",
     "software-architecture": "practice/architecture",
@@ -3143,18 +4377,28 @@
     "solid-modeling": "engineering/cad",
     "solver": "sci/optimization",
     "spaced-repetition": "learning/spaced-repetition",
+    "spacy": "languages/nlp",
+    "sparql": "data/linked-data",
     "sparse-matrix": "sci/numerics",
     "spatial-data": "data/geospatial",
+    "species-data": "biology/biodiversity",
+    "spectral-analysis": "engineering/spectroscopy",
     "speech-recognition": "media/speech",
     "speech-to-text": "media/speech",
     "spice": "engineering/eda",
+    "spreadsheets": "business-apps/office",
+    "sql-drivers": "data/database-clients",
     "sre": "practice/reliability",
     "ssg": "web/static-sites",
+    "stable-diffusion": "media/image-generation",
+    "standard-libraries": "languages/standard-libraries",
+    "state-management": "web/state-management",
     "static-site-generator": "web/static-sites",
     "statistical-modeling": "data/statistics",
     "statistics": "data/statistics",
     "stealth": "agents/tools/browser-automation",
     "stock-analysis": "finance/markets",
+    "stock-assessment": "environment/fisheries",
     "stock-data": "finance/markets/market-data",
     "stock-market": "finance/markets/market-data",
     "stocks": "finance/markets",
@@ -3163,24 +4407,29 @@
     "structural-analysis": "engineering/simulation",
     "structured-data": "seo/structured-data",
     "subdomain-enumeration": "recon/domains",
+    "subprocess": "systems/processes",
     "subscription-billing": "finance/billing",
     "subscriptions": "finance/billing",
     "supercomputing": "sci/hpc",
     "supermemory": "agents/memory/long-term-memory",
+    "supervisors": "infra/process-managers",
     "supply-chain-security": "cyber/agent-security/skill-scanning",
     "surrogate-model": "sci/sciml",
     "survey": "support/feedback",
     "svelte": "web/frameworks",
+    "swagger": "web/openapi",
     "swiftui": "mobile/ios",
     "symbolic-computation": "sci/symbolic",
     "symbolic-math": "sci/symbolic",
     "synthesizer": "media/audio-production",
+    "system-cleanup": "desktop/tweaks",
     "system-design": "practice/architecture",
     "tailwindcss": "web/css",
     "tarpits": "netsec/honeypot",
     "task-runner": "dev-tools/build/monorepo-tools",
     "tauri": "desktop/app-shells",
     "technical-seo": "seo/site-audits",
+    "template-engines": "web/template-engines",
     "tenant-management": "real-estate/property-management",
     "terminal-ui": "desktop/terminal-ui",
     "terraform": "infra/iac",
@@ -3188,18 +4437,27 @@
     "testcontainers": "dev-tools/testing/integration-testing",
     "testing": "dev-tools/testing",
     "tex": "media/typesetting",
+    "text-diffs": "dev-tools/diffs",
     "text-editor": "dev-tools/editors",
+    "text-encoding": "data/text-encoding",
+    "text-segmentation": "languages/nlp",
     "text-to-cad": "agents/tools/text-to-cad",
+    "text-to-image": "media/image-generation",
     "thermodynamics": "engineering/process",
     "threat-detection": "cyber/agent-security/runtime-guardrails",
     "threat-intelligence": "cyber/threat-intel",
     "ticketing-system": "support/helpdesk",
+    "tiktoken": "llm-infra/tokenizers",
+    "tiling-wm": "desktop/window-managers",
+    "time-series-features": "data/time-series",
     "time-tracker": "hr/time-tracking",
     "time-tracking": "hr/time-tracking",
     "timesheet": "hr/time-tracking",
+    "tokamak": "engineering/fusion",
     "token-optimization": "agents/context/output-compression",
     "tool-use": "agents/tools",
     "tor": "privacy/anonymity",
+    "tpm": "cyber/attestation",
     "tracker-blocker": "privacy/anti-tracking",
     "tracking-protection": "privacy/anti-tracking",
     "trading": "finance/trading",
@@ -3207,6 +4465,7 @@
     "trading-bot": "finance/trading/trading-bots",
     "trading-strategies": "finance/trading",
     "traffic-analysis": "netsec/capture",
+    "translators": "media/translation",
     "tree-sitter": "agents/code-intel/code-graphs",
     "tts": "media/speech/text-to-speech",
     "tui": "desktop/terminal-ui",
@@ -3216,25 +4475,37 @@
     "type-system": "languages/type-systems",
     "typesetting": "media/typesetting",
     "typography": "media/fonts",
+    "uart": "embedded/serial",
     "ui-components": "web/ui-components",
     "ui-design": "design/tools",
     "undetectable": "agents/tools/browser-automation",
     "undetected": "agents/tools/browser-automation",
     "unit-testing": "dev-tools/testing",
+    "url-parsing": "web/url-parsing",
     "usage-based-billing": "finance/billing",
     "user-namespaces": "infra/isolation",
+    "userscripts": "web/browser-extensions",
+    "validators": "infra/blockchain-nodes",
     "vault": "cyber/identity/secrets-management",
     "vector-database": "llm-infra/rag/vector-search",
     "vector-search": "llm-infra/rag/vector-search",
     "vehicle-routing": "logistics/route-optimization",
     "vehicle-routing-problem": "logistics/route-optimization",
+    "ventoy": "systems/boot",
     "verilog": "engineering/hdl",
     "version-control": "dev-tools/vcs",
+    "version-parsing": "dev-tools/semver",
+    "version-ranges": "dev-tools/semver",
     "vfx": "media/animation-vfx",
     "vhdl": "engineering/hdl",
     "video": "media/video",
+    "video-conferencing": "media/video-calls",
     "video-editing": "media/video",
+    "video-games": "games/playable",
     "visual-effects": "media/animation-vfx",
+    "visualization": "data/visualization",
+    "vm-images": "infra/virtual-machines",
+    "vnc": "infra/remote-desktop",
     "voice-ai": "media/speech",
     "voice-cloning": "media/speech/voice-cloning",
     "voice-generation": "media/speech/text-to-speech",
@@ -3249,26 +4520,43 @@
     "warehouse-management-system": "logistics/warehouse",
     "wargame": "learning/security-labs",
     "wasm-runtime": "languages/runtimes",
+    "wayback": "data/web-archives",
+    "wayland-compositors": "desktop/window-managers",
     "wcag": "design/accessibility",
     "wealth-management": "finance/personal/wealth-tracking",
+    "web-animation": "web/animation",
     "web-browser": "web/browsers",
     "web-framework": "web/frameworks",
     "web-hosting": "infra/hosting/control-panels",
+    "web-html-parsing": "web/html-parsing",
+    "web-http-clients": "web/http-clients",
     "web-maps": "data/geospatial",
+    "web-state-management": "web/state-management",
+    "web-template-engines": "web/template-engines",
+    "web-url-parsing": "web/url-parsing",
+    "web-websocket": "web/websocket",
     "webgpu": "games/graphics",
+    "webrtc": "media/video-calls",
+    "websocket": "web/websocket",
     "well-logs": "engineering/subsurface",
+    "whole-system-emulation": "systems/machine-emulators",
     "wind-energy": "energy/renewables",
     "windbg": "cyber/reversing/debuggers",
+    "windows-debloat": "desktop/tweaks",
     "wireframing": "design/tools",
     "wireguard": "infra/networking",
     "wms": "logistics/warehouse",
     "wofost": "agriculture/crop-models",
     "work-log": "hr/time-tracking",
     "workflow-engine": "business-apps/bpm",
+    "workplace-chat": "business-apps/team-chat",
     "x64dbg": "cyber/reversing/debuggers",
     "yahoo-finance": "finance/markets/market-data",
     "zephyr": "embedded/rtos",
-    "zugferd": "finance/e-invoicing"
+    "zigbee": "embedded/home-automation",
+    "zsh": "dev-tools/shells",
+    "zugferd": "finance/e-invoicing",
+    "zxing": "data/barcodes"
   },
   "disciplines": [
     {
@@ -3300,6 +4588,7 @@
         "desktop",
         "games",
         "mobile",
+        "social",
         "web"
       ]
     },

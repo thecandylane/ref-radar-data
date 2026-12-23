@@ -1,0 +1,63 @@
+{
+  "id": "gh:stephanenicolas/robospice",
+  "kind": "repo",
+  "url": "https://github.com/stephanenicolas/robospice",
+  "title": "robospice",
+  "why": "Runs network requests off the UI thread on Android and returns results tied to activity lifecycles, with results cached as JSON.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "data/caching"
+    ],
+    "lanes": [
+      "mobile/android",
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stephanenicolas/robospice",
+    "sha": "8bffde88b3534a961a13cab72a8f07a755f0a0fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/stephanenicolas/robospice@8bffde88b3534a961a13cab72a8f07a755f0a0fe/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2918,
+    "size_mb": 70,
+    "created_at": "2012-09-19T14:09:37Z",
+    "last_commit_at": "2018-01-14T04:12:11Z",
+    "releases": 1,
+    "tags": 19,
+    "archived": true,
+    "release": {
+      "tag": "robospice-parent-1.4.5",
+      "at": "2013-07-11T23:00:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

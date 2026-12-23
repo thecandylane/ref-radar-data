@@ -1,0 +1,65 @@
+{
+  "id": "gh:sfu-dis/corobase",
+  "kind": "repo",
+  "url": "https://github.com/sfu-dis/corobase",
+  "title": "corobase",
+  "why": "Research OLTP engine in C++20 that uses stackless coroutines to hide CPU cache misses during transactions.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sfu-dis/corobase",
+    "sha": "ad19569debb13585d06cb1fbb5d7f6c288d9337f",
+    "file_url": "https://cdn.jsdelivr.net/gh/sfu-dis/corobase@ad19569debb13585d06cb1fbb5d7f6c288d9337f/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 258,
+    "size_mb": 6,
+    "created_at": "2020-05-17T20:56:36Z",
+    "last_commit_at": "2021-11-09T23:52:37Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2020-12-22T07:26:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2010.15981",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gh:goldsborough/clang-expand",
+  "kind": "repo",
+  "url": "https://github.com/goldsborough/clang-expand",
+  "title": "clang-expand",
+  "why": "Replaces a call with the rewritten C++ definition, using the clang AST so arguments substitute into parameters.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/goldsborough/clang-expand",
+    "sha": "e1e8dd1fdbe59b9f708f0cf9f9787c03cdfec0bf",
+    "file_url": "https://cdn.jsdelivr.net/gh/goldsborough/clang-expand@e1e8dd1fdbe59b9f708f0cf9f9787c03cdfec0bf/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 256,
+    "size_mb": 10,
+    "created_at": "2017-03-18T00:20:59Z",
+    "last_commit_at": "2017-03-29T09:01:19Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2017-03-23T00:51:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

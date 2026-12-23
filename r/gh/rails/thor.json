@@ -1,0 +1,61 @@
+{
+  "id": "gh:rails/thor",
+  "kind": "repo",
+  "url": "https://github.com/rails/thor",
+  "title": "rails/thor",
+  "why": "Parses options and writes USAGE banners for Ruby command line tools, with a Rake-like task syntax.",
+  "keys": {
+    "races": [
+      "dev-tools/command-line-parsing"
+    ],
+    "lanes": [
+      "dev-tools/command-line-parsing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rails/thor",
+    "sha": "7028654e3a3a86f8f6833b8198fd893d2545e81d",
+    "file_url": "https://cdn.jsdelivr.net/gh/rails/thor@7028654e3a3a86f8f6833b8198fd893d2545e81d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 5269,
+    "size_mb": 3,
+    "created_at": "2008-05-07T20:07:31Z",
+    "last_commit_at": "2026-12-04T18:20:40Z",
+    "releases": 32,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0",
+      "at": "2026-01-06T22:31:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

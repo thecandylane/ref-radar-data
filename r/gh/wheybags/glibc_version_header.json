@@ -1,0 +1,59 @@
+{
+  "id": "gh:wheybags/glibc_version_header",
+  "kind": "repo",
+  "url": "https://github.com/wheybags/glibc_version_header",
+  "title": "glibc_version_header",
+  "why": "Points a C or C++ build at an older glibc version through a generated header, so the Linux binaries run on older machines.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wheybags/glibc_version_header",
+    "sha": "60d54829f34f21dc440126ad5630e6a9789a48b2",
+    "file_url": "https://cdn.jsdelivr.net/gh/wheybags/glibc_version_header@60d54829f34f21dc440126ad5630e6a9789a48b2/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 880,
+    "size_mb": 0,
+    "created_at": "2017-12-14T15:01:58Z",
+    "last_commit_at": "2019-05-03T19:44:18Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "0.1",
+      "at": "2017-12-18T00:12:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

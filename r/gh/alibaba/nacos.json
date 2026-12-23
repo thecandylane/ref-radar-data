@@ -6,10 +6,12 @@
   "why": "Holds service configuration that updates without redeploys, and serves as a registry for services alongside MCP and A2A agents.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
       "agents/tools",
       "infra/kubernetes"
     ],
     "lanes": [
+      "dev-tools/configuration",
       "agents/tools",
       "infra/kubernetes"
     ],
@@ -52,12 +54,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 17,
+    "star_delta_7d": 16,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "0cef25e372fa36c3f52fa9ed605aac8994da7d8f",
+    "v": 4
+  },
   "pins_before": [
     "d29bfdba1c2afa02f9d13a6c03d28af159e25285",
     "d58e2bf4cd86f927e9877f551802bd6b677496b0",

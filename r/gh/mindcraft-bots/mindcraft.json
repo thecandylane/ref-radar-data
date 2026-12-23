@@ -1,0 +1,63 @@
+{
+  "id": "gh:mindcraft-bots/mindcraft",
+  "kind": "repo",
+  "url": "https://github.com/mindcraft-bots/mindcraft",
+  "title": "mindcraft",
+  "why": "Runs LLM-driven agents inside Minecraft through Mineflayer, and each agent's profile picks its model and prompts.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mindcraft-bots/mindcraft",
+    "sha": "a678dd2a9a63a701b5b6de41af6f2fc021310947",
+    "file_url": "https://cdn.jsdelivr.net/gh/mindcraft-bots/mindcraft@a678dd2a9a63a701b5b6de41af6f2fc021310947/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 6114,
+    "size_mb": 51,
+    "created_at": "2023-08-16T06:39:59Z",
+    "last_commit_at": "2026-12-14T21:57:29Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-12-14T22:15:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

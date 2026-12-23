@@ -1,0 +1,58 @@
+{
+  "id": "gh:google/startup-os",
+  "kind": "repo",
+  "url": "https://github.com/google/startup-os",
+  "title": "startup-os",
+  "why": "Bazel examples that pass Protocol Buffers and gRPC services between Java and Typescript, with a multi-language formatter and CI.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "data/serialization",
+      "dev-tools/build"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/startup-os",
+    "sha": "5f30a62ceae1a6f00b08e973d0e882a980925cdf",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/startup-os@5f30a62ceae1a6f00b08e973d0e882a980925cdf/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 693,
+    "size_mb": 4,
+    "created_at": "2018-02-23T09:48:29Z",
+    "last_commit_at": "2019-06-24T14:18:36Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "http-client",
   "why": "Abstractions only, so PHP code can type-hint one HTTP client contract and swap implementations later.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

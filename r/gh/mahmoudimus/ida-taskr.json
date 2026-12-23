@@ -6,10 +6,12 @@
   "why": "Runs long IDA analysis jobs such as signature generation in worker threads or processes, so the disassembler session stays responsive.",
   "keys": {
     "races": [
-      "cyber/reversing"
+      "cyber/reversing",
+      "systems/concurrency"
     ],
     "lanes": [
-      "cyber/reversing"
+      "cyber/reversing",
+      "systems/concurrency"
     ],
     "capabilities": [
       "cyber/reversing/disassemblers"
@@ -60,5 +62,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "d399f4a24cb8dccf4edafb7ec3171b7aa96aeb52",
+    "v": 4
+  },
   "pinned_at": "2026-07-19T01:00:39Z"
 }

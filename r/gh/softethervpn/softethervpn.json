@@ -1,0 +1,61 @@
+{
+  "id": "gh:softethervpn/softethervpn",
+  "kind": "repo",
+  "url": "https://github.com/SoftEtherVPN/SoftEtherVPN",
+  "title": "SoftEtherVPN",
+  "why": "Multi-protocol VPN server that runs SSL-VPN, WireGuard, OpenVPN, IPsec and L2TP side by side, with a JSON-RPC API for admin.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SoftEtherVPN/SoftEtherVPN",
+    "sha": "b930bfa4cde79b63e582694a89aa0f33d0e2c2a4",
+    "file_url": "https://cdn.jsdelivr.net/gh/SoftEtherVPN/SoftEtherVPN@b930bfa4cde79b63e582694a89aa0f33d0e2c2a4/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 13906,
+    "size_mb": 553,
+    "created_at": "2014-01-02T12:40:57Z",
+    "last_commit_at": "2026-12-09T17:53:34Z",
+    "releases": 31,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "5.2.5192",
+      "at": "2026-11-23T20:11:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

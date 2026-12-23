@@ -1,0 +1,61 @@
+{
+  "id": "gh:mandiant/gocrack",
+  "kind": "repo",
+  "url": "https://github.com/mandiant/gocrack",
+  "title": "gocrack",
+  "why": "Go API that creates and manages password cracking tasks on hashcat 6.X, one interface across supported cracking engines.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mandiant/gocrack",
+    "sha": "038867245068b3ee32602c3b0a8475e384f4a626",
+    "file_url": "https://cdn.jsdelivr.net/gh/mandiant/gocrack@038867245068b3ee32602c3b0a8475e384f4a626/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1290,
+    "size_mb": 2,
+    "created_at": "2017-10-23T14:43:59Z",
+    "last_commit_at": "2023-12-12T06:52:51Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2017-10-30T14:02:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

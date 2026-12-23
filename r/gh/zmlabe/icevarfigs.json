@@ -6,10 +6,12 @@
   "why": "Python scripts that plot ERA5, PIOMAS and AMSR2 sea ice and reanalysis data into figures, runnable in a Docker image.",
   "keys": {
     "races": [
-      "environment/earth-data"
+      "environment/earth-data",
+      "data/visualization"
     ],
     "lanes": [
-      "environment/earth-data"
+      "environment/earth-data",
+      "data/visualization"
     ],
     "capabilities": []
   },
@@ -54,5 +56,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "1690730100ceddd016e55924196077b4c13c10b7",
+    "v": 4
+  },
   "pinned_at": "2022-12-20T13:23:12Z"
 }

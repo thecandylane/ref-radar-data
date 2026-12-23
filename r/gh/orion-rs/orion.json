@@ -5,8 +5,12 @@
   "title": "orion",
   "why": "Lets Rust code seal and open data with aead, plus digest, kdf, hpke and signer modules that wipe keys with zeroize.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "41cdca7546b5fe3f2623ae8226e8d6b7316df2e9",
+    "v": 4
+  }
 }

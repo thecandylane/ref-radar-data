@@ -8,8 +8,12 @@
   "title": "deque",
   "why": "Chase-Lev work stealing deque in Rust where the worker pushes and pops while stealers steal in parallel from the other end.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

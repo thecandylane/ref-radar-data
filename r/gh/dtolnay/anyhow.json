@@ -1,0 +1,61 @@
+{
+  "id": "gh:dtolnay/anyhow",
+  "kind": "repo",
+  "url": "https://github.com/dtolnay/anyhow",
+  "title": "anyhow",
+  "why": "Gives application code one error type to return from any fallible function, with context attached through Context and backtraces on Rust 1.65 or newer.",
+  "keys": {
+    "races": [
+      "languages/error-handling"
+    ],
+    "lanes": [
+      "languages/error-handling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dtolnay/anyhow",
+    "sha": "87c8571326d60b90391d0555c9675b5ac6f044b1",
+    "file_url": "https://cdn.jsdelivr.net/gh/dtolnay/anyhow@87c8571326d60b90391d0555c9675b5ac6f044b1/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 6720,
+    "size_mb": 1,
+    "created_at": "2019-10-05T03:04:29Z",
+    "last_commit_at": "2026-11-03T08:23:00Z",
+    "releases": 105,
+    "tags": 105,
+    "archived": false,
+    "release": {
+      "tag": "1.0.104",
+      "at": "2026-07-18T21:00:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

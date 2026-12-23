@@ -6,10 +6,12 @@
   "why": "Scores Markdown lines against rule files using model providers, keeping a per-rule cache of matches between runs.",
   "keys": {
     "races": [
-      "llm-infra/evals"
+      "llm-infra/evals",
+      "dev-tools/markdown"
     ],
     "lanes": [
-      "llm-infra/evals"
+      "llm-infra/evals",
+      "dev-tools/markdown"
     ],
     "capabilities": []
   },
@@ -58,5 +60,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "a0cdba4a14950cc943b387dfd30e7d3e308af683",
+    "v": 4
+  },
   "pinned_at": "2026-10-29T20:50:18Z"
 }

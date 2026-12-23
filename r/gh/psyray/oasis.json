@@ -1,0 +1,61 @@
+{
+  "id": "gh:psyray/oasis",
+  "kind": "repo",
+  "url": "https://github.com/psyray/oasis",
+  "title": "psyray/oasis",
+  "why": "Scans code with local Ollama or vLLM models and checks each finding against its call chain before it reaches the report.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/psyray/oasis",
+    "sha": "ed3afbb3eceae1176e159406ec71cf03aebc1689",
+    "file_url": "https://cdn.jsdelivr.net/gh/psyray/oasis@ed3afbb3eceae1176e159406ec71cf03aebc1689/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 570,
+    "size_mb": 3,
+    "created_at": "2025-01-27T20:55:31Z",
+    "last_commit_at": "2026-09-09T11:03:17Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.0",
+      "at": "2026-09-09T11:03:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

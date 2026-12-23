@@ -1,0 +1,58 @@
+{
+  "id": "gh:ccob/beaconeye",
+  "kind": "repo",
+  "url": "https://github.com/CCob/BeaconEye",
+  "title": "BeaconEye",
+  "why": "Scans running processes and offline MiniDump files for CobaltStrike beacons, then decodes the operator output from HTTP beacons.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/debuggers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CCob/BeaconEye",
+    "sha": "ab2622d505d5773bcf69dcee9b2ae1d7d461ae5e",
+    "file_url": "https://cdn.jsdelivr.net/gh/CCob/BeaconEye@ab2622d505d5773bcf69dcee9b2ae1d7d461ae5e/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "none",
+    "stars": 965,
+    "size_mb": 0,
+    "created_at": "2021-08-08T10:48:26Z",
+    "last_commit_at": "2024-09-04T17:13:12Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

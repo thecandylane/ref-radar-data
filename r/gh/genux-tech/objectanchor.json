@@ -1,0 +1,71 @@
+{
+  "id": "gh:genux-tech/objectanchor",
+  "kind": "repo",
+  "url": "https://github.com/GenuX-Tech/ObjectAnchor",
+  "title": "ObjectAnchor",
+  "why": "Renders video with objects anchored to reference images, using a transformer with camera-pose encoding and LoRA adapters.",
+  "keys": {
+    "races": [
+      "media/video",
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "media/video",
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GenuX-Tech/ObjectAnchor",
+    "sha": "da6ad6211fc80daee09d4ac960af8ad813cb8eed",
+    "file_url": "https://raw.githubusercontent.com/GenuX-Tech/ObjectAnchor/da6ad6211fc80daee09d4ac960af8ad813cb8eed/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 13,
+    "size_mb": 9,
+    "created_at": "2026-12-09T15:49:19Z",
+    "last_commit_at": "2026-12-10T05:18:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.14777",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

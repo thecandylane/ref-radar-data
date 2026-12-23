@@ -1,0 +1,63 @@
+{
+  "id": "gh:mekhala/cached-context-energy",
+  "kind": "repo",
+  "url": "https://github.com/MEKHALA/cached-context-energy",
+  "title": "cached-context-energy",
+  "why": "Measures GPU energy for long-prompt runs with cached context, sampling power through NVML and the Mac sampler.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MEKHALA/cached-context-energy",
+    "sha": "0aa02ca81cd8d4b4d841cb80fed518b6a69785eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/MEKHALA/cached-context-energy@0aa02ca81cd8d4b4d841cb80fed518b6a69785eb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 3,
+    "created_at": "2026-12-13T03:53:49Z",
+    "last_commit_at": "2026-12-13T04:02:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.20495",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

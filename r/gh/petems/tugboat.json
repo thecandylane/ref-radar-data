@@ -8,8 +8,12 @@
   "title": "tugboat",
   "why": "Manages DigitalOcean droplets from the terminal, covering create, restart, resize and ssh, with fuzzy name matching so a fragment of a droplet name is enough.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "db1785c75f894022eb2ca3a7381f1d19cba4612f",
+    "v": 4
+  },
   "pinned_at": "2018-03-11T19:09:03Z"
 }

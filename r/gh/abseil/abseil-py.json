@@ -1,7 +1,4 @@
 {
-  "archive": {
-    "swh": "swh:1:rev:f5bf3f943fe163ab0137bbef9491c9292f6b459c"
-  },
   "id": "gh:abseil/abseil-py",
   "kind": "repo",
   "url": "https://github.com/abseil/abseil-py",
@@ -9,9 +6,13 @@
   "why": "Defines Python program flags with validators and help output, plus flagsaver and xml_reporter helpers for tests.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
+      "dev-tools/logging",
       "dev-tools/testing"
     ],
     "lanes": [
+      "dev-tools/configuration",
+      "dev-tools/logging",
       "dev-tools/testing"
     ],
     "capabilities": []
@@ -25,8 +26,8 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/abseil/abseil-py",
-    "sha": "f5bf3f943fe163ab0137bbef9491c9292f6b459c",
-    "file_url": "https://cdn.jsdelivr.net/gh/abseil/abseil-py@f5bf3f943fe163ab0137bbef9491c9292f6b459c/{path}"
+    "sha": "9add56d0d103b9fe9115155fe842469da60d9a0d",
+    "file_url": "https://cdn.jsdelivr.net/gh/abseil/abseil-py@9add56d0d103b9fe9115155fe842469da60d9a0d/{path}"
   },
   "facts": {
     "lang": "Python",
@@ -57,10 +58,15 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "9add56d0d103b9fe9115155fe842469da60d9a0d",
+    "v": 4
+  },
   "pins_before": [
+    "f5bf3f943fe163ab0137bbef9491c9292f6b459c",
     "6f85cd195df5269ab11da3c966435ae25af769a0",
     "fcf374235a170c021b84c682b76f6c4d21d7a671",
     "8064bfdfcb95e1363efe67a8b738e43eead34452"
   ],
-  "pinned_at": "2026-12-08T13:23:43Z"
+  "pinned_at": "2026-12-21T20:56:40Z"
 }

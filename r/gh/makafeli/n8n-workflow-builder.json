@@ -1,0 +1,65 @@
+{
+  "id": "gh:makafeli/n8n-workflow-builder",
+  "kind": "repo",
+  "url": "https://github.com/makafeli/n8n-workflow-builder",
+  "title": "n8n-workflow-builder",
+  "why": "Lets an assistant list, create, run and delete n8n workflows over MCP using N8N_HOST and N8N_API_KEY settings.",
+  "keys": {
+    "races": [
+      "business-apps/low-code",
+      "agents/tools"
+    ],
+    "lanes": [
+      "business-apps/low-code",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/makafeli/n8n-workflow-builder",
+    "sha": "411c0a75f512898572c3de80f86d5b5c3939f041",
+    "file_url": "https://cdn.jsdelivr.net/gh/makafeli/n8n-workflow-builder@411c0a75f512898572c3de80f86d5b5c3939f041/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 550,
+    "size_mb": 1,
+    "created_at": "2025-01-14T21:43:54Z",
+    "last_commit_at": "2026-03-19T11:11:51Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.1",
+      "at": "2025-07-25T14:35:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

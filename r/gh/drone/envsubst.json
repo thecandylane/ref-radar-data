@@ -5,11 +5,15 @@
   "id": "gh:drone/envsubst",
   "kind": "repo",
   "url": "https://github.com/drone/envsubst",
-  "title": "envsubst",
+  "title": "drone/envsubst",
   "why": "Expands ${var} references in a Go string with bash-style case changes, offsets and pattern replacement, but skips the ${var+default} forms.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,14 @@
   "title": "async-lru",
   "why": "Wraps async functions in an LRU cache with TTL variants, cache info and invalidation for asyncio code.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "data/caching",
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

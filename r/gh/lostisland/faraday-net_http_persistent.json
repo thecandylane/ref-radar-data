@@ -8,8 +8,12 @@
   "title": "faraday-net_http_persistent",
   "why": "Lets a Faraday client use Net::HTTP::Persistent as its adapter, tuned with pool_size and an idle_timeout block.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

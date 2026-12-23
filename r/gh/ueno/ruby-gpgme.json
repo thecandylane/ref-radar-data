@@ -5,8 +5,12 @@
   "title": "ruby-gpgme",
   "why": "Wraps the gpgme library in a native extension so Ruby code can open contexts and wait on their operations.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "d8fa7e5f24fb8af00251f7389c3bacf37b218ab5",
+    "v": 4
+  },
   "pinned_at": "2026-12-09T17:23:33Z"
 }

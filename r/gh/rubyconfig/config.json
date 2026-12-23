@@ -8,8 +8,12 @@
   "title": "rubyconfig/config",
   "why": "Layers per-environment YAML settings in Ruby apps, with ERB evaluated at load and local developer files ignored on commit.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "31d6a49339ddf0d36f4a5cacf1a27430d2258766",
+    "v": 4
+  },
   "pinned_at": "2026-07-28T17:41:31Z"
 }

@@ -1,0 +1,56 @@
+{
+  "id": "gh:traceless/alist-encrypt",
+  "kind": "repo",
+  "url": "https://github.com/traceless/alist-encrypt",
+  "title": "alist-encrypt",
+  "why": "Sits in front of AList over WebDAV and decrypts or encrypts files on the fly, with AES-CTR, ChaCha20 and RC4 options.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/traceless/alist-encrypt",
+    "sha": "b89d2880cbb743cadef9dce8a9418d440f101ff3",
+    "file_url": "https://cdn.jsdelivr.net/gh/traceless/alist-encrypt@b89d2880cbb743cadef9dce8a9418d440f101ff3/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1509,
+    "size_mb": 22,
+    "created_at": "2023-03-18T13:21:34Z",
+    "last_commit_at": "2026-12-19T02:07:12Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

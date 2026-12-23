@@ -9,10 +9,12 @@
   "why": "Runs Google Java Format as a workflow step, then commits the fixes or fails the build when a Java file is off style.",
   "keys": {
     "races": [
-      "infra/ci-cd"
+      "infra/ci-cd",
+      "dev-tools/linting"
     ],
     "lanes": [
-      "infra/ci-cd"
+      "infra/ci-cd",
+      "dev-tools/linting"
     ],
     "capabilities": []
   },

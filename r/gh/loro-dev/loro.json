@@ -6,9 +6,11 @@
   "why": "Keeps JSON documents in sync across peers with CRDTs, merging edits automatically and offering time travel through history.",
   "keys": {
     "races": [
+      "web/state-management",
       "data/databases"
     ],
     "lanes": [
+      "web/state-management",
       "data/databases"
     ],
     "capabilities": []
@@ -56,15 +58,27 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 15,
+    "star_delta_7d": 10,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "ed1fbc0f7a494b587821c23e60501dd8d207019d",
+    "v": 4
+  },
   "pins_before": [
     "04bf58b2223868598c2fb90d92d8663326e298ec",
     "a0582385c755f10145ac7eec8941f1b2e2c43361"
   ],
-  "pinned_at": "2026-12-18T08:02:02Z"
+  "pinned_at": "2026-12-18T08:02:02Z",
+  "papers": [
+    {
+      "id": "arxiv:2305.00583",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
 }

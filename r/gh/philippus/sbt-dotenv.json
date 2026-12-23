@@ -8,8 +8,12 @@
   "title": "sbt-dotenv",
   "why": "Loads a .env file into the sbt build environment and expands variables inside it before tasks run.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "463f9f72959b45c75b5112926793b9437580fe80",
+    "v": 4
+  },
   "pinned_at": "2026-11-19T07:36:03Z"
 }

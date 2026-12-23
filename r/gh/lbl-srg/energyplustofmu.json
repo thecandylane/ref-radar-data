@@ -1,0 +1,57 @@
+{
+  "id": "gh:lbl-srg/energyplustofmu",
+  "kind": "repo",
+  "url": "https://github.com/lbl-srg/EnergyPlusToFMU",
+  "title": "EnergyPlusToFMU",
+  "why": "Exports EnergyPlus building models as Functional Mock-up Units for co-simulation with FMI 1.0 and 2.0 tools.",
+  "keys": {
+    "races": [
+      "energy/building-energy"
+    ],
+    "lanes": [
+      "energy/building-energy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lbl-srg/EnergyPlusToFMU",
+    "sha": "6b3f951ea9a076e8ebc16619c3929449251e3663",
+    "file_url": "https://cdn.jsdelivr.net/gh/lbl-srg/EnergyPlusToFMU@6b3f951ea9a076e8ebc16619c3929449251e3663/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 48,
+    "size_mb": 9,
+    "created_at": "2016-04-13T17:50:02Z",
+    "last_commit_at": "2021-05-25T13:28:58Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.0",
+      "at": "2021-01-23T10:12:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:ecosyste-ms/repos",
+  "kind": "repo",
+  "url": "https://github.com/ecosyste-ms/repos",
+  "title": "repos",
+  "why": "Open REST API serving repository metadata across software ecosystems, with a documented rate limit of 5000 requests per hour.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "data/datasets",
+      "cyber/supply-chain"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ecosyste-ms/repos",
+    "sha": "6882e528ed845e9e21ffb9c244e62c5006741572",
+    "file_url": "https://cdn.jsdelivr.net/gh/ecosyste-ms/repos@6882e528ed845e9e21ffb9c244e62c5006741572/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "AGPL-3.0",
+    "stars": 73,
+    "size_mb": 6,
+    "created_at": "2022-05-24T14:55:25Z",
+    "last_commit_at": "2026-11-18T09:39:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

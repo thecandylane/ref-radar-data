@@ -1,0 +1,63 @@
+{
+  "id": "gh:zeropointdynamics/zelos",
+  "kind": "repo",
+  "url": "https://github.com/zeropointdynamics/zelos",
+  "title": "zelos",
+  "why": "Emulates binaries in Python and runs triggers that flag malicious behavior, such as domain contacts or file encryption, during the run.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zeropointdynamics/zelos",
+    "sha": "506554d20656c0d4c64c4d326baec179eede211a",
+    "file_url": "https://cdn.jsdelivr.net/gh/zeropointdynamics/zelos@506554d20656c0d4c64c4d326baec179eede211a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 419,
+    "size_mb": 24,
+    "created_at": "2020-03-02T17:22:51Z",
+    "last_commit_at": "2022-03-17T22:00:25Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2020-08-05T15:31:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

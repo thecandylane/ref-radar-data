@@ -8,8 +8,12 @@
   "title": "librelp",
   "why": "Delivers syslog messages over TCP with TLS and a reliable acknowledged protocol, as a C library for apps that send logs to a remote collector.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [

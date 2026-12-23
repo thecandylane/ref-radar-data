@@ -8,8 +8,12 @@
   "title": "rust-openssl",
   "why": "Safe Rust wrappers over the OpenSSL C library, covering AES, ciphers, certificates, CMS and key derivation.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

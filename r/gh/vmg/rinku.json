@@ -5,8 +5,14 @@
   "title": "rinku",
   "why": "Ruby C extension that finds URLs and email addresses in plain text or HTML and turns them into links, skipping tags already linked.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/html-parsing",
+      "web/url-parsing"
+    ],
+    "lanes": [
+      "web/html-parsing",
+      "web/url-parsing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "0e0a80bad9c270d07f4a306f9dd15ec57d28fe70",
+    "v": 4
+  },
   "pinned_at": "2019-04-23T00:28:11Z"
 }

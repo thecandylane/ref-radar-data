@@ -1,0 +1,63 @@
+{
+  "id": "gh:exoframejs/exoframe",
+  "kind": "repo",
+  "url": "https://github.com/exoframejs/exoframe",
+  "title": "exoframe",
+  "why": "Ship a project to your own server over SSH: the CLI builds the image, starts the container and generates Traefik routes.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/exoframejs/exoframe",
+    "sha": "637ac250911df82bd0646ad60ef285d6c1e3cc3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/exoframejs/exoframe@637ac250911df82bd0646ad60ef285d6c1e3cc3d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 1153,
+    "size_mb": 7,
+    "created_at": "2016-08-30T11:56:04Z",
+    "last_commit_at": "2026-12-04T12:36:46Z",
+    "releases": 57,
+    "tags": 84,
+    "archived": false,
+    "release": {
+      "tag": "8.1.1",
+      "at": "2026-12-04T12:41:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

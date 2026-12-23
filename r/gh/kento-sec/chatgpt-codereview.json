@@ -1,0 +1,61 @@
+{
+  "id": "gh:kento-sec/chatgpt-codereview",
+  "kind": "repo",
+  "url": "https://github.com/Kento-Sec/chatGPT-CodeReview",
+  "title": "chatGPT-CodeReview",
+  "why": "Sends a folder of code to chatGPT for review, with the apikey kept in config.json under the user's config directory.",
+  "keys": {
+    "races": [
+      "dev-tools/code-review",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "dev-tools/code-review",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "dev-tools/code-review/ai-code-review"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Kento-Sec/chatGPT-CodeReview",
+    "sha": "5b377b2517b1ef3c0c97fb187d36e1ee5d00976f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Kento-Sec/chatGPT-CodeReview@5b377b2517b1ef3c0c97fb187d36e1ee5d00976f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 347,
+    "size_mb": 0,
+    "created_at": "2023-03-27T14:19:52Z",
+    "last_commit_at": "2023-06-01T00:57:37Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.1",
+      "at": "2023-03-27T14:44:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

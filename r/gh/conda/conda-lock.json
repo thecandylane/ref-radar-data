@@ -8,8 +8,12 @@
   "title": "conda-lock",
   "why": "Resolves conda environments for each target platform into a lockfile with content hashes, so the same install can be rebuilt later.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [

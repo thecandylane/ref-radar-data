@@ -5,11 +5,15 @@
   "id": "gh:cockroachdb/errors",
   "kind": "repo",
   "url": "https://github.com/cockroachdb/errors",
-  "title": "errors",
+  "title": "cockroachdb/errors",
   "why": "Go error package that attaches hints, redactable details and assertion failures to errors, and builds Sentry reports from them.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/error-handling"
+    ],
+    "lanes": [
+      "languages/error-handling"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,64 @@
+{
+  "id": "gh:lymvista/deskdive",
+  "kind": "repo",
+  "url": "https://github.com/lymvista/DeskDive",
+  "title": "DeskDive",
+  "why": "Gives an agent screenshots plus pointer, click and key control over the desktop on Wayland, X11 and macOS, served over MCP.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lymvista/DeskDive",
+    "sha": "2fbecbb10422d497c9d5ae5f5815acf7d56155dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/lymvista/DeskDive@2fbecbb10422d497c9d5ae5f5815acf7d56155dc/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 264,
+    "size_mb": 5,
+    "created_at": "2026-12-15T09:45:49Z",
+    "last_commit_at": "2026-12-16T06:09:57Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-12-16T06:15:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

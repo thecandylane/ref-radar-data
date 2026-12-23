@@ -1,0 +1,57 @@
+{
+  "id": "gh:tomnomnom/meg",
+  "kind": "repo",
+  "url": "https://github.com/tomnomnom/meg",
+  "title": "meg",
+  "why": "Requests each path on every host in turn with a per-host delay, so many hosts get results quickly without being flooded.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.mkd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tomnomnom/meg",
+    "sha": "5cc1d344ce2c29f8c88f183dd70072a17f3d759a",
+    "file_url": "https://cdn.jsdelivr.net/gh/tomnomnom/meg@5cc1d344ce2c29f8c88f183dd70072a17f3d759a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1717,
+    "size_mb": 0,
+    "created_at": "2016-12-01T20:30:57Z",
+    "last_commit_at": "2022-06-11T23:02:03Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2022-06-11T23:01:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:clawkwork/clawk",
+  "kind": "repo",
+  "url": "https://github.com/clawkwork/clawk",
+  "title": "clawk",
+  "why": "Runs Claude Code or Codex inside a disposable Linux VM with an allow-listed network, so the agent cannot reach your files.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/clawkwork/clawk",
+    "sha": "a67d04f102152a67df4228d52da9812aa82ffe50",
+    "file_url": "https://cdn.jsdelivr.net/gh/clawkwork/clawk@a67d04f102152a67df4228d52da9812aa82ffe50/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1061,
+    "size_mb": 2,
+    "created_at": "2026-07-06T21:30:38Z",
+    "last_commit_at": "2026-08-13T20:16:57Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2026-08-13T21:18:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

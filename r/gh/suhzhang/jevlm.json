@@ -1,0 +1,67 @@
+{
+  "id": "gh:suhzhang/jevlm",
+  "kind": "repo",
+  "url": "https://github.com/SuhZhang/JeVLM",
+  "title": "JeVLM",
+  "why": "Runs VLM question answering over image frames on vLLM, with a pilot scheduler tracking answer state across generations.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SuhZhang/JeVLM",
+    "sha": "db522dafc05b76896f22eeb02146f6a15085b3b2",
+    "file_url": "https://cdn.jsdelivr.net/gh/SuhZhang/JeVLM@db522dafc05b76896f22eeb02146f6a15085b3b2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 22,
+    "size_mb": 12,
+    "created_at": "2026-12-02T08:17:47Z",
+    "last_commit_at": "2026-12-03T05:33:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.04177",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

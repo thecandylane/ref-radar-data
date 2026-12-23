@@ -1,0 +1,63 @@
+{
+  "id": "gh:bitbank2/jpegdec",
+  "kind": "repo",
+  "url": "https://github.com/bitbank2/JPEGDEC",
+  "title": "JPEGDEC",
+  "why": "Decode JPEG files from RAM or flash straight into a framebuffer, with crop areas and dithering for small LCD and e-paper displays.",
+  "keys": {
+    "races": [
+      "media/image-processing",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "media/image-processing",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bitbank2/JPEGDEC",
+    "sha": "ff585f2fd2bdc2c5776a368aaae818071e1b60a5",
+    "file_url": "https://cdn.jsdelivr.net/gh/bitbank2/JPEGDEC@ff585f2fd2bdc2c5776a368aaae818071e1b60a5/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 650,
+    "size_mb": 5,
+    "created_at": "2020-08-02T20:10:26Z",
+    "last_commit_at": "2026-11-14T00:24:41Z",
+    "releases": 31,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "1.8.5",
+      "at": "2026-10-25T20:43:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

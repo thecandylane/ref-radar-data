@@ -1,0 +1,63 @@
+{
+  "id": "gh:wapc/wapc-guest-tinygo",
+  "kind": "repo",
+  "url": "https://github.com/wapc/wapc-guest-tinygo",
+  "title": "wapc-guest-tinygo",
+  "why": "Lets a TinyGo wasm module expose functions to a waPC host and call host procedures back, synchronously and bi-directionally.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "web/rpc-frameworks"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "web/rpc-frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wapc/wapc-guest-tinygo",
+    "sha": "4e94840ba88c9ea7bd1825636298ebcaf63a3432",
+    "file_url": "https://cdn.jsdelivr.net/gh/wapc/wapc-guest-tinygo@4e94840ba88c9ea7bd1825636298ebcaf63a3432/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 22,
+    "size_mb": 0,
+    "created_at": "2020-03-03T15:16:49Z",
+    "last_commit_at": "2025-06-23T11:14:42Z",
+    "releases": 4,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.3",
+      "at": "2022-09-01T00:28:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

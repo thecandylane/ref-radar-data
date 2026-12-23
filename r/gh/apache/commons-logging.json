@@ -8,8 +8,12 @@
   "title": "commons-logging",
   "why": "Lets Java libraries log through one Log interface, picking the backend at runtime among the JDK logger, Log4j and a no-op logger.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [

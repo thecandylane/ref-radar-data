@@ -6,9 +6,11 @@
   "why": "Caches REST API GET responses in Redis between load balancers and workers, with Bloom-Response headers setting TTL and buckets.",
   "keys": {
     "races": [
+      "data/caching",
       "infra/networking"
     ],
     "lanes": [
+      "data/caching",
       "infra/networking"
     ],
     "capabilities": []
@@ -58,5 +60,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "2170f585676c89101946c8afff757e45c5dce152",
+    "v": 4
+  },
   "pinned_at": "2026-05-25T16:11:25Z"
 }

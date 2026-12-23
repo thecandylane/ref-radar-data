@@ -1,0 +1,63 @@
+{
+  "id": "gh:gitroomhq/postiz-agent",
+  "kind": "repo",
+  "url": "https://github.com/gitroomhq/postiz-agent",
+  "title": "postiz-agent",
+  "why": "Command-line client for Postiz that creates, lists and deletes posts, uploads media and signs in with a device code.",
+  "keys": {
+    "races": [
+      "marketing/social-media",
+      "agents/skills"
+    ],
+    "lanes": [
+      "marketing/social-media",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gitroomhq/postiz-agent",
+    "sha": "1a6b7c2525dfb1c8e662c87d4aaeb1d63f0d6e82",
+    "file_url": "https://cdn.jsdelivr.net/gh/gitroomhq/postiz-agent@1a6b7c2525dfb1c8e662c87d4aaeb1d63f0d6e82/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 625,
+    "size_mb": 0,
+    "created_at": "2026-02-14T05:12:01Z",
+    "last_commit_at": "2026-12-18T08:17:16Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.35",
+      "at": "2026-12-18T08:17:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

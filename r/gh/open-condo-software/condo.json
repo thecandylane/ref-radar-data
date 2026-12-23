@@ -1,0 +1,69 @@
+{
+  "id": "gh:open-condo-software/condo",
+  "kind": "repo",
+  "url": "https://github.com/open-condo-software/condo",
+  "title": "condo",
+  "why": "Condo management app handling billing receipts, recurring card payments and resident ticket reports, with AI flows for answers.",
+  "keys": {
+    "races": [
+      "real-estate/property-management",
+      "finance/billing",
+      "support/helpdesk"
+    ],
+    "lanes": [
+      "real-estate/property-management",
+      "finance/billing",
+      "support/helpdesk"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-condo-software/condo",
+    "sha": "b82a52edfef100ba3fd7fc81e8877f10431e2f18",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-condo-software/condo@b82a52edfef100ba3fd7fc81e8877f10431e2f18/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 436,
+    "size_mb": 281,
+    "created_at": "2021-02-09T19:31:06Z",
+    "last_commit_at": "2026-11-19T06:23:01Z",
+    "releases": 1000,
+    "tags": 1150,
+    "archived": false,
+    "release": {
+      "tag": "@open-condo/apollo@2.1.42",
+      "at": "2026-11-19T09:49:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

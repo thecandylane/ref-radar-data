@@ -1,0 +1,65 @@
+{
+  "id": "gh:ferretdb/ferretdb",
+  "kind": "repo",
+  "url": "https://github.com/FerretDB/FerretDB",
+  "title": "FerretDB",
+  "why": "Speaks the MongoDB wire protocol and stores documents in PostgreSQL through the DocumentDB extension, so Mongo drivers need no changes.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FerretDB/FerretDB",
+    "sha": "799235dab9e350655e72e65a0b24d849f7d68143",
+    "file_url": "https://cdn.jsdelivr.net/gh/FerretDB/FerretDB@799235dab9e350655e72e65a0b24d849f7d68143/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 11122,
+    "size_mb": 14,
+    "created_at": "2021-10-30T08:06:36Z",
+    "last_commit_at": "2026-02-07T11:20:54Z",
+    "releases": 71,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.0",
+      "at": "2025-11-10T17:47:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

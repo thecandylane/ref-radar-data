@@ -1,0 +1,65 @@
+{
+  "id": "gh:jaeles-project/jaeles",
+  "kind": "repo",
+  "url": "https://github.com/jaeles-project/jaeles",
+  "title": "jaeles",
+  "why": "Scans web applications against signatures you write in Go, across a URL list, and writes an HTML report.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jaeles-project/jaeles",
+    "sha": "d40305ffe42a831b2b144e48d0428de4def4270a",
+    "file_url": "https://cdn.jsdelivr.net/gh/jaeles-project/jaeles@d40305ffe42a831b2b144e48d0428de4def4270a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2386,
+    "size_mb": 1,
+    "created_at": "2019-11-15T04:57:24Z",
+    "last_commit_at": "2026-06-20T12:53:41Z",
+    "releases": 19,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "beta-v0.17.1",
+      "at": "2023-07-08T08:31:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

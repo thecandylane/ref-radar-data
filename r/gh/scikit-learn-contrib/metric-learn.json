@@ -1,0 +1,67 @@
+{
+  "id": "gh:scikit-learn-contrib/metric-learn",
+  "kind": "repo",
+  "url": "https://github.com/scikit-learn-contrib/metric-learn",
+  "title": "metric-learn",
+  "why": "Implements LMNN, NCA and several other metric learning algorithms behind the scikit-learn API, so pipelines and model selection work.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/statistics"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scikit-learn-contrib/metric-learn",
+    "sha": "8eb775ea82c41829bc583629ca3fab0fd8f204fc",
+    "file_url": "https://cdn.jsdelivr.net/gh/scikit-learn-contrib/metric-learn@8eb775ea82c41829bc583629ca3fab0fd8f204fc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1428,
+    "size_mb": 12,
+    "created_at": "2013-11-02T08:29:47Z",
+    "last_commit_at": "2026-03-19T21:11:11Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.0",
+      "at": "2023-09-29T00:16:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1908.04710",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

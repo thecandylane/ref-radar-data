@@ -5,8 +5,14 @@
   "title": "pyantv",
   "why": "Wraps AntV G2 charts for Python, taking pandas DataFrame or numpy ndarray input directly and rendering to HTML or Jupyter.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/plotting",
+      "data/visualization"
+    ],
+    "lanes": [
+      "data/plotting",
+      "data/visualization"
+    ],
     "capabilities": []
   },
   "read": [
@@ -49,5 +55,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "e8be82cebde2d204e06b576354ed38e7c709fed0",
+    "v": 4
+  }
 }

@@ -8,8 +8,12 @@
   "title": "serilog-sinks-file-header",
   "why": "Writes a header into each log file as Serilog opens it, so every file starts with the same context lines.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [

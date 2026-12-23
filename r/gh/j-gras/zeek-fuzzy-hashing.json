@@ -9,10 +9,12 @@
   "why": "Adds ssdeep and TLSH fuzzy hashing to Zeek as file analyzers, so each file it sees gets a similarity hash.",
   "keys": {
     "races": [
-      "netsec/ids"
+      "netsec/ids",
+      "data/hashing"
     ],
     "lanes": [
-      "netsec/ids"
+      "netsec/ids",
+      "data/hashing"
     ],
     "capabilities": []
   },
@@ -54,5 +56,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "361b130277db044cde3374e048f6e8cc88ebf661",
+    "v": 4
+  },
   "pinned_at": "2025-06-10T13:22:44Z"
 }

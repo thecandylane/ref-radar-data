@@ -8,8 +8,12 @@
   "title": "zotero-storage-scanner",
   "why": "Scans Zotero storage to drop broken and duplicate attachment links, tagging suspect items as it runs; archived since it was superseded.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "411b4dec3f786e0c11590480eef4c4af2f849cd3",
+    "v": 4
+  },
   "pinned_at": "2024-12-06T08:20:37Z"
 }

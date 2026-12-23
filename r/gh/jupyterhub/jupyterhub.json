@@ -6,10 +6,12 @@
   "why": "Runs one Hub that spawns a notebook server per user, with authenticators and spawners you pick from a config file.",
   "keys": {
     "races": [
-      "infra/hosting"
+      "infra/hosting",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "infra/hosting"
+      "infra/hosting",
+      "dev-tools/configuration"
     ],
     "capabilities": []
   },
@@ -51,6 +53,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "1730805834fc2833bd05707e85bd71dfadc7c1bc",
+    "v": 4
+  },
   "pins_before": [
     "30c40d4f50aee2b1a878b31d77b6585f6fb959ca",
     "a8baf1bed11af907a4bcaef30b02988d1610a1d1"

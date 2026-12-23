@@ -1,0 +1,67 @@
+{
+  "id": "gh:rancher/os",
+  "kind": "repo",
+  "url": "https://github.com/rancher/os",
+  "title": "os",
+  "why": "Runs every system service, including udev and rsyslog, as a Docker container, with a system Docker starting a user Docker.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "infra/containers"
+    ],
+    "lanes": [
+      "systems/os",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rancher/os",
+    "sha": "36529b5f0e238be6fd39d00679c0c068e88f54b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/rancher/os@36529b5f0e238be6fd39d00679c0c068e88f54b0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 6440,
+    "size_mb": 33,
+    "created_at": "2015-01-05T03:37:16Z",
+    "last_commit_at": "2021-10-19T17:04:39Z",
+    "releases": 174,
+    "tags": 183,
+    "archived": true,
+    "release": {
+      "tag": "v1.5.8",
+      "at": "2021-02-05T19:21:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

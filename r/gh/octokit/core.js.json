@@ -9,9 +9,11 @@
   "why": "Octokit base client that wraps request and GraphQL calls with plugin hooks and a logger, so other Octokit packages can extend it.",
   "keys": {
     "races": [
+      "web/http-clients",
       "dev-tools/vcs"
     ],
     "lanes": [
+      "web/http-clients",
       "dev-tools/vcs"
     ],
     "capabilities": []
@@ -61,5 +63,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "6432a6fa68e89c296e927cbbb6c02f16a1040ba1",
+    "v": 4
+  },
   "pinned_at": "2026-10-04T18:39:06Z"
 }

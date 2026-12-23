@@ -8,8 +8,12 @@
   "title": "cytoolz",
   "why": "Cython port of toolz that keeps its curried functions and signature registry so the pure Python calls still work.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "61a0e4885162cf9e0a70d9c77c5b5cd2ea28a37f",
+    "v": 4
+  },
   "pinned_at": "2026-10-08T14:34:39Z"
 }

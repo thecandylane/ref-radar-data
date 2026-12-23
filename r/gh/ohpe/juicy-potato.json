@@ -1,0 +1,59 @@
+{
+  "id": "gh:ohpe/juicy-potato",
+  "kind": "repo",
+  "url": "https://github.com/ohpe/juicy-potato",
+  "title": "juicy-potato",
+  "why": "Turns a Windows service account with SeImpersonate or SeAssignPrimaryToken into SYSTEM by pointing COM servers at a listener port.",
+  "keys": {
+    "races": [
+      "exploit/privilege-escalation",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "exploit/privilege-escalation",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ohpe/juicy-potato",
+    "sha": "744d32127f9bcedd3b7e2b11bcd409b62189e112",
+    "file_url": "https://cdn.jsdelivr.net/gh/ohpe/juicy-potato@744d32127f9bcedd3b7e2b11bcd409b62189e112/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 2863,
+    "size_mb": 13,
+    "created_at": "2018-07-27T13:48:09Z",
+    "last_commit_at": "2021-03-09T20:08:38Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1",
+      "at": "2018-08-10T09:56:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

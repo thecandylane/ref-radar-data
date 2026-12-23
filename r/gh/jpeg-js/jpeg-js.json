@@ -8,8 +8,12 @@
   "title": "jpeg-js",
   "why": "Reads and writes JPEG buffers with no native code, but it blocks the CPU and runs slower, so sharp suits heavy use.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "media/image-processing"
+    ],
+    "lanes": [
+      "media/image-processing"
+    ],
     "capabilities": []
   },
   "read": [

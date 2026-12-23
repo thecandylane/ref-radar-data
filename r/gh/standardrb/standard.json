@@ -5,8 +5,12 @@
   "title": "standardrb/standard",
   "why": "Ruby linter and formatter built on RuboCop, with an unconfigurable set of rules and --fix for safe repairs.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "239ecd13861047d13b9218cf73d3e1f6fdf932ae",
+    "v": 4
+  },
   "pinned_at": "2026-12-01T23:24:47Z"
 }

@@ -1,0 +1,65 @@
+{
+  "id": "gh:noovolari/leapp",
+  "kind": "repo",
+  "url": "https://github.com/Noovolari/leapp",
+  "title": "leapp",
+  "why": "Generates short-lived AWS and Azure credentials in 1 click and keeps them encrypted in the OS vault, with a CLI for scripts.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Noovolari/leapp",
+    "sha": "663d61903ad331bdffadfcb21839d16efeb57ca6",
+    "file_url": "https://cdn.jsdelivr.net/gh/Noovolari/leapp@663d61903ad331bdffadfcb21839d16efeb57ca6/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MPL-2.0",
+    "stars": 1819,
+    "size_mb": 290,
+    "created_at": "2020-07-28T07:54:59Z",
+    "last_commit_at": "2025-09-02T12:39:47Z",
+    "releases": 96,
+    "tags": 221,
+    "archived": false,
+    "release": {
+      "tag": "v0.26.1",
+      "at": "2024-06-06T08:21:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

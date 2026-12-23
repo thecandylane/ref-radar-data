@@ -8,8 +8,12 @@
   "title": "miniz_oxide",
   "why": "Rust rewrite of miniz that runs deflate and inflate in safe Rust and exports a C API for existing miniz callers.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

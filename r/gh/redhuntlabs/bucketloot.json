@@ -1,0 +1,67 @@
+{
+  "id": "gh:redhuntlabs/bucketloot",
+  "kind": "repo",
+  "url": "https://github.com/redhuntlabs/BucketLoot",
+  "title": "BucketLoot",
+  "why": "Scans public S3-compatible buckets for exposed secrets and sensitive files, with keyword and regex search and JSON output for other tools.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "data/storage"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/redhuntlabs/BucketLoot",
+    "sha": "7062f49f6ae175f9c619519a812a8b955e545d7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/redhuntlabs/BucketLoot@7062f49f6ae175f9c619519a812a8b955e545d7c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 447,
+    "size_mb": 10,
+    "created_at": "2023-07-17T09:06:14Z",
+    "last_commit_at": "2025-12-30T06:25:52Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.0",
+      "at": "2023-11-13T14:01:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

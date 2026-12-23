@@ -5,8 +5,12 @@
   "title": "rustls-native-certs",
   "why": "Loads the platform's native certs into rustls on macOS, Windows and Unix, plus cert files found through environment paths.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

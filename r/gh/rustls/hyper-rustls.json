@@ -5,8 +5,12 @@
   "title": "hyper-rustls",
   "why": "Adds HTTPS to hyper clients in Rust, choosing root certificates from the platform verifier, native roots or webpki roots.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

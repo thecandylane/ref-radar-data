@@ -1,0 +1,59 @@
+{
+  "id": "gh:paritytech/jsonrpc",
+  "kind": "repo",
+  "url": "https://github.com/paritytech/jsonrpc",
+  "title": "jsonrpc",
+  "why": "Rust JSON-RPC 2.0 core with HTTP, IPC, WebSocket and TCP transports, and the README points new work to jsonrpsee instead.",
+  "keys": {
+    "races": [
+      "web/rpc-frameworks",
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/rpc-frameworks",
+      "web/websocket"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/paritytech/jsonrpc",
+    "sha": "dc9550b4b0d8bf409d025eba7e9b229b67af9401",
+    "file_url": "https://cdn.jsdelivr.net/gh/paritytech/jsonrpc@dc9550b4b0d8bf409d025eba7e9b229b67af9401/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 818,
+    "size_mb": 3,
+    "created_at": "2016-11-21T15:32:15Z",
+    "last_commit_at": "2023-10-26T09:07:22Z",
+    "releases": 17,
+    "tags": 157,
+    "archived": false,
+    "release": {
+      "tag": "v17.1.0",
+      "at": "2021-06-07T12:21:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "psr7",
   "why": "Builds and inspects PSR-7 requests, responses, URIs and streams in PHP without sending anything over the wire.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,6 +61,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "0bfc04682e560c6ac0f7ccb8aefb64fca9b03566",
+    "v": 4
+  },
   "pins_before": [
     "f7a0690ee8333da99ce80edb1fc50dad93ce550c",
     "6f23394b2526b93712bd77d2036243304c90beaa",

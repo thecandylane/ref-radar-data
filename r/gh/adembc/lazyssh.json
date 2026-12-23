@@ -1,0 +1,67 @@
+{
+  "id": "gh:adembc/lazyssh",
+  "kind": "repo",
+  "url": "https://github.com/Adembc/lazyssh",
+  "title": "lazyssh",
+  "why": "Browse the servers in your ~/.ssh/config from a terminal list, connect with one key, and get a backup before every config write.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "infra/networking"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Adembc/lazyssh",
+    "sha": "07cb2abb1abf65d4036a7574c2b33a1808d5614f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Adembc/lazyssh@07cb2abb1abf65d4036a7574c2b33a1808d5614f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4045,
+    "size_mb": 2,
+    "created_at": "2025-08-13T09:33:09Z",
+    "last_commit_at": "2025-10-09T20:37:29Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2025-10-08T20:36:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

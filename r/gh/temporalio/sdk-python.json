@@ -6,10 +6,12 @@
   "why": "Lets Python code define durable workflows and activities, with retry policies and a bridge to the sdk-core client.",
   "keys": {
     "races": [
-      "data/pipelines"
+      "data/pipelines",
+      "infra/job-scheduling"
     ],
     "lanes": [
-      "data/pipelines"
+      "data/pipelines",
+      "infra/job-scheduling"
     ],
     "capabilities": []
   },
@@ -53,5 +55,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "2a3e22102dd875b56111a5db6a253e2937e2284d",
+    "v": 4
+  }
 }

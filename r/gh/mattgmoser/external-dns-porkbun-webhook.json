@@ -1,0 +1,59 @@
+{
+  "id": "gh:mattgmoser/external-dns-porkbun-webhook",
+  "kind": "repo",
+  "url": "https://github.com/mattgmoser/external-dns-porkbun-webhook",
+  "title": "external-dns-porkbun-webhook",
+  "why": "Runs the external-dns webhook for Porkbun with ownership TXT records, retries, gap-based rate limiting and Prometheus metrics.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mattgmoser/external-dns-porkbun-webhook",
+    "sha": "5a0dc1de0caeff96691367f082754cc172e52207",
+    "file_url": "https://cdn.jsdelivr.net/gh/mattgmoser/external-dns-porkbun-webhook@5a0dc1de0caeff96691367f082754cc172e52207/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 7,
+    "size_mb": 0,
+    "created_at": "2026-05-01T19:06:29Z",
+    "last_commit_at": "2026-12-11T15:20:57Z",
+    "releases": 17,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "external-dns-porkbun-webhook-0.8.0",
+      "at": "2026-12-11T15:31:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

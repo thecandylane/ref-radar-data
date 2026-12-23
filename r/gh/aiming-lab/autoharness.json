@@ -1,0 +1,65 @@
+{
+  "id": "gh:aiming-lab/autoharness",
+  "kind": "repo",
+  "url": "https://github.com/aiming-lab/AutoHarness",
+  "title": "aiming-lab/AutoHarness",
+  "why": "Checks each tool call an agent makes against a YAML constitution, blocking risky commands and writing an audit log.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aiming-lab/AutoHarness",
+    "sha": "3561e468f9ca9f9bf282512e695bd32e4e90fef4",
+    "file_url": "https://cdn.jsdelivr.net/gh/aiming-lab/AutoHarness@3561e468f9ca9f9bf282512e695bd32e4e90fef4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 475,
+    "size_mb": 14,
+    "created_at": "2026-04-02T00:25:20Z",
+    "last_commit_at": "2026-04-02T20:47:19Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-04-02T00:27:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

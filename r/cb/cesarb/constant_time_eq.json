@@ -8,8 +8,12 @@
   "title": "constant_time_eq",
   "why": "Compares arrays and slices in constant time, with NEON and SSE2 code paths and a generic fallback for other targets.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

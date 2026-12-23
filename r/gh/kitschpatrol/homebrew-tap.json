@@ -5,8 +5,12 @@
   "title": "homebrew-tap",
   "why": "Homebrew tap whose scripts read cask and formula files, sync mirror versions and write markdown tables of the packages.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -46,5 +50,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "045fca2c5358455a978b9cf5bfef90fbc16320cc",
+    "v": 4
+  }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "gh:sqls-server/sqls",
+  "kind": "repo",
+  "url": "https://github.com/sqls-server/sqls",
+  "title": "sqls",
+  "why": "Gives any LSP editor SQL completion, hover and formatting, with live connections to MySQL and PostgreSQL read from config.yml.",
+  "keys": {
+    "races": [
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sqls-server/sqls",
+    "sha": "920fde7867c1348f95a55cab3cd63c85b6599840",
+    "file_url": "https://cdn.jsdelivr.net/gh/sqls-server/sqls@920fde7867c1348f95a55cab3cd63c85b6599840/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1357,
+    "size_mb": 3,
+    "created_at": "2019-10-28T12:42:18Z",
+    "last_commit_at": "2026-08-20T14:16:36Z",
+    "releases": 30,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.48",
+      "at": "2026-07-15T06:28:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

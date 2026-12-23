@@ -1,0 +1,65 @@
+{
+  "id": "gh:arist12/swe-gym-verified",
+  "kind": "repo",
+  "url": "https://github.com/Arist12/SWE-Gym-Verified",
+  "title": "SWE-Gym-Verified",
+  "why": "Audits SWE-style coding tasks for leaks and weak gold patches, grades agent attempts in Docker, then rebuilds training sets from the results.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "data/datasets"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Arist12/SWE-Gym-Verified",
+    "sha": "ecb39c8a31eb1d043cc3f1c7bfff7bb86aa89778",
+    "file_url": "https://cdn.jsdelivr.net/gh/Arist12/SWE-Gym-Verified@ecb39c8a31eb1d043cc3f1c7bfff7bb86aa89778/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "size_mb": 2,
+    "created_at": "2026-11-18T22:20:08Z",
+    "last_commit_at": "2026-11-24T07:26:19Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.30207",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ]
+}

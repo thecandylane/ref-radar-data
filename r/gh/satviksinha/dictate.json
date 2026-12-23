@@ -1,0 +1,61 @@
+{
+  "id": "gh:satviksinha/dictate",
+  "kind": "repo",
+  "url": "https://github.com/satviksinha/dictate",
+  "title": "dictate",
+  "why": "Records speech through a keyboard extension, then runs the transcript through an MLX cleaner model on Apple hardware.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "media/speech",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "media/speech",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/satviksinha/dictate",
+    "sha": "338c846efd7ff288ec45297accdcb41d1113578c",
+    "file_url": "https://cdn.jsdelivr.net/gh/satviksinha/dictate@338c846efd7ff288ec45297accdcb41d1113578c/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "MIT",
+    "stars": 26,
+    "size_mb": 0,
+    "created_at": "2026-11-28T16:33:43Z",
+    "last_commit_at": "2026-11-30T16:08:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

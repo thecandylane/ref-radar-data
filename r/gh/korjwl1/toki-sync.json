@@ -1,0 +1,63 @@
+{
+  "id": "gh:korjwl1/toki-sync",
+  "kind": "repo",
+  "url": "https://github.com/korjwl1/toki-sync",
+  "title": "toki-sync",
+  "why": "Self-hosted server that pools Claude Code and Codex token usage from every device, queried through PromQL with JWT logins.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/korjwl1/toki-sync",
+    "sha": "5ca7f008b69d1eeb8d729d0092f398f9512eda5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/korjwl1/toki-sync@5ca7f008b69d1eeb8d729d0092f398f9512eda5b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 4,
+    "size_mb": 219,
+    "created_at": "2026-03-28T17:15:44Z",
+    "last_commit_at": "2026-08-27T11:17:22Z",
+    "releases": 1,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.0",
+      "at": "2026-08-27T10:33:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

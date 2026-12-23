@@ -1,0 +1,67 @@
+{
+  "id": "gh:zust-bit/scihelix",
+  "kind": "repo",
+  "url": "https://github.com/ZUST-BIT/SciHelix",
+  "title": "SciHelix",
+  "why": "Picks which encoder handles each input using sufficiency thresholds, and reproduces its backbone results from recorded runs.",
+  "keys": {
+    "races": [
+      "ml/embeddings",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "ml/embeddings",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ZUST-BIT/SciHelix",
+    "sha": "5fd6235c3d5172bfcdc340508641cd6f1eb62960",
+    "file_url": "https://cdn.jsdelivr.net/gh/ZUST-BIT/SciHelix@5fd6235c3d5172bfcdc340508641cd6f1eb62960/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 35,
+    "created_at": "2026-12-15T11:15:53Z",
+    "last_commit_at": "2026-12-15T11:31:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.24405",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

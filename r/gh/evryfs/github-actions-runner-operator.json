@@ -1,0 +1,59 @@
+{
+  "id": "gh:evryfs/github-actions-runner-operator",
+  "kind": "repo",
+  "url": "https://github.com/evryfs/github-actions-runner-operator",
+  "title": "github-actions-runner-operator",
+  "why": "Kubernetes operator that schedules GitHub Actions runner pods on demand, declaratively through a GithubActionRunner resource.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/evryfs/github-actions-runner-operator",
+    "sha": "9475e3e94818a7d9edfda70dd0e6527a22566ffc",
+    "file_url": "https://cdn.jsdelivr.net/gh/evryfs/github-actions-runner-operator@9475e3e94818a7d9edfda70dd0e6527a22566ffc/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 448,
+    "size_mb": 1,
+    "created_at": "2020-04-17T22:36:28Z",
+    "last_commit_at": "2025-09-10T22:51:43Z",
+    "releases": 33,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.1",
+      "at": "2023-09-10T16:47:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

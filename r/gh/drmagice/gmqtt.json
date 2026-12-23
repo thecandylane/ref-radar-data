@@ -1,0 +1,65 @@
+{
+  "id": "gh:drmagice/gmqtt",
+  "kind": "repo",
+  "url": "https://github.com/DrmagicE/gmqtt",
+  "title": "gmqtt",
+  "why": "Go MQTT broker that keeps sessions and retained messages in Redis, with hooks and plugins to change publish and subscribe behavior.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DrmagicE/gmqtt",
+    "sha": "76ce6fef0a2927b95ec9b97e94283177c62e86b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/DrmagicE/gmqtt@76ce6fef0a2927b95ec9b97e94283177c62e86b9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1054,
+    "size_mb": 1,
+    "created_at": "2018-09-16T11:46:17Z",
+    "last_commit_at": "2026-12-19T10:19:16Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2022-12-11T12:17:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

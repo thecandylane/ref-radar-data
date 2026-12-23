@@ -1,0 +1,65 @@
+{
+  "id": "gh:jrozner/binja-espressif",
+  "kind": "repo",
+  "url": "https://github.com/jrozner/binja-espressif",
+  "title": "binja-espressif",
+  "why": "Adds Xtensa and RISC-V decoding plus ESP32 ROM symbols to Binary Ninja, so firmware from Espressif chips loads with names.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "embedded/firmware"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jrozner/binja-espressif",
+    "sha": "f988f28ddfbf65b19c0182060d014a40c8058dee",
+    "file_url": "https://cdn.jsdelivr.net/gh/jrozner/binja-espressif@f988f28ddfbf65b19c0182060d014a40c8058dee/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 3,
+    "created_at": "2026-10-08T22:44:24Z",
+    "last_commit_at": "2026-11-29T21:14:05Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-10-12T20:24:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

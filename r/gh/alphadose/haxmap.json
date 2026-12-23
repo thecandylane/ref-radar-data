@@ -8,8 +8,12 @@
   "title": "haxmap",
   "why": "Go hashmap for concurrent reads and writes, built on lock-free buckets and xxHash, with benchmarks against sync.Map.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

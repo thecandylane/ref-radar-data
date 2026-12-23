@@ -8,8 +8,12 @@
   "title": "zstr",
   "why": "Adds C++ istream and ostream classes that compress and decompress zlib or gzip data as it is read and written.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "e9a9293424a7d39837d230680644644fd0f8b6f0",
+    "v": 4
+  },
   "pinned_at": "2026-11-16T07:58:50Z"
 }

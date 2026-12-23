@@ -1,0 +1,79 @@
+{
+  "id": "gh:pyro-ppl/funsor",
+  "kind": "repo",
+  "url": "https://github.com/pyro-ppl/funsor",
+  "title": "funsor",
+  "why": "Named-dimension tensors that replace sampling with analytic integrals in conjugate models, so Pyro-style inference can stay exact.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "sci/symbolic"
+    ],
+    "lanes": [
+      "data/statistics",
+      "sci/symbolic"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pyro-ppl/funsor",
+    "sha": "d9ceb0d3c6add16950138f781f2e5a7ee3df521f",
+    "file_url": "https://cdn.jsdelivr.net/gh/pyro-ppl/funsor@d9ceb0d3c6add16950138f781f2e5a7ee3df521f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 251,
+    "size_mb": 3,
+    "created_at": "2019-01-30T23:13:39Z",
+    "last_commit_at": "2026-08-03T15:38:00Z",
+    "releases": 14,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "0.4.8",
+      "at": "2026-08-03T15:49:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1910.10775",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1811.11926",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1708.07787",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

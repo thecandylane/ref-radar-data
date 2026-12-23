@@ -8,8 +8,12 @@
   "title": "async-compression",
   "why": "Wraps brotli, bzip2, gzip, lz4, lzma, xz and zstd codecs as async readers and writers for tokio and futures.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,7 +55,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 1,
+    "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
   },

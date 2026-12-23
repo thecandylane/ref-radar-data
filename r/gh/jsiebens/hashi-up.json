@@ -1,0 +1,69 @@
+{
+  "id": "gh:jsiebens/hashi-up",
+  "kind": "repo",
+  "url": "https://github.com/jsiebens/hashi-up",
+  "title": "hashi-up",
+  "why": "Installs Consul, Nomad or Vault on a remote Linux host over SSH, so a cluster is 60 seconds from your own computer.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jsiebens/hashi-up",
+    "sha": "80a83e8584db143b8ef4ec2f8253aa871577679c",
+    "file_url": "https://cdn.jsdelivr.net/gh/jsiebens/hashi-up@80a83e8584db143b8ef4ec2f8253aa871577679c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 696,
+    "size_mb": 0,
+    "created_at": "2020-07-22T14:54:58Z",
+    "last_commit_at": "2023-06-15T05:26:54Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.16.0",
+      "at": "2022-09-06T20:09:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

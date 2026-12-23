@@ -8,8 +8,12 @@
   "title": "apple-oss-distributions/zlib",
   "why": "Apple's packaged zlib with a Makefile, zlib.xcodeproj and modulemap, for building the compression library on Apple platforms.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

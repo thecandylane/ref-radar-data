@@ -1,0 +1,65 @@
+{
+  "id": "gh:jopohl/urh",
+  "kind": "repo",
+  "url": "https://github.com/jopohl/urh",
+  "title": "urh",
+  "why": "Turns captured SDR signals into bits and bytes by estimating modulation settings, then infers protocol fields in them.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "cyber/reversing",
+      "exploit/fuzzing"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "cyber/reversing",
+      "exploit/fuzzing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jopohl/urh",
+    "sha": "1403d92987cc3d01d41aff64250955ce455dabd2",
+    "file_url": "https://cdn.jsdelivr.net/gh/jopohl/urh@1403d92987cc3d01d41aff64250955ce455dabd2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 12637,
+    "size_mb": 54,
+    "created_at": "2016-04-01T19:43:07Z",
+    "last_commit_at": "2025-12-19T14:25:56Z",
+    "releases": 95,
+    "tags": 96,
+    "archived": true,
+    "release": {
+      "tag": "v2.10.0",
+      "at": "2025-12-17T13:40:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

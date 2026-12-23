@@ -5,8 +5,12 @@
   "title": "zotero-connectors",
   "why": "Runs translators inside the page and the background to pull items into Zotero from Chromium or Safari.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "9cd2457c8f6b9f722c650536febe05892643db3c",
+    "v": 4
+  }
 }

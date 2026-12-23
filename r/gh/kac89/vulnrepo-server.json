@@ -1,0 +1,57 @@
+{
+  "id": "gh:kac89/vulnrepo-server",
+  "kind": "repo",
+  "url": "https://github.com/kac89/vulnrepo-server",
+  "title": "vulnrepo-server",
+  "why": "Serves the API for the vulnrepo app over TLS with API keys, saving uploaded reports to a reports folder under a storage cap.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kac89/vulnrepo-server",
+    "sha": "5b5bf29e7f95fe01ed82f3aca206ddc895a7ab19",
+    "file_url": "https://cdn.jsdelivr.net/gh/kac89/vulnrepo-server@5b5bf29e7f95fe01ed82f3aca206ddc895a7ab19/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 8,
+    "size_mb": 0,
+    "created_at": "2021-05-21T15:48:17Z",
+    "last_commit_at": "2026-04-15T18:52:01Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.4",
+      "at": "2026-04-15T18:56:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

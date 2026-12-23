@@ -8,8 +8,12 @@
   "title": "gcache",
   "why": "In-memory cache for Go with LRU, LFU and ARC eviction, optional expiry and a loader that fills misses automatically.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [

@@ -6,9 +6,11 @@
   "why": "Runs a private Composer package repository in Docker with a web UI, rebuilding it every minute by default from cron.",
   "keys": {
     "races": [
+      "dev-tools/package-managers",
       "infra/containers"
     ],
     "lanes": [
+      "dev-tools/package-managers",
       "infra/containers"
     ],
     "capabilities": []
@@ -51,5 +53,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "d1f2d56dd0d818101b3edb3808daa607d48b08cc",
+    "v": 4
+  },
   "pinned_at": "2022-01-11T11:31:51Z"
 }

@@ -8,8 +8,12 @@
   "title": "cpr",
   "why": "Makes HTTP calls from C++ in the style of Python Requests over libcurl, with basic, digest and NTLM authentication and proxy support.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,11 +51,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 6,
+    "star_delta_7d": 4,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "90a0cf433e97f56496bac757dca2b8ba3cfec273",
+    "v": 4
+  },
   "pinned_at": "2026-11-19T15:36:56Z"
 }

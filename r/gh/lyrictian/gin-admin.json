@@ -1,0 +1,73 @@
+{
+  "id": "gh:lyrictian/gin-admin",
+  "kind": "repo",
+  "url": "https://github.com/LyricTian/gin-admin",
+  "title": "gin-admin",
+  "why": "Starts an admin backend with role-based access control, JWT login and code generation from YAML, so you skip the boilerplate.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/LyricTian/gin-admin",
+    "sha": "2287d87e0bc55a2b570176feb27ea9f494c5e45e",
+    "file_url": "https://cdn.jsdelivr.net/gh/LyricTian/gin-admin@2287d87e0bc55a2b570176feb27ea9f494c5e45e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2862,
+    "size_mb": 24,
+    "created_at": "2018-09-26T14:33:38Z",
+    "last_commit_at": "2025-06-16T01:47:50Z",
+    "releases": 39,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "v10.0.2",
+      "at": "2023-12-18T02:46:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

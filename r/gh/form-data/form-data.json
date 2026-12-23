@@ -5,8 +5,12 @@
   "title": "form-data",
   "why": "Builds multipart form bodies as readable streams, submits them to a URL, and reports Content-Length when the stream size is known.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,6 +55,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "ecd6d1ca3f77019c20a3b057a83bc09268cd0be9",
+    "v": 4
+  },
   "pins_before": [
     "d754f1adeb4f3ab16b25a79076db885c88bc7dd7",
     "ecd6d1ca3f77019c20a3b057a83bc09268cd0be9"

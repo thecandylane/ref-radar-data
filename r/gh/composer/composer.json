@@ -5,11 +5,15 @@
   "id": "gh:composer/composer",
   "kind": "repo",
   "url": "https://github.com/composer/composer",
-  "title": "composer",
+  "title": "composer/composer",
   "why": "Declares and installs PHP project dependencies from Packagist, with a dependency solver ported from openSUSE's libzypp.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [

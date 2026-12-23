@@ -1,0 +1,65 @@
+{
+  "id": "gh:joewalnes/websocketd",
+  "kind": "repo",
+  "url": "https://github.com/joewalnes/websocketd",
+  "title": "websocketd",
+  "why": "Wraps any stdin and stdout program as a WebSocket server, so a script becomes a live endpoint with no networking code.",
+  "keys": {
+    "races": [
+      "web/websocket",
+      "agents/tools"
+    ],
+    "lanes": [
+      "web/websocket",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/joewalnes/websocketd",
+    "sha": "edc19faef848a9a4d7b6ff0f4988cb2196c10637",
+    "file_url": "https://cdn.jsdelivr.net/gh/joewalnes/websocketd@edc19faef848a9a4d7b6ff0f4988cb2196c10637/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-2-Clause",
+    "stars": 17466,
+    "size_mb": 2,
+    "created_at": "2013-02-14T14:52:55Z",
+    "last_commit_at": "2026-11-09T03:38:14Z",
+    "releases": 7,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2021-01-25T02:04:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

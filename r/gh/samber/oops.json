@@ -6,9 +6,11 @@
   "why": "Builds Go errors that carry tags, context and a stack trace, then formats them for zap, logrus or zerolog logs.",
   "keys": {
     "races": [
+      "dev-tools/logging",
       "dev-tools/debugging"
     ],
     "lanes": [
+      "dev-tools/logging",
       "dev-tools/debugging"
     ],
     "capabilities": []
@@ -54,5 +56,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "14f497be7eea7257e7031ec144ec97591a376bd9",
+    "v": 4
+  },
   "pinned_at": "2026-12-01T19:54:25Z"
 }

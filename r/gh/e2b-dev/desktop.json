@@ -1,0 +1,59 @@
+{
+  "id": "gh:e2b-dev/desktop",
+  "kind": "repo",
+  "url": "https://github.com/e2b-dev/desktop",
+  "title": "e2b-dev/desktop",
+  "why": "Lets an agent move around a virtual desktop and open windows, driven from short Python or JavaScript scripts that call the same API.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/e2b-dev/desktop",
+    "sha": "941ada0e4090d12b088b436c954403087d7e1f86",
+    "file_url": "https://cdn.jsdelivr.net/gh/e2b-dev/desktop@941ada0e4090d12b088b436c954403087d7e1f86/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1590,
+    "size_mb": 9,
+    "created_at": "2024-05-26T17:38:34Z",
+    "last_commit_at": "2026-12-16T14:28:32Z",
+    "releases": 60,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "@e2b/desktop-python@2.4.2",
+      "at": "2026-07-23T16:57:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

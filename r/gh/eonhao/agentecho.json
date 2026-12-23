@@ -1,0 +1,69 @@
+{
+  "id": "gh:eonhao/agentecho",
+  "kind": "repo",
+  "url": "https://github.com/EonHao/AgentEcho",
+  "title": "AgentEcho",
+  "why": "Runs teams of LLM agents through discussion and voting tasks, and counts how often each agent echoes what others said.",
+  "keys": {
+    "races": [
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EonHao/AgentEcho",
+    "sha": "0176e4ae23b353461cb4ea8367e1b66d94e3c031",
+    "file_url": "https://cdn.jsdelivr.net/gh/EonHao/AgentEcho@0176e4ae23b353461cb4ea8367e1b66d94e3c031/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 3,
+    "created_at": "2026-12-15T10:54:42Z",
+    "last_commit_at": "2026-12-15T11:02:28Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.24280",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

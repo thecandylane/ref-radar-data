@@ -9,10 +9,12 @@
   "why": "Encrypted filesystem in Rust that stores blobs in a vault directory, with a recover tool that checks damaged filesystems.",
   "keys": {
     "races": [
-      "data/storage"
+      "data/storage",
+      "cyber/cryptography"
     ],
     "lanes": [
-      "data/storage"
+      "data/storage",
+      "cyber/cryptography"
     ],
     "capabilities": []
   },

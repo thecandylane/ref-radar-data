@@ -1,0 +1,61 @@
+{
+  "id": "gh:aquasecurity/kube-hunter",
+  "kind": "repo",
+  "url": "https://github.com/aquasecurity/kube-hunter",
+  "title": "kube-hunter",
+  "why": "Hunts a Kubernetes cluster for weaknesses from outside, inside or as a pod, though it is no longer developed and Trivy is suggested.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aquasecurity/kube-hunter",
+    "sha": "bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/aquasecurity/kube-hunter@bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 5093,
+    "size_mb": 2,
+    "created_at": "2018-07-18T14:39:06Z",
+    "last_commit_at": "2024-03-19T12:30:55Z",
+    "releases": 17,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.8",
+      "at": "2022-05-18T11:07:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

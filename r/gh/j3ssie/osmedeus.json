@@ -1,0 +1,77 @@
+{
+  "id": "gh:j3ssie/osmedeus",
+  "kind": "repo",
+  "url": "https://github.com/j3ssie/osmedeus",
+  "title": "osmedeus",
+  "why": "Runs recon and scan workflows written in YAML across host, Docker and SSH runners, with Redis-backed workers queuing the jobs.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "recon/domains"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "recon/domains"
+    ],
+    "capabilities": [
+      "cyber/offensive/ai-pentesting"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/j3ssie/osmedeus",
+    "sha": "6c9f6fd79a40b1ae6524cceb7061f60133f07219",
+    "file_url": "https://cdn.jsdelivr.net/gh/j3ssie/osmedeus@6c9f6fd79a40b1ae6524cceb7061f60133f07219/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 6673,
+    "size_mb": 204,
+    "created_at": "2018-11-10T04:17:18Z",
+    "last_commit_at": "2026-11-25T12:19:29Z",
+    "releases": 43,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v5.1.4",
+      "at": "2026-11-21T08:53:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

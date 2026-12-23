@@ -1,0 +1,67 @@
+{
+  "id": "gh:aws-samples/aws-secure-environment-accelerator",
+  "kind": "repo",
+  "url": "https://github.com/aws-samples/aws-secure-environment-accelerator",
+  "title": "aws-secure-environment-accelerator",
+  "why": "Builds a multi-account AWS environment from one config file, with networking, logging and security services guardrailed per account.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws-samples/aws-secure-environment-accelerator",
+    "sha": "5bd23c02d8f6815010be4c71a3ec5877caec3446",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws-samples/aws-secure-environment-accelerator@5bd23c02d8f6815010be4c71a3ec5877caec3446/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "Apache-2.0",
+    "stars": 752,
+    "size_mb": 110,
+    "created_at": "2020-03-28T14:37:00Z",
+    "last_commit_at": "2025-11-07T15:41:43Z",
+    "releases": 45,
+    "tags": 49,
+    "archived": true,
+    "release": {
+      "tag": "v1.6.5",
+      "at": "2025-10-09T21:31:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

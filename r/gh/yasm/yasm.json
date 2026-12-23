@@ -1,0 +1,57 @@
+{
+  "id": "gh:yasm/yasm",
+  "kind": "repo",
+  "url": "https://github.com/yasm/yasm",
+  "title": "yasm",
+  "why": "Turns x86 and AMD64 assembly in NASM or GAS syntax into ELF, Mach-O, COFF or Win64 objects, with STABS, DWARF 2 or CodeView debug info.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yasm/yasm",
+    "sha": "09d1bc90ed53d0ec3e9b074f111058cbf262ed56",
+    "file_url": "https://cdn.jsdelivr.net/gh/yasm/yasm@09d1bc90ed53d0ec3e9b074f111058cbf262ed56/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1490,
+    "size_mb": 28,
+    "created_at": "2011-02-27T01:51:34Z",
+    "last_commit_at": "2026-07-31T22:46:22Z",
+    "releases": 1,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.0",
+      "at": "2019-07-25T03:42:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

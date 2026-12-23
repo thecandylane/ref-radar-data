@@ -8,8 +8,12 @@
   "title": "flate2-rs",
   "why": "Encodes and decodes deflate, zlib and gzip streams through Read and Write wrappers, with zlib or miniz_oxide backends.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,7 +55,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 3,
+    "star_delta_7d": 2,
     "votes": {},
     "ranks": {}
   },

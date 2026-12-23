@@ -1,0 +1,59 @@
+{
+  "id": "gh:wez3/msfenum",
+  "kind": "repo",
+  "url": "https://github.com/wez3/msfenum",
+  "title": "msfenum",
+  "why": "Runs a set of Metasploit auxiliary modules across a target list in threads, saving each module's output into a project folder.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wez3/msfenum",
+    "sha": "6c6b77eb9f2774dbcb12c8b0a552c5967484e576",
+    "file_url": "https://cdn.jsdelivr.net/gh/wez3/msfenum@6c6b77eb9f2774dbcb12c8b0a552c5967484e576/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 102,
+    "size_mb": 0,
+    "created_at": "2018-06-11T14:31:10Z",
+    "last_commit_at": "2022-10-11T09:29:45Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.1.1",
+      "at": "2018-07-12T11:50:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

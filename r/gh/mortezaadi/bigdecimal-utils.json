@@ -8,8 +8,12 @@
   "title": "bigdecimal-utils",
   "why": "Replaces compareTo chains with is(x).lt(y) style checks, so BigDecimal comparisons read clearly and skip the scale trap.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "17e2d4e69570565571e9c04b6f575a5798789e1b",
+    "v": 4
+  },
   "pinned_at": "2026-03-14T16:23:43Z"
 }

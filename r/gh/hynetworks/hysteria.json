@@ -1,0 +1,63 @@
+{
+  "id": "gh:hynetworks/hysteria",
+  "kind": "repo",
+  "url": "https://github.com/HyNetworks/hysteria",
+  "title": "hysteria",
+  "why": "Runs a QUIC proxy disguised as HTTP/3 and offers SOCKS5, HTTP proxy and TUN modes for lossy networks.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anonymity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HyNetworks/hysteria",
+    "sha": "9e099131c474a699d2c310bab676d0d717c497f0",
+    "file_url": "https://cdn.jsdelivr.net/gh/HyNetworks/hysteria@9e099131c474a699d2c310bab676d0d717c497f0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 23416,
+    "size_mb": 11,
+    "created_at": "2020-04-21T00:01:34Z",
+    "last_commit_at": "2026-12-15T21:57:24Z",
+    "releases": 92,
+    "tags": 158,
+    "archived": false,
+    "release": {
+      "tag": "app/v2.14.1",
+      "at": "2026-12-16T00:46:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

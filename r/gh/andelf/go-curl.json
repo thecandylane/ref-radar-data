@@ -8,8 +8,12 @@
   "title": "go-curl",
   "why": "Exposes most libcurl options to Go code, with SSL, proxy and callback support, for transfers beyond what net/http covers.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

@@ -6,9 +6,11 @@
   "why": "Wraps ssh so host entries, known hosts and proxy hooks come from one config file, and reuses control sockets for connections.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
       "infra/networking"
     ],
     "lanes": [
+      "dev-tools/configuration",
       "infra/networking"
     ],
     "capabilities": []
@@ -58,5 +60,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "119d09543ebc2384540da09c4a50027fc1439be1",
+    "v": 4
+  },
   "pinned_at": "2026-11-26T16:33:02Z"
 }

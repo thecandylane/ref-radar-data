@@ -1,0 +1,69 @@
+{
+  "id": "gh:caglarmert/adem",
+  "kind": "repo",
+  "url": "https://github.com/caglarmert/ADEM",
+  "title": "ADEM",
+  "why": "Scores each image in a folder with an EM fit over encoder representations, so the odd samples stand out from the rest.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/embeddings"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/embeddings"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/caglarmert/ADEM",
+    "sha": "97530e73d56d12484cf3219ac9ff2ba28f57fdb9",
+    "file_url": "https://cdn.jsdelivr.net/gh/caglarmert/ADEM@97530e73d56d12484cf3219ac9ff2ba28f57fdb9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-11-29T09:19:38Z",
+    "last_commit_at": "2026-11-29T09:19:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.39528",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

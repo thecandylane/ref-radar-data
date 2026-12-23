@@ -1,0 +1,59 @@
+{
+  "id": "gh:lanl/singularity-eos",
+  "kind": "repo",
+  "url": "https://github.com/lanl/singularity-eos",
+  "title": "singularity-eos",
+  "why": "Supplies analytic and tabulated equation-of-state models plus a closure solver for mixed cells in hydrodynamics codes.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl/singularity-eos",
+    "sha": "1f56d6d35624f2a55a2a87ac18124e68aec531e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanl/singularity-eos@1f56d6d35624f2a55a2a87ac18124e68aec531e4/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 41,
+    "size_mb": 17,
+    "created_at": "2021-04-08T19:28:58Z",
+    "last_commit_at": "2026-12-15T17:01:21Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "release-1.12.1",
+      "at": "2026-08-10T14:30:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

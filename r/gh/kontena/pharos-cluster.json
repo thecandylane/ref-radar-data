@@ -1,0 +1,61 @@
+{
+  "id": "gh:kontena/pharos-cluster",
+  "kind": "repo",
+  "url": "https://github.com/kontena/pharos-cluster",
+  "title": "pharos-cluster",
+  "why": "Bootstraps, upgrades and maintains Kubernetes clusters over SSH and API access, driven from a single Ruby gem.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kontena/pharos-cluster",
+    "sha": "e0ce79ca643537b1aac9c687fa643f7fe947f62d",
+    "file_url": "https://cdn.jsdelivr.net/gh/kontena/pharos-cluster@e0ce79ca643537b1aac9c687fa643f7fe947f62d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "Apache-2.0",
+    "stars": 307,
+    "size_mb": 2,
+    "created_at": "2018-02-22T06:23:53Z",
+    "last_commit_at": "2020-09-27T05:49:54Z",
+    "releases": 128,
+    "tags": 128,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.1",
+      "at": "2020-07-17T06:04:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

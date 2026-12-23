@@ -1,0 +1,59 @@
+{
+  "id": "gh:kamilstanuch/codebase-digest",
+  "kind": "repo",
+  "url": "https://github.com/kamilstanuch/codebase-digest",
+  "title": "codebase-digest",
+  "why": "Packs a project's directory tree, file sizes and token counts into one file, so an LLM can read the whole codebase at once.",
+  "keys": {
+    "races": [
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/code-intel/codebase-docs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kamilstanuch/codebase-digest",
+    "sha": "77efab57528cbc825129a94adc521492ac0e65fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/kamilstanuch/codebase-digest@77efab57528cbc825129a94adc521492ac0e65fa/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 398,
+    "size_mb": 1,
+    "created_at": "2024-09-07T18:04:06Z",
+    "last_commit_at": "2024-10-21T09:20:42Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.43",
+      "at": "2024-10-21T09:20:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

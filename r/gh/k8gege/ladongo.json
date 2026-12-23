@@ -1,0 +1,59 @@
+{
+  "id": "gh:k8gege/ladongo",
+  "kind": "repo",
+  "url": "https://github.com/k8gege/LadonGo",
+  "title": "LadonGo",
+  "why": "Go scanner that sweeps segment C, B or A for live hosts, then checks MS17010 and SmbGhost on each one.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/k8gege/LadonGo",
+    "sha": "d364895fb459d99bda242166e5305f23c387754f",
+    "file_url": "https://cdn.jsdelivr.net/gh/k8gege/LadonGo@d364895fb459d99bda242166e5305f23c387754f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1719,
+    "size_mb": 3,
+    "created_at": "2020-11-06T12:48:25Z",
+    "last_commit_at": "2023-12-15T16:35:45Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v5.2",
+      "at": "2023-12-15T15:58:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

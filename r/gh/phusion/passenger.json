@@ -1,0 +1,63 @@
+{
+  "id": "gh:phusion/passenger",
+  "kind": "repo",
+  "url": "https://github.com/phusion/passenger",
+  "title": "phusion/passenger",
+  "why": "Deploys Ruby, Python and Node.js apps under Apache or nginx, with a C++ core and a watchdog system.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/phusion/passenger",
+    "sha": "66f53d13562d958c3e208c0220a4dfb54fc45e91",
+    "file_url": "https://cdn.jsdelivr.net/gh/phusion/passenger@66f53d13562d958c3e208c0220a4dfb54fc45e91/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 5095,
+    "size_mb": 55,
+    "created_at": "2008-03-27T23:40:48Z",
+    "last_commit_at": "2026-12-16T23:37:37Z",
+    "releases": 45,
+    "tags": 220,
+    "archived": false,
+    "release": {
+      "tag": "release-6.3.0",
+      "at": "2026-12-08T19:31:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

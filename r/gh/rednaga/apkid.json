@@ -1,0 +1,59 @@
+{
+  "id": "gh:rednaga/apkid",
+  "kind": "repo",
+  "url": "https://github.com/rednaga/APKiD",
+  "title": "APKiD",
+  "why": "Scans APK archives with compiled YARA rules and writes matches as console text or JSON output.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "mobile/android"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rednaga/APKiD",
+    "sha": "21f47adf17096cf9e444115daa9b747b64419c90",
+    "file_url": "https://cdn.jsdelivr.net/gh/rednaga/APKiD@21f47adf17096cf9e444115daa9b747b64419c90/{path}"
+  },
+  "facts": {
+    "lang": "YARA",
+    "license": "NOASSERTION",
+    "stars": 2659,
+    "size_mb": 10,
+    "created_at": "2016-06-23T18:00:21Z",
+    "last_commit_at": "2026-12-15T10:59:41Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2026-10-21T14:17:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh:osquery/osquery-python",
+  "kind": "repo",
+  "url": "https://github.com/osquery/osquery-python",
+  "title": "osquery-python",
+  "why": "Write osquery table plugins in Python and run queries against a live osquery instance from your own scripts.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "data/databases"
+    ],
+    "lanes": [
+      "infra/observability",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/osquery/osquery-python",
+    "sha": "214016774444b371d1756743c0e51be4ef62f816",
+    "file_url": "https://cdn.jsdelivr.net/gh/osquery/osquery-python@214016774444b371d1756743c0e51be4ef62f816/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 308,
+    "size_mb": 0,
+    "created_at": "2015-04-29T21:29:00Z",
+    "last_commit_at": "2024-07-24T03:45:38Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "3.1.1",
+      "at": "2024-07-24T03:46:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

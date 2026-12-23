@@ -1,0 +1,56 @@
+{
+  "id": "gh:theflakes/bro-large_uploads",
+  "kind": "repo",
+  "url": "https://github.com/theflakes/bro-large_uploads",
+  "title": "bro-large_uploads",
+  "why": "Zeek script that raises notices on large uploads leaving a local net and flags multiple large uploads from one source IP.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/theflakes/bro-large_uploads",
+    "sha": "83cd5e1316d1935df9637ec09ce8ec2d682d705c",
+    "file_url": "https://cdn.jsdelivr.net/gh/theflakes/bro-large_uploads@83cd5e1316d1935df9637ec09ce8ec2d682d705c/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "MIT",
+    "stars": 8,
+    "size_mb": 0,
+    "created_at": "2016-11-01T01:48:38Z",
+    "last_commit_at": "2023-06-20T20:10:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

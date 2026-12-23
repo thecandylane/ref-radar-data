@@ -1,0 +1,63 @@
+{
+  "id": "gh:radondb/radon",
+  "kind": "repo",
+  "url": "https://github.com/radondb/radon",
+  "title": "radondb/radon",
+  "why": "Automatic table sharding behind the MySQL protocol, with distributed transactions at snapshot isolation across storage nodes.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/databases/distributed-sql"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/radondb/radon",
+    "sha": "517375323dbee0b2a29ad15bc4f2e6e220953977",
+    "file_url": "https://cdn.jsdelivr.net/gh/radondb/radon@517375323dbee0b2a29ad15bc4f2e6e220953977/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 1789,
+    "size_mb": 6,
+    "created_at": "2018-01-18T02:28:32Z",
+    "last_commit_at": "2021-02-24T08:08:14Z",
+    "releases": 22,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.4",
+      "at": "2021-02-01T09:52:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

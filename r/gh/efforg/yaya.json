@@ -1,0 +1,54 @@
+{
+  "id": "gh:efforg/yaya",
+  "kind": "repo",
+  "url": "https://github.com/EFForg/yaya",
+  "title": "yaya",
+  "why": "Pulls open source YARA rulesets, lets you ban or remove them, and runs directory scans from one Go command.",
+  "keys": {
+    "races": [
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EFForg/yaya",
+    "sha": "36586268170135fe8e625caa960280fe25defb48",
+    "file_url": "https://cdn.jsdelivr.net/gh/EFForg/yaya@36586268170135fe8e625caa960280fe25defb48/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 306,
+    "size_mb": 0,
+    "created_at": "2020-06-18T23:22:03Z",
+    "last_commit_at": "2021-08-04T18:24:38Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

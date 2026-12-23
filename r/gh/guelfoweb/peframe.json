@@ -1,0 +1,71 @@
+{
+  "id": "gh:guelfoweb/peframe",
+  "kind": "repo",
+  "url": "https://github.com/guelfoweb/peframe",
+  "title": "peframe",
+  "why": "Static analysis for Windows PE malware and Office macro files, flagging packers, XOR strings, signatures and anti-debug checks.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/guelfoweb/peframe",
+    "sha": "70683b6db71c7a1c44c2d8f817822a0815fc6137",
+    "file_url": "https://cdn.jsdelivr.net/gh/guelfoweb/peframe@70683b6db71c7a1c44c2d8f817822a0815fc6137/{path}"
+  },
+  "facts": {
+    "lang": "YARA",
+    "license": "none",
+    "stars": 626,
+    "size_mb": 1,
+    "created_at": "2014-03-12T23:23:00Z",
+    "last_commit_at": "2021-07-25T17:24:25Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "6.0.3",
+      "at": "2019-07-03T00:21:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1912.11249",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1808.01201",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

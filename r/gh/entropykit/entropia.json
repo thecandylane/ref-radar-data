@@ -1,0 +1,63 @@
+{
+  "id": "gh:entropykit/entropia",
+  "kind": "repo",
+  "url": "https://github.com/entropykit/entropia",
+  "title": "entropia",
+  "why": "Compiles a small language to Windows x86-64 shellcode or Beacon Object Files, with OPSEC options like poly and nop_sled set at build time.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/entropykit/entropia",
+    "sha": "05acaba2a1a5fbde8cec3318319d053265ddb7ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/entropykit/entropia@05acaba2a1a5fbde8cec3318319d053265ddb7ca/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 327,
+    "size_mb": 13,
+    "created_at": "2026-06-23T11:35:51Z",
+    "last_commit_at": "2026-06-23T13:21:12Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1-experimental",
+      "at": "2026-06-23T13:25:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

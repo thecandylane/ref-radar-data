@@ -8,8 +8,12 @@
   "title": "archives",
   "why": "Go library that reads and writes tar, zip, 7z and rar archives plus many compressors, and exposes them as io/fs file systems.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

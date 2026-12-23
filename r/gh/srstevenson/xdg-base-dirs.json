@@ -5,8 +5,12 @@
   "title": "xdg-base-dirs",
   "why": "Looks up XDG config, data, cache, state and runtime dirs from the environment, so each app finds its own folders.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "a943eabe0d7f0b3d8cbe60cc76bf81856d449e46",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T07:23:13Z"
 }

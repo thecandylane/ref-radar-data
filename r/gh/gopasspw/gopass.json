@@ -1,0 +1,69 @@
+{
+  "id": "gh:gopasspw/gopass",
+  "kind": "repo",
+  "url": "https://github.com/gopasspw/gopass",
+  "title": "gopass",
+  "why": "Stores each password as a GPG-encrypted file in a Git repo, so teams share and review changes with git history.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "dev-tools/vcs"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gopasspw/gopass",
+    "sha": "bc2f64cd7e2d9e27e634715135bedd19fc3535a0",
+    "file_url": "https://cdn.jsdelivr.net/gh/gopasspw/gopass@bc2f64cd7e2d9e27e634715135bedd19fc3535a0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 7348,
+    "size_mb": 22,
+    "created_at": "2017-02-02T12:33:08Z",
+    "last_commit_at": "2026-12-03T08:16:57Z",
+    "releases": 107,
+    "tags": 110,
+    "archived": false,
+    "release": {
+      "tag": "v1.17.5",
+      "at": "2026-11-22T17:29:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

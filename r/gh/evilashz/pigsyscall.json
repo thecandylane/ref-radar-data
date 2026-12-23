@@ -1,0 +1,54 @@
+{
+  "id": "gh:evilashz/pigsyscall",
+  "kind": "repo",
+  "url": "https://github.com/evilashz/PigSyscall",
+  "title": "PigSyscall",
+  "why": "Makes x64 indirect syscalls, with syscall numbers read from the exception directory and call names kept as hashes.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/evilashz/PigSyscall",
+    "sha": "5d88be14595598592aee48d0bf17977aac0e6ebd",
+    "file_url": "https://cdn.jsdelivr.net/gh/evilashz/PigSyscall@5d88be14595598592aee48d0bf17977aac0e6ebd/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 133,
+    "size_mb": 0,
+    "created_at": "2023-08-25T06:21:34Z",
+    "last_commit_at": "2023-08-25T06:27:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

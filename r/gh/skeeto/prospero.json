@@ -1,0 +1,66 @@
+{
+  "id": "gh:skeeto/prospero",
+  "kind": "repo",
+  "url": "https://github.com/skeeto/prospero",
+  "title": "prospero",
+  "why": "Terminal client in C++ for Anthropic models, with its own screen layout and a11y hooks for macOS, Win32 and ImGui.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients",
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/skeeto/prospero",
+    "sha": "8bffc5149670076c68163362e662db844b9507cf",
+    "file_url": "https://cdn.jsdelivr.net/gh/skeeto/prospero@8bffc5149670076c68163362e662db844b9507cf/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Unlicense",
+    "stars": 293,
+    "size_mb": 26,
+    "created_at": "2026-10-21T23:33:04Z",
+    "last_commit_at": "2026-11-28T07:42:39Z",
+    "releases": 15,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v0.22.0",
+      "at": "2026-11-24T20:08:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

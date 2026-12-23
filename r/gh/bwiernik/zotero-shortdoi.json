@@ -8,8 +8,14 @@
   "title": "zotero-shortdoi",
   "why": "Fills in DOIs for journal articles from CrossRef and marks stored DOIs that fail checks, so bad identifiers stand out in a Zotero library.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata",
+      "data/identifiers"
+    ],
+    "lanes": [
+      "data/scholarly-metadata",
+      "data/identifiers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,7 +53,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": -3,
     "votes": {},
     "ranks": {}
   },

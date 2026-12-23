@@ -8,8 +8,12 @@
   "title": "rubocop-performance",
   "why": "Adds a set of performance cops to RuboCop, loaded through the plugins setting in .rubocop.yml.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [

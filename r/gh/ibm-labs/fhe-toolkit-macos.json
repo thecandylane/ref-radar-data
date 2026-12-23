@@ -8,8 +8,12 @@
   "title": "fhe-toolkit-macos",
   "why": "Runs the setup script that builds HElib with its GMP, NTL, Boost and HDF5 dependencies on macOS.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "9011dfad573aef83b3f2182f5e0e3e5453d842dc",
+    "v": 4
+  },
   "pinned_at": "2021-06-03T15:34:41Z"
 }

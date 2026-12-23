@@ -5,8 +5,12 @@
   "title": "shibukawa/configdir",
   "why": "Go library that resolves per-user config folders across Windows and XDG Unix layouts, so an app finds its settings without hardcoded paths.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "b4a6784cd5db744138f6cd94b5360c4ce3f60724",
+    "v": 4
+  },
   "pinned_at": "2026-11-15T00:42:20Z"
 }

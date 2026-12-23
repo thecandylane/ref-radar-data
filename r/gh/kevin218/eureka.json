@@ -1,0 +1,63 @@
+{
+  "id": "gh:kevin218/eureka",
+  "kind": "repo",
+  "url": "https://github.com/kevin218/Eureka",
+  "title": "kevin218/Eureka",
+  "why": "Runs detector data through stages S1 to S5, from ramp fitting to light curve fits with dynesty and emcee samplers.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kevin218/Eureka",
+    "sha": "3dc6b9090665a912b03d3a65175757bde88269b5",
+    "file_url": "https://raw.githubusercontent.com/kevin218/Eureka/3dc6b9090665a912b03d3a65175757bde88269b5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 84,
+    "size_mb": 408,
+    "created_at": "2020-07-30T15:32:42Z",
+    "last_commit_at": "2026-11-03T00:19:40Z",
+    "releases": 15,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v1.4",
+      "at": "2026-06-19T17:16:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

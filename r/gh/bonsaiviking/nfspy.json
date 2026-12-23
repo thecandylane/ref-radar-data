@@ -1,0 +1,57 @@
+{
+  "id": "gh:bonsaiviking/nfspy",
+  "kind": "repo",
+  "url": "https://github.com/bonsaiviking/NfSpy",
+  "title": "NfSpy",
+  "why": "Mounts an NFS export while claiming another user's UID and GID, using FUSE on Linux and a shell on other platforms.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bonsaiviking/NfSpy",
+    "sha": "a588acbe471229c9dce0472d32055d30fe671f2f",
+    "file_url": "https://cdn.jsdelivr.net/gh/bonsaiviking/NfSpy@a588acbe471229c9dce0472d32055d30fe671f2f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 302,
+    "size_mb": 0,
+    "created_at": "2011-07-11T22:48:58Z",
+    "last_commit_at": "2014-10-24T13:35:15Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0",
+      "at": "2013-08-12T01:37:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

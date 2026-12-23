@@ -1,0 +1,65 @@
+{
+  "id": "gh:ernie-research/beers",
+  "kind": "repo",
+  "url": "https://github.com/ernie-research/Beers",
+  "title": "Beers",
+  "why": "Trains a Qwen3-VL model for image generation and understanding in one Megatron pipeline, reading megatron-energon shards.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ernie-research/Beers",
+    "sha": "bd5bcc260791e8924ea6a191e812362c2bbac413",
+    "file_url": "https://cdn.jsdelivr.net/gh/ernie-research/Beers@bd5bcc260791e8924ea6a191e812362c2bbac413/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 41,
+    "size_mb": 21,
+    "created_at": "2026-11-30T11:09:54Z",
+    "last_commit_at": "2026-12-03T08:03:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.03216",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

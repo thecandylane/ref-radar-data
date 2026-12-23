@@ -1,0 +1,59 @@
+{
+  "id": "gh:filhodanuvem/gitql",
+  "kind": "repo",
+  "url": "https://github.com/filhodanuvem/gitql",
+  "title": "gitql",
+  "why": "Runs select queries over commits, filtering by author or date, and is read-only with no inserting or updating.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/filhodanuvem/gitql",
+    "sha": "e11b58cf3823bbb02c8d98467b268c5af36a9f27",
+    "file_url": "https://cdn.jsdelivr.net/gh/filhodanuvem/gitql@e11b58cf3823bbb02c8d98467b268c5af36a9f27/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 6281,
+    "size_mb": 9,
+    "created_at": "2014-02-17T02:19:11Z",
+    "last_commit_at": "2026-12-13T02:10:16Z",
+    "releases": 12,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.1",
+      "at": "2023-01-14T19:48:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

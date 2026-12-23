@@ -8,8 +8,12 @@
   "title": "clear-config",
   "why": "Scala config loader that reports which source set each key, so a stale environment variable setting is easy to spot.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "f93bdba485f81a55d1f0d4ef1a17503bc20b7dc0",
+    "v": 4
+  },
   "pinned_at": "2026-06-20T02:55:16Z"
 }

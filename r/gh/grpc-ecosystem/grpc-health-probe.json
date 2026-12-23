@@ -9,9 +9,11 @@
   "why": "Probes a gRPC server from the command line, passing custom headers and building its own credentials, so an orchestrator can use it as a health check.",
   "keys": {
     "races": [
+      "web/rpc-frameworks",
       "infra/kubernetes"
     ],
     "lanes": [
+      "web/rpc-frameworks",
       "infra/kubernetes"
     ],
     "capabilities": []

@@ -1,0 +1,63 @@
+{
+  "id": "gh:webadderallorg/recordly",
+  "kind": "repo",
+  "url": "https://github.com/webadderallorg/Recordly",
+  "title": "Recordly",
+  "why": "Runs the recording editor and HUD overlay as Electron windows, serving local media through its own media server.",
+  "keys": {
+    "races": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/webadderallorg/Recordly",
+    "sha": "f2694a022c55f1d5f46f2ff5ba46485dbfc8f29b",
+    "file_url": "https://cdn.jsdelivr.net/gh/webadderallorg/Recordly@f2694a022c55f1d5f46f2ff5ba46485dbfc8f29b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 37088,
+    "size_mb": 401,
+    "created_at": "2026-03-12T23:38:32Z",
+    "last_commit_at": "2026-11-19T11:13:35Z",
+    "releases": 48,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-09-08T04:34:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

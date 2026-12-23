@@ -1,0 +1,56 @@
+{
+  "id": "gh:killbill/killbill-docs",
+  "kind": "repo",
+  "url": "https://github.com/killbill/killbill-docs",
+  "title": "killbill-docs",
+  "why": "Source for the Kill Bill billing docs site, with a small script that adds clipboard copying and builds the page navigation.",
+  "keys": {
+    "races": [
+      "dev-tools/docs",
+      "finance/billing"
+    ],
+    "lanes": [
+      "dev-tools/docs",
+      "finance/billing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/killbill/killbill-docs",
+    "sha": "2418c6f32c47387b3bfe51066c8f3c8432e4e80b",
+    "file_url": "https://cdn.jsdelivr.net/gh/killbill/killbill-docs@2418c6f32c47387b3bfe51066c8f3c8432e4e80b/{path}"
+  },
+  "facts": {
+    "lang": "CSS",
+    "license": "Apache-2.0",
+    "stars": 44,
+    "size_mb": 358,
+    "created_at": "2013-08-10T16:05:50Z",
+    "last_commit_at": "2026-12-11T15:40:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

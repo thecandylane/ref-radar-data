@@ -1,0 +1,71 @@
+{
+  "id": "gh:tenable/terrascan",
+  "kind": "repo",
+  "url": "https://github.com/tenable/terrascan",
+  "title": "terrascan",
+  "why": "Scans Terraform, CloudFormation, Helm and Dockerfiles against 500+ Rego policies, and sets exit codes that fail CI on violations.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "cyber/appsec",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/iac",
+      "cyber/appsec",
+      "infra/kubernetes"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tenable/terrascan",
+    "sha": "dafb3e0ad72812fbecfc36d33e8bd4347f12b114",
+    "file_url": "https://cdn.jsdelivr.net/gh/tenable/terrascan@dafb3e0ad72812fbecfc36d33e8bd4347f12b114/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 5207,
+    "size_mb": 16,
+    "created_at": "2017-09-11T03:11:10Z",
+    "last_commit_at": "2025-11-20T19:37:08Z",
+    "releases": 51,
+    "tags": 57,
+    "archived": true,
+    "release": {
+      "tag": "v1.19.9",
+      "at": "2024-09-18T08:02:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

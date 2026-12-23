@@ -9,9 +9,11 @@
   "why": "Groups log events into tasks linked to their parent tasks, then sends them to Elasticsearch so Kibana shows each task's path.",
   "keys": {
     "races": [
+      "dev-tools/logging",
       "infra/observability"
     ],
     "lanes": [
+      "dev-tools/logging",
       "infra/observability"
     ],
     "capabilities": []
@@ -57,5 +59,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "e2838afd8e80cb41fd4b955c1e8fd7df4c0a0100",
+    "v": 4
+  },
   "pinned_at": "2026-06-02T18:04:50Z"
 }

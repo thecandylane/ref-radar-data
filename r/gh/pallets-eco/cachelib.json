@@ -8,8 +8,12 @@
   "title": "cachelib",
   "why": "One cache API over in-memory, file, Redis, Memcached, MongoDB and DynamoDB backends, each with its own serializer.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +60,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "6406735cd7233ad21776b3c3744f9802f70eb071",
+    "v": 4
+  }
 }

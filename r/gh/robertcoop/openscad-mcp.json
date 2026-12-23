@@ -1,0 +1,70 @@
+{
+  "id": "gh:robertcoop/openscad-mcp",
+  "kind": "repo",
+  "url": "https://github.com/RobertCoop/openscad-mcp",
+  "title": "openscad-mcp",
+  "why": "Lets an assistant render, measure and check OpenSCAD parts for interference and printability, with exit codes for make check.",
+  "keys": {
+    "races": [
+      "engineering/cad",
+      "agents/tools",
+      "agents/skills",
+      "industrial/3d-printing"
+    ],
+    "lanes": [
+      "engineering/cad",
+      "agents/tools",
+      "agents/skills",
+      "industrial/3d-printing"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RobertCoop/openscad-mcp",
+    "sha": "bde0b238c29c45408fef6f54aae7a1a14d5b64ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/RobertCoop/openscad-mcp@bde0b238c29c45408fef6f54aae7a1a14d5b64ee/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 190,
+    "size_mb": 1,
+    "created_at": "2025-08-28T08:13:52Z",
+    "last_commit_at": "2026-09-10T08:31:52Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.1",
+      "at": "2026-09-10T08:36:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

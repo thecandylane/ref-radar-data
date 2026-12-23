@@ -1,0 +1,66 @@
+{
+  "id": "gh:nhost/hasura-backend-plus",
+  "kind": "repo",
+  "url": "https://github.com/nhost/hasura-backend-plus",
+  "title": "hasura-backend-plus",
+  "why": "Auth and S3 storage for Hasura with JWT, OAuth and two-factor login, though it is no longer maintained and the README points to newer repos.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "data/storage"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "data/storage"
+    ],
+    "capabilities": [
+      "cyber/identity/iam",
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nhost/hasura-backend-plus",
+    "sha": "2713d00ddf8480d2ff66cb83f22af8170b142edd",
+    "file_url": "https://cdn.jsdelivr.net/gh/nhost/hasura-backend-plus@2713d00ddf8480d2ff66cb83f22af8170b142edd/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1167,
+    "size_mb": 6,
+    "created_at": "2019-01-29T08:12:25Z",
+    "last_commit_at": "2022-08-30T15:37:56Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.1",
+      "at": "2021-07-16T10:12:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

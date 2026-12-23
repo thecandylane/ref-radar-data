@@ -1,0 +1,65 @@
+{
+  "id": "gh:facebookresearch/deformer",
+  "kind": "repo",
+  "url": "https://github.com/facebookresearch/DeFormer",
+  "title": "DeFormer",
+  "why": "Separates a song mix into stems with a transformer trained on moisesdb tracks, scored with si_sdr and csdr metrics.",
+  "keys": {
+    "races": [
+      "media/audio-production",
+      "ml/training"
+    ],
+    "lanes": [
+      "media/audio-production",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/facebookresearch/DeFormer",
+    "sha": "5adac7a7b51dab825457565a207fcfaae3d838cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/facebookresearch/DeFormer@5adac7a7b51dab825457565a207fcfaae3d838cd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 200,
+    "size_mb": 183,
+    "created_at": "2026-12-15T16:28:11Z",
+    "last_commit_at": "2026-12-17T22:29:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.27220",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

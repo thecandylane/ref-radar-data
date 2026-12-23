@@ -8,8 +8,12 @@
   "title": "multimatch",
   "why": "Returns the paths that match several patterns at once, built on minimatch with array-differ and array-union for set work.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/file-globbing"
+    ],
+    "lanes": [
+      "dev-tools/file-globbing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "10ba21e5cd6cbdb4a65d4dc4788da84e58d276f3",
+    "v": 4
+  },
   "pinned_at": "2026-09-18T19:11:24Z"
 }

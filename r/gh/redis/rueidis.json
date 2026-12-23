@@ -9,9 +9,11 @@
   "why": "Go Redis client with client-side caching, pipelining over a mux per node, and cluster and sentinel support.",
   "keys": {
     "races": [
+      "data/caching",
       "data/databases"
     ],
     "lanes": [
+      "data/caching",
       "data/databases"
     ],
     "capabilities": []
@@ -60,5 +62,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "1169ccc9884bdfd87504304742e6630b3dcae8cd",
+    "v": 4
+  }
 }

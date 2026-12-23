@@ -1,0 +1,59 @@
+{
+  "id": "gh:p4t12ick/sigma-hunting-app",
+  "kind": "repo",
+  "url": "https://github.com/P4T12ICK/Sigma-Hunting-App",
+  "title": "Sigma-Hunting-App",
+  "why": "Keeps Sigma detection rules synced from a Git repository into Splunk and tags triggered hits with MITRE ATT&CK tactics and threat actors.",
+  "keys": {
+    "races": [
+      "cyber/detection",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "cyber/detection",
+      "cyber/threat-intel"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/P4T12ICK/Sigma-Hunting-App",
+    "sha": "e31be6d1f2e74739e2f67181fe101fbca6d97904",
+    "file_url": "https://cdn.jsdelivr.net/gh/P4T12ICK/Sigma-Hunting-App@e31be6d1f2e74739e2f67181fe101fbca6d97904/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 109,
+    "size_mb": 7,
+    "created_at": "2019-06-10T08:51:41Z",
+    "last_commit_at": "2019-12-01T18:24:40Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2019-08-11T12:46:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

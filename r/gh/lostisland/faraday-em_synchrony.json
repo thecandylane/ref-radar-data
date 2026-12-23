@@ -8,8 +8,12 @@
   "title": "faraday-em_synchrony",
   "why": "Ruby Faraday adapter that runs parallel HTTP requests on EventMachine fibers, unlike the EM-Http adapter.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

@@ -5,8 +5,12 @@
   "title": "lock",
   "why": "Gives one worker at a time a named lock, with leases over etcd, pgleaselock, files or memory and a Holder token.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "6b22faa55043c09a53ccb10f903e06441372e31f",
+    "v": 4
+  },
   "pinned_at": "2026-12-10T10:50:31Z"
 }

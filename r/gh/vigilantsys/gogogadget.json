@@ -1,0 +1,62 @@
+{
+  "id": "gh:vigilantsys/gogogadget",
+  "kind": "repo",
+  "url": "https://github.com/VigilantSys/GoGoGadget",
+  "title": "GoGoGadget",
+  "why": "Bundles port scanning, an escalate exploit step and a reverse shell into one Go CLI, with pivot and screenshot helpers.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "exploit/privilege-escalation",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "exploit/privilege-escalation",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/VigilantSys/GoGoGadget",
+    "sha": "14610e64bc096fcf74a3eb8cc3319120624ab524",
+    "file_url": "https://cdn.jsdelivr.net/gh/VigilantSys/GoGoGadget@14610e64bc096fcf74a3eb8cc3319120624ab524/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "size_mb": 43,
+    "created_at": "2022-02-07T15:56:41Z",
+    "last_commit_at": "2023-03-31T00:40:03Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

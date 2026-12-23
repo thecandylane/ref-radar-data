@@ -1,0 +1,61 @@
+{
+  "id": "gh:tuigreet/tuigreet",
+  "kind": "repo",
+  "url": "https://github.com/tuigreet/tuigreet",
+  "title": "tuigreet",
+  "why": "Draws the greetd login screen in a terminal, with session menus, power actions and a TOML config it reloads while running.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tuigreet/tuigreet",
+    "sha": "a4d50cc6fdef871e3242cc58c61c561ee102f7ad",
+    "file_url": "https://cdn.jsdelivr.net/gh/tuigreet/tuigreet@a4d50cc6fdef871e3242cc58c61c561ee102f7ad/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 1912,
+    "size_mb": 2,
+    "created_at": "2020-06-27T09:40:12Z",
+    "last_commit_at": "2026-12-17T12:20:16Z",
+    "releases": 18,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "0.11.2",
+      "at": "2026-11-25T19:13:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

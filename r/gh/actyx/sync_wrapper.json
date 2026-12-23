@@ -9,9 +9,11 @@
   "why": "Enforces exclusive access through types alone, not runtime locks, which matters when state is held across an await.",
   "keys": {
     "races": [
+      "systems/concurrency",
       "languages/type-systems"
     ],
     "lanes": [
+      "systems/concurrency",
       "languages/type-systems"
     ],
     "capabilities": []
@@ -58,6 +60,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "e6c43736820be4432ffcb54567cbfede44952245",
+    "v": 4
+  },
   "pins_before": [
     "55413956c36aeab47feb8c04d1b7a044d6df336a"
   ],

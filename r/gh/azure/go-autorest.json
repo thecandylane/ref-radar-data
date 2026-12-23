@@ -8,8 +8,12 @@
   "title": "go-autorest",
   "why": "Builds Go HTTP requests as a pipeline of decorators in prepare, send and respond phases, shareable across goroutines.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

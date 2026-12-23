@@ -1,0 +1,63 @@
+{
+  "id": "gh:palkan/anyway_config",
+  "kind": "repo",
+  "url": "https://github.com/palkan/anyway_config",
+  "title": "anyway_config",
+  "why": "Keeps Ruby configuration in named classes that merge YAML, credentials and environment values, with a skill for coding agents.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/configuration",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/palkan/anyway_config",
+    "sha": "afcc843b834a965dcd5f8aa5b4b6af757bde93b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/palkan/anyway_config@afcc843b834a965dcd5f8aa5b4b6af757bde93b6/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 926,
+    "size_mb": 1,
+    "created_at": "2015-01-20T11:13:03Z",
+    "last_commit_at": "2026-10-26T16:55:41Z",
+    "releases": 9,
+    "tags": 53,
+    "archived": false,
+    "release": {
+      "tag": "v2.9.0",
+      "at": "2026-10-20T17:27:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

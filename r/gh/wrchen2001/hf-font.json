@@ -1,0 +1,65 @@
+{
+  "id": "gh:wrchen2001/hf-font",
+  "kind": "repo",
+  "url": "https://github.com/wrchen2001/HF-Font",
+  "title": "HF-Font",
+  "why": "Trains a VQ-VAE and style encoders that render glyphs in a reference font style, with LMDB data builds and an evaluator.",
+  "keys": {
+    "races": [
+      "media/fonts",
+      "ml/training"
+    ],
+    "lanes": [
+      "media/fonts",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wrchen2001/HF-Font",
+    "sha": "2e7954a1c4f07c952f0fbe13e22ec166faec31cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/wrchen2001/HF-Font@2e7954a1c4f07c952f0fbe13e22ec166faec31cd/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "size_mb": 37,
+    "created_at": "2026-12-15T02:59:42Z",
+    "last_commit_at": "2026-12-16T11:51:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.23702",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

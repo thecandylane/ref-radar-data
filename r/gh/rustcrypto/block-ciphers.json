@@ -8,8 +8,12 @@
   "title": "block-ciphers",
   "why": "Rust block cipher crates such as aes, blowfish and camellia, with a hardware path via cpufeatures and intrinsics.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

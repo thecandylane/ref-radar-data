@@ -1,0 +1,67 @@
+{
+  "id": "gh:genymobile/gnirehtet",
+  "kind": "repo",
+  "url": "https://github.com/Genymobile/gnirehtet",
+  "title": "gnirehtet",
+  "why": "Gives an Android phone the computer's internet connection over adb with no root on either device, using a Rust relay that replaces the older Java one.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking",
+      "agents/tools"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Genymobile/gnirehtet",
+    "sha": "1eb2e58bc91e268dba62561d11e3bebd9b100883",
+    "file_url": "https://cdn.jsdelivr.net/gh/Genymobile/gnirehtet@1eb2e58bc91e268dba62561d11e3bebd9b100883/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 8142,
+    "size_mb": 1,
+    "created_at": "2017-02-09T16:01:13Z",
+    "last_commit_at": "2023-07-09T10:22:02Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.1",
+      "at": "2023-07-09T10:18:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

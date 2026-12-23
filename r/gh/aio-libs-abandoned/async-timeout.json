@@ -8,8 +8,12 @@
   "title": "async-timeout",
   "why": "Cancels an asyncio block once a timeout expires; deprecated now that Python 3.11+ upstreamed the same timeout.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

@@ -6,9 +6,11 @@
   "why": "Builds isolated shells from a devbox.json list of Nix packages, so each project gets its own tool versions without touching the laptop.",
   "keys": {
     "races": [
+      "dev-tools/package-managers",
       "dev-tools/build"
     ],
     "lanes": [
+      "dev-tools/package-managers",
       "dev-tools/build"
     ],
     "capabilities": []
@@ -60,11 +62,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 18,
+    "star_delta_7d": 13,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "a6a1e6457e85ee827bc423dbaff50991572085e7",
+    "v": 4
+  },
   "pinned_at": "2026-11-23T21:37:40Z"
 }

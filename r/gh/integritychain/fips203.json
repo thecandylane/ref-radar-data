@@ -8,8 +8,12 @@
   "title": "fips203",
   "why": "Implements ml_kem keygen, encaps and decaps in Rust, exposed through an ffi header and a wasm build.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

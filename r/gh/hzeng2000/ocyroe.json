@@ -1,0 +1,69 @@
+{
+  "id": "gh:hzeng2000/ocyroe",
+  "kind": "repo",
+  "url": "https://github.com/hzeng2000/Ocyroe",
+  "title": "Ocyroe",
+  "why": "Trains a draft model on teacher trajectories, then verifies draft token trees with a shared prefix wrapper.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hzeng2000/Ocyroe",
+    "sha": "db4af82d52a2765285147ed991b697c0a8de36e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/hzeng2000/Ocyroe@db4af82d52a2765285147ed991b697c0a8de36e5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-16T02:17:31Z",
+    "last_commit_at": "2026-12-17T07:56:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.26162",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

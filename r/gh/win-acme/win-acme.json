@@ -1,0 +1,65 @@
+{
+  "id": "gh:win-acme/win-acme",
+  "kind": "repo",
+  "url": "https://github.com/win-acme/win-acme",
+  "title": "win-acme",
+  "why": "Renews ACME certificates on Windows through a scheduled task and installs them into IIS, Exchange or RDS without manual steps.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/win-acme/win-acme",
+    "sha": "c213e6dccdae3bbb238ade96dcb99acc61fc455e",
+    "file_url": "https://cdn.jsdelivr.net/gh/win-acme/win-acme@c213e6dccdae3bbb238ade96dcb99acc61fc455e/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "Apache-2.0",
+    "stars": 5855,
+    "size_mb": 6,
+    "created_at": "2015-11-12T20:56:22Z",
+    "last_commit_at": "2026-06-09T09:42:13Z",
+    "releases": 132,
+    "tags": 149,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.1",
+      "at": "2026-11-10T20:37:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

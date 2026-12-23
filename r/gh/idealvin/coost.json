@@ -9,10 +9,16 @@
   "why": "One C++ toolkit covering logging, JSON, RPC servers and aligned memory, with a crash handler that walks the stack when a process fails.",
   "keys": {
     "races": [
-      "systems/memory"
+      "systems/memory",
+      "languages/standard-libraries",
+      "dev-tools/logging",
+      "web/rpc-frameworks"
     ],
     "lanes": [
-      "systems/memory"
+      "systems/memory",
+      "languages/standard-libraries",
+      "dev-tools/logging",
+      "web/rpc-frameworks"
     ],
     "capabilities": []
   },
@@ -61,5 +67,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "577e91b60f5ffe45a9236ac2f997a8375166d590",
+    "v": 4
+  },
   "pinned_at": "2026-11-18T10:21:22Z"
 }

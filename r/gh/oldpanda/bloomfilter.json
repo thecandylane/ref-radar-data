@@ -1,0 +1,59 @@
+{
+  "id": "gh:oldpanda/bloomfilter",
+  "kind": "repo",
+  "url": "https://github.com/OldPanda/bloomfilter",
+  "title": "bloomfilter",
+  "why": "Answers set membership questions in Go without keeping the members, reading byte dumps in its own and Guava's format.",
+  "keys": {
+    "races": [
+      "data/hashing",
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/hashing",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OldPanda/bloomfilter",
+    "sha": "b20b9c610209f0211140235d3d48230911a1b963",
+    "file_url": "https://cdn.jsdelivr.net/gh/OldPanda/bloomfilter@b20b9c610209f0211140235d3d48230911a1b963/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 21,
+    "size_mb": 0,
+    "created_at": "2021-01-01T01:28:04Z",
+    "last_commit_at": "2026-12-06T05:41:04Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-10-09T23:10:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "rust-env-var-lib",
   "why": "Parses environment variables in Rust, returning a default when unset or unparseable, or panicking through expect.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

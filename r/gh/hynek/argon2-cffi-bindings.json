@@ -8,8 +8,12 @@
   "title": "argon2-cffi-bindings",
   "why": "Wraps Argon2 hashing in cffi bindings, so Python callers get native password hashing without writing C.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "yauzl",
   "why": "Reads zip central directories and streams entries one at a time, with checks against zip bomb attacks and unsafe file names.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,59 @@
+{
+  "id": "gh:glmcdona/strings2",
+  "kind": "repo",
+  "url": "https://github.com/glmcdona/strings2",
+  "title": "strings2",
+  "why": "Windows command line tool that dumps strings from files and live process memory, with a JSON mode for scripts and pipelines.",
+  "keys": {
+    "races": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "lanes": [
+      "cyber/reversing",
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/glmcdona/strings2",
+    "sha": "38630f3b058d48043d426adf80a3e1fcd715ad7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/glmcdona/strings2@38630f3b058d48043d426adf80a3e1fcd715ad7c/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 375,
+    "size_mb": 15,
+    "created_at": "2012-12-17T04:12:30Z",
+    "last_commit_at": "2022-05-30T05:03:37Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2022-05-30T05:14:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

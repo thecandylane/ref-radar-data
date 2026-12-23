@@ -1,0 +1,61 @@
+{
+  "id": "gh:google/rekall",
+  "kind": "repo",
+  "url": "https://github.com/google/rekall",
+  "title": "rekall",
+  "why": "Archived Python memory analyser for Windows, Linux and OSX RAM images, worth studying since its development was halted.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/rekall",
+    "sha": "55d1925f2df9759a989b35271b4fa48fc54a1c86",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/rekall@55d1925f2df9759a989b35271b4fa48fc54a1c86/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 2009,
+    "size_mb": 142,
+    "created_at": "2014-05-16T17:22:51Z",
+    "last_commit_at": "2020-10-17T22:34:30Z",
+    "releases": 17,
+    "tags": 19,
+    "archived": true,
+    "release": {
+      "tag": "v1.7.1",
+      "at": "2017-11-06T05:37:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

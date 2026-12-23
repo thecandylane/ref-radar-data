@@ -1,0 +1,67 @@
+{
+  "id": "gh:stardustai/dataset-viewer",
+  "kind": "repo",
+  "url": "https://github.com/stardustai/dataset-viewer",
+  "title": "dataset-viewer",
+  "why": "Streams huge CSV, Parquet and archive files from WebDAV, S3 or Hugging Face without downloading them whole.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "data/analytics"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stardustai/dataset-viewer",
+    "sha": "47acb50658414581336580a57083ddc758ee4827",
+    "file_url": "https://cdn.jsdelivr.net/gh/stardustai/dataset-viewer@47acb50658414581336580a57083ddc758ee4827/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 1109,
+    "size_mb": 7,
+    "created_at": "2025-07-23T11:08:36Z",
+    "last_commit_at": "2025-10-21T06:38:44Z",
+    "releases": 45,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.4",
+      "at": "2025-10-17T07:04:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

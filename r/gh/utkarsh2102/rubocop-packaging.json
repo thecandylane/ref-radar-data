@@ -6,9 +6,11 @@
   "why": "Adds RuboCop cops that flag Ruby code downstream packagers would struggle to build, per the packaging style guide.",
   "keys": {
     "races": [
+      "dev-tools/linting",
       "dev-tools/build"
     ],
     "lanes": [
+      "dev-tools/linting",
       "dev-tools/build"
     ],
     "capabilities": []
@@ -58,5 +60,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "13de3eb1686cc4d54417199e257f857e89ef2885",
+    "v": 4
+  },
   "pinned_at": "2025-06-14T13:09:38Z"
 }

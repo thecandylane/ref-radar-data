@@ -1,0 +1,60 @@
+{
+  "id": "gh:deeptempo/socbench",
+  "kind": "repo",
+  "url": "https://github.com/DeepTempo/socbench",
+  "title": "socbench",
+  "why": "Scores LLM agents on investigating network flows for malicious pairs, with gold labels kept out of the tools.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DeepTempo/socbench",
+    "sha": "f27c91793b7e7f957cb63dadb3cf3ba78292fa3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/DeepTempo/socbench@f27c91793b7e7f957cb63dadb3cf3ba78292fa3e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 70,
+    "size_mb": 13,
+    "created_at": "2026-06-09T18:58:01Z",
+    "last_commit_at": "2026-08-25T21:42:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

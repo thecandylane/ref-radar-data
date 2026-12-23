@@ -8,8 +8,12 @@
   "title": "groupcache",
   "why": "Go caching library that replaces a memcached pool by letting peers share one load per key, so a miss never floods the database.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [

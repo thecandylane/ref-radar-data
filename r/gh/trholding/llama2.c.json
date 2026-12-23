@@ -1,0 +1,59 @@
+{
+  "id": "gh:trholding/llama2.c",
+  "kind": "repo",
+  "url": "https://github.com/trholding/llama2.c",
+  "title": "trholding/llama2.c",
+  "why": "Runs Llama 2 and Llama 3 inference in plain C, with builds that boot as an OS image or run inside a unikernel.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "systems/os"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/trholding/llama2.c",
+    "sha": "42388f410de782d71104aa4118bf15385222c810",
+    "file_url": "https://cdn.jsdelivr.net/gh/trholding/llama2.c@42388f410de782d71104aa4118bf15385222c810/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1518,
+    "size_mb": 7,
+    "created_at": "2023-07-23T18:43:09Z",
+    "last_commit_at": "2025-08-27T06:04:11Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "L2E_OS_v0.1_Temple_DOS",
+      "at": "2023-10-02T14:07:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

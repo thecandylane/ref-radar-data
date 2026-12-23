@@ -1,0 +1,65 @@
+{
+  "id": "gh:heartyhaven/bench-doremi",
+  "kind": "repo",
+  "url": "https://github.com/HeartyHaven/Bench-DoReMi",
+  "title": "Bench-DoReMi",
+  "why": "Scores LLM agents that patch poisoned image and text models through a budgeted target API, measured against clean and faulty reference models.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HeartyHaven/Bench-DoReMi",
+    "sha": "5c31dc2a1b77203041c7fbebc8e7b856994a2820",
+    "file_url": "https://cdn.jsdelivr.net/gh/HeartyHaven/Bench-DoReMi@5c31dc2a1b77203041c7fbebc8e7b856994a2820/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-02T14:03:41Z",
+    "last_commit_at": "2026-12-02T15:47:07Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.04093",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

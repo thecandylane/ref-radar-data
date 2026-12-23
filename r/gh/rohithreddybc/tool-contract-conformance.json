@@ -1,0 +1,64 @@
+{
+  "id": "gh:rohithreddybc/tool-contract-conformance",
+  "kind": "repo",
+  "url": "https://github.com/rohithreddybc/tool-contract-conformance",
+  "title": "tool-contract-conformance",
+  "why": "Checks whether tool contracts hold in agentdojo, tau2 and mmtoolsandbox by probing effects and preconditions in fresh environments.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/tools",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rohithreddybc/tool-contract-conformance",
+    "sha": "72d4c88f2716f496a2f58afe97c7bcc12b335494",
+    "file_url": "https://cdn.jsdelivr.net/gh/rohithreddybc/tool-contract-conformance@72d4c88f2716f496a2f58afe97c7bcc12b335494/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 4,
+    "created_at": "2026-08-31T00:43:53Z",
+    "last_commit_at": "2026-12-17T01:00:40Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2609.37315",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:wxsms/bilibili-video2mp3",
+  "kind": "repo",
+  "url": "https://github.com/wxsms/bilibili-video2mp3",
+  "title": "bilibili-video2mp3",
+  "why": "Downloads Bilibili pages one by one and converts the FLV streams to mp3, with a prompt for picking which parts to fetch.",
+  "keys": {
+    "races": [
+      "media/video"
+    ],
+    "lanes": [
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wxsms/bilibili-video2mp3",
+    "sha": "f02ee1f3c5ca4a3951b592c1084e48483f8d73f4",
+    "file_url": "https://cdn.jsdelivr.net/gh/wxsms/bilibili-video2mp3@f02ee1f3c5ca4a3951b592c1084e48483f8d73f4/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 62,
+    "size_mb": 1,
+    "created_at": "2021-12-29T10:11:10Z",
+    "last_commit_at": "2026-09-28T03:09:50Z",
+    "releases": 38,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.1",
+      "at": "2026-09-11T02:39:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

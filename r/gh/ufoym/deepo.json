@@ -1,0 +1,59 @@
+{
+  "id": "gh:ufoym/deepo",
+  "kind": "repo",
+  "url": "https://github.com/ufoym/deepo",
+  "title": "deepo",
+  "why": "Generates a Dockerfile for a deep learning stack from one command line, resolving CUDA, cuDNN and framework dependencies for you.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "ml/training"
+    ],
+    "lanes": [
+      "infra/containers",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ufoym/deepo",
+    "sha": "eeb36f9c32860cc782fae53911272db650ed700c",
+    "file_url": "https://cdn.jsdelivr.net/gh/ufoym/deepo@eeb36f9c32860cc782fae53911272db650ed700c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 6279,
+    "size_mb": 0,
+    "created_at": "2017-10-27T11:41:49Z",
+    "last_commit_at": "2026-03-25T15:09:19Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2017-11-27T15:04:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

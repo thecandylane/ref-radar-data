@@ -8,8 +8,12 @@
   "title": "aws-lc-rs",
   "why": "Builds the AWS-LC crypto library from C sources with cmake or finds a system copy, then exposes it to Rust code.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,67 @@
+{
+  "id": "gh:fellouai/eko",
+  "kind": "repo",
+  "url": "https://github.com/FellouAI/eko",
+  "title": "eko",
+  "why": "Runs one natural language task across several agents in a browser or Node.js, pausing and resuming with task_snapshot recovery.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FellouAI/eko",
+    "sha": "c3de315af2c178826f8b1682b52638d18131252d",
+    "file_url": "https://cdn.jsdelivr.net/gh/FellouAI/eko@c3de315af2c178826f8b1682b52638d18131252d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 4965,
+    "size_mb": 3,
+    "created_at": "2024-11-23T07:32:24Z",
+    "last_commit_at": "2026-03-03T10:17:25Z",
+    "releases": 25,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v4.1.0",
+      "at": "2025-12-29T07:55:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

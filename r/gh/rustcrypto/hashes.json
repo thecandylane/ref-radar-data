@@ -1,0 +1,54 @@
+{
+  "id": "gh:rustcrypto/hashes",
+  "kind": "repo",
+  "url": "https://github.com/RustCrypto/hashes",
+  "title": "hashes",
+  "why": "Rust implementations of many hash functions such as SHA-2, SHA-3, BLAKE2, MD5, Skein and Streebog, each in its own crate.",
+  "keys": {
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RustCrypto/hashes",
+    "sha": "50a7ea685a762cbd03db09e1b5ed07d309ea30f0",
+    "file_url": "https://cdn.jsdelivr.net/gh/RustCrypto/hashes@50a7ea685a762cbd03db09e1b5ed07d309ea30f0/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 2323,
+    "size_mb": 6,
+    "created_at": "2016-11-18T07:40:17Z",
+    "last_commit_at": "2026-11-18T16:20:12Z",
+    "releases": 0,
+    "tags": 337,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

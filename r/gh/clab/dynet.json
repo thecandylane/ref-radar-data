@@ -1,0 +1,65 @@
+{
+  "id": "gh:clab/dynet",
+  "kind": "repo",
+  "url": "https://github.com/clab/dynet",
+  "title": "dynet",
+  "why": "Builds networks whose structure changes per training instance, with auto-batching across instances and CPU or GPU runs.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/clab/dynet",
+    "sha": "22b44958476731af4d1fdbc553626eca3a27e808",
+    "file_url": "https://cdn.jsdelivr.net/gh/clab/dynet@22b44958476731af4d1fdbc553626eca3a27e808/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 3427,
+    "size_mb": 13,
+    "created_at": "2015-02-08T23:09:21Z",
+    "last_commit_at": "2023-11-08T12:40:01Z",
+    "releases": 9,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "2.1.2",
+      "at": "2020-10-21T13:39:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1701.03980",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

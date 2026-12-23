@@ -1,0 +1,63 @@
+{
+  "id": "gh:loyalsoldier/geoip",
+  "kind": "repo",
+  "url": "https://github.com/Loyalsoldier/geoip",
+  "title": "Loyalsoldier/geoip",
+  "why": "Builds country and category GeoIP rule files in dat, mmdb, SRS, MRS, Clash, Surge and Nginx formats for proxy and routing clients.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "privacy/anti-tracking"
+    ],
+    "lanes": [
+      "infra/networking",
+      "privacy/anti-tracking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Loyalsoldier/geoip",
+    "sha": "e1c7dda900c2b269dfc40cf5f37ab83ee59614b8",
+    "file_url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@e1c7dda900c2b269dfc40cf5f37ab83ee59614b8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "CC-BY-SA-4.0",
+    "stars": 6820,
+    "size_mb": 88,
+    "created_at": "2020-04-02T13:13:35Z",
+    "last_commit_at": "2026-12-11T15:16:20Z",
+    "releases": 151,
+    "tags": 152,
+    "archived": false,
+    "release": {
+      "tag": "202612170015",
+      "at": "2026-12-17T00:16:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

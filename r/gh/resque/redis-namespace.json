@@ -9,9 +9,11 @@
   "why": "Namespaces Redis keys behind a wrapper, and the namespace can be a Proc read at runtime for per-tenant keys.",
   "keys": {
     "races": [
+      "data/caching",
       "data/databases"
     ],
     "lanes": [
+      "data/caching",
       "data/databases"
     ],
     "capabilities": []
@@ -61,5 +63,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "5d3ce9bebeb09b90a235ea33208c53bb10630bc4",
+    "v": 4
+  },
   "pinned_at": "2026-11-25T21:02:19Z"
 }

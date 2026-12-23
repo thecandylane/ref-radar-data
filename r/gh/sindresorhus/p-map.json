@@ -5,8 +5,12 @@
   "title": "p-map",
   "why": "Maps an async function over an array or iterable with a fixed concurrency limit, settling or failing fast, with keyed variants.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "0efc93a561d6b6953153eca1b610d3cf3488a95d",
+    "v": 4
+  },
   "pinned_at": "2026-12-05T12:46:54Z"
 }

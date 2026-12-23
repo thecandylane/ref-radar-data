@@ -1,0 +1,69 @@
+{
+  "id": "gh:s9xie/hed",
+  "kind": "repo",
+  "url": "https://github.com/s9xie/hed",
+  "title": "hed",
+  "why": "Pretrained network that gives a fused edge map plus side-output from 5 scales in one forward pass, built on Caffe.",
+  "keys": {
+    "races": [
+      "ml/vision"
+    ],
+    "lanes": [
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s9xie/hed",
+    "sha": "912632b986acc6dd6cc33b95603b2f279d7bd9f2",
+    "file_url": "https://cdn.jsdelivr.net/gh/s9xie/hed@912632b986acc6dd6cc33b95603b2f279d7bd9f2/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 1927,
+    "size_mb": 2,
+    "created_at": "2015-10-01T04:07:31Z",
+    "last_commit_at": "2023-03-27T20:39:10Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "hed",
+      "at": "2015-10-01T04:14:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1504.06375",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

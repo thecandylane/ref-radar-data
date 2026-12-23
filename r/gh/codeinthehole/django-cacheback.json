@@ -9,9 +9,11 @@
   "why": "Serves stale cache entries right away and refreshes them in a Celery or rq task, so views never block while a cache fills.",
   "keys": {
     "races": [
+      "data/caching",
       "web/frameworks"
     ],
     "lanes": [
+      "data/caching",
       "web/frameworks"
     ],
     "capabilities": []

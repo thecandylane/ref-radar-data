@@ -5,8 +5,12 @@
   "title": "serilog-enrichers-thread",
   "why": "Attaches thread id and thread name to each event, which an output template on the File or Console sink then prints.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "2af2862b2c22fc47505ef6faa130d176a422151a",
+    "v": 4
+  },
   "pinned_at": "2025-02-19T22:05:58Z"
 }

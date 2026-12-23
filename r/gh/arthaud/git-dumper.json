@@ -1,0 +1,59 @@
+{
+  "id": "gh:arthaud/git-dumper",
+  "kind": "repo",
+  "url": "https://github.com/arthaud/git-dumper",
+  "title": "git-dumper",
+  "why": "Recovers a project's history from a site serving raw .git files, fetching refs and objects when directory listing is off.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arthaud/git-dumper",
+    "sha": "2b47da1973a9f0640b47e0a1ac2a6567751fe253",
+    "file_url": "https://cdn.jsdelivr.net/gh/arthaud/git-dumper@2b47da1973a9f0640b47e0a1ac2a6567751fe253/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2719,
+    "size_mb": 0,
+    "created_at": "2017-03-31T03:39:53Z",
+    "last_commit_at": "2026-08-28T07:46:31Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "1.0.9",
+      "at": "2026-09-06T10:12:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

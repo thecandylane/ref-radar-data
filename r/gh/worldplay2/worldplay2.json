@@ -1,0 +1,56 @@
+{
+  "id": "gh:worldplay2/worldplay2",
+  "kind": "repo",
+  "url": "https://github.com/WorldPlay2/WorldPlay2",
+  "title": "WorldPlay2",
+  "why": "Generates video step by step from a start image and actions, in a chunked stream that can be sharded across GPUs.",
+  "keys": {
+    "races": [
+      "media/video",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "media/video",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/WorldPlay2/WorldPlay2",
+    "sha": "c5d83e32099116ff3a1437a8a05c764d579f704b",
+    "file_url": "https://cdn.jsdelivr.net/gh/WorldPlay2/WorldPlay2@c5d83e32099116ff3a1437a8a05c764d579f704b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 177,
+    "size_mb": 4,
+    "created_at": "2026-09-28T15:58:27Z",
+    "last_commit_at": "2026-10-07T00:10:16Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -9,10 +9,12 @@
   "why": "Runs scheduled jobs across a cluster with raft-elected leadership so each job fires once, and adds a web UI to manage them.",
   "keys": {
     "races": [
-      "data/pipelines"
+      "data/pipelines",
+      "infra/job-scheduling"
     ],
     "lanes": [
-      "data/pipelines"
+      "data/pipelines",
+      "infra/job-scheduling"
     ],
     "capabilities": []
   },

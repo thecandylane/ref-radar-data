@@ -5,8 +5,12 @@
   "title": "flake8-comprehensions",
   "why": "Flake8 checker that reads Python source and reports comprehension calls that could be written more simply during lint runs.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,6 +55,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "af11bf22dd4d5272e0927985aa2b6cc3531ab545",
+    "v": 4
+  },
   "pins_before": [
     "bf259e144380ab736a6b4f3777219fe20e650da4"
   ],

@@ -1,0 +1,63 @@
+{
+  "id": "gh:99designs/keyring",
+  "kind": "repo",
+  "url": "https://github.com/99designs/keyring",
+  "title": "99designs/keyring",
+  "why": "One Go interface over macOS Keychain, Windows Credential Manager, Secret Service, KWallet, pass and encrypted files.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/99designs/keyring",
+    "sha": "929f178361c0be06c50f0a82598cbfa1a965f40f",
+    "file_url": "https://cdn.jsdelivr.net/gh/99designs/keyring@929f178361c0be06c50f0a82598cbfa1a965f40f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 661,
+    "size_mb": 0,
+    "created_at": "2017-08-14T03:17:15Z",
+    "last_commit_at": "2022-12-19T05:13:41Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.2",
+      "at": "2022-12-19T05:17:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

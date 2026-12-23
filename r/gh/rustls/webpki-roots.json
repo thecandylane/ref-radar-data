@@ -5,8 +5,12 @@
   "title": "webpki-roots",
   "why": "Fetches the CCADB root records from Mozilla and keeps those trusted for TLS, so rustls can load a root store.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,61 @@
+{
+  "id": "gh:sentinelabs/verified-ida",
+  "kind": "repo",
+  "url": "https://github.com/SentineLabs/verified-ida",
+  "title": "verified-ida",
+  "why": "Lets an agent change IDA Pro databases through verified operations, with checks that the function bytes and decompiled output still match.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/agentic-re",
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SentineLabs/verified-ida",
+    "sha": "caab127be22a071d93a9b4737ff65c39b57842c8",
+    "file_url": "https://cdn.jsdelivr.net/gh/SentineLabs/verified-ida@caab127be22a071d93a9b4737ff65c39b57842c8/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 81,
+    "size_mb": 0,
+    "created_at": "2026-09-14T17:16:57Z",
+    "last_commit_at": "2026-09-14T17:19:07Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

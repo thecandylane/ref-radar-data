@@ -5,8 +5,12 @@
   "title": "scalecube-config",
   "why": "Typed config properties for Java services that re-read sources on a reload interval and run callbacks and validators on each change.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "43f0e68b2128fffd6f734df24df1eb773026add9",
+    "v": 4
+  },
   "pinned_at": "2026-12-01T13:37:54Z"
 }

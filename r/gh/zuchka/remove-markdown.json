@@ -5,8 +5,12 @@
   "title": "remove-markdown",
   "why": "Removes Markdown from text in JavaScript, masking indented code and autolinks first, and ships benchmarks to measure it.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/markdown"
+    ],
+    "lanes": [
+      "dev-tools/markdown"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "0b0242661e9954bc32cee159a4ada208bf655c06",
+    "v": 4
+  },
   "pinned_at": "2026-11-30T18:27:34Z"
 }

@@ -1,0 +1,63 @@
+{
+  "id": "gh:zephrfish/pyldapgui",
+  "kind": "repo",
+  "url": "https://github.com/ZephrFish/pyLDAPGui",
+  "title": "pyLDAPGui",
+  "why": "Browses LDAP directories in a tree view and exports to BloodHound or Neo4j, with throttled queries that randomise timing.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "cyber/offensive",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "cyber/offensive",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ZephrFish/pyLDAPGui",
+    "sha": "8f8b863a721c49fbf5803249d73c1a8f087ba16f",
+    "file_url": "https://cdn.jsdelivr.net/gh/ZephrFish/pyLDAPGui@8f8b863a721c49fbf5803249d73c1a8f087ba16f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 184,
+    "size_mb": 1,
+    "created_at": "2025-09-12T12:46:16Z",
+    "last_commit_at": "2025-09-15T11:29:23Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2025-09-13T01:00:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

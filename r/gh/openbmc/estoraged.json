@@ -9,10 +9,12 @@
   "why": "Daemon that formats encrypted LUKS volumes, locks and erases drives, and runs eMMC sanitize and pattern wipes.",
   "keys": {
     "races": [
-      "data/storage"
+      "data/storage",
+      "cyber/cryptography"
     ],
     "lanes": [
-      "data/storage"
+      "data/storage",
+      "cyber/cryptography"
     ],
     "capabilities": []
   },

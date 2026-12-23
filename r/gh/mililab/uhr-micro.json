@@ -1,0 +1,64 @@
+{
+  "id": "gh:mililab/uhr-micro",
+  "kind": "repo",
+  "url": "https://github.com/MiliLab/UHR-Micro",
+  "title": "UHR-Micro",
+  "why": "Runs InternVL and Qwen3VL adapters on image questions, then scores predicted boxes, polygons and masks against ground truth.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MiliLab/UHR-Micro",
+    "sha": "be0aa9c0e503eb3c03b5074e9de221a6a1fabad3",
+    "file_url": "https://cdn.jsdelivr.net/gh/MiliLab/UHR-Micro@be0aa9c0e503eb3c03b5074e9de221a6a1fabad3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 5,
+    "size_mb": 3,
+    "created_at": "2026-05-12T09:47:02Z",
+    "last_commit_at": "2026-12-17T13:10:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2605.12237",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -5,8 +5,12 @@
   "title": "addressable",
   "why": "Parses messy URIs and IRIs in Ruby with heuristics, then normalizes them or expands RFC 6570 templates.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/url-parsing"
+    ],
+    "lanes": [
+      "web/url-parsing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "2c44d9c1865707c5458a4daa0e599272a1e3cbe4",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T17:20:35Z"
 }

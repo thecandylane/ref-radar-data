@@ -6,9 +6,11 @@
   "why": "Loads typed config from env, files and AWS SSM, and keeps secret values redacted in error messages.",
   "keys": {
     "races": [
+      "dev-tools/configuration",
       "cyber/identity"
     ],
     "lanes": [
+      "dev-tools/configuration",
       "cyber/identity"
     ],
     "capabilities": [
@@ -56,5 +58,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "d9fdf59eda3ee135cfd09f35d13b5d3db9093dcb",
+    "v": 4
+  },
   "pinned_at": "2026-12-08T02:31:14Z"
 }

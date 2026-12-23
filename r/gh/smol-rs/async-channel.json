@@ -8,8 +8,12 @@
   "title": "async-channel",
   "why": "Multi-producer, multi-consumer channel for async Rust where each message reaches one consumer, bounded or unbounded.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

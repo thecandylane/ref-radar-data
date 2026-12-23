@@ -8,8 +8,12 @@
   "title": "goodconf",
   "why": "Loads settings from TOML files and env vars into pydantic classes, with argparse and Django helpers.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "351ef6dc2535797fe3be251bbe7fc52733cb0fd5",
+    "v": 4
+  },
   "pinned_at": "2026-12-10T06:04:29Z"
 }

@@ -9,10 +9,12 @@
   "why": "Builds Rust gRPC clients and servers on async/await, with protoc codegen through tonic-build and TLS via rustls.",
   "keys": {
     "races": [
-      "data/serialization"
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
     "lanes": [
-      "data/serialization"
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
     "capabilities": [
       "data/serialization/schema-formats"
@@ -53,7 +55,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 11,
+    "star_delta_7d": 10,
     "votes": {},
     "ranks": {}
   },

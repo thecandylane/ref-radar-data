@@ -1,0 +1,71 @@
+{
+  "id": "gh:zlyfunction/nepo",
+  "kind": "repo",
+  "url": "https://github.com/zlyfunction/nepo",
+  "title": "nepo",
+  "why": "Trains a learned preconditioner for mesh untangling, benchmarked against slim and lbfgs baselines in 2D and 3D.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "sci/numerics",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "sci/numerics",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zlyfunction/nepo",
+    "sha": "5312a1226d11c255744e621b22bb523dd516f117",
+    "file_url": "https://cdn.jsdelivr.net/gh/zlyfunction/nepo@5312a1226d11c255744e621b22bb523dd516f117/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 9,
+    "created_at": "2026-12-17T06:01:02Z",
+    "last_commit_at": "2026-12-17T16:15:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.29053",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:ftshare-lab/ftshare-skill",
+  "kind": "repo",
+  "url": "https://github.com/FtShare-Lab/FtShare-skill",
+  "title": "FtShare-skill",
+  "why": "Dozens of market-data sub-skills, each a handler script for one feed such as Eastmoney rankings or convertible bond kline data.",
+  "keys": {
+    "races": [
+      "finance/markets",
+      "agents/skills"
+    ],
+    "lanes": [
+      "finance/markets",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "finance/markets/market-data"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FtShare-Lab/FtShare-skill",
+    "sha": "ad4d684bc5486d257fe4263bf9b1aaadf9bddf0f",
+    "file_url": "https://cdn.jsdelivr.net/gh/FtShare-Lab/FtShare-skill@ad4d684bc5486d257fe4263bf9b1aaadf9bddf0f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 67,
+    "size_mb": 3,
+    "created_at": "2026-06-28T07:53:56Z",
+    "last_commit_at": "2026-12-16T01:04:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

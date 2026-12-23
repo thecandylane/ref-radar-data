@@ -9,10 +9,12 @@
   "why": "Keeps env vars per environment in an encrypted local file, with diff, history and revert so a change can be undone.",
   "keys": {
     "races": [
-      "cyber/identity"
+      "cyber/identity",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "cyber/identity"
+      "cyber/identity",
+      "dev-tools/configuration"
     ],
     "capabilities": [
       "cyber/identity/secrets-management"
@@ -67,5 +69,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "c3c35ccd0caf384d52e2f077d7a11db6217442a3",
+    "v": 4
+  },
   "pinned_at": "2026-11-16T16:13:01Z"
 }

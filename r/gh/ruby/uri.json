@@ -8,8 +8,14 @@
   "title": "uri",
   "why": "Ruby module that splits URIs into scheme, host, path, query and fragment, and supports custom schemes on top.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/url-parsing",
+      "data/identifiers"
+    ],
+    "lanes": [
+      "web/url-parsing",
+      "data/identifiers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +62,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "0ead6ad0f45f889c47f0484b2f295a8d4cbd302b",
+    "v": 4
+  }
 }

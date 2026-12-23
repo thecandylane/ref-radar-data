@@ -8,8 +8,12 @@
   "title": "faraday-retry",
   "why": "Retries failed Faraday requests on timeouts and chosen statuses, honoring Retry-After and RateLimit-Reset headers before each attempt.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

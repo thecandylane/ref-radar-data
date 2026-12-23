@@ -1,0 +1,67 @@
+{
+  "id": "gh:neticdk/external-dns-tidydns-webhook",
+  "kind": "repo",
+  "url": "https://github.com/neticdk/external-dns-tidydns-webhook",
+  "title": "external-dns-tidydns-webhook",
+  "why": "Lets external-dns manage TidyDNS zones from Kubernetes, filtering zones, clamping TTLs, and exporting metrics and traces from the webhook.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neticdk/external-dns-tidydns-webhook",
+    "sha": "cebad0c2488c8b185015cd5a782c2e82b9762b5d",
+    "file_url": "https://cdn.jsdelivr.net/gh/neticdk/external-dns-tidydns-webhook@cebad0c2488c8b185015cd5a782c2e82b9762b5d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 12,
+    "created_at": "2024-08-20T11:59:11Z",
+    "last_commit_at": "2026-11-17T09:25:23Z",
+    "releases": 4,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.2",
+      "at": "2026-11-02T15:37:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -5,8 +5,12 @@
   "title": "install.python-poetry.org",
   "why": "Python installer that places Poetry in its own virtual environment, links its bin dir, and finds the user data folder from the registry.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,5 +51,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "73bd82b9d74950d7afff8976f19a3f217a7f2317",
+    "v": 4
+  },
   "pinned_at": "2026-11-11T10:11:19Z"
 }

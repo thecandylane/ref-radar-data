@@ -6,9 +6,11 @@
   "why": "Caching layer for Postgres and MySQL that updates cached select results from the replication stream, with no manual invalidation.",
   "keys": {
     "races": [
+      "data/caching",
       "data/databases"
     ],
     "lanes": [
+      "data/caching",
       "data/databases"
     ],
     "capabilities": []
@@ -48,12 +50,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": -2,
+    "star_delta_7d": -1,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "9f21608e384aa61628c7ea25d968455d882daa2e",
+    "v": 4
+  },
   "pins_before": [
     "3c7e4e55d4cfd5b54771731fd31ea5a9b37da829",
     "ba280112129cc48fc6f39fb9ef5c1b412b1f3de4",

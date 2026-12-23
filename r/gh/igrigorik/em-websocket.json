@@ -8,8 +8,12 @@
   "title": "em-websocket",
   "why": "Async Ruby WebSocket server on EventMachine, covering drafts 75, 76, 1-17 and rfc, with ping, close codes and secure wss.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "3c9e39509c366ab66f479f9d688015b289f66f91",
+    "v": 4
+  },
   "pinned_at": "2021-11-11T05:02:05Z"
 }

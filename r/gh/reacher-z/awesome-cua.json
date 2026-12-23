@@ -6,9 +6,11 @@
   "why": "Collects computer-use agent papers from arXiv feeds, checks each record, and exports citations, RAG files and llms text.",
   "keys": {
     "races": [
+      "data/scholarly-metadata",
       "agents/assistants"
     ],
     "lanes": [
+      "data/scholarly-metadata",
       "agents/assistants"
     ],
     "capabilities": []
@@ -48,10 +50,14 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 45,
+    "star_delta_7d": 34,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "14bc897d667bc70adadb073b5ab09c09d69f6969",
+    "v": 4
+  }
 }

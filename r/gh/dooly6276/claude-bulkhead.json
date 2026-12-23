@@ -1,0 +1,66 @@
+{
+  "id": "gh:dooly6276/claude-bulkhead",
+  "kind": "repo",
+  "url": "https://github.com/dooly6276/claude-bulkhead",
+  "title": "claude-bulkhead",
+  "why": "Checks each shell call from a coding agent before it runs, blocking risky kills, disk scans, port grabs and git checkouts.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/skills"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dooly6276/claude-bulkhead",
+    "sha": "13d8ee319682957ce07e68660dd971c39de07929",
+    "file_url": "https://cdn.jsdelivr.net/gh/dooly6276/claude-bulkhead@13d8ee319682957ce07e68660dd971c39de07929/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 33,
+    "size_mb": 8,
+    "created_at": "2026-10-13T03:58:13Z",
+    "last_commit_at": "2026-12-09T04:28:37Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.3",
+      "at": "2026-11-30T09:08:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

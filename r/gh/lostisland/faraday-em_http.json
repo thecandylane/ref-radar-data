@@ -8,8 +8,12 @@
   "title": "faraday-em_http",
   "why": "Sends many Faraday requests in parallel on EventMachine, without fibers, so you swap in one adapter line.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

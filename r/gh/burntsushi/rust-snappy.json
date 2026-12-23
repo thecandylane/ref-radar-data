@@ -8,8 +8,12 @@
   "title": "rust-snappy",
   "why": "Pure Rust Snappy codec with a streaming frame-format encoder and decoder, byte-for-byte matching the C++ reference output.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,66 @@
+{
+  "id": "gh:withtai/adopd",
+  "kind": "repo",
+  "url": "https://github.com/withTai/ADOPD",
+  "title": "ADOPD",
+  "why": "Runs a Qwen model over image questions and scores the answers by dataset, with a verl training path beside the eval code.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "llm-infra/evals",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "llm-infra/evals",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/withTai/ADOPD",
+    "sha": "35c9a1d1178e20cfd24912162c0464787e8b086e",
+    "file_url": "https://cdn.jsdelivr.net/gh/withTai/ADOPD@35c9a1d1178e20cfd24912162c0464787e8b086e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 17,
+    "size_mb": 7,
+    "created_at": "2026-08-10T17:04:02Z",
+    "last_commit_at": "2026-12-15T14:22:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2608.09789",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

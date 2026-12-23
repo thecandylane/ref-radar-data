@@ -1,0 +1,65 @@
+{
+  "id": "gh:githubsecuritylab/seclab-taskflow-agent",
+  "kind": "repo",
+  "url": "https://github.com/GitHubSecurityLab/seclab-taskflow-agent",
+  "title": "seclab-taskflow-agent",
+  "why": "Runs taskflows of LLM agents with jinja2 prompt templates, lints each file first, and saves each task to a session you can reload.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GitHubSecurityLab/seclab-taskflow-agent",
+    "sha": "d29f1904bb827ed6087001f7a54d370c07624c19",
+    "file_url": "https://cdn.jsdelivr.net/gh/GitHubSecurityLab/seclab-taskflow-agent@d29f1904bb827ed6087001f7a54d370c07624c19/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 299,
+    "size_mb": 2,
+    "created_at": "2025-09-08T19:27:09Z",
+    "last_commit_at": "2026-11-06T21:43:55Z",
+    "releases": 28,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.1",
+      "at": "2026-10-16T14:28:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

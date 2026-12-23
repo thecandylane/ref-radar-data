@@ -8,8 +8,12 @@
   "title": "EmailValidator",
   "why": "Validates email addresses against RFC 5321 and 5322 rules, with an optional DNS check that the domain accepts email.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/input-validation"
+    ],
+    "lanes": [
+      "dev-tools/input-validation"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,12 +55,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 1,
+    "star_delta_7d": 2,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "9bef884e12278a7b89b64adbfb9379c021d3c102",
+    "v": 4
+  },
   "pins_before": [
     "9bef884e12278a7b89b64adbfb9379c021d3c102"
   ],

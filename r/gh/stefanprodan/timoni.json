@@ -6,10 +6,12 @@
   "why": "Packs K8s apps as CUE modules, pushed as artifacts and grouped into bundles that apply several instances in one go.",
   "keys": {
     "races": [
-      "infra/kubernetes"
+      "infra/kubernetes",
+      "dev-tools/package-managers"
     ],
     "lanes": [
-      "infra/kubernetes"
+      "infra/kubernetes",
+      "dev-tools/package-managers"
     ],
     "capabilities": []
   },
@@ -62,5 +64,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "60bafa5e568227e727c87a84e5bfd2fa313816a8",
+    "v": 4
+  },
   "pinned_at": "2026-12-15T10:10:47Z"
 }

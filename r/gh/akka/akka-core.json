@@ -1,0 +1,59 @@
+{
+  "id": "gh:akka/akka-core",
+  "kind": "repo",
+  "url": "https://github.com/akka/akka-core",
+  "title": "akka-core",
+  "why": "Actor model library that lets you write concurrent code without locks or atomics, with remote communication between systems kept transparent.",
+  "keys": {
+    "races": [
+      "systems/concurrency",
+      "practice/reliability"
+    ],
+    "lanes": [
+      "systems/concurrency",
+      "practice/reliability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akka/akka-core",
+    "sha": "7cba99a117528f505ad2b755e0ab1a9e4cb24f74",
+    "file_url": "https://cdn.jsdelivr.net/gh/akka/akka-core@7cba99a117528f505ad2b755e0ab1a9e4cb24f74/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "NOASSERTION",
+    "stars": 13298,
+    "size_mb": 278,
+    "created_at": "2009-02-16T12:51:54Z",
+    "last_commit_at": "2026-12-17T06:39:12Z",
+    "releases": 95,
+    "tags": 393,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.2",
+      "at": "2026-12-16T18:29:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

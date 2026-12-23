@@ -8,8 +8,12 @@
   "title": "cached-property",
   "why": "Caches a Python class property after its first read, with ttl, threaded and async variants for expensive computed values.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "c032196d9afdf4b21d041c7d1492c95f5d1d6740",
+    "v": 4
+  },
   "pinned_at": "2024-10-25T15:43:11Z"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "gh:koljab/turnvoice",
+  "kind": "repo",
+  "url": "https://github.com/KoljaB/TurnVoice",
+  "title": "TurnVoice",
+  "why": "Swaps each speaker's voice in a video for Coqui, Elevenlabs or Azure voices and keeps the original background audio intact.",
+  "keys": {
+    "races": [
+      "media/video",
+      "media/speech"
+    ],
+    "lanes": [
+      "media/video",
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/voice-cloning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KoljaB/TurnVoice",
+    "sha": "af22e59053f252890556993fb727185c063d1d74",
+    "file_url": "https://cdn.jsdelivr.net/gh/KoljaB/TurnVoice@af22e59053f252890556993fb727185c063d1d74/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 260,
+    "size_mb": 33,
+    "created_at": "2023-12-04T23:31:52Z",
+    "last_commit_at": "2025-06-17T17:25:56Z",
+    "releases": 10,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.7",
+      "at": "2024-10-10T15:37:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

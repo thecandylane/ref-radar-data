@@ -9,10 +9,12 @@
   "why": "Keeps the Homebrew cross-compiler formulae current by fetching the target list from the latest release.",
   "keys": {
     "races": [
-      "languages/compilers"
+      "languages/compilers",
+      "dev-tools/package-managers"
     ],
     "lanes": [
-      "languages/compilers"
+      "languages/compilers",
+      "dev-tools/package-managers"
     ],
     "capabilities": []
   },
@@ -57,5 +59,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "473d950430a5149f71a82e8c546638f581bb7e0d",
+    "v": 4
+  },
   "pinned_at": "2026-10-15T03:45:04Z"
 }

@@ -6,10 +6,12 @@
   "why": "Fetches a devcontainer template archive, extracts its files and renames them, so a project gets a dev container config.",
   "keys": {
     "races": [
-      "infra/iac"
+      "infra/iac",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "infra/iac"
+      "infra/iac",
+      "dev-tools/configuration"
     ],
     "capabilities": []
   },
@@ -62,5 +64,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "e8a0bdd2a858074708bb493d73d3678f4769cc58",
+    "v": 4
+  },
   "pinned_at": "2026-10-18T01:20:19Z"
 }

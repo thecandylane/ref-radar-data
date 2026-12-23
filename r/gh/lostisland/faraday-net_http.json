@@ -8,8 +8,12 @@
   "title": "faraday-net_http",
   "why": "Lets Faraday connections run on Net::HTTP, with a yielded http object for setup, explicit CA stores and socks proxies.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

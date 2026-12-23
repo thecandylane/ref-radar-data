@@ -8,8 +8,14 @@
   "title": "md5",
   "why": "Feed bytes through a Context and finalize it to get a Digest, with compute as a one-call shortcut in Rust.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography",
+      "data/hashing"
+    ],
+    "lanes": [
+      "cyber/cryptography",
+      "data/hashing"
+    ],
     "capabilities": []
   },
   "read": [

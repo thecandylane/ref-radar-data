@@ -1,0 +1,65 @@
+{
+  "id": "gh:jrjoaorenato/textbridge-ct2cxr",
+  "kind": "repo",
+  "url": "https://github.com/jrjoaorenato/TextBridge-CT2CXR",
+  "title": "TextBridge-CT2CXR",
+  "why": "Pretrains CXR and CT encoders with text alignment, then finetunes on BRAX labels, with one script per ablation.",
+  "keys": {
+    "races": [
+      "medicine/medical-imaging",
+      "ml/training"
+    ],
+    "lanes": [
+      "medicine/medical-imaging",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jrjoaorenato/TextBridge-CT2CXR",
+    "sha": "f4bc55c5637d7614d96349fd67bb8b8189fbc908",
+    "file_url": "https://cdn.jsdelivr.net/gh/jrjoaorenato/TextBridge-CT2CXR@f4bc55c5637d7614d96349fd67bb8b8189fbc908/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-12-14T16:20:31Z",
+    "last_commit_at": "2026-12-15T09:56:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.22637",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "fresh": true
+}

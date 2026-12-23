@@ -1,0 +1,69 @@
+{
+  "id": "gh:upcloud-tools/karpenter-provider-upcloud",
+  "kind": "repo",
+  "url": "https://github.com/upcloud-tools/karpenter-provider-upcloud",
+  "title": "karpenter-provider-upcloud",
+  "why": "Buys and manages UpCloud instances for Kubernetes through Karpenter, with node class CRDs, spot plans and instance type prices.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/upcloud-tools/karpenter-provider-upcloud",
+    "sha": "b53faab892b880ba2f840538f4ff5ad6f2c54b4c",
+    "file_url": "https://cdn.jsdelivr.net/gh/upcloud-tools/karpenter-provider-upcloud@b53faab892b880ba2f840538f4ff5ad6f2c54b4c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "size_mb": 0,
+    "created_at": "2026-07-02T20:59:03Z",
+    "last_commit_at": "2026-12-14T20:45:22Z",
+    "releases": 19,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "helm-v1.3.3",
+      "at": "2026-09-08T23:48:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

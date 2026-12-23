@@ -1,0 +1,61 @@
+{
+  "id": "gh:browserify/browserify",
+  "kind": "repo",
+  "url": "https://github.com/browserify/browserify",
+  "title": "browserify",
+  "why": "Bundles CommonJS require() calls into one script for the browser, with transforms, source maps and standalone UMD output.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.markdown",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/browserify/browserify",
+    "sha": "cd60f059d7a8432f2c3acea7d4dfcb81b97e7a3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/browserify/browserify@cd60f059d7a8432f2c3acea7d4dfcb81b97e7a3d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 14689,
+    "size_mb": 2,
+    "created_at": "2010-09-22T16:11:32Z",
+    "last_commit_at": "2026-10-24T17:27:48Z",
+    "releases": 15,
+    "tags": 414,
+    "archived": false,
+    "release": {
+      "tag": "v17.0.1",
+      "at": "2024-10-03T19:44:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -6,10 +6,12 @@
   "why": "Builds a trigram index of the source tree so regex searches read only candidate files, with a server mode and refresh status.",
   "keys": {
     "races": [
-      "data/search"
+      "data/search",
+      "languages/regex-engines"
     ],
     "lanes": [
-      "data/search"
+      "data/search",
+      "languages/regex-engines"
     ],
     "capabilities": []
   },
@@ -54,5 +56,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "2cae6ca05658fe7861332f04699097fe9984acfa",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T03:17:25Z"
 }

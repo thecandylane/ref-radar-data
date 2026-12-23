@@ -1,0 +1,59 @@
+{
+  "id": "gh:google/jimfs",
+  "kind": "repo",
+  "url": "https://github.com/google/jimfs",
+  "title": "jimfs",
+  "why": "Swap the java.nio file APIs for an in-memory file system in tests, with unix, osx and windows path rules.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/jimfs",
+    "sha": "a5e757cfa487074a037204b3c7c501fa16708877",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/jimfs@a5e757cfa487074a037204b3c7c501fa16708877/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2567,
+    "size_mb": 8,
+    "created_at": "2013-10-21T14:39:27Z",
+    "last_commit_at": "2026-12-17T21:35:39Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.2",
+      "at": "2026-08-18T15:20:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "google/uuid",
   "why": "Go package for RFC 9562 UUIDs where a UUID is a 16 byte array, not a slice, so an invalid UUID cannot be represented.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/identifiers"
+    ],
+    "lanes": [
+      "data/identifiers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,7 +51,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 1,
+    "star_delta_7d": 2,
     "votes": {},
     "ranks": {}
   },

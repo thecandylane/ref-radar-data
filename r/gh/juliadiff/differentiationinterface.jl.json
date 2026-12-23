@@ -1,0 +1,79 @@
+{
+  "id": "gh:juliadiff/differentiationinterface.jl",
+  "kind": "repo",
+  "url": "https://github.com/JuliaDiff/DifferentiationInterface.jl",
+  "title": "DifferentiationInterface.jl",
+  "why": "Dispatches to whichever Julia automatic differentiation backend fits, so code needing gradients does not have to target one library.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "ml/training"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JuliaDiff/DifferentiationInterface.jl",
+    "sha": "bab7099bb02c0ddb3f2d3d6953e7d05305122dee",
+    "file_url": "https://cdn.jsdelivr.net/gh/JuliaDiff/DifferentiationInterface.jl@bab7099bb02c0ddb3f2d3d6953e7d05305122dee/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "MIT",
+    "stars": 321,
+    "size_mb": 12,
+    "created_at": "2024-01-09T13:01:00Z",
+    "last_commit_at": "2026-12-08T21:24:56Z",
+    "releases": 137,
+    "tags": 139,
+    "archived": false,
+    "release": {
+      "tag": "DifferentiationInterface-v0.7.22",
+      "at": "2026-11-06T18:23:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2505.05542",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2501.17737",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2109.12449",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

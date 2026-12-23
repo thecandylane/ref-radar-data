@@ -8,8 +8,14 @@
   "title": "commonmetar",
   "why": "Generates random DOI strings for rOpenSci blog posts, which Rogue Scholar then registers, by wrapping the commonmeta Go library.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/identifiers",
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/identifiers",
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [

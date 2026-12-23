@@ -8,8 +8,12 @@
   "title": "lockbox",
   "why": "Encrypts Active Record and Active Storage fields with AES-GCM or XSalsa20, and rotates keys with previous_versions.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "paseo-relay",
   "why": "Elixir relay whose CI script waits for the endpoint to come up before asserting the operations contract.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/websocket"
+    ],
+    "lanes": [
+      "web/websocket"
+    ],
     "capabilities": []
   },
   "read": [

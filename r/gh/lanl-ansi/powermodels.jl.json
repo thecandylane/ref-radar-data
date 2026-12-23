@@ -1,0 +1,71 @@
+{
+  "id": "gh:lanl-ansi/powermodels.jl",
+  "kind": "repo",
+  "url": "https://github.com/lanl-ansi/PowerModels.jl",
+  "title": "PowerModels.jl",
+  "why": "Decouples power flow problem specs from network formulations, so the same optimal power flow case can be solved under AC, DC and relaxation models.",
+  "keys": {
+    "races": [
+      "energy/power-grid",
+      "sci/optimization"
+    ],
+    "lanes": [
+      "energy/power-grid",
+      "sci/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl-ansi/PowerModels.jl",
+    "sha": "a4dc99638e39855bf5bad8b220a6ad665862f366",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanl-ansi/PowerModels.jl@a4dc99638e39855bf5bad8b220a6ad665862f366/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "NOASSERTION",
+    "stars": 490,
+    "size_mb": 8,
+    "created_at": "2016-08-01T20:30:54Z",
+    "last_commit_at": "2026-11-30T08:27:21Z",
+    "releases": 82,
+    "tags": 92,
+    "archived": false,
+    "release": {
+      "tag": "v0.21.7",
+      "at": "2026-10-08T22:25:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1711.01728",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

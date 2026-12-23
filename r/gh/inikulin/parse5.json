@@ -9,9 +9,11 @@
   "why": "Parses HTML through a SAX parser or a rewriting stream and serializes trees back to markup, so tools can process large inputs piece by piece.",
   "keys": {
     "races": [
+      "web/html-parsing",
       "data/serialization"
     ],
     "lanes": [
+      "web/html-parsing",
       "data/serialization"
     ],
     "capabilities": []
@@ -60,5 +62,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "2412bb99d81d2c1566154608cdc2bb3bcba87f1c",
+    "v": 4
+  }
 }

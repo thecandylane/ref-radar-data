@@ -1,0 +1,65 @@
+{
+  "id": "gh:kuadrant/authorino",
+  "kind": "repo",
+  "url": "https://github.com/Kuadrant/authorino",
+  "title": "authorino",
+  "why": "Kubernetes controller that reads AuthConfig resources and enforces authentication and authorization for Envoy requests, with status reports.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "infra/kubernetes"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Kuadrant/authorino",
+    "sha": "099d1f932781a9dd62808cd89190cab30730adf1",
+    "file_url": "https://cdn.jsdelivr.net/gh/Kuadrant/authorino@099d1f932781a9dd62808cd89190cab30730adf1/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 276,
+    "size_mb": 31,
+    "created_at": "2020-12-22T12:03:06Z",
+    "last_commit_at": "2026-11-25T10:29:50Z",
+    "releases": 44,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v0.28.1",
+      "at": "2026-11-25T15:22:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:minimax-ai/mflashkv",
+  "kind": "repo",
+  "url": "https://github.com/MiniMax-AI/MFlashKV",
+  "title": "MFlashKV",
+  "why": "Moves data between HBM and remote NVMe queues over URMA or verbs, with CUDA and Ascend block I/O examples.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "data/storage",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MiniMax-AI/MFlashKV",
+    "sha": "d9abc9d4d152347b2ddcc4bfca6352596f69c326",
+    "file_url": "https://cdn.jsdelivr.net/gh/MiniMax-AI/MFlashKV@d9abc9d4d152347b2ddcc4bfca6352596f69c326/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 2160,
+    "size_mb": 2,
+    "created_at": "2026-12-05T06:13:39Z",
+    "last_commit_at": "2026-12-06T15:36:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

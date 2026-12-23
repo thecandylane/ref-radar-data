@@ -1,0 +1,57 @@
+{
+  "id": "gh:ncar/fasteddy-model",
+  "kind": "repo",
+  "url": "https://github.com/NCAR/FastEddy-model",
+  "title": "FastEddy-model",
+  "why": "Runs large-eddy simulation of the atmospheric boundary layer with GPU-resident code, for research and microscale weather work.",
+  "keys": {
+    "races": [
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NCAR/FastEddy-model",
+    "sha": "008d783891fb3f2866fb04c7eea6126836bccbdc",
+    "file_url": "https://cdn.jsdelivr.net/gh/NCAR/FastEddy-model@008d783891fb3f2866fb04c7eea6126836bccbdc/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 134,
+    "size_mb": 130,
+    "created_at": "2023-01-07T01:40:08Z",
+    "last_commit_at": "2026-11-06T03:47:13Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v5.0.2",
+      "at": "2026-11-06T15:19:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gh:fednazar/kittenred",
+  "kind": "repo",
+  "url": "https://github.com/FedNazar/KittenRed",
+  "title": "KittenRed",
+  "why": "Compresses and decompresses buffers and files in C, with SSE2, AVX and AVX2 decoders picked at run time from CPU features.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FedNazar/KittenRed",
+    "sha": "068dddd1e8598979ef78d6ebd5558223d3d9f28e",
+    "file_url": "https://cdn.jsdelivr.net/gh/FedNazar/KittenRed@068dddd1e8598979ef78d6ebd5558223d3d9f28e/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "size_mb": 0,
+    "created_at": "2026-12-14T20:42:11Z",
+    "last_commit_at": "2026-12-15T11:55:11Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-12-14T21:04:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

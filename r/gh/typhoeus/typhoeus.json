@@ -5,8 +5,12 @@
   "title": "typhoeus",
   "why": "Runs many HTTP requests in parallel through a hydra queue, with memoization and stubbing for tests, all on libcurl.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "34eccb51fec254a3ac4244ea496c79a5cae62a02",
+    "v": 4
+  },
   "pinned_at": "2026-12-13T22:51:28Z"
 }

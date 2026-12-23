@@ -8,8 +8,12 @@
   "title": "pkgx",
   "why": "Runs any program at the version you name, without installing it, and the wider system stays untouched for scripts with their own dependencies.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +60,9 @@
     "ranks": {}
   },
   "tier": "curated",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "e927f6e0f81e25b9faea3a6519a19bbe1000f7a3",
+    "v": 4
+  }
 }

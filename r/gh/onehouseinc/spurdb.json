@@ -1,0 +1,66 @@
+{
+  "id": "gh:onehouseinc/spurdb",
+  "kind": "repo",
+  "url": "https://github.com/onehouseinc/SpurDB",
+  "title": "SpurDB",
+  "why": "Writes OpenTelemetry traces into Iceberg tables as Parquet, with a read-only dashboard for browsing traces, sessions and observations.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "infra/observability",
+      "data/storage"
+    ],
+    "lanes": [
+      "data/databases",
+      "infra/observability",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/onehouseinc/SpurDB",
+    "sha": "ee990c706f6ab8f56fc66ecae98d1fd68d8ed624",
+    "file_url": "https://cdn.jsdelivr.net/gh/onehouseinc/SpurDB@ee990c706f6ab8f56fc66ecae98d1fd68d8ed624/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 99,
+    "size_mb": 1,
+    "created_at": "2026-12-10T06:47:11Z",
+    "last_commit_at": "2026-12-15T05:52:14Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-12-10T10:30:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

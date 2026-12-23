@@ -8,8 +8,12 @@
   "title": "traits",
   "why": "Holds the shared Rust traits for AEAD, cipher, digest and elliptic-curve crates, so callers can be written against the trait.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

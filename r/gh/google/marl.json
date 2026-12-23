@@ -8,8 +8,12 @@
   "title": "marl",
   "why": "Runs tasks on a fixed set of threads, and a task that blocks yields its fiber so the worker keeps running others.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

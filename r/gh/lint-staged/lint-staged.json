@@ -9,10 +9,12 @@
   "why": "Runs linters and formatters only on staged files at commit time, keeping a git stash backup and reverting if a task fails.",
   "keys": {
     "races": [
-      "dev-tools/vcs"
+      "dev-tools/vcs",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "dev-tools/vcs"
+      "dev-tools/vcs",
+      "dev-tools/configuration"
     ],
     "capabilities": []
   },
@@ -55,7 +57,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": -4,
+    "star_delta_7d": -3,
     "votes": {},
     "ranks": {}
   },

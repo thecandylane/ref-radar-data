@@ -8,8 +8,12 @@
   "title": "snatch",
   "why": "Rust command line tool that splits a download across threads for speed, for files whose size the server reports up front.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

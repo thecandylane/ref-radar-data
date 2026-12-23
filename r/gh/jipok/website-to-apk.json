@@ -1,0 +1,60 @@
+{
+  "id": "gh:jipok/website-to-apk",
+  "kind": "repo",
+  "url": "https://github.com/Jipok/website-to-apk",
+  "title": "website-to-apk",
+  "why": "Wraps a website in an Android app, with userscripts, deep links and a build script that regenerates the Gradle config.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Jipok/website-to-apk",
+    "sha": "d2238ccaf2c62b1ca5cc10d65c5c57984834d477",
+    "file_url": "https://cdn.jsdelivr.net/gh/Jipok/website-to-apk@d2238ccaf2c62b1ca5cc10d65c5c57984834d477/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 228,
+    "size_mb": 4,
+    "created_at": "2024-02-12T18:18:14Z",
+    "last_commit_at": "2026-10-17T16:36:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,14 @@
   "title": "backports.tarfile",
   "why": "Backports the tarfile module to older Python versions, so tar archives read and write the same way on them.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries",
+      "data/file-compression"
+    ],
+    "lanes": [
+      "languages/standard-libraries",
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +59,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "6ff4300ff5eda255c6aee636f1800dffde9ad066",
+    "v": 4
+  },
   "pinned_at": "2026-10-17T14:27:23Z"
 }

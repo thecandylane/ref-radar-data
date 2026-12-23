@@ -1,0 +1,63 @@
+{
+  "id": "gh:bcrypt-ruby/bcrypt-ruby",
+  "kind": "repo",
+  "url": "https://github.com/bcrypt-ruby/bcrypt-ruby",
+  "title": "bcrypt-ruby",
+  "why": "Ruby binding for OpenBSD bcrypt that salts and hashes user passwords, with a cost factor you can raise as computers speed up.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bcrypt-ruby/bcrypt-ruby",
+    "sha": "deb496eaba56077e84bd95ac9bbcca40b6d5d685",
+    "file_url": "https://cdn.jsdelivr.net/gh/bcrypt-ruby/bcrypt-ruby@deb496eaba56077e84bd95ac9bbcca40b6d5d685/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1991,
+    "size_mb": 0,
+    "created_at": "2008-05-07T23:29:27Z",
+    "last_commit_at": "2026-03-27T19:38:02Z",
+    "releases": 13,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.22",
+      "at": "2026-03-18T22:49:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

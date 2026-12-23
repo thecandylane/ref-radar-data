@@ -1,0 +1,61 @@
+{
+  "id": "gh:rek7/mxtract",
+  "kind": "repo",
+  "url": "https://github.com/rek7/mXtract",
+  "title": "mXtract",
+  "why": "Scans a Linux process's memory with your regex list to pull out keys, IPs and passwords a program holds in clear text.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rek7/mXtract",
+    "sha": "0b34376fad643b6e5dc203d252d207ca8e21b387",
+    "file_url": "https://cdn.jsdelivr.net/gh/rek7/mXtract@0b34376fad643b6e5dc203d252d207ca8e21b387/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 587,
+    "size_mb": 2,
+    "created_at": "2019-03-18T19:57:42Z",
+    "last_commit_at": "2021-11-09T16:52:10Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "1.1",
+      "at": "2019-03-25T01:04:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

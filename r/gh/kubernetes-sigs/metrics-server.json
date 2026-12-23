@@ -1,0 +1,65 @@
+{
+  "id": "gh:kubernetes-sigs/metrics-server",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/metrics-server",
+  "title": "metrics-server",
+  "why": "Serves CPU and memory figures from kubelets to the autoscalers through the Metrics API, and stays out of monitoring pipelines.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/metrics-server",
+    "sha": "0dab6e951a8b9a694e3755cf319b59f12f58b745",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/metrics-server@0dab6e951a8b9a694e3755cf319b59f12f58b745/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 6810,
+    "size_mb": 13,
+    "created_at": "2017-05-23T05:15:43Z",
+    "last_commit_at": "2026-12-11T20:16:22Z",
+    "releases": 50,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.1",
+      "at": "2026-10-29T13:51:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

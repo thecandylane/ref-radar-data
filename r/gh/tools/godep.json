@@ -1,0 +1,57 @@
+{
+  "id": "gh:tools/godep",
+  "kind": "repo",
+  "url": "https://github.com/tools/godep",
+  "title": "godep",
+  "why": "Archived Go tool that copies pinned dependency sources into vendor/ and records their revisions in Godeps.json for reproducible builds.",
+  "keys": {
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tools/godep",
+    "sha": "ce0bfadeb516ab23c845a85c4b0eae421ec9614b",
+    "file_url": "https://cdn.jsdelivr.net/gh/tools/godep@ce0bfadeb516ab23c845a85c4b0eae421ec9614b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 5502,
+    "size_mb": 1,
+    "created_at": "2013-05-01T07:55:35Z",
+    "last_commit_at": "2018-01-26T22:05:26Z",
+    "releases": 64,
+    "tags": 68,
+    "archived": true,
+    "release": {
+      "tag": "v80",
+      "at": "2018-01-26T22:09:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

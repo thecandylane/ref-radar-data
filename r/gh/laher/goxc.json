@@ -1,0 +1,59 @@
+{
+  "id": "gh:laher/goxc",
+  "kind": "repo",
+  "url": "https://github.com/laher/goxc",
+  "title": "goxc",
+  "why": "Cross-compiles a Go app for every platform at once and packages the output as zip, tar.gz or deb, though the project is in maintenance mode.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/laher/goxc",
+    "sha": "e513940c33796cf695d78637d035a6c7796ff030",
+    "file_url": "https://cdn.jsdelivr.net/gh/laher/goxc@e513940c33796cf695d78637d035a6c7796ff030/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 1659,
+    "size_mb": 1,
+    "created_at": "2013-02-11T08:49:53Z",
+    "last_commit_at": "2018-03-02T08:56:19Z",
+    "releases": 18,
+    "tags": 20,
+    "archived": true,
+    "release": {
+      "tag": "v0.18.1",
+      "at": "2015-10-25T11:14:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

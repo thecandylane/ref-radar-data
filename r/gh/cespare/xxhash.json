@@ -8,8 +8,12 @@
   "title": "xxhash",
   "why": "Go port of XXH64 whose Digest implements hash.Hash64, with assembly for amd64 and arm64 and a pure Go option.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "logging-log4cxx",
   "why": "Sends C++ log events to console, file and database appenders, with an async appender for writes that should not block the caller.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [

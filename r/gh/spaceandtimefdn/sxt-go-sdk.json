@@ -1,0 +1,61 @@
+{
+  "id": "gh:spaceandtimefdn/sxt-go-sdk",
+  "kind": "repo",
+  "url": "https://github.com/spaceandtimefdn/SxT-Go-SDK",
+  "title": "SxT-Go-SDK",
+  "why": "Go SDK for running SQL against the Space and Time gateway, with ed25519 key login and Biscuit tokens that limit each table to chosen operations.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "data/databases",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spaceandtimefdn/SxT-Go-SDK",
+    "sha": "b63e4562285f424ecad6bf87223e11d03d4a2014",
+    "file_url": "https://cdn.jsdelivr.net/gh/spaceandtimefdn/SxT-Go-SDK@b63e4562285f424ecad6bf87223e11d03d4a2014/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3821,
+    "size_mb": 0,
+    "created_at": "2023-05-17T18:12:20Z",
+    "last_commit_at": "2025-02-10T15:11:37Z",
+    "releases": 6,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.9",
+      "at": "2024-08-19T16:26:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

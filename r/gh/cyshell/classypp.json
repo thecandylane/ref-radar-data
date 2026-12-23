@@ -1,0 +1,59 @@
+{
+  "id": "gh:cyshell/classypp",
+  "kind": "repo",
+  "url": "https://github.com/CySHell/ClassyPP",
+  "title": "ClassyPP",
+  "why": "Recovers C++ class layouts, vtables and base hierarchies from RTTI records, writing the types into the disassembler database.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": [
+      "cyber/reversing/disassemblers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.MD",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CySHell/ClassyPP",
+    "sha": "070a46b3284bd0c9abeacebae1d6230c832c1b5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/CySHell/ClassyPP@070a46b3284bd0c9abeacebae1d6230c832c1b5b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 44,
+    "size_mb": 2,
+    "created_at": "2022-03-09T12:42:08Z",
+    "last_commit_at": "2023-05-22T10:54:35Z",
+    "releases": 8,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "1.7",
+      "at": "2023-06-06T11:00:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

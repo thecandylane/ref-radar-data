@@ -8,8 +8,12 @@
   "title": "phpoaipmh",
   "why": "Iterates paginated OAI-PMH records in PHP behind one iterator, and retry middleware handles 503 Retry-After rate limits from Guzzle.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/scholarly-metadata"
+    ],
+    "lanes": [
+      "data/scholarly-metadata"
+    ],
     "capabilities": []
   },
   "read": [

@@ -1,0 +1,61 @@
+{
+  "id": "gh:containers/toolbox",
+  "kind": "repo",
+  "url": "https://github.com/containers/toolbox",
+  "title": "toolbox",
+  "why": "Builds a podman container from a distro image and wires in NVIDIA CDI specs, Kerberos and PKCS11 config for the host user.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/containers/toolbox",
+    "sha": "afae00677d58186d00801f6da209c90a1aeb0b84",
+    "file_url": "https://cdn.jsdelivr.net/gh/containers/toolbox@afae00677d58186d00801f6da209c90a1aeb0b84/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3561,
+    "size_mb": 9,
+    "created_at": "2018-08-31T16:39:29Z",
+    "last_commit_at": "2026-11-24T14:36:41Z",
+    "releases": 43,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "0.4",
+      "at": "2026-11-27T22:52:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

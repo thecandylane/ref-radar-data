@@ -8,8 +8,12 @@
   "title": "simple-cache",
   "why": "Defines the PSR-16 interfaces that PHP cache implementations share, so application code does not depend on one cache library.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [

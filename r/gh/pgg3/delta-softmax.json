@@ -1,0 +1,65 @@
+{
+  "id": "gh:pgg3/delta-softmax",
+  "kind": "repo",
+  "url": "https://github.com/pgg3/delta-softmax",
+  "title": "delta-softmax",
+  "why": "Plugs a delta-softmax attention cache into a Qwen35 model, with Triton kernels for GPU and Metal kernels for decode on Apple hardware.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pgg3/delta-softmax",
+    "sha": "3b22fcd801eaabd3538bb1dcf3a57bbe37f28f30",
+    "file_url": "https://cdn.jsdelivr.net/gh/pgg3/delta-softmax@3b22fcd801eaabd3538bb1dcf3a57bbe37f28f30/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "size_mb": 4,
+    "created_at": "2026-12-10T11:08:12Z",
+    "last_commit_at": "2026-12-16T12:33:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.20844",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

@@ -5,8 +5,14 @@
   "title": "htmlentities",
   "why": "Encodes and decodes named and numeric HTML entities in Ruby, with a choice of XHTML1, HTML4 or expanded entity sets.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/text-encoding",
+      "web/html-parsing"
+    ],
+    "lanes": [
+      "data/text-encoding",
+      "web/html-parsing"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "2cffb2702c34d1dbb135d04b1411fa2590a20ef8",
+    "v": 4
+  },
   "pinned_at": "2026-10-18T17:13:35Z"
 }

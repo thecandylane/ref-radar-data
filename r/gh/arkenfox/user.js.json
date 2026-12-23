@@ -1,0 +1,59 @@
+{
+  "id": "gh:arkenfox/user.js",
+  "kind": "repo",
+  "url": "https://github.com/arkenfox/user.js",
+  "title": "user.js",
+  "why": "A Firefox configuration template that reduces tracking and fingerprinting, with a wiki explaining the settings it changes.",
+  "keys": {
+    "races": [
+      "privacy/anti-tracking",
+      "privacy/fingerprinting"
+    ],
+    "lanes": [
+      "privacy/anti-tracking",
+      "privacy/fingerprinting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arkenfox/user.js",
+    "sha": "06914fb7d2d4904f078995005b65745ec9861bfc",
+    "file_url": "https://cdn.jsdelivr.net/gh/arkenfox/user.js@06914fb7d2d4904f078995005b65745ec9861bfc/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 13036,
+    "size_mb": 3,
+    "created_at": "2017-02-16T17:39:08Z",
+    "last_commit_at": "2026-10-31T00:28:35Z",
+    "releases": 109,
+    "tags": 112,
+    "archived": false,
+    "release": {
+      "tag": "144.0",
+      "at": "2026-04-20T20:30:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

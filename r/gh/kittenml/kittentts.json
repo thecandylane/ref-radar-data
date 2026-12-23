@@ -1,0 +1,60 @@
+{
+  "id": "gh:kittenml/kittentts",
+  "kind": "repo",
+  "url": "https://github.com/KittenML/KittenTTS",
+  "title": "KittenTTS",
+  "why": "Generates speech from text on CPU with ONNX or 1-bit models, and clones a voice from a short reference clip.",
+  "keys": {
+    "races": [
+      "media/speech"
+    ],
+    "lanes": [
+      "media/speech"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech",
+      "media/speech/voice-cloning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KittenML/KittenTTS",
+    "sha": "7dbd28f8d5183a2c1657675977813c91fb6d2c0c",
+    "file_url": "https://cdn.jsdelivr.net/gh/KittenML/KittenTTS@7dbd28f8d5183a2c1657675977813c91fb6d2c0c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 17310,
+    "size_mb": 8,
+    "created_at": "2025-08-05T03:30:24Z",
+    "last_commit_at": "2026-12-14T14:50:01Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "0.8.1",
+      "at": "2026-02-24T20:14:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

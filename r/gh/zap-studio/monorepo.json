@@ -6,10 +6,16 @@
   "why": "Archived monorepo holding small TypeScript packages for caching, fetch, logging, retries and webhooks, each usable alone.",
   "keys": {
     "races": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "data/caching",
+      "dev-tools/logging",
+      "web/http-clients"
     ],
     "lanes": [
-      "dev-tools/build"
+      "dev-tools/build",
+      "data/caching",
+      "dev-tools/logging",
+      "web/http-clients"
     ],
     "capabilities": [
       "dev-tools/build/monorepo-tools"
@@ -60,5 +66,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "2e7ce9c20cb50669d651b14417a7fe1d71e118f7",
+    "v": 4
+  },
   "pinned_at": "2026-11-29T20:53:14Z"
 }

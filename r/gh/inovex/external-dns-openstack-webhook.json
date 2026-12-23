@@ -1,0 +1,67 @@
+{
+  "id": "gh:inovex/external-dns-openstack-webhook",
+  "kind": "repo",
+  "url": "https://github.com/inovex/external-dns-openstack-webhook",
+  "title": "external-dns-openstack-webhook",
+  "why": "Drives OpenStack Designate from Kubernetes through the external-dns webhook, matching zones and tagging records with their Designate IDs.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/inovex/external-dns-openstack-webhook",
+    "sha": "c681d3621bd787ed5c9e192ed0824fad3472cded",
+    "file_url": "https://cdn.jsdelivr.net/gh/inovex/external-dns-openstack-webhook@c681d3621bd787ed5c9e192ed0824fad3472cded/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 16,
+    "size_mb": 0,
+    "created_at": "2024-05-06T08:06:53Z",
+    "last_commit_at": "2026-12-16T10:15:21Z",
+    "releases": 14,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v2.7.1",
+      "at": "2026-10-26T16:03:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

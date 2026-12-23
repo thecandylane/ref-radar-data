@@ -5,8 +5,12 @@
   "title": "superlumic",
   "why": "Bash wrapper that runs your username.yml Ansible playbook to set up an OSX machine from a fork of its roles.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [
@@ -47,5 +51,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "fa1fe72a65eb54b4b571ea7960f616ded4fec2aa",
+    "v": 4
+  },
   "pinned_at": "2020-11-14T18:55:33Z"
 }

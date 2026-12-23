@@ -9,9 +9,11 @@
   "why": "Installs and deletes system packages by name from added repositories, with the lpm binary built by cargo from its source.",
   "keys": {
     "races": [
+      "dev-tools/package-managers",
       "systems/os"
     ],
     "lanes": [
+      "dev-tools/package-managers",
       "systems/os"
     ],
     "capabilities": []
@@ -61,5 +63,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "63beb68e34d0b2b2b592f26a23bd7191412717a3",
+    "v": 4
+  },
   "pinned_at": "2024-02-18T10:06:03Z"
 }

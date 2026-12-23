@@ -1,0 +1,67 @@
+{
+  "id": "gh:summersec/shiroattack2",
+  "kind": "repo",
+  "url": "https://github.com/SummerSec/ShiroAttack2",
+  "title": "ShiroAttack2",
+  "why": "Runs Shiro-550 key cracking, command execution and memshell injection from a CLI whose --json output an agent can parse line by line.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "agents/skills"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SummerSec/ShiroAttack2",
+    "sha": "30a74f2615b80ab891810dd8336347e1e799dbe2",
+    "file_url": "https://cdn.jsdelivr.net/gh/SummerSec/ShiroAttack2@30a74f2615b80ab891810dd8336347e1e799dbe2/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 2647,
+    "size_mb": 226,
+    "created_at": "2021-06-13T03:44:13Z",
+    "last_commit_at": "2026-06-04T05:39:17Z",
+    "releases": 17,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v5.1.1",
+      "at": "2026-05-27T11:31:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

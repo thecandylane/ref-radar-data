@@ -6,9 +6,11 @@
   "why": "Resizes, crops and rotates images from URL parameters, with signature checks on each request and results cached in Redis.",
   "keys": {
     "races": [
+      "media/image-processing",
       "media/photo-editing"
     ],
     "lanes": [
+      "media/image-processing",
       "media/photo-editing"
     ],
     "capabilities": []
@@ -58,5 +60,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "4bed89d8934147fa2db5f4ff4b935930ebe1cc1e",
+    "v": 4
+  },
   "pinned_at": "2026-10-20T17:35:36Z"
 }

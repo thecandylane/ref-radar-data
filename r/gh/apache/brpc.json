@@ -8,8 +8,14 @@
   "title": "brpc",
   "why": "Serves and calls many protocols on the same port, including http, gRPC, redis and thrift, from one C++ framework.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/rpc-frameworks",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "web/rpc-frameworks",
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,12 +57,16 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 4,
+    "star_delta_7d": 3,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "a380d091fd4accf7d11d4ad5dc323c5df0372efc",
+    "v": 4
+  },
   "pins_before": [
     "c7785f9c2e3065a509299434c9d1cbffed33ac5c",
     "546c7c6ff954060bfd92b8f19d88e2b534c9f8de",

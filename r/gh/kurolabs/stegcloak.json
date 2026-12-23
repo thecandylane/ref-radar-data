@@ -8,8 +8,12 @@
   "title": "stegcloak",
   "why": "Encrypts a message, compresses it, then hides it in zwc characters inside ordinary text for later reveal.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "1b9712b50db40e7e4587f5af56eb2ef44a62adef",
+    "v": 4
+  },
   "pinned_at": "2024-10-01T20:18:55Z"
 }

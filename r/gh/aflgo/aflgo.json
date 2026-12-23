@@ -1,0 +1,56 @@
+{
+  "id": "gh:aflgo/aflgo",
+  "kind": "repo",
+  "url": "https://github.com/aflgo/aflgo",
+  "title": "aflgo",
+  "why": "Steers AFL fuzzing toward chosen target locations, such as changed statements in a patch, so runs spend their time budget there.",
+  "keys": {
+    "races": [
+      "exploit/fuzzing",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "exploit/fuzzing",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aflgo/aflgo",
+    "sha": "fa125da5d70621daf7141c6279877c97708c8c1f",
+    "file_url": "https://cdn.jsdelivr.net/gh/aflgo/aflgo@fa125da5d70621daf7141c6279877c97708c8c1f/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 563,
+    "size_mb": 2,
+    "created_at": "2017-08-14T06:33:10Z",
+    "last_commit_at": "2023-09-28T09:46:17Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:bazel-contrib/rules_kotlin",
+  "kind": "repo",
+  "url": "https://github.com/bazel-contrib/rules_kotlin",
+  "title": "rules_kotlin",
+  "why": "Lets Bazel builds compile Kotlin on the JVM, with a persistent worker that keeps the compiler warm between targets.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bazel-contrib/rules_kotlin",
+    "sha": "ab8e3c9a0b2e6198864fc8f5ac9669a2d0a1595c",
+    "file_url": "https://cdn.jsdelivr.net/gh/bazel-contrib/rules_kotlin@ab8e3c9a0b2e6198864fc8f5ac9669a2d0a1595c/{path}"
+  },
+  "facts": {
+    "lang": "Starlark",
+    "license": "Apache-2.0",
+    "stars": 369,
+    "size_mb": 6,
+    "created_at": "2018-01-31T17:32:03Z",
+    "last_commit_at": "2026-12-18T05:12:12Z",
+    "releases": 60,
+    "tags": 61,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.0",
+      "at": "2026-12-10T14:52:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

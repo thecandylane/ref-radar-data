@@ -8,8 +8,12 @@
   "title": "nkf",
   "why": "Guesses the input code and converts text between encodings, with MIME string encoding and decoding for Ruby.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/text-encoding"
+    ],
+    "lanes": [
+      "data/text-encoding"
+    ],
     "capabilities": []
   },
   "read": [
@@ -56,5 +60,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "be3359424cae24d39862b1dac2c468f84c23812e",
+    "v": 4
+  }
 }

@@ -1,0 +1,65 @@
+{
+  "id": "gh:intellindust-ai-lab/h2-detr",
+  "kind": "repo",
+  "url": "https://github.com/Intellindust-AI-Lab/H2-DETR",
+  "title": "H2-DETR",
+  "why": "Trains a DETR-style detector with deformable attention, then exports it to ONNX with TRT benchmark scripts for deployment.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Intellindust-AI-Lab/H2-DETR",
+    "sha": "decdc730f7b0a711d5f36fcd1bb0b4713b73b694",
+    "file_url": "https://cdn.jsdelivr.net/gh/Intellindust-AI-Lab/H2-DETR@decdc730f7b0a711d5f36fcd1bb0b4713b73b694/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "size_mb": 0,
+    "created_at": "2026-12-09T12:30:25Z",
+    "last_commit_at": "2026-12-11T01:22:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.14489",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

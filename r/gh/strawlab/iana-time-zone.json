@@ -8,8 +8,12 @@
   "title": "iana-time-zone",
   "why": "Rust crate whose get_timezone call returns the system zone as a string, with an MSRV of 1.62.0 for Tier 1 platforms.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/date-time"
+    ],
+    "lanes": [
+      "languages/date-time"
+    ],
     "capabilities": []
   },
   "read": [

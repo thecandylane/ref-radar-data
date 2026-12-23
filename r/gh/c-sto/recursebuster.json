@@ -1,0 +1,65 @@
+{
+  "id": "gh:c-sto/recursebuster",
+  "kind": "repo",
+  "url": "https://github.com/C-Sto/recursebuster",
+  "title": "recursebuster",
+  "why": "Recursively brute forces directory paths with HEAD requests first, and spiders links found in response bodies.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/C-Sto/recursebuster",
+    "sha": "c75d74b30c90778895d60a6a3658be633977562d",
+    "file_url": "https://cdn.jsdelivr.net/gh/C-Sto/recursebuster@c75d74b30c90778895d60a6a3658be633977562d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Unlicense",
+    "stars": 250,
+    "size_mb": 4,
+    "created_at": "2018-06-21T21:35:26Z",
+    "last_commit_at": "2019-10-15T01:19:27Z",
+    "releases": 21,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.11",
+      "at": "2019-05-23T09:30:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

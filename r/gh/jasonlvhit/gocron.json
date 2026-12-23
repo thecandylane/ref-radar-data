@@ -1,0 +1,54 @@
+{
+  "id": "gh:jasonlvhit/gocron",
+  "kind": "repo",
+  "url": "https://github.com/jasonlvhit/gocron",
+  "title": "jasonlvhit/gocron",
+  "why": "Runs Go functions on a human-friendly schedule such as Every(2).Hours(), and can lock jobs so several servers never run one at once.",
+  "keys": {
+    "races": [
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "infra/job-scheduling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jasonlvhit/gocron",
+    "sha": "b58ecb26a802722c4b9c3cbff25363fd76d58781",
+    "file_url": "https://cdn.jsdelivr.net/gh/jasonlvhit/gocron@b58ecb26a802722c4b9c3cbff25363fd76d58781/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-2-Clause",
+    "stars": 3492,
+    "size_mb": 0,
+    "created_at": "2014-08-12T02:14:03Z",
+    "last_commit_at": "2021-08-23T16:31:29Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

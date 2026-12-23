@@ -5,8 +5,12 @@
   "title": "serilog-expressions",
   "why": "Filters, enriches and conditionally sends Serilog events through one compiled expression language, for C# apps that log.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "40f0564af922c0086f45315ba93dcfee2fdd8f84",
+    "v": 4
+  },
   "pinned_at": "2026-11-29T03:10:54Z"
 }

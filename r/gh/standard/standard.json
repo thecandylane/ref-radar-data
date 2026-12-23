@@ -5,8 +5,12 @@
   "title": "standard/standard",
   "why": "A JavaScript linter that needs no config file, and standard --fix rewrites code to one style without any setup.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/linting"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "753309b21bfd7c98e208e3fb45910ffd1bb95409",
+    "v": 4
+  },
   "pinned_at": "2025-07-11T08:28:21Z"
 }

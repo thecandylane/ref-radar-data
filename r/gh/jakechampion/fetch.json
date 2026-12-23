@@ -9,9 +9,11 @@
   "why": "Promise-based fetch polyfill for older browsers in place of XMLHttpRequest, with no effect where browsers already implement fetch natively.",
   "keys": {
     "races": [
+      "web/http-clients",
       "web/browsers"
     ],
     "lanes": [
+      "web/http-clients",
       "web/browsers"
     ],
     "capabilities": []
@@ -57,5 +59,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "ba5cf1ed2e02ebb96fa1e60b4fd2eb04071b60e4",
+    "v": 4
+  },
   "pinned_at": "2024-04-08T10:02:11Z"
 }

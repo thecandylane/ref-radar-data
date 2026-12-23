@@ -8,8 +8,12 @@
   "title": "async-mutex",
   "why": "Mutex and semaphore for JavaScript promises, so async callers queue for a lock, with timeouts and cancellation.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

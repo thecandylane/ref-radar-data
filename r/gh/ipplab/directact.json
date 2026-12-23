@@ -1,0 +1,72 @@
+{
+  "id": "gh:ipplab/directact",
+  "kind": "repo",
+  "url": "https://github.com/iPPLab/DirectAct",
+  "title": "DirectAct",
+  "why": "Predicts robot actions from video frames, then runs policy rollouts on LIBERO and robotwin tasks to check the results.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iPPLab/DirectAct",
+    "sha": "f3400b1df565317c80d5a2f8969bb083652d1e9c",
+    "file_url": "https://cdn.jsdelivr.net/gh/iPPLab/DirectAct@f3400b1df565317c80d5a2f8969bb083652d1e9c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "size_mb": 57,
+    "created_at": "2026-12-18T01:47:23Z",
+    "last_commit_at": "2026-12-18T05:40:51Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.29037",
+      "via": [
+        "abstract",
+        "hf"
+      ]
+    }
+  ],
+  "fresh": true
+}

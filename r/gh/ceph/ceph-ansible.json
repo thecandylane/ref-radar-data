@@ -1,0 +1,61 @@
+{
+  "id": "gh:ceph/ceph-ansible",
+  "kind": "repo",
+  "url": "https://github.com/ceph/ceph-ansible",
+  "title": "ceph-ansible",
+  "why": "Deploys and configures Ceph storage clusters from Ansible, covering pools, object gateways, keys and OSD preparation.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/iac"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/iac"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ceph/ceph-ansible",
+    "sha": "c1d682b08d6b8b8b4f70f72b167e5b5d475ce139",
+    "file_url": "https://cdn.jsdelivr.net/gh/ceph/ceph-ansible@c1d682b08d6b8b8b4f70f72b167e5b5d475ce139/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1788,
+    "size_mb": 14,
+    "created_at": "2014-03-03T17:12:09Z",
+    "last_commit_at": "2026-12-08T12:34:03Z",
+    "releases": 347,
+    "tags": 465,
+    "archived": false,
+    "release": {
+      "tag": "v6.0.28",
+      "at": "2022-08-18T05:04:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

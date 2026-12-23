@@ -8,8 +8,12 @@
   "title": "httpcore",
   "why": "Low-level HTTP client that pools connections and speaks HTTP/1.1 and HTTP/2 with sync and async APIs, but skips redirects and cookies.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [

@@ -8,8 +8,12 @@
   "title": "simdutf8",
   "why": "Validates UTF-8 with SIMD instructions and falls back to the std library on CPUs without them, as a drop-in for from_utf8.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/text-encoding"
+    ],
+    "lanes": [
+      "data/text-encoding"
+    ],
     "capabilities": []
   },
   "read": [

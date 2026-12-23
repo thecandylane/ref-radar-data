@@ -9,10 +9,12 @@
   "why": "Server and client interceptors that count gRPC calls and record latency histograms in Prometheus, labelled by service, method and response code.",
   "keys": {
     "races": [
-      "infra/observability"
+      "infra/observability",
+      "web/rpc-frameworks"
     ],
     "lanes": [
-      "infra/observability"
+      "infra/observability",
+      "web/rpc-frameworks"
     ],
     "capabilities": []
   },

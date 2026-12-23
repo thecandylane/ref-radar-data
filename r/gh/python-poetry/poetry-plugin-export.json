@@ -8,8 +8,12 @@
   "title": "poetry-plugin-export",
   "why": "Poetry plugin that adds an export command, writing locked dependencies with optional hashes, URLs and extras to a flat file.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "4b1225b8194ea0d498556928f500bf356f6a1e2e",
+    "v": 4
+  },
   "pinned_at": "2026-11-21T13:15:02Z"
 }

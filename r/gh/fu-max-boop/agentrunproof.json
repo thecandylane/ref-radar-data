@@ -1,0 +1,61 @@
+{
+  "id": "gh:fu-max-boop/agentrunproof",
+  "kind": "repo",
+  "url": "https://github.com/FU-max-boop/agentrunproof",
+  "title": "agentrunproof",
+  "why": "Replays OpenAI Agents SDK Runner scenarios with scripted models, no API key, and writes a JSON certificate that checks run and run_streamed agree.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FU-max-boop/agentrunproof",
+    "sha": "7fd07d576beebd671c0682a0da313559483ba644",
+    "file_url": "https://cdn.jsdelivr.net/gh/FU-max-boop/agentrunproof@7fd07d576beebd671c0682a0da313559483ba644/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-08-14T08:48:33Z",
+    "last_commit_at": "2026-08-26T11:00:05Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-08-21T12:28:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

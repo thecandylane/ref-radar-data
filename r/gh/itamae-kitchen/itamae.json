@@ -9,10 +9,12 @@
   "why": "Ruby recipes for packages and services, applied locally, over SSH or into a Vagrant VM, and built to stay idempotent.",
   "keys": {
     "races": [
-      "infra/iac"
+      "infra/iac",
+      "dev-tools/configuration"
     ],
     "lanes": [
-      "infra/iac"
+      "infra/iac",
+      "dev-tools/configuration"
     ],
     "capabilities": []
   },
@@ -61,5 +63,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "9c2657d13692a9a7e80c6435c9f0f1786e6a720c",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T00:19:23Z"
 }

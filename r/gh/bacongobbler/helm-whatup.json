@@ -1,0 +1,57 @@
+{
+  "id": "gh:bacongobbler/helm-whatup",
+  "kind": "repo",
+  "url": "https://github.com/bacongobbler/helm-whatup",
+  "title": "helm-whatup",
+  "why": "Compares chart versions in your cluster with the cached repo indexes, so you see which Helm releases have an update.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bacongobbler/helm-whatup",
+    "sha": "01dfa92a88d2fe0805094ade8a5d01e39d5e85e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/bacongobbler/helm-whatup@01dfa92a88d2fe0805094ade8a5d01e39d5e85e0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 83,
+    "size_mb": 0,
+    "created_at": "2017-05-18T23:00:03Z",
+    "last_commit_at": "2020-01-24T04:10:08Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": true,
+    "release": {
+      "tag": "v0.2.1",
+      "at": "2019-08-01T18:40:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "php-fig/cache",
   "why": "PSR-6 caching interfaces only, so libraries can code against one cache contract and let a separate package supply the backend.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
     "capabilities": []
   },
   "read": [
@@ -48,7 +52,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": 1,
     "votes": {},
     "ranks": {}
   },

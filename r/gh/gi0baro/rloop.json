@@ -8,8 +8,12 @@
   "title": "rloop",
   "why": "Replaces asyncio's selector loop with a Rust one on mio, but skips SSL and Unix domain sockets, so check the gaps first.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
     "capabilities": []
   },
   "read": [

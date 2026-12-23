@@ -8,8 +8,12 @@
   "title": "log4s",
   "why": "Scala macros skip building log messages when the level is off, and MDC blocks do cleanup even after an exception.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "dev-tools/logging"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,5 +54,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "961299fb89ce882cd7ca92ddae6c4dc5ec87cc83",
+    "v": 4
+  },
   "pinned_at": "2026-03-13T22:52:52Z"
 }

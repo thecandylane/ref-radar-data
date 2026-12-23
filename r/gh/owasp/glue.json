@@ -1,0 +1,63 @@
+{
+  "id": "gh:owasp/glue",
+  "kind": "repo",
+  "url": "https://github.com/OWASP/glue",
+  "title": "OWASP/glue",
+  "why": "Runs a series of security tools in one pass over a filesystem, git repo or image, and formats results as json, csv or jira.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OWASP/glue",
+    "sha": "87033800b03330fa9b4a6ce3d11dc2a799f60919",
+    "file_url": "https://cdn.jsdelivr.net/gh/OWASP/glue@87033800b03330fa9b4a6ce3d11dc2a799f60919/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "NOASSERTION",
+    "stars": 528,
+    "size_mb": 9,
+    "created_at": "2015-08-27T15:15:30Z",
+    "last_commit_at": "2019-12-12T16:54:34Z",
+    "releases": 1,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "0.10.0",
+      "at": "2018-09-06T19:40:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

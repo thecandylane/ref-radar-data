@@ -8,8 +8,12 @@
   "title": "rust-lz-fear",
   "why": "Pure Rust LZ4 compressor and decompressor with no unsafe code, whose output matches the C reference byte for byte.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -54,5 +58,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "6725e3ee722e650d9800c8a7d07c8da1297ea467",
+    "v": 4
+  },
   "pinned_at": "2024-02-08T14:03:14Z"
 }

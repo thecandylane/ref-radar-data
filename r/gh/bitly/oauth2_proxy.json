@@ -1,0 +1,59 @@
+{
+  "id": "gh:bitly/oauth2_proxy",
+  "kind": "repo",
+  "url": "https://github.com/bitly/oauth2_proxy",
+  "title": "oauth2_proxy",
+  "why": "Puts Google, GitHub or Azure login in front of your upstream app and checks email domain, group or org before requests are forwarded.",
+  "keys": {
+    "races": [
+      "cyber/identity"
+    ],
+    "lanes": [
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bitly/oauth2_proxy",
+    "sha": "fa2771998a98a5bfdfa3c3503757668ac4f1c8ec",
+    "file_url": "https://cdn.jsdelivr.net/gh/bitly/oauth2_proxy@fa2771998a98a5bfdfa3c3503757668ac4f1c8ec/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 5078,
+    "size_mb": 0,
+    "created_at": "2012-12-17T18:01:53Z",
+    "last_commit_at": "2019-01-23T22:41:20Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": true,
+    "release": {
+      "tag": "v2.2",
+      "at": "2017-04-24T16:24:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

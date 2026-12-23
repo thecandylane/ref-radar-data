@@ -8,8 +8,12 @@
   "title": "bzip3",
   "why": "Compresses blocks with BWT, context mixing and LZP coders behind a C library API and a command line tool.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
     "capabilities": []
   },
   "read": [
@@ -57,5 +61,9 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "56c74bf18164cea5941d1c34233c7386112c6e35",
+    "v": 4
+  },
   "pinned_at": "2026-12-02T07:01:09Z"
 }

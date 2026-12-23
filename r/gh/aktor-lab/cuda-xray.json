@@ -1,0 +1,61 @@
+{
+  "id": "gh:aktor-lab/cuda-xray",
+  "kind": "repo",
+  "url": "https://github.com/aktor-lab/cuda-xray",
+  "title": "cuda-xray",
+  "why": "Profiles CUDA kernels from ptxas, cuobjdump and nsys output, then ablates flags and benchmarks candidates against a baseline.",
+  "keys": {
+    "races": [
+      "practice/performance",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "practice/performance",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aktor-lab/cuda-xray",
+    "sha": "ff01e75e995f9b93f1aa83c5a0f2b6a51710559b",
+    "file_url": "https://cdn.jsdelivr.net/gh/aktor-lab/cuda-xray@ff01e75e995f9b93f1aa83c5a0f2b6a51710559b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "size_mb": 2,
+    "created_at": "2026-12-13T23:13:37Z",
+    "last_commit_at": "2026-12-19T12:16:47Z",
+    "releases": 0,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "fresh": true
+}

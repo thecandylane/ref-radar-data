@@ -1,0 +1,59 @@
+{
+  "id": "gh:astaxie/bat",
+  "kind": "repo",
+  "url": "https://github.com/astaxie/bat",
+  "title": "astaxie/bat",
+  "why": "Command-line HTTP client that sends JSON and form fields as key=value arguments, so you can test a server without writing curl flags.",
+  "keys": {
+    "races": [
+      "web/http-clients",
+      "dev-tools/debugging"
+    ],
+    "lanes": [
+      "web/http-clients",
+      "dev-tools/debugging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/astaxie/bat",
+    "sha": "17d108071a533d01ce6a8450c0e5b41a2f8405bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/astaxie/bat@17d108071a533d01ce6a8450c0e5b41a2f8405bb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2554,
+    "size_mb": 4,
+    "created_at": "2015-04-07T12:20:08Z",
+    "last_commit_at": "2019-06-21T01:15:56Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.1",
+      "at": "2016-01-06T12:31:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "down",
   "why": "Streams remote files into a Tempfile or an IO object, with a max_size cap and an allow_private option that refuses internal addresses.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -53,5 +57,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "ee4099d0ef8988ab42861a170a4d30dd49633713",
+    "v": 4
+  }
 }

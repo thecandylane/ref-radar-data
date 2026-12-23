@@ -9,10 +9,12 @@
   "why": "Keeps a scheduled task from running on several app instances at once by taking a named lock in shared storage, for Spring, CDI and Micronaut.",
   "keys": {
     "races": [
-      "practice/reliability"
+      "practice/reliability",
+      "infra/job-scheduling"
     ],
     "lanes": [
-      "practice/reliability"
+      "practice/reliability",
+      "infra/job-scheduling"
     ],
     "capabilities": []
   },
@@ -53,5 +55,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "52ae497abbe146a39bd9d4d9101f2a9d0944f00c",
+    "v": 4
+  }
 }

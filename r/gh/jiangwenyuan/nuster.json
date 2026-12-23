@@ -9,9 +9,11 @@
   "why": "A HAProxy-based proxy that caches HTTP responses by rule and also serves as a RESTful key-value store with disk persistence.",
   "keys": {
     "races": [
+      "data/caching",
       "infra/networking"
     ],
     "lanes": [
+      "data/caching",
       "infra/networking"
     ],
     "capabilities": []
@@ -55,11 +57,15 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": -1,
     "votes": {},
     "ranks": {}
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "2785b4bd510a7ad57204ef23999d8dc5f57b4444",
+    "v": 4
+  },
   "pinned_at": "2021-12-07T14:46:05Z"
 }

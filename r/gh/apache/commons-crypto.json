@@ -8,8 +8,12 @@
   "title": "commons-crypto",
   "why": "Java cipher and secure random streams that call a native library when it loads and fall back to the JCE otherwise.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
     "capabilities": []
   },
   "read": [

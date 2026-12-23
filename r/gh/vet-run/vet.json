@@ -1,0 +1,65 @@
+{
+  "id": "gh:vet-run/vet",
+  "kind": "repo",
+  "url": "https://github.com/vet-run/vet",
+  "title": "vet",
+  "why": "Downloads a remote installer, diffs it against the copy you ran last, lints it with shellcheck, then asks before running.",
+  "keys": {
+    "races": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/supply-chain",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vet-run/vet",
+    "sha": "57c7c9f27753c911bfadcea6da1f65d241a6b410",
+    "file_url": "https://cdn.jsdelivr.net/gh/vet-run/vet@57c7c9f27753c911bfadcea6da1f65d241a6b410/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 1212,
+    "size_mb": 0,
+    "created_at": "2025-06-25T06:57:54Z",
+    "last_commit_at": "2025-08-19T19:26:18Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2025-07-25T18:51:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

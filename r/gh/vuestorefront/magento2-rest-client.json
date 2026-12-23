@@ -5,8 +5,12 @@
   "title": "magento2-rest-client",
   "why": "Calls Magento2 sites over OAuth 1.0a from Node.js, and addMethods lets you attach your own endpoint modules to the client.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
     "capabilities": []
   },
   "read": [
@@ -51,5 +55,9 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "6c5f534fc583457e36611b85fd7cf346e0f375af",
+    "v": 4
+  },
   "pinned_at": "2023-02-09T12:50:58Z"
 }

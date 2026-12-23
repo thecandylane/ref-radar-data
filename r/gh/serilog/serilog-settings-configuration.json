@@ -8,8 +8,14 @@
   "title": "serilog-settings-configuration",
   "why": "Reads sinks, minimum levels, filters and destructuring rules from a configuration section, so the logger is built without code.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "dev-tools/logging",
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/logging",
+      "dev-tools/configuration"
+    ],
     "capabilities": []
   },
   "read": [

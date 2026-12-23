@@ -8,8 +8,14 @@
   "title": "bz2file",
   "why": "Gives Python 2.6 through 3.4 code the bz2 file interface plus peek, read1 and readinto, and reads multi-stream files.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "data/file-compression",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "data/file-compression",
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [

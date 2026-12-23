@@ -1,0 +1,59 @@
+{
+  "id": "gh:jaeles-project/gospider",
+  "kind": "repo",
+  "url": "https://github.com/jaeles-project/gospider",
+  "title": "gospider",
+  "why": "Crawls a site for links, JavaScript endpoints, sitemaps and S3 buckets, and pulls URLs from Wayback Machine and Common Crawl in one run.",
+  "keys": {
+    "races": [
+      "recon/domains",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "recon/domains",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jaeles-project/gospider",
+    "sha": "f6cc9a78d709e088e55ce62e5e92ab063f1a184b",
+    "file_url": "https://cdn.jsdelivr.net/gh/jaeles-project/gospider@f6cc9a78d709e088e55ce62e5e92ab063f1a184b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3021,
+    "size_mb": 11,
+    "created_at": "2020-01-22T05:13:57Z",
+    "last_commit_at": "2024-03-22T07:24:18Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.6",
+      "at": "2021-06-27T07:19:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -8,8 +8,12 @@
   "title": "pdqsort",
   "why": "Drop-in replacement for std::sort that handles common input patterns quickly, with a branchless variant for arithmetic types.",
   "keys": {
-    "races": [],
-    "lanes": [],
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
     "capabilities": []
   },
   "read": [
@@ -50,6 +54,10 @@
   },
   "tier": "curated",
   "drafted": true,
+  "pack": {
+    "sha": "b1ef26a55cdb60d236a5cb199c4234c704f46726",
+    "v": 4
+  },
   "pinned_at": "2021-03-14T19:25:23Z",
   "papers": [
     {

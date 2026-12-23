@@ -1,0 +1,65 @@
+{
+  "id": "gh:gmickel/sheets-cli",
+  "kind": "repo",
+  "url": "https://github.com/gmickel/sheets-cli",
+  "title": "sheets-cli",
+  "why": "Reads and writes Google Sheets by row key, with JSON output and dry-run previews so agents can change cells safely.",
+  "keys": {
+    "races": [
+      "business-apps/low-code",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "business-apps/low-code",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gmickel/sheets-cli",
+    "sha": "1c0e3dc0aa7d158ca06ba45f412cb32a372e657b",
+    "file_url": "https://cdn.jsdelivr.net/gh/gmickel/sheets-cli@1c0e3dc0aa7d158ca06ba45f412cb32a372e657b/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 73,
+    "size_mb": 0,
+    "created_at": "2025-12-16T12:44:58Z",
+    "last_commit_at": "2026-02-11T11:07:49Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2026-02-11T11:01:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

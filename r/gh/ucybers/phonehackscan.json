@@ -1,0 +1,59 @@
+{
+  "id": "gh:ucybers/phonehackscan",
+  "kind": "repo",
+  "url": "https://github.com/UCYBERS/PhoneHackScan",
+  "title": "PhoneHackScan",
+  "why": "Checks an Android phone over USB or an iPhone backup against published indicators, and writes the report in English and Arabic.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "cyber/threat-intel"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/UCYBERS/PhoneHackScan",
+    "sha": "9296b44bf13da18641d30cca7fb8a40a0fb8fd3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/UCYBERS/PhoneHackScan@9296b44bf13da18641d30cca7fb8a40a0fb8fd3d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 104,
+    "size_mb": 1,
+    "created_at": "2026-10-21T18:35:37Z",
+    "last_commit_at": "2026-10-21T22:27:58Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2026-10-21T19:04:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
