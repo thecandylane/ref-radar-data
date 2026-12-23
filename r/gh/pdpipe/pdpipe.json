@@ -1,0 +1,67 @@
+{
+  "id": "gh:pdpipe/pdpipe",
+  "kind": "repo",
+  "url": "https://github.com/pdpipe/pdpipe",
+  "title": "pdpipe",
+  "why": "Builds pandas preprocessing as composable pipeline stages so column drops, encodings and sklearn steps read as one declarative chain.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pdpipe/pdpipe",
+    "sha": "055d59f8ca40acb9154ae1bad3735307be6df720",
+    "file_url": "https://cdn.jsdelivr.net/gh/pdpipe/pdpipe@055d59f8ca40acb9154ae1bad3735307be6df720/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 730,
+    "size_mb": 3,
+    "created_at": "2017-01-24T20:37:22Z",
+    "last_commit_at": "2026-11-19T15:35:13Z",
+    "releases": 50,
+    "tags": 95,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.1",
+      "at": "2026-03-06T20:16:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "055d59f8ca40acb9154ae1bad3735307be6df720",
+    "v": 4
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:neo-project/neo",
+  "kind": "repo",
+  "url": "https://github.com/neo-project/neo",
+  "title": "neo-project/neo",
+  "why": "Runs a C# blockchain node from protocol settings and hardfork rules, with its own JSON library and benchmarks alongside.",
+  "keys": {
+    "races": [
+      "infra/blockchain-nodes"
+    ],
+    "lanes": [
+      "infra/blockchain-nodes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neo-project/neo",
+    "sha": "8f98282a0373e2c57a3a20c181499af37543c9b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/neo-project/neo@8f98282a0373e2c57a3a20c181499af37543c9b6/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 3540,
+    "size_mb": 17,
+    "created_at": "2015-05-31T17:02:33Z",
+    "last_commit_at": "2026-11-27T10:03:50Z",
+    "releases": 36,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v3.11.3",
+      "at": "2026-11-26T10:29:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8f98282a0373e2c57a3a20c181499af37543c9b6",
+    "v": 4
+  }
+}

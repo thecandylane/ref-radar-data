@@ -1,0 +1,67 @@
+{
+  "id": "gh:natecraddock/zf",
+  "kind": "repo",
+  "url": "https://github.com/natecraddock/zf",
+  "title": "zf",
+  "why": "Fuzzy finder that weights filename matches and path segments over scattered characters, and ships as a Zig library.",
+  "keys": {
+    "races": [
+      "data/string-matching",
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "data/string-matching",
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/natecraddock/zf",
+    "sha": "e00f9e978b6a7126d1b35fa8ffd49b62042ad6f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/natecraddock/zf@e00f9e978b6a7126d1b35fa8ffd49b62042ad6f3/{path}"
+  },
+  "facts": {
+    "lang": "Zig",
+    "license": "MIT",
+    "stars": 617,
+    "size_mb": 0,
+    "created_at": "2021-08-23T23:02:10Z",
+    "last_commit_at": "2026-10-04T19:37:47Z",
+    "releases": 13,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "0.10.2",
+      "at": "2024-11-12T20:54:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e00f9e978b6a7126d1b35fa8ffd49b62042ad6f3",
+    "v": 4
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:ray-r-ren/agent-apprenticeship",
+  "kind": "repo",
+  "url": "https://github.com/ray-r-ren/agent-apprenticeship",
+  "title": "agent-apprenticeship",
+  "why": "Grades and scores agent attempts against expected deliverables, then extracts lessons and installs them as skills for the next run.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "agents/frameworks",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "agents/frameworks",
+      "agents/assistants"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ray-r-ren/agent-apprenticeship",
+    "sha": "cfbd7a384adfb9f70546a01e34cd7f78aedba980",
+    "file_url": "https://cdn.jsdelivr.net/gh/ray-r-ren/agent-apprenticeship@cfbd7a384adfb9f70546a01e34cd7f78aedba980/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1564,
+    "size_mb": 1,
+    "created_at": "2026-06-19T16:19:37Z",
+    "last_commit_at": "2026-10-21T08:36:27Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-07-03T11:34:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "cfbd7a384adfb9f70546a01e34cd7f78aedba980",
+    "v": 4
+  }
+}

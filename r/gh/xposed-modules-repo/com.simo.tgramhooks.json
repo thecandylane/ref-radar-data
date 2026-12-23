@@ -1,0 +1,61 @@
+{
+  "id": "gh:xposed-modules-repo/com.simo.tgramhooks",
+  "kind": "repo",
+  "url": "https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks",
+  "title": "com.simo.tgramhooks",
+  "why": "Hooks into installed Telegram clients through LSPosed to enable premium features locally, plus screenshots and saving media from private chats.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks",
+    "sha": "7d7168d4225b16bc59d63e020a1ffeb6b5b82614",
+    "file_url": "https://cdn.jsdelivr.net/gh/Xposed-Modules-Repo/com.simo.tgramhooks@7d7168d4225b16bc59d63e020a1ffeb6b5b82614/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 225,
+    "size_mb": 1,
+    "created_at": "2023-12-21T17:07:52Z",
+    "last_commit_at": "2026-12-14T21:31:41Z",
+    "releases": 4,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "1-2.0",
+      "at": "2026-12-14T16:28:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7d7168d4225b16bc59d63e020a1ffeb6b5b82614",
+    "v": 4
+  }
+}

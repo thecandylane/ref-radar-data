@@ -1,0 +1,71 @@
+{
+  "id": "gh:solectrus/solectrus",
+  "kind": "repo",
+  "url": "https://github.com/solectrus/solectrus",
+  "title": "solectrus",
+  "why": "Draws power balance and comparison charts with shared tooltips, so each energy flow can be read at a chosen point in time.",
+  "keys": {
+    "races": [
+      "energy/home-energy",
+      "data/analytics"
+    ],
+    "lanes": [
+      "energy/home-energy",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/solectrus/solectrus",
+    "sha": "bd9e599410711b712df2ddd78e16ddf831b38ad6",
+    "file_url": "https://cdn.jsdelivr.net/gh/solectrus/solectrus@bd9e599410711b712df2ddd78e16ddf831b38ad6/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "AGPL-3.0",
+    "stars": 166,
+    "size_mb": 41,
+    "created_at": "2020-12-19T18:28:37Z",
+    "last_commit_at": "2026-11-21T12:08:01Z",
+    "releases": 78,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.6",
+      "at": "2026-11-21T12:21:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bd9e599410711b712df2ddd78e16ddf831b38ad6",
+    "v": 4
+  }
+}

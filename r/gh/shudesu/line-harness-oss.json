@@ -1,0 +1,75 @@
+{
+  "id": "gh:shudesu/line-harness-oss",
+  "kind": "repo",
+  "url": "https://github.com/Shudesu/line-harness-oss",
+  "title": "line-harness-oss",
+  "why": "Runs LINE official account broadcasts and step scenarios with affiliate links and conversion tracking, and exposes them to agents over MCP.",
+  "keys": {
+    "races": [
+      "marketing/email",
+      "sales/crm",
+      "agents/tools"
+    ],
+    "lanes": [
+      "marketing/email",
+      "sales/crm",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Shudesu/line-harness-oss",
+    "sha": "66efa10d5b4ed296282c06da17103573b9bdf46f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Shudesu/line-harness-oss@66efa10d5b4ed296282c06da17103573b9bdf46f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 622,
+    "size_mb": 11,
+    "created_at": "2026-03-23T01:24:17Z",
+    "last_commit_at": "2026-11-17T10:47:03Z",
+    "releases": 37,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v0.26.2",
+      "at": "2026-11-16T12:39:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "66efa10d5b4ed296282c06da17103573b9bdf46f",
+    "v": 4
+  }
+}

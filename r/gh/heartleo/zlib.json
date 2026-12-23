@@ -1,0 +1,75 @@
+{
+  "id": "gh:heartleo/zlib",
+  "kind": "repo",
+  "url": "https://github.com/heartleo/zlib",
+  "title": "zlib",
+  "why": "Book feed in a TUI with cover previews, downloads, Kindle sending and history, plus MCP tools for the same book actions.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "agents/tools",
+      "media/ebooks"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "agents/tools",
+      "media/ebooks"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/heartleo/zlib",
+    "sha": "458a5faf6b34784b5a6acb508c8482062ed17078",
+    "file_url": "https://cdn.jsdelivr.net/gh/heartleo/zlib@458a5faf6b34784b5a6acb508c8482062ed17078/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 4279,
+    "size_mb": 11,
+    "created_at": "2026-04-10T02:20:43Z",
+    "last_commit_at": "2026-11-29T11:59:03Z",
+    "releases": 16,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.16",
+      "at": "2026-11-24T02:23:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "458a5faf6b34784b5a6acb508c8482062ed17078",
+    "v": 4
+  }
+}

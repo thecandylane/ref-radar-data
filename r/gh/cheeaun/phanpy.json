@@ -1,0 +1,69 @@
+{
+  "id": "gh:cheeaun/phanpy",
+  "kind": "repo",
+  "url": "https://github.com/cheeaun/phanpy",
+  "title": "phanpy",
+  "why": "Mastodon client that keeps accounts and drafts in the browser and installs as a web app.",
+  "keys": {
+    "races": [
+      "social/fediverse",
+      "agents/clients"
+    ],
+    "lanes": [
+      "social/fediverse",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cheeaun/phanpy",
+    "sha": "db7b71122aec39566285ee88ca67ecf8842d9e50",
+    "file_url": "https://cdn.jsdelivr.net/gh/cheeaun/phanpy@db7b71122aec39566285ee88ca67ecf8842d9e50/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1528,
+    "size_mb": 92,
+    "created_at": "2022-12-08T10:24:31Z",
+    "last_commit_at": "2026-12-20T00:01:19Z",
+    "releases": 86,
+    "tags": 96,
+    "archived": false,
+    "release": {
+      "tag": "2026.11.30.d173716",
+      "at": "2026-11-30T10:28:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "db7b71122aec39566285ee88ca67ecf8842d9e50",
+    "v": 4
+  }
+}

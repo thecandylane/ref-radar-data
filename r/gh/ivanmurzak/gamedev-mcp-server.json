@@ -1,0 +1,63 @@
+{
+  "id": "gh:ivanmurzak/gamedev-mcp-server",
+  "kind": "repo",
+  "url": "https://github.com/IvanMurzak/GameDev-MCP-Server",
+  "title": "GameDev-MCP-Server",
+  "why": "An MCP server over HTTP that tracks standalone streams and migrates sessions, with a configure command that sets up agent clients.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/IvanMurzak/GameDev-MCP-Server",
+    "sha": "d5f4fd71792440b1e07b1f5f96971d3d216c1710",
+    "file_url": "https://cdn.jsdelivr.net/gh/IvanMurzak/GameDev-MCP-Server@d5f4fd71792440b1e07b1f5f96971d3d216c1710/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "Apache-2.0",
+    "stars": 26,
+    "size_mb": 18,
+    "created_at": "2026-06-11T10:56:32Z",
+    "last_commit_at": "2026-12-15T02:00:22Z",
+    "releases": 49,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v9.7.2",
+      "at": "2026-12-15T02:08:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:apache/commons-rng",
+  "kind": "repo",
+  "url": "https://github.com/apache/commons-rng",
+  "title": "commons-rng",
+  "why": "Collects many pseudorandom generators behind one interface, with jump, split and state save so streams stay reproducible and independent.",
+  "keys": {
+    "races": [
+      "sci/random"
+    ],
+    "lanes": [
+      "sci/random"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/commons-rng",
+    "sha": "64c53156b503b652979fb555fd69c65fa86dc2fc",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/commons-rng@64c53156b503b652979fb555fd69c65fa86dc2fc/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 66,
+    "size_mb": 10,
+    "created_at": "2016-08-13T07:00:06Z",
+    "last_commit_at": "2026-11-17T13:21:01Z",
+    "releases": 0,
+    "tags": 31,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

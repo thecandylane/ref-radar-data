@@ -1,0 +1,59 @@
+{
+  "id": "gh:ropensci/refsplitr",
+  "kind": "repo",
+  "url": "https://github.com/ropensci/refsplitr",
+  "title": "refsplitr",
+  "why": "Turns raw Web of Science exports into cleaned author records, resolves name variants, geocodes institutions and draws coauthorship maps.",
+  "keys": {
+    "races": [
+      "data/scholarly-metadata",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "data/scholarly-metadata",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ropensci/refsplitr",
+    "sha": "975a2c0521ee505a7d041fadac8ff5ed9755c3a1",
+    "file_url": "https://cdn.jsdelivr.net/gh/ropensci/refsplitr@975a2c0521ee505a7d041fadac8ff5ed9755c3a1/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 59,
+    "size_mb": 49,
+    "created_at": "2017-12-15T18:51:00Z",
+    "last_commit_at": "2026-07-17T02:16:39Z",
+    "releases": 5,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.3",
+      "at": "2026-07-16T19:36:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gh:jeremyevans/kaeruera",
+  "kind": "repo",
+  "url": "https://github.com/jeremyevans/kaeruera",
+  "title": "kaeruera",
+  "why": "Stores Ruby exceptions in Postgres by class, message and backtrace line, then searches for others that match so similar crashes group together.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rdoc",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jeremyevans/kaeruera",
+    "sha": "5d86b12df52a38eb5041bd02dab3f042688019a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/jeremyevans/kaeruera@5d86b12df52a38eb5041bd02dab3f042688019a9/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 29,
+    "size_mb": 0,
+    "created_at": "2013-05-17T20:01:10Z",
+    "last_commit_at": "2026-12-11T17:41:55Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

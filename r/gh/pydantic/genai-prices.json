@@ -1,0 +1,65 @@
+{
+  "id": "gh:pydantic/genai-prices",
+  "kind": "repo",
+  "url": "https://github.com/pydantic/genai-prices",
+  "title": "genai-prices",
+  "why": "Turns token usage from model responses into a price, with usage extractors and price data shared across Python, JS, Go and Rust.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/gateways"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pydantic/genai-prices",
+    "sha": "48ed6b96944d57d6138651913890eac51762d44c",
+    "file_url": "https://cdn.jsdelivr.net/gh/pydantic/genai-prices@48ed6b96944d57d6138651913890eac51762d44c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 435,
+    "size_mb": 16,
+    "created_at": "2025-06-21T12:54:40Z",
+    "last_commit_at": "2026-12-11T23:42:21Z",
+    "releases": 87,
+    "tags": 109,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-12-04T10:11:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "48ed6b96944d57d6138651913890eac51762d44c",
+    "v": 4
+  }
+}

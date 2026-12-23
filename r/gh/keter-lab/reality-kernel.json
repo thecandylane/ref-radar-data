@@ -1,0 +1,62 @@
+{
+  "id": "gh:keter-lab/reality-kernel",
+  "kind": "repo",
+  "url": "https://github.com/Keter-Lab/reality-kernel",
+  "title": "reality-kernel",
+  "why": "Governs what an agent may exec, open or connect to from eBPF hooks, with kernel-enforced denial and a signed audit trail.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Keter-Lab/reality-kernel",
+    "sha": "4d94174bee24fe5964771b68844d21253f6c9659",
+    "file_url": "https://cdn.jsdelivr.net/gh/Keter-Lab/reality-kernel@4d94174bee24fe5964771b68844d21253f6c9659/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "size_mb": 7,
+    "created_at": "2026-09-03T06:45:55Z",
+    "last_commit_at": "2026-12-20T10:19:12Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.1",
+      "at": "2026-11-13T14:55:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

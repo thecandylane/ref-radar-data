@@ -1,0 +1,65 @@
+{
+  "id": "gh:skydio/revup",
+  "kind": "repo",
+  "url": "https://github.com/Skydio/revup",
+  "title": "revup",
+  "why": "Keeps a stack of git commits and their pull requests in sync as you amend, restack and upload topics.",
+  "keys": {
+    "races": [
+      "dev-tools/code-review",
+      "dev-tools/vcs",
+      "practice/process"
+    ],
+    "lanes": [
+      "dev-tools/code-review",
+      "dev-tools/vcs",
+      "practice/process"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Skydio/revup",
+    "sha": "8cc11ffb87e5b2d2bb634eda0da092e531ba520f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Skydio/revup@8cc11ffb87e5b2d2bb634eda0da092e531ba520f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 395,
+    "size_mb": 2,
+    "created_at": "2022-01-20T00:59:26Z",
+    "last_commit_at": "2026-12-04T21:37:51Z",
+    "releases": 8,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2025-04-28T20:50:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8cc11ffb87e5b2d2bb634eda0da092e531ba520f",
+    "v": 4
+  }
+}

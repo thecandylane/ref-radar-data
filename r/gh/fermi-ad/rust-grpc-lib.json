@@ -1,0 +1,65 @@
+{
+  "id": "gh:fermi-ad/rust-grpc-lib",
+  "kind": "repo",
+  "url": "https://github.com/fermi-ad/rust-grpc-lib",
+  "title": "rust-grpc-lib",
+  "why": "Adds Keycloak role checks to Rust gRPC services through a macro and layer, keeping health endpoints open while guarding the rest.",
+  "keys": {
+    "races": [
+      "web/rpc-frameworks",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "web/rpc-frameworks",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fermi-ad/rust-grpc-lib",
+    "sha": "6e44dfee79ffb086418a60f9879f6555fd7dff16",
+    "file_url": "https://cdn.jsdelivr.net/gh/fermi-ad/rust-grpc-lib@6e44dfee79ffb086418a60f9879f6555fd7dff16/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-05-21T19:17:56Z",
+    "last_commit_at": "2026-11-11T15:47:08Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v7.7.0",
+      "at": "2026-11-11T16:20:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

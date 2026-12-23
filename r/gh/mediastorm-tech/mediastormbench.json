@@ -7,11 +7,13 @@
   "keys": {
     "races": [
       "llm-infra/evals",
-      "media/photo-editing"
+      "media/photo-editing",
+      "ml/vision"
     ],
     "lanes": [
       "llm-infra/evals",
-      "media/photo-editing"
+      "media/photo-editing",
+      "ml/vision"
     ],
     "capabilities": []
   },
@@ -30,10 +32,12 @@
   "facts": {
     "lang": "Python",
     "license": "Apache-2.0",
-    "stars": 90,
-    "size_mb": 1,
+    "stars": 132,
+    "forks": 6,
+    "watchers": 2,
+    "size_mb": 4,
     "created_at": "2026-11-23T09:28:45Z",
-    "last_commit_at": "2026-11-26T09:50:29Z",
+    "last_commit_at": "2026-12-14T14:20:05Z",
     "releases": 0,
     "tags": 0,
     "archived": false,
@@ -53,13 +57,17 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "baf2ab1fcbf7f78cb845ac20c30e55b6b1f30459",
+    "v": 4
+  },
   "papers": [
     {
       "id": "arxiv:2611.32172",
       "via": [
-        "hf"
+        "hf",
+        "repo"
       ]
     }
-  ],
-  "fresh": true
+  ]
 }

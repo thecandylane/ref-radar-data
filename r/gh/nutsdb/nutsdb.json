@@ -1,0 +1,65 @@
+{
+  "id": "gh:nutsdb/nutsdb",
+  "kind": "repo",
+  "url": "https://github.com/nutsdb/nutsdb",
+  "title": "nutsdb",
+  "why": "Gives Go programs an embedded key-value store with buckets, sets, sorted sets and transactions, plus background merges to reclaim disk.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nutsdb/nutsdb",
+    "sha": "f1e1fe7adff80fdde0dea22a3df0e6d19af8d033",
+    "file_url": "https://cdn.jsdelivr.net/gh/nutsdb/nutsdb@f1e1fe7adff80fdde0dea22a3df0e6d19af8d033/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3590,
+    "size_mb": 2,
+    "created_at": "2018-12-07T07:03:38Z",
+    "last_commit_at": "2026-12-06T08:11:05Z",
+    "releases": 32,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2026-12-06T10:14:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f1e1fe7adff80fdde0dea22a3df0e6d19af8d033",
+    "v": 4
+  }
+}

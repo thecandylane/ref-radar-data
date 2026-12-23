@@ -1,0 +1,65 @@
+{
+  "id": "gh:s0md3v/goop",
+  "kind": "repo",
+  "url": "https://github.com/s0md3v/goop",
+  "title": "s0md3v/goop",
+  "why": "Scrapes Google search results without CAPTCHA by routing through Facebook's debugger tool, though it no longer works.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "agents/tools",
+      "cyber/threat-intel"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/s0md3v/goop",
+    "sha": "39b34ebe5130377cabd2750b63328d80c8c1f113",
+    "file_url": "https://cdn.jsdelivr.net/gh/s0md3v/goop@39b34ebe5130377cabd2750b63328d80c8c1f113/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 568,
+    "size_mb": 0,
+    "created_at": "2019-08-02T16:55:22Z",
+    "last_commit_at": "2019-08-23T07:00:38Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": true,
+    "release": {
+      "tag": "0.2",
+      "at": "2019-08-03T13:57:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "39b34ebe5130377cabd2750b63328d80c8c1f113",
+    "v": 4
+  }
+}

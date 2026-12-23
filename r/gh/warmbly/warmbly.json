@@ -1,0 +1,71 @@
+{
+  "id": "gh:warmbly/warmbly",
+  "kind": "repo",
+  "url": "https://github.com/warmbly/warmbly",
+  "title": "warmbly",
+  "why": "Warms up mailboxes for outbound sending, with an admin console tracking mail status and warmup per organization.",
+  "keys": {
+    "races": [
+      "sales/prospecting",
+      "marketing/email"
+    ],
+    "lanes": [
+      "sales/prospecting",
+      "marketing/email"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/warmbly/warmbly",
+    "sha": "53e3caaee4e977554ad0a977355707f240756caf",
+    "file_url": "https://cdn.jsdelivr.net/gh/warmbly/warmbly@53e3caaee4e977554ad0a977355707f240756caf/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1085,
+    "size_mb": 242,
+    "created_at": "2026-01-17T08:57:49Z",
+    "last_commit_at": "2026-11-21T08:55:11Z",
+    "releases": 144,
+    "tags": 146,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.3",
+      "at": "2026-11-21T09:09:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "53e3caaee4e977554ad0a977355707f240756caf",
+    "v": 4
+  }
+}

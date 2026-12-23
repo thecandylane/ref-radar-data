@@ -1,0 +1,81 @@
+{
+  "id": "gh:roaringbitmap/roaringbitmap",
+  "kind": "repo",
+  "url": "https://github.com/RoaringBitmap/RoaringBitmap",
+  "title": "RoaringBitmap",
+  "why": "Compresses integer sets into roaring bitmaps and intersects, unions and ranks them, with serialization and memory-mapped reads for large postings lists.",
+  "keys": {
+    "races": [
+      "data/structures"
+    ],
+    "lanes": [
+      "data/structures"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RoaringBitmap/RoaringBitmap",
+    "sha": "e998953689279e1c1da9fba1ccc3f8d0bfdb6d8c",
+    "file_url": "https://cdn.jsdelivr.net/gh/RoaringBitmap/RoaringBitmap@e998953689279e1c1da9fba1ccc3f8d0bfdb6d8c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 3959,
+    "size_mb": 89,
+    "created_at": "2013-06-17T20:29:23Z",
+    "last_commit_at": "2026-11-23T01:36:45Z",
+    "releases": 63,
+    "tags": 308,
+    "archived": false,
+    "release": {
+      "tag": "1.6.29",
+      "at": "2026-11-14T22:31:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e998953689279e1c1da9fba1ccc3f8d0bfdb6d8c",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:1709.07821",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1603.06549",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1402.6407",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

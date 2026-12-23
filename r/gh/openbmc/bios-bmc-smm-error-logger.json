@@ -1,0 +1,58 @@
+{
+  "id": "gh:openbmc/bios-bmc-smm-error-logger",
+  "kind": "repo",
+  "url": "https://github.com/openbmc/bios-bmc-smm-error-logger",
+  "title": "bios-bmc-smm-error-logger",
+  "why": "Reads BIOS and SMM error entries from a reserved region on the BMC, then writes them out as files and dictionary-based records.",
+  "keys": {
+    "races": [
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openbmc/bios-bmc-smm-error-logger",
+    "sha": "13378e527fafe30abed43be7cb433d3b2c87eadf",
+    "file_url": "https://cdn.jsdelivr.net/gh/openbmc/bios-bmc-smm-error-logger@13378e527fafe30abed43be7cb433d3b2c87eadf/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2022-05-09T14:08:22Z",
+    "last_commit_at": "2026-11-05T05:57:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

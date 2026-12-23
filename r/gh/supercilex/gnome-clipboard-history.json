@@ -1,0 +1,63 @@
+{
+  "id": "gh:supercilex/gnome-clipboard-history",
+  "kind": "repo",
+  "url": "https://github.com/SUPERCILEX/gnome-clipboard-history",
+  "title": "gnome-clipboard-history",
+  "why": "Keeps a searchable clipboard history in a GNOME menu, driven by key handlers and a log of stored entries.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/clipboard"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/clipboard"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SUPERCILEX/gnome-clipboard-history",
+    "sha": "806d852205b362614113aeb3c3d5168f6daf0e2b",
+    "file_url": "https://cdn.jsdelivr.net/gh/SUPERCILEX/gnome-clipboard-history@806d852205b362614113aeb3c3d5168f6daf0e2b/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 642,
+    "size_mb": 1,
+    "created_at": "2022-01-09T02:04:49Z",
+    "last_commit_at": "2026-12-01T13:51:49Z",
+    "releases": 29,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "1.4.7",
+      "at": "2024-03-25T02:47:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "806d852205b362614113aeb3c3d5168f6daf0e2b",
+    "v": 4
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:joeig/go-powerdns",
+  "kind": "repo",
+  "url": "https://github.com/joeig/go-powerdns",
+  "title": "go-powerdns",
+  "why": "Go client for the PowerDNS HTTP API, covering zones, records, cryptokeys and TSIG keys from code.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/dns"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/dns"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/joeig/go-powerdns",
+    "sha": "5597cb49a83972fff79bc24860c2cd1cf732133c",
+    "file_url": "https://cdn.jsdelivr.net/gh/joeig/go-powerdns@5597cb49a83972fff79bc24860c2cd1cf732133c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 107,
+    "size_mb": 0,
+    "created_at": "2018-06-21T21:37:33Z",
+    "last_commit_at": "2026-11-12T13:43:59Z",
+    "releases": 39,
+    "tags": 53,
+    "archived": false,
+    "release": {
+      "tag": "v3.24.0",
+      "at": "2026-11-09T08:32:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5597cb49a83972fff79bc24860c2cd1cf732133c",
+    "v": 4
+  }
+}

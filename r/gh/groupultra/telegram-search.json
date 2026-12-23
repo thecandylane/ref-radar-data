@@ -1,0 +1,71 @@
+{
+  "id": "gh:groupultra/telegram-search",
+  "kind": "repo",
+  "url": "https://github.com/groupultra/telegram-search",
+  "title": "telegram-search",
+  "why": "Syncs a Telegram account into a local database, then searches, exports and indexes its messages from a CLI.",
+  "keys": {
+    "races": [
+      "data/search",
+      "social/messaging"
+    ],
+    "lanes": [
+      "data/search",
+      "social/messaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/groupultra/telegram-search",
+    "sha": "2d3be14ebb7662e89d3b18c82e790c139080946f",
+    "file_url": "https://cdn.jsdelivr.net/gh/groupultra/telegram-search@2d3be14ebb7662e89d3b18c82e790c139080946f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 4160,
+    "size_mb": 15,
+    "created_at": "2025-02-08T10:09:02Z",
+    "last_commit_at": "2026-12-06T19:37:13Z",
+    "releases": 118,
+    "tags": 125,
+    "archived": false,
+    "release": {
+      "tag": "v1.12.0",
+      "at": "2026-12-06T19:37:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2d3be14ebb7662e89d3b18c82e790c139080946f",
+    "v": 4
+  }
+}

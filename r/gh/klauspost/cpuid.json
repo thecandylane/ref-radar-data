@@ -1,0 +1,69 @@
+{
+  "id": "gh:klauspost/cpuid",
+  "kind": "repo",
+  "url": "https://github.com/klauspost/cpuid",
+  "title": "cpuid",
+  "why": "Detects CPU feature flags, cache layout and core topology in Go, so code can branch on what the processor supports at runtime.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/klauspost/cpuid",
+    "sha": "bfc3f7b141cbd14932a6d326c06ef7c173724f75",
+    "file_url": "https://cdn.jsdelivr.net/gh/klauspost/cpuid@bfc3f7b141cbd14932a6d326c06ef7c173724f75/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1225,
+    "size_mb": 3,
+    "created_at": "2015-04-13T16:57:56Z",
+    "last_commit_at": "2026-10-20T14:49:17Z",
+    "releases": 44,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.2",
+      "at": "2026-11-03T08:59:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bfc3f7b141cbd14932a6d326c06ef7c173724f75",
+    "v": 4
+  }
+}

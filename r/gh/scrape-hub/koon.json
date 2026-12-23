@@ -6,10 +6,12 @@
   "why": "HTTP client that reproduces Chrome, Firefox and Safari TLS and HTTP/2 fingerprints, with a Rust core plus Node.js, Python and R bindings.",
   "keys": {
     "races": [
-      "agents/tools"
+      "agents/tools",
+      "web/http-clients"
     ],
     "lanes": [
-      "agents/tools"
+      "agents/tools",
+      "web/http-clients"
     ],
     "capabilities": [
       "agents/tools/browser-automation",

@@ -1,4 +1,7 @@
 {
+  "archive": {
+    "swh": "swh:1:rev:f6cc9a78d709e088e55ce62e5e92ab063f1a184b"
+  },
   "id": "gh:jaeles-project/gospider",
   "kind": "repo",
   "url": "https://github.com/jaeles-project/gospider",
@@ -7,11 +10,13 @@
   "keys": {
     "races": [
       "recon/domains",
-      "cyber/offensive"
+      "cyber/offensive",
+      "data/web-archives"
     ],
     "lanes": [
       "recon/domains",
-      "cyber/offensive"
+      "cyber/offensive",
+      "data/web-archives"
     ],
     "capabilities": []
   },
@@ -30,7 +35,9 @@
   "facts": {
     "lang": "Go",
     "license": "MIT",
-    "stars": 3021,
+    "stars": 3024,
+    "forks": 337,
+    "watchers": 51,
     "size_mb": 11,
     "created_at": "2020-01-22T05:13:57Z",
     "last_commit_at": "2024-03-22T07:24:18Z",
@@ -55,5 +62,10 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "f6cc9a78d709e088e55ce62e5e92ab063f1a184b",
+    "v": 4
+  },
+  "pinned_at": "2024-03-22T07:24:18Z"
 }

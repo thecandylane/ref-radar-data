@@ -1,0 +1,67 @@
+{
+  "id": "gh:posthog/posthog-js",
+  "kind": "repo",
+  "url": "https://github.com/PostHog/posthog-js",
+  "title": "posthog-js",
+  "why": "Analytics client with examples wiring events into many AI SDKs, and a cassette harness that records and replays responses.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "infra/observability"
+    ],
+    "lanes": [
+      "data/analytics",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PostHog/posthog-js",
+    "sha": "eb2f6925827db7bdbd689638f85b8a00de182ca7",
+    "file_url": "https://raw.githubusercontent.com/PostHog/posthog-js/eb2f6925827db7bdbd689638f85b8a00de182ca7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 648,
+    "size_mb": 138,
+    "created_at": "2020-02-07T22:28:18Z",
+    "last_commit_at": "2026-11-19T12:56:35Z",
+    "releases": 1000,
+    "tags": 3998,
+    "archived": false,
+    "release": {
+      "tag": "posthog-js@1.453.0",
+      "at": "2026-11-19T12:26:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eb2f6925827db7bdbd689638f85b8a00de182ca7",
+    "v": 4
+  }
+}

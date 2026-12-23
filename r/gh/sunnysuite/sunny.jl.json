@@ -1,0 +1,87 @@
+{
+  "id": "gh:sunnysuite/sunny.jl",
+  "kind": "repo",
+  "url": "https://github.com/SunnySuite/Sunny.jl",
+  "title": "Sunny.jl",
+  "why": "Fits spin Hamiltonians to magnon bands and powder scattering data, using spin-wave theory and symmetry-allowed couplings read from CIF files.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SunnySuite/Sunny.jl",
+    "sha": "20e3273f857c71abe1c8381a87d9a2234bb65982",
+    "file_url": "https://cdn.jsdelivr.net/gh/SunnySuite/Sunny.jl@20e3273f857c71abe1c8381a87d9a2234bb65982/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "NOASSERTION",
+    "stars": 146,
+    "size_mb": 203,
+    "created_at": "2021-07-06T05:43:51Z",
+    "last_commit_at": "2026-12-03T21:34:44Z",
+    "releases": 35,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.2",
+      "at": "2026-07-13T19:36:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "20e3273f857c71abe1c8381a87d9a2234bb65982",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2501.13095",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2304.03874",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2210.09016",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

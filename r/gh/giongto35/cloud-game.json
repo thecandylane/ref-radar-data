@@ -1,0 +1,73 @@
+{
+  "id": "gh:giongto35/cloud-game",
+  "kind": "repo",
+  "url": "https://github.com/giongto35/cloud-game",
+  "title": "cloud-game",
+  "why": "Streams emulated games from server workers to a browser over WebRTC, with a coordinator that places sessions on the least busy worker.",
+  "keys": {
+    "races": [
+      "games/emulators",
+      "media/video-calls",
+      "infra/containers"
+    ],
+    "lanes": [
+      "games/emulators",
+      "media/video-calls",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/giongto35/cloud-game",
+    "sha": "dd4debc553d4872b062a5c10ace37932a5bb8a90",
+    "file_url": "https://cdn.jsdelivr.net/gh/giongto35/cloud-game@dd4debc553d4872b062a5c10ace37932a5bb8a90/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2483,
+    "size_mb": 209,
+    "created_at": "2019-04-03T14:55:08Z",
+    "last_commit_at": "2026-10-25T11:32:37Z",
+    "releases": 8,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v2.6.1",
+      "at": "2021-09-06T17:44:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "dd4debc553d4872b062a5c10ace37932a5bb8a90",
+    "v": 4
+  }
+}

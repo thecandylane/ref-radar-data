@@ -1,0 +1,65 @@
+{
+  "id": "gh:eleutherai/bergson",
+  "kind": "repo",
+  "url": "https://github.com/EleutherAI/bergson",
+  "title": "bergson",
+  "why": "Builds per-example gradient indexes over a training dataset, so you can query which documents a model's losses depend on.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/datasets",
+      "ml/explainability"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/datasets",
+      "ml/explainability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EleutherAI/bergson",
+    "sha": "bb34c337fce50372c2ba4349b48939545dd5564f",
+    "file_url": "https://cdn.jsdelivr.net/gh/EleutherAI/bergson@bb34c337fce50372c2ba4349b48939545dd5564f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 122,
+    "size_mb": 27,
+    "created_at": "2025-05-14T10:34:17Z",
+    "last_commit_at": "2026-12-08T08:01:44Z",
+    "releases": 101,
+    "tags": 101,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.1",
+      "at": "2026-12-06T09:49:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bb34c337fce50372c2ba4349b48939545dd5564f",
+    "v": 4
+  }
+}

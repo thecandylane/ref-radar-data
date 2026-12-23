@@ -1,0 +1,65 @@
+{
+  "id": "gh:juliadiff/reversediff.jl",
+  "kind": "repo",
+  "url": "https://github.com/JuliaDiff/ReverseDiff.jl",
+  "title": "ReverseDiff.jl",
+  "why": "Takes gradients, Jacobians and Hessians of plain Julia functions in reverse mode, with compiled tapes that run non-allocating.",
+  "keys": {
+    "races": [
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JuliaDiff/ReverseDiff.jl",
+    "sha": "2584eaa222f616b64ebbcb815b7ceae0622da281",
+    "file_url": "https://cdn.jsdelivr.net/gh/JuliaDiff/ReverseDiff.jl@2584eaa222f616b64ebbcb815b7ceae0622da281/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "NOASSERTION",
+    "stars": 399,
+    "size_mb": 2,
+    "created_at": "2016-06-24T17:56:47Z",
+    "last_commit_at": "2026-11-18T22:28:35Z",
+    "releases": 55,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v1.18.11",
+      "at": "2026-11-18T22:42:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2584eaa222f616b64ebbcb815b7ceae0622da281",
+    "v": 4
+  }
+}

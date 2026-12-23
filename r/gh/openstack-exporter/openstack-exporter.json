@@ -1,0 +1,61 @@
+{
+  "id": "gh:openstack-exporter/openstack-exporter",
+  "kind": "repo",
+  "url": "https://github.com/openstack-exporter/openstack-exporter",
+  "title": "openstack-exporter",
+  "why": "Publishes OpenStack quotas, hypervisors and volume states as Prometheus metrics, scraping each service through one exporter.",
+  "keys": {
+    "races": [
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openstack-exporter/openstack-exporter",
+    "sha": "4ff364899b73ebc33aeb703f36c34786db5d694b",
+    "file_url": "https://cdn.jsdelivr.net/gh/openstack-exporter/openstack-exporter@4ff364899b73ebc33aeb703f36c34786db5d694b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 265,
+    "size_mb": 2,
+    "created_at": "2019-06-11T16:36:49Z",
+    "last_commit_at": "2026-12-03T06:25:28Z",
+    "releases": 23,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0-alpha",
+      "at": "2026-08-02T19:43:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4ff364899b73ebc33aeb703f36c34786db5d694b",
+    "v": 4
+  }
+}

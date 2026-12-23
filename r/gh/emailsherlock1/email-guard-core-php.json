@@ -1,0 +1,61 @@
+{
+  "id": "gh:emailsherlock1/email-guard-core-php",
+  "kind": "repo",
+  "url": "https://github.com/Emailsherlock1/email-guard-core-php",
+  "title": "email-guard-core-php",
+  "why": "Checks a signup address against a disposable-domain snapshot and an API, returning allow, deny or review with a reason.",
+  "keys": {
+    "races": [
+      "dev-tools/input-validation"
+    ],
+    "lanes": [
+      "dev-tools/input-validation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Emailsherlock1/email-guard-core-php",
+    "sha": "f6f98455639e8536da762ea89584e827b2fbf9f7",
+    "file_url": "https://cdn.jsdelivr.net/gh/Emailsherlock1/email-guard-core-php@f6f98455639e8536da762ea89584e827b2fbf9f7/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2026-06-12T22:12:03Z",
+    "last_commit_at": "2026-11-27T08:52:56Z",
+    "releases": 2,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2026-11-13T17:24:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

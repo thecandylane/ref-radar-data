@@ -1,0 +1,63 @@
+{
+  "id": "gh:python-graphblas/graphblas-algorithms",
+  "kind": "repo",
+  "url": "https://github.com/python-graphblas/graphblas-algorithms",
+  "title": "graphblas-algorithms",
+  "why": "Runs NetworkX graph algorithms on GraphBLAS sparse matrices, so triangle counts, clustering and centrality use the same linear algebra backend.",
+  "keys": {
+    "races": [
+      "sci/numerics",
+      "data/graphs"
+    ],
+    "lanes": [
+      "sci/numerics",
+      "data/graphs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/python-graphblas/graphblas-algorithms",
+    "sha": "cde92b4b9a86a28fcc131905ed2911e9cf27afee",
+    "file_url": "https://cdn.jsdelivr.net/gh/python-graphblas/graphblas-algorithms@cde92b4b9a86a28fcc131905ed2911e9cf27afee/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 96,
+    "size_mb": 1,
+    "created_at": "2022-03-31T04:48:09Z",
+    "last_commit_at": "2026-11-20T21:47:30Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "2023.10.0",
+      "at": "2023-10-19T02:56:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "cde92b4b9a86a28fcc131905ed2911e9cf27afee",
+    "v": 4
+  }
+}

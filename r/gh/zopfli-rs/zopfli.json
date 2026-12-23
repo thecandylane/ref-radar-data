@@ -1,0 +1,61 @@
+{
+  "id": "gh:zopfli-rs/zopfli",
+  "kind": "repo",
+  "url": "https://github.com/zopfli-rs/zopfli",
+  "title": "zopfli-rs/zopfli",
+  "why": "Deflate, gzip and zlib encoders in Rust that trade speed for tighter output, with options and a per-format encoder for each.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zopfli-rs/zopfli",
+    "sha": "66a16b8b4d379824cf3e0beb25586b8e2ff7bd31",
+    "file_url": "https://cdn.jsdelivr.net/gh/zopfli-rs/zopfli@66a16b8b4d379824cf3e0beb25586b8e2ff7bd31/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 56,
+    "size_mb": 3,
+    "created_at": "2022-03-05T03:01:53Z",
+    "last_commit_at": "2026-12-19T22:28:18Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.4",
+      "at": "2026-10-11T19:46:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

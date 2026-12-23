@@ -1,0 +1,67 @@
+{
+  "id": "gh:0xcodez/cleanly",
+  "kind": "repo",
+  "url": "https://github.com/0xCodez/cleanly",
+  "title": "cleanly",
+  "why": "Finds junk, large files and duplicate copies on desktop drives, with an assistant that advises on what to remove.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "desktop/tweaks"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "desktop/tweaks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xCodez/cleanly",
+    "sha": "b62bef4d4478cd8d570dcdc537eaddb61ae53eeb",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xCodez/cleanly@b62bef4d4478cd8d570dcdc537eaddb61ae53eeb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 445,
+    "size_mb": 1,
+    "created_at": "2026-10-29T14:31:45Z",
+    "last_commit_at": "2026-11-03T14:57:28Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-11-03T15:01:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b62bef4d4478cd8d570dcdc537eaddb61ae53eeb",
+    "v": 4
+  }
+}

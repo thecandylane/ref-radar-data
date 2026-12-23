@@ -1,0 +1,69 @@
+{
+  "id": "gh:drytrix/timetracker",
+  "kind": "repo",
+  "url": "https://github.com/DRYTRIX/TimeTracker",
+  "title": "TimeTracker",
+  "why": "Python app that tracks time, builds invoices and Peppol UBL documents, and syncs with Jira, Asana and Gusto.",
+  "keys": {
+    "races": [
+      "hr/time-tracking",
+      "finance/accounting",
+      "finance/e-invoicing"
+    ],
+    "lanes": [
+      "hr/time-tracking",
+      "finance/accounting",
+      "finance/e-invoicing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DRYTRIX/TimeTracker",
+    "sha": "9571464bd519a33d04aa79c25579f48d70072dd9",
+    "file_url": "https://cdn.jsdelivr.net/gh/DRYTRIX/TimeTracker@9571464bd519a33d04aa79c25579f48d70072dd9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 645,
+    "size_mb": 37,
+    "created_at": "2025-08-15T16:12:03Z",
+    "last_commit_at": "2026-11-22T06:46:41Z",
+    "releases": 276,
+    "tags": 276,
+    "archived": false,
+    "release": {
+      "tag": "v5.21.0",
+      "at": "2026-11-18T12:58:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9571464bd519a33d04aa79c25579f48d70072dd9",
+    "v": 4
+  }
+}

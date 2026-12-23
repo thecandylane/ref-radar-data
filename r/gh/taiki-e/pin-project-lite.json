@@ -1,0 +1,67 @@
+{
+  "id": "gh:taiki-e/pin-project-lite",
+  "kind": "repo",
+  "url": "https://github.com/taiki-e/pin-project-lite",
+  "title": "pin-project-lite",
+  "why": "Generates pin projections and Unpin impls as a macro, so safe Rust code can hold self-referential structs without hand-written unsafe.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries",
+      "systems/memory"
+    ],
+    "lanes": [
+      "languages/standard-libraries",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/taiki-e/pin-project-lite",
+    "sha": "281af7d8b23d1a87c30f32af73b1596703f29d5f",
+    "file_url": "https://cdn.jsdelivr.net/gh/taiki-e/pin-project-lite@281af7d8b23d1a87c30f32af73b1596703f29d5f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 284,
+    "size_mb": 1,
+    "created_at": "2019-10-22T15:29:28Z",
+    "last_commit_at": "2026-11-19T16:48:26Z",
+    "releases": 32,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.18",
+      "at": "2026-11-19T16:48:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "281af7d8b23d1a87c30f32af73b1596703f29d5f",
+    "v": 4
+  }
+}

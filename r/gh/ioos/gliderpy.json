@@ -1,0 +1,59 @@
+{
+  "id": "gh:ioos/gliderpy",
+  "kind": "repo",
+  "url": "https://github.com/ioos/gliderpy",
+  "title": "gliderpy",
+  "why": "Fetches glider profiles from ERDDAP servers and plots them, saving the boilerplate around the query.",
+  "keys": {
+    "races": [
+      "environment/oceans",
+      "data/plotting"
+    ],
+    "lanes": [
+      "environment/oceans",
+      "data/plotting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ioos/gliderpy",
+    "sha": "fca093c565f298c2a53db48f997d760ea44537e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/ioos/gliderpy@fca093c565f298c2a53db48f997d760ea44537e4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 13,
+    "size_mb": 9,
+    "created_at": "2020-08-11T16:27:07Z",
+    "last_commit_at": "2026-11-12T19:30:14Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-05-26T16:00:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

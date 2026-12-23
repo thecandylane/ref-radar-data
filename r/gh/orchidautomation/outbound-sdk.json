@@ -1,0 +1,63 @@
+{
+  "id": "gh:orchidautomation/outbound-sdk",
+  "kind": "repo",
+  "url": "https://github.com/orchidautomation/outbound-sdk",
+  "title": "outbound-sdk",
+  "why": "TypeScript SDK that audits campaign copy, watches sender health and posts alerts and cards to Slack, with a budget and audit log.",
+  "keys": {
+    "races": [
+      "sales/prospecting",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "sales/prospecting",
+      "agents/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/orchidautomation/outbound-sdk",
+    "sha": "28145e87280ad8f9c0187242f5bdd5fea4246d13",
+    "file_url": "https://cdn.jsdelivr.net/gh/orchidautomation/outbound-sdk@28145e87280ad8f9c0187242f5bdd5fea4246d13/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 6,
+    "created_at": "2026-11-14T01:28:49Z",
+    "last_commit_at": "2026-11-21T01:37:59Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-11-14T21:05:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

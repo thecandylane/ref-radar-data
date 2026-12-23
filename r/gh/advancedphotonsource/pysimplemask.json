@@ -1,0 +1,65 @@
+{
+  "id": "gh:advancedphotonsource/pysimplemask",
+  "kind": "repo",
+  "url": "https://github.com/AdvancedPhotonSource/pySimpleMask",
+  "title": "pySimpleMask",
+  "why": "Masks and cleans detector images from synchrotron beamlines, with readers for HDF, IMM and Rigaku formats and a PySide6 and web interface for drawing regions.",
+  "keys": {
+    "races": [
+      "engineering/labs",
+      "data/visualization",
+      "ml/vision"
+    ],
+    "lanes": [
+      "engineering/labs",
+      "data/visualization",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AdvancedPhotonSource/pySimpleMask",
+    "sha": "f579c8d1c720b2cdba991928375a547800854ead",
+    "file_url": "https://cdn.jsdelivr.net/gh/AdvancedPhotonSource/pySimpleMask@f579c8d1c720b2cdba991928375a547800854ead/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 3,
+    "created_at": "2021-10-23T01:25:38Z",
+    "last_commit_at": "2026-10-20T03:07:45Z",
+    "releases": 4,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.5",
+      "at": "2026-10-20T03:18:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

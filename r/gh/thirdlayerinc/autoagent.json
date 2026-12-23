@@ -1,0 +1,63 @@
+{
+  "id": "gh:thirdlayerinc/autoagent",
+  "kind": "repo",
+  "url": "https://github.com/thirdlayerinc/autoagent",
+  "title": "autoagent",
+  "why": "Lets a coding agent work a task inside a container and exports the whole run as a portable trajectory file.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents",
+      "agents/sandboxes/code-sandboxes"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thirdlayerinc/autoagent",
+    "sha": "d18485adea0b3f0d8e8ab6085dc70f0f2143ac78",
+    "file_url": "https://cdn.jsdelivr.net/gh/thirdlayerinc/autoagent@d18485adea0b3f0d8e8ab6085dc70f0f2143ac78/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 4578,
+    "size_mb": 1,
+    "created_at": "2026-04-02T20:44:58Z",
+    "last_commit_at": "2026-11-25T18:48:39Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d18485adea0b3f0d8e8ab6085dc70f0f2143ac78",
+    "v": 4
+  }
+}

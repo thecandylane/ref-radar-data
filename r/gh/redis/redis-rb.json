@@ -1,0 +1,67 @@
+{
+  "id": "gh:redis/redis-rb",
+  "kind": "repo",
+  "url": "https://github.com/redis/redis-rb",
+  "title": "redis-rb",
+  "why": "Pre-release checks that pin lock versions and runtime deps against advisories, run from its release skill.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/database-clients"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/database-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/redis/redis-rb",
+    "sha": "2f9aaf8974f9ee7e61f393ecb3333906bd175cda",
+    "file_url": "https://cdn.jsdelivr.net/gh/redis/redis-rb@2f9aaf8974f9ee7e61f393ecb3333906bd175cda/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 3997,
+    "size_mb": 4,
+    "created_at": "2009-02-26T00:53:51Z",
+    "last_commit_at": "2026-11-26T07:43:30Z",
+    "releases": 3,
+    "tags": 96,
+    "archived": false,
+    "release": {
+      "tag": "v6.1.1",
+      "at": "2026-11-26T07:45:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2f9aaf8974f9ee7e61f393ecb3333906bd175cda",
+    "v": 4
+  }
+}

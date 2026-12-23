@@ -1,0 +1,61 @@
+{
+  "id": "gh:sogno-platform/dpsim",
+  "kind": "repo",
+  "url": "https://github.com/sogno-platform/dpsim",
+  "title": "dpsim",
+  "why": "Simulates power networks in EMT, dynamic phasor and static phasor modes with a C++ core, exchanging signals with VILLAS and Python.",
+  "keys": {
+    "races": [
+      "energy/power-grid"
+    ],
+    "lanes": [
+      "energy/power-grid"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sogno-platform/dpsim",
+    "sha": "7fcaac00758cc7f448179edf2a508021dd1374b8",
+    "file_url": "https://cdn.jsdelivr.net/gh/sogno-platform/dpsim@7fcaac00758cc7f448179edf2a508021dd1374b8/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MPL-2.0",
+    "stars": 145,
+    "size_mb": 192,
+    "created_at": "2020-01-29T08:49:59Z",
+    "last_commit_at": "2026-11-19T11:54:41Z",
+    "releases": 3,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-08-14T16:20:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7fcaac00758cc7f448179edf2a508021dd1374b8",
+    "v": 4
+  }
+}

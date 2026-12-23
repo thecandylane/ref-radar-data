@@ -1,0 +1,63 @@
+{
+  "id": "gh:oapi-codegen/nethttp-middleware",
+  "kind": "repo",
+  "url": "https://github.com/oapi-codegen/nethttp-middleware",
+  "title": "nethttp-middleware",
+  "why": "Validates incoming requests against an OpenAPI spec in Go middleware, with a custom error handler and stripping of route prefixes.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "web/openapi"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "web/openapi"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oapi-codegen/nethttp-middleware",
+    "sha": "6e7dfa8733df994b315b1aa9c139410942b2bef7",
+    "file_url": "https://cdn.jsdelivr.net/gh/oapi-codegen/nethttp-middleware@6e7dfa8733df994b315b1aa9c139410942b2bef7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 43,
+    "size_mb": 0,
+    "created_at": "2023-08-31T20:06:53Z",
+    "last_commit_at": "2026-11-05T01:06:35Z",
+    "releases": 8,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2026-10-23T06:23:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

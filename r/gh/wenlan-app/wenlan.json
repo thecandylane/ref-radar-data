@@ -1,0 +1,80 @@
+{
+  "id": "gh:wenlan-app/wenlan",
+  "kind": "repo",
+  "url": "https://github.com/wenlan-app/wenlan",
+  "title": "wenlan",
+  "why": "Desktop app that writes MCP entries into each client config, so agents share one local knowledge folder and its pages.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/memory/knowledge-brains",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wenlan-app/wenlan",
+    "sha": "d97dba5d0c023f1af9cb5f0fd78ed40208c4b658",
+    "file_url": "https://cdn.jsdelivr.net/gh/wenlan-app/wenlan@d97dba5d0c023f1af9cb5f0fd78ed40208c4b658/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 498,
+    "size_mb": 204,
+    "created_at": "2026-04-19T22:07:06Z",
+    "last_commit_at": "2026-11-21T10:55:55Z",
+    "releases": 101,
+    "tags": 108,
+    "archived": false,
+    "release": {
+      "tag": "v0.22.4",
+      "at": "2026-11-20T13:04:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d97dba5d0c023f1af9cb5f0fd78ed40208c4b658",
+    "v": 4
+  }
+}

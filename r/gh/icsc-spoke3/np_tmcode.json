@@ -1,0 +1,65 @@
+{
+  "id": "gh:icsc-spoke3/np_tmcode",
+  "kind": "repo",
+  "url": "https://github.com/ICSC-Spoke3/NP_TMcode",
+  "title": "NP_TMcode",
+  "why": "Computes light scattering by clusters of spheres and inclusions with transition-matrix math, parallelised over MPI and GPU.",
+  "keys": {
+    "races": [
+      "engineering/optics",
+      "sci/hpc",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "engineering/optics",
+      "sci/hpc",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ICSC-Spoke3/NP_TMcode",
+    "sha": "701a66092067b91bb91fe0834dbf3070de382989",
+    "file_url": "https://cdn.jsdelivr.net/gh/ICSC-Spoke3/NP_TMcode@701a66092067b91bb91fe0834dbf3070de382989/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "size_mb": 19,
+    "created_at": "2025-09-12T10:28:17Z",
+    "last_commit_at": "2026-11-20T19:07:26Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.0",
+      "at": "2026-11-20T19:15:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

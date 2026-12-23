@@ -1,0 +1,65 @@
+{
+  "id": "gh:jsonpath-ng/jsonpath-ng",
+  "kind": "repo",
+  "url": "https://github.com/jsonpath-ng/jsonpath-ng",
+  "title": "jsonpath-ng",
+  "why": "Finds and updates values by path expression, with extension modules for filters, sorting and arithmetic.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jsonpath-ng/jsonpath-ng",
+    "sha": "3272bbf09bc7d01711bc392baf6320a54b6c80ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/jsonpath-ng/jsonpath-ng@3272bbf09bc7d01711bc392baf6320a54b6c80ee/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 739,
+    "size_mb": 1,
+    "created_at": "2017-03-10T14:30:04Z",
+    "last_commit_at": "2026-11-18T07:49:07Z",
+    "releases": 14,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "v1.16.0",
+      "at": "2026-11-04T14:37:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3272bbf09bc7d01711bc392baf6320a54b6c80ee",
+    "v": 4
+  }
+}

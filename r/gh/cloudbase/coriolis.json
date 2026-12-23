@@ -1,0 +1,58 @@
+{
+  "id": "gh:cloudbase/coriolis",
+  "kind": "repo",
+  "url": "https://github.com/cloudbase/coriolis",
+  "title": "coriolis",
+  "why": "Transfers instances through minion pools, with osmorphing tools that adapt each detected guest OS before its deployment runs.",
+  "keys": {
+    "races": [
+      "infra/virtual-machines"
+    ],
+    "lanes": [
+      "infra/virtual-machines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudbase/coriolis",
+    "sha": "c071c750bab2fe3a4e918763209f4af71b7d440a",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudbase/coriolis@c071c750bab2fe3a4e918763209f4af71b7d440a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 134,
+    "size_mb": 32,
+    "created_at": "2016-02-12T20:27:29Z",
+    "last_commit_at": "2026-12-04T14:11:49Z",
+    "releases": 0,
+    "tags": 55,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c071c750bab2fe3a4e918763209f4af71b7d440a",
+    "v": 4
+  }
+}

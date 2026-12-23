@@ -1,0 +1,67 @@
+{
+  "id": "gh:jfmlima/shelly-manager",
+  "kind": "repo",
+  "url": "https://github.com/jfmlima/shelly-manager",
+  "title": "shelly-manager",
+  "why": "Schedules backups of Shelly device configs and tracks firmware release channels, all driven from a web dashboard and CLI.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "embedded/home-automation"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "embedded/home-automation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jfmlima/shelly-manager",
+    "sha": "ed93318c67236e89643955ca25e10156f20672f6",
+    "file_url": "https://cdn.jsdelivr.net/gh/jfmlima/shelly-manager@ed93318c67236e89643955ca25e10156f20672f6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 133,
+    "size_mb": 5,
+    "created_at": "2025-08-01T13:24:47Z",
+    "last_commit_at": "2026-11-26T18:08:10Z",
+    "releases": 38,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v1.14.0",
+      "at": "2026-11-26T18:08:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ed93318c67236e89643955ca25e10156f20672f6",
+    "v": 4
+  }
+}

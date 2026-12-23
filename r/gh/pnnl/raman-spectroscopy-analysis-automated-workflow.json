@@ -1,0 +1,56 @@
+{
+  "id": "gh:pnnl/raman-spectroscopy-analysis-automated-workflow",
+  "kind": "repo",
+  "url": "https://github.com/pnnl/Raman-Spectroscopy-Analysis-Automated-Workflow",
+  "title": "Raman-Spectroscopy-Analysis-Automated-Workflow",
+  "why": "Turns raw Raman spectra into processed results through a scripted workflow that covers the steps from file intake to analysis output.",
+  "keys": {
+    "races": [
+      "engineering/spectroscopy",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "engineering/spectroscopy",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README_Raman_Software.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pnnl/Raman-Spectroscopy-Analysis-Automated-Workflow",
+    "sha": "13f0cb168afee1210f17a038cd82d0bd27258cb7",
+    "file_url": "https://cdn.jsdelivr.net/gh/pnnl/Raman-Spectroscopy-Analysis-Automated-Workflow@13f0cb168afee1210f17a038cd82d0bd27258cb7/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-05-21T16:46:10Z",
+    "last_commit_at": "2026-11-04T00:54:35Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:hyperium/headers",
+  "kind": "repo",
+  "url": "https://github.com/hyperium/headers",
+  "title": "headers",
+  "why": "Typed HTTP header values in Rust, each with decode and encode, so code handles Age or ETag as values instead of raw strings.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "web/http"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "web/http"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hyperium/headers",
+    "sha": "6a091bf3ae6ae39b22f4185a981efffe60a8b8e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/hyperium/headers@6a091bf3ae6ae39b22f4185a981efffe60a8b8e5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 200,
+    "size_mb": 1,
+    "created_at": "2018-07-09T17:16:36Z",
+    "last_commit_at": "2026-10-01T18:38:20Z",
+    "releases": 1,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "headers-v0.4.1",
+      "at": "2025-06-02T12:40:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6a091bf3ae6ae39b22f4185a981efffe60a8b8e5",
+    "v": 4
+  }
+}

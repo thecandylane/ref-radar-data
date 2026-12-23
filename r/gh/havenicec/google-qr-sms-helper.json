@@ -1,0 +1,63 @@
+{
+  "id": "gh:havenicec/google-qr-sms-helper",
+  "kind": "repo",
+  "url": "https://github.com/havenicec/google-qr-sms-helper",
+  "title": "google-qr-sms-helper",
+  "why": "Browser extension that rewrites Google's QR downgrade rules to keep SMS codes working in regions where the flow is blocked.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/havenicec/google-qr-sms-helper",
+    "sha": "5ea1fd6d148004ba1b739a018155241fa9f8c98c",
+    "file_url": "https://cdn.jsdelivr.net/gh/havenicec/google-qr-sms-helper@5ea1fd6d148004ba1b739a018155241fa9f8c98c/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 10128,
+    "size_mb": 0,
+    "created_at": "2026-10-26T10:44:47Z",
+    "last_commit_at": "2026-10-28T15:43:13Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-10-26T10:45:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5ea1fd6d148004ba1b739a018155241fa9f8c98c",
+    "v": 4
+  }
+}

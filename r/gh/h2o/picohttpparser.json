@@ -1,0 +1,60 @@
+{
+  "id": "gh:h2o/picohttpparser",
+  "kind": "repo",
+  "url": "https://github.com/h2o/picohttpparser",
+  "title": "picohttpparser",
+  "why": "Reads HTTP request and response headers and decodes chunked bodies from raw C buffers, for embedding in servers and clients.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "web/http"
+    ],
+    "lanes": [
+      "infra/networking",
+      "web/http"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/h2o/picohttpparser",
+    "sha": "dd573d8fa9264c646a400e96ce9f07dea6f156e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/h2o/picohttpparser@dd573d8fa9264c646a400e96ce9f07dea6f156e4/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 2125,
+    "size_mb": 0,
+    "created_at": "2009-10-08T00:08:05Z",
+    "last_commit_at": "2026-10-27T03:26:37Z",
+    "releases": 0,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "dd573d8fa9264c646a400e96ce9f07dea6f156e4",
+    "v": 4
+  }
+}

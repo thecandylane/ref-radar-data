@@ -1,0 +1,63 @@
+{
+  "id": "gh:mageplaza/magento-2-smtp",
+  "kind": "repo",
+  "url": "https://github.com/mageplaza/magento-2-smtp",
+  "title": "magento-2-smtp",
+  "why": "Routes Magento store email through custom SMTP or the Graph API, with retry on dead connections, logging of every message and abandoned cart recovery mail.",
+  "keys": {
+    "races": [
+      "infra/mail-servers",
+      "business-apps/ecommerce"
+    ],
+    "lanes": [
+      "infra/mail-servers",
+      "business-apps/ecommerce"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mageplaza/magento-2-smtp",
+    "sha": "9feb57e793af9fefbe536280a58816978f9091b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/mageplaza/magento-2-smtp@9feb57e793af9fefbe536280a58816978f9091b0/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "NOASSERTION",
+    "stars": 305,
+    "size_mb": 1,
+    "created_at": "2017-07-24T07:32:29Z",
+    "last_commit_at": "2026-10-12T10:21:12Z",
+    "releases": 98,
+    "tags": 98,
+    "archived": false,
+    "release": {
+      "tag": "v4.7.27",
+      "at": "2026-10-12T10:23:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9feb57e793af9fefbe536280a58816978f9091b0",
+    "v": 4
+  }
+}

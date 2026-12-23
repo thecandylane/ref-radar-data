@@ -1,0 +1,71 @@
+{
+  "id": "gh:vicanso/zedis",
+  "kind": "repo",
+  "url": "https://github.com/vicanso/zedis",
+  "title": "zedis",
+  "why": "Desktop Redis client in Rust with a key tree, value editors, and an AI command suggester, built on the gpui UI toolkit.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "data/database-clients"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "data/database-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vicanso/zedis",
+    "sha": "6e4049ab534d3032ec5eebf46175e04a74bb5506",
+    "file_url": "https://cdn.jsdelivr.net/gh/vicanso/zedis@6e4049ab534d3032ec5eebf46175e04a74bb5506/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2276,
+    "size_mb": 32,
+    "created_at": "2025-11-09T12:21:15Z",
+    "last_commit_at": "2026-12-13T05:45:59Z",
+    "releases": 54,
+    "tags": 63,
+    "archived": false,
+    "release": {
+      "tag": "v0.19.0",
+      "at": "2026-12-12T14:36:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6e4049ab534d3032ec5eebf46175e04a74bb5506",
+    "v": 4
+  }
+}

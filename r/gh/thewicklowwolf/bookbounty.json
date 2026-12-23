@@ -1,0 +1,67 @@
+{
+  "id": "gh:thewicklowwolf/bookbounty",
+  "kind": "repo",
+  "url": "https://github.com/TheWicklowWolf/BookBounty",
+  "title": "BookBounty",
+  "why": "Watches your wanted list and searches Anna's Archive and Libgen for matching ebook releases, then hands the files to a download client.",
+  "keys": {
+    "races": [
+      "media/ebooks",
+      "data/web-scraping"
+    ],
+    "lanes": [
+      "media/ebooks",
+      "data/web-scraping"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TheWicklowWolf/BookBounty",
+    "sha": "28914bfd6851cd355a87ec830aa2d63231624686",
+    "file_url": "https://cdn.jsdelivr.net/gh/TheWicklowWolf/BookBounty@28914bfd6851cd355a87ec830aa2d63231624686/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MPL-2.0",
+    "stars": 296,
+    "size_mb": 1,
+    "created_at": "2023-11-17T15:36:39Z",
+    "last_commit_at": "2026-12-15T19:21:29Z",
+    "releases": 50,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.7",
+      "at": "2026-12-15T19:21:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "28914bfd6851cd355a87ec830aa2d63231624686",
+    "v": 4
+  }
+}

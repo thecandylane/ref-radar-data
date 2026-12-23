@@ -1,0 +1,67 @@
+{
+  "id": "gh:hkneptune/freefilesync",
+  "kind": "repo",
+  "url": "https://github.com/hkneptune/FreeFileSync",
+  "title": "FreeFileSync",
+  "why": "Desktop folder sync with a wx interface, reaching remote folders over SFTP and HTTP sessions.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "data/storage",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Changelog.txt",
+      "kind": "path"
+    },
+    {
+      "locator": "zen",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hkneptune/FreeFileSync",
+    "sha": "211948600a8d4127f33eb3c05c522ad69b985694",
+    "file_url": "https://cdn.jsdelivr.net/gh/hkneptune/FreeFileSync@211948600a8d4127f33eb3c05c522ad69b985694/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 1774,
+    "size_mb": 22,
+    "created_at": "2018-02-14T16:38:55Z",
+    "last_commit_at": "2026-10-28T14:36:12Z",
+    "releases": 60,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v14.13",
+      "at": "2026-10-28T14:41:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "211948600a8d4127f33eb3c05c522ad69b985694",
+    "v": 4
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:cpburnz/python-pathspec",
+  "kind": "repo",
+  "url": "https://github.com/cpburnz/python-pathspec",
+  "title": "python-pathspec",
+  "why": "Matches paths against gitignore-style wildcard patterns, walking a tree to decide which files a pattern set keeps or drops.",
+  "keys": {
+    "races": [
+      "dev-tools/file-globbing",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/file-globbing",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cpburnz/python-pathspec",
+    "sha": "3dfbd9192ae36b0058b0e306ea44da132a5a025c",
+    "file_url": "https://cdn.jsdelivr.net/gh/cpburnz/python-pathspec@3dfbd9192ae36b0058b0e306ea44da132a5a025c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 239,
+    "size_mb": 1,
+    "created_at": "2013-11-23T19:06:13Z",
+    "last_commit_at": "2026-11-11T02:19:29Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.1",
+      "at": "2026-04-27T01:45:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3dfbd9192ae36b0058b0e306ea44da132a5a025c",
+    "v": 4
+  }
+}

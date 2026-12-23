@@ -1,0 +1,67 @@
+{
+  "id": "gh:inotify-tools/inotify-tools",
+  "kind": "repo",
+  "url": "https://github.com/inotify-tools/inotify-tools",
+  "title": "inotify-tools",
+  "why": "Shell tools and a C library that report inotify events on files and directories, with CSV output for scripts.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "dev-tools/file-watching"
+    ],
+    "lanes": [
+      "systems/os",
+      "dev-tools/file-watching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/inotify-tools/inotify-tools",
+    "sha": "747dfc0ebd6b508b16c82ae0793757ed641c029b",
+    "file_url": "https://cdn.jsdelivr.net/gh/inotify-tools/inotify-tools@747dfc0ebd6b508b16c82ae0793757ed641c029b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-2.0",
+    "stars": 3439,
+    "size_mb": 1,
+    "created_at": "2009-11-22T22:59:07Z",
+    "last_commit_at": "2026-12-02T21:09:12Z",
+    "releases": 27,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "4.26.291",
+      "at": "2026-11-18T20:13:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "747dfc0ebd6b508b16c82ae0793757ed641c029b",
+    "v": 4
+  }
+}

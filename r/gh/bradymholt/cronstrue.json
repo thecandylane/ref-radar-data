@@ -1,0 +1,67 @@
+{
+  "id": "gh:bradymholt/cronstrue",
+  "kind": "repo",
+  "url": "https://github.com/bradymholt/cRonstrue",
+  "title": "cRonstrue",
+  "why": "Turns a cron expression into a plain sentence, with locale files for many languages, so a schedule can be checked before it runs.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "infra/job-scheduling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bradymholt/cRonstrue",
+    "sha": "ae8cf1912260926e2246a401704c325a0f0037ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/bradymholt/cRonstrue@ae8cf1912260926e2246a401704c325a0f0037ea/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1644,
+    "size_mb": 3,
+    "created_at": "2016-06-14T21:46:51Z",
+    "last_commit_at": "2026-11-25T14:10:48Z",
+    "releases": 187,
+    "tags": 276,
+    "archived": false,
+    "release": {
+      "tag": "v3.51.0",
+      "at": "2026-11-25T14:11:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ae8cf1912260926e2246a401704c325a0f0037ea",
+    "v": 4
+  }
+}

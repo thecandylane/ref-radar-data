@@ -1,0 +1,62 @@
+{
+  "id": "gh:thundercomb/poetrydb",
+  "kind": "repo",
+  "url": "https://github.com/thundercomb/poetrydb",
+  "title": "poetrydb",
+  "why": "Serves a poem corpus over a query API, filtering by author, title, line text or line count and returning JSON or text.",
+  "keys": {
+    "races": [
+      "data/datasets"
+    ],
+    "lanes": [
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thundercomb/poetrydb",
+    "sha": "9fbae98fb5aef2e259f205ab972b8f5c0cb635f8",
+    "file_url": "https://cdn.jsdelivr.net/gh/thundercomb/poetrydb@9fbae98fb5aef2e259f205ab972b8f5c0cb635f8/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "GPL-2.0",
+    "stars": 666,
+    "size_mb": 0,
+    "created_at": "2014-10-13T21:08:02Z",
+    "last_commit_at": "2026-11-09T16:14:01Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9fbae98fb5aef2e259f205ab972b8f5c0cb635f8",
+    "v": 4
+  }
+}

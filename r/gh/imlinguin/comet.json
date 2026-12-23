@@ -1,0 +1,65 @@
+{
+  "id": "gh:imlinguin/comet",
+  "kind": "repo",
+  "url": "https://github.com/imLinguin/comet",
+  "title": "imLinguin/comet",
+  "why": "Keeps GOG achievements, stats and leaderboards in sync for games, and imports login tokens from other launchers.",
+  "keys": {
+    "races": [
+      "games/launchers"
+    ],
+    "lanes": [
+      "games/launchers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/imLinguin/comet",
+    "sha": "46c91529a07ab4d4ab0397429dc07d4f2f66431a",
+    "file_url": "https://cdn.jsdelivr.net/gh/imLinguin/comet@46c91529a07ab4d4ab0397429dc07d4f2f66431a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 377,
+    "size_mb": 1,
+    "created_at": "2022-05-09T16:50:32Z",
+    "last_commit_at": "2026-10-28T14:35:08Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2026-10-28T14:09:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "46c91529a07ab4d4ab0397429dc07d4f2f66431a",
+    "v": 4
+  }
+}

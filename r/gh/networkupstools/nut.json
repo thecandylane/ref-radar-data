@@ -1,0 +1,67 @@
+{
+  "id": "gh:networkupstools/nut",
+  "kind": "repo",
+  "url": "https://github.com/networkupstools/nut",
+  "title": "nut",
+  "why": "Monitors UPS units over the network with upsd, upsmon and upsc, logging their status and running notify actions.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "industrial/protocols"
+    ],
+    "lanes": [
+      "infra/observability",
+      "industrial/protocols"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/networkupstools/nut",
+    "sha": "bca09831af1bb3f1b1e0c0e55bc7765edcc5a6fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/networkupstools/nut@bca09831af1bb3f1b1e0c0e55bc7765edcc5a6fa/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 4508,
+    "size_mb": 99,
+    "created_at": "2013-02-10T22:46:07Z",
+    "last_commit_at": "2026-11-19T13:50:46Z",
+    "releases": 13,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.5",
+      "at": "2026-04-03T17:58:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bca09831af1bb3f1b1e0c0e55bc7765edcc5a6fa",
+    "v": 4
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:bytesize-rs/bytesize",
+  "kind": "repo",
+  "url": "https://github.com/bytesize-rs/bytesize",
+  "title": "bytesize",
+  "why": "Parses and displays byte counts in IEC and SI units, with serde support and a no_std build check in its tree.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "data/serialization",
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bytesize-rs/bytesize",
+    "sha": "24e6eb0078110fb0958739f7dbbb6b8a40be21e2",
+    "file_url": "https://cdn.jsdelivr.net/gh/bytesize-rs/bytesize@24e6eb0078110fb0958739f7dbbb6b8a40be21e2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 168,
+    "size_mb": 0,
+    "created_at": "2015-07-16T04:17:48Z",
+    "last_commit_at": "2026-11-25T02:48:10Z",
+    "releases": 19,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "bytesize-v2.7.0",
+      "at": "2026-08-02T03:27:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "24e6eb0078110fb0958739f7dbbb6b8a40be21e2",
+    "v": 4
+  }
+}

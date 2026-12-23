@@ -1,0 +1,67 @@
+{
+  "id": "gh:florinp93/hells-gate-recomp",
+  "kind": "repo",
+  "url": "https://github.com/florinp93/hells-gate-recomp",
+  "title": "hells-gate-recomp",
+  "why": "Recompiles a console action game into a native desktop build, patching its graphics and input paths and shipping a launcher that reads the original disc.",
+  "keys": {
+    "races": [
+      "games/playable",
+      "games/emulators"
+    ],
+    "lanes": [
+      "games/playable",
+      "games/emulators"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/florinp93/hells-gate-recomp",
+    "sha": "e273597d0c4a9fd07d6a2d49af21248521371aba",
+    "file_url": "https://cdn.jsdelivr.net/gh/florinp93/hells-gate-recomp@e273597d0c4a9fd07d6a2d49af21248521371aba/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 1042,
+    "size_mb": 8,
+    "created_at": "2026-08-31T08:32:13Z",
+    "last_commit_at": "2026-12-07T11:46:36Z",
+    "releases": 31,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.8-beta",
+      "at": "2026-12-07T11:47:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e273597d0c4a9fd07d6a2d49af21248521371aba",
+    "v": 4
+  }
+}

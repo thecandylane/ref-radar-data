@@ -1,0 +1,64 @@
+{
+  "id": "gh:tommycarstensen/coxstream-r",
+  "kind": "repo",
+  "url": "https://github.com/tommycarstensen/coxstream-r",
+  "title": "coxstream-r",
+  "why": "Fits Cox proportional hazards models by streaming the Newton-Raphson pass over parquet chunks, so memory stays flat as the cohort grows.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "data/statistics",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tommycarstensen/coxstream-r",
+    "sha": "e3a4f7c94bf34b08b47b731f4ba0822df36fd4a3",
+    "file_url": "https://cdn.jsdelivr.net/gh/tommycarstensen/coxstream-r@e3a4f7c94bf34b08b47b731f4ba0822df36fd4a3/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 0,
+    "created_at": "2026-06-14T20:37:27Z",
+    "last_commit_at": "2026-10-08T04:35:35Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-06-14T22:47:03.000Z"
+    },
+    "doi": "10.5281/zenodo.20694001"
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

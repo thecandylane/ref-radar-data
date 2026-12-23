@@ -1,0 +1,70 @@
+{
+  "id": "gh:get-concord-ai/concord-mcp",
+  "kind": "repo",
+  "url": "https://github.com/Get-Concord-AI/concord-mcp",
+  "title": "concord-mcp",
+  "why": "Keeps parallel coding agents on one repo from clobbering each other, handing work over as markdown packets and reviewing the diff before it lands.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/coding/plugin-architectures",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Get-Concord-AI/concord-mcp",
+    "sha": "272de58a3b30f0e49ca06468c1079a0296ee0d29",
+    "file_url": "https://cdn.jsdelivr.net/gh/Get-Concord-AI/concord-mcp@272de58a3b30f0e49ca06468c1079a0296ee0d29/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2302,
+    "size_mb": 4,
+    "created_at": "2026-07-14T16:30:00Z",
+    "last_commit_at": "2026-12-16T18:31:58Z",
+    "releases": 42,
+    "tags": 42,
+    "archived": false,
+    "release": {
+      "tag": "v0.29.1",
+      "at": "2026-12-16T15:03:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "272de58a3b30f0e49ca06468c1079a0296ee0d29",
+    "v": 4
+  }
+}

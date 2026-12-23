@@ -1,0 +1,63 @@
+{
+  "id": "gh:marin-m/songrec",
+  "kind": "repo",
+  "url": "https://github.com/marin-m/SongRec",
+  "title": "SongRec",
+  "why": "Identifies songs from microphone audio by fingerprinting, with a GTK interface, CLI output and history saved to CSV.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "media/audio-analysis"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "media/audio-analysis"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/marin-m/SongRec",
+    "sha": "ab00259aa4aa0a02a34593bc623798e6dcbdd619",
+    "file_url": "https://cdn.jsdelivr.net/gh/marin-m/SongRec@ab00259aa4aa0a02a34593bc623798e6dcbdd619/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 2078,
+    "size_mb": 64,
+    "created_at": "2020-08-13T06:50:25Z",
+    "last_commit_at": "2026-12-04T10:35:08Z",
+    "releases": 43,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "0.8.4",
+      "at": "2026-12-02T15:55:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ab00259aa4aa0a02a34593bc623798e6dcbdd619",
+    "v": 4
+  }
+}

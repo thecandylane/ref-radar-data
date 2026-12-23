@@ -1,0 +1,65 @@
+{
+  "id": "gh:gabriel-vasile/mimetype",
+  "kind": "repo",
+  "url": "https://github.com/gabriel-vasile/mimetype",
+  "title": "mimetype",
+  "why": "Detects file types from their first bytes in Go, with an Extend hook for custom signatures and a MIME hierarchy.",
+  "keys": {
+    "races": [
+      "data/file-types"
+    ],
+    "lanes": [
+      "data/file-types"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gabriel-vasile/mimetype",
+    "sha": "1deebfecd4bcacb175be75cf1397fa960867b45b",
+    "file_url": "https://cdn.jsdelivr.net/gh/gabriel-vasile/mimetype@1deebfecd4bcacb175be75cf1397fa960867b45b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2031,
+    "size_mb": 24,
+    "created_at": "2018-07-02T07:15:29Z",
+    "last_commit_at": "2026-11-28T00:51:12Z",
+    "releases": 63,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.16",
+      "at": "2026-10-17T10:15:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1deebfecd4bcacb175be75cf1397fa960867b45b",
+    "v": 4
+  }
+}

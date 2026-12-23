@@ -1,0 +1,61 @@
+{
+  "id": "gh:opencdr-io/opencdr",
+  "kind": "repo",
+  "url": "https://github.com/opencdr-io/opencdr",
+  "title": "opencdr",
+  "why": "Evaluates detection rules over ingested signals with correlation and packed rule releases, so you can ship and version your own detection content.",
+  "keys": {
+    "races": [
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/opencdr-io/opencdr",
+    "sha": "6c5b55207600a5bb4692bf28a1740e24afdce748",
+    "file_url": "https://cdn.jsdelivr.net/gh/opencdr-io/opencdr@6c5b55207600a5bb4692bf28a1740e24afdce748/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MPL-2.0",
+    "stars": 6,
+    "size_mb": 3,
+    "created_at": "2026-04-04T23:48:43Z",
+    "last_commit_at": "2026-12-16T21:17:39Z",
+    "releases": 14,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-12-15T21:50:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

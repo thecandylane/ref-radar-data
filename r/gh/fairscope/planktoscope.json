@@ -1,0 +1,67 @@
+{
+  "id": "gh:fairscope/planktoscope",
+  "kind": "repo",
+  "url": "https://github.com/fairscope/PlanktoScope",
+  "title": "PlanktoScope",
+  "why": "Drives a plankton imaging rig's pumps, lights, focus and camera acquisition over MQTT for each sample.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "engineering/labs"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "engineering/labs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fairscope/PlanktoScope",
+    "sha": "f2e48124ce8a7726b4275b2f16c168418dd0cbaa",
+    "file_url": "https://cdn.jsdelivr.net/gh/fairscope/PlanktoScope@f2e48124ce8a7726b4275b2f16c168418dd0cbaa/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "CC-BY-SA-4.0",
+    "stars": 94,
+    "size_mb": 498,
+    "created_at": "2020-03-19T04:29:00Z",
+    "last_commit_at": "2026-11-26T12:15:22Z",
+    "releases": 23,
+    "tags": 71,
+    "archived": false,
+    "release": {
+      "tag": "v2026.0.1",
+      "at": "2026-11-26T17:28:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f2e48124ce8a7726b4275b2f16c168418dd0cbaa",
+    "v": 4
+  }
+}

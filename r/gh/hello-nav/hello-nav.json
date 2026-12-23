@@ -1,0 +1,68 @@
+{
+  "id": "gh:hello-nav/hello-nav",
+  "kind": "repo",
+  "url": "https://github.com/hello-nav/hello-nav",
+  "title": "hello-nav",
+  "why": "Hosts a personal dashboard of app tiles you can edit, favorite and hide, with an extension that also opens them from the browser.",
+  "keys": {
+    "races": [
+      "desktop/app-launchers",
+      "web/static-sites"
+    ],
+    "lanes": [
+      "desktop/app-launchers",
+      "web/static-sites"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hello-nav/hello-nav",
+    "sha": "4bce1b509ef5c4ae421f23c49d58c4e54905f442",
+    "file_url": "https://cdn.jsdelivr.net/gh/hello-nav/hello-nav@4bce1b509ef5c4ae421f23c49d58c4e54905f442/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 341,
+    "size_mb": 15,
+    "created_at": "2019-07-28T08:33:52Z",
+    "last_commit_at": "2026-12-02T15:37:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4bce1b509ef5c4ae421f23c49d58c4e54905f442",
+    "v": 4
+  }
+}

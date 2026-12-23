@@ -1,0 +1,71 @@
+{
+  "id": "gh:devmortimer/pi-warden",
+  "kind": "repo",
+  "url": "https://github.com/DevMortimer/pi-warden",
+  "title": "pi-warden",
+  "why": "Watches a coding agent's tool calls and holds the dangerous ones for review, with arming rules for paths and commands and run metrics in an eval suite.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "cyber/agent-security",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/coding",
+      "cyber/agent-security",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DevMortimer/pi-warden",
+    "sha": "ca6afef081f0e0f8218fb134af1c5b599a0c173f",
+    "file_url": "https://cdn.jsdelivr.net/gh/DevMortimer/pi-warden@ca6afef081f0e0f8218fb134af1c5b599a0c173f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 208,
+    "size_mb": 15,
+    "created_at": "2026-09-16T03:58:46Z",
+    "last_commit_at": "2026-12-21T10:23:37Z",
+    "releases": 108,
+    "tags": 205,
+    "archived": false,
+    "release": {
+      "tag": "v2.21.11",
+      "at": "2026-12-21T10:37:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ca6afef081f0e0f8218fb134af1c5b599a0c173f",
+    "v": 4
+  }
+}

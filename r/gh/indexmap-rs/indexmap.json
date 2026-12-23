@@ -1,0 +1,62 @@
+{
+  "id": "gh:indexmap-rs/indexmap",
+  "kind": "repo",
+  "url": "https://github.com/indexmap-rs/indexmap",
+  "title": "indexmap",
+  "why": "Keeps a hash map and set in insertion order and hands out stable integer indexes, useful whenever iteration order has to match the order keys arrived in.",
+  "keys": {
+    "races": [
+      "data/structures"
+    ],
+    "lanes": [
+      "data/structures"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/indexmap-rs/indexmap",
+    "sha": "41a870887c4c77adf665886e63df08f406bfe37a",
+    "file_url": "https://cdn.jsdelivr.net/gh/indexmap-rs/indexmap@41a870887c4c77adf665886e63df08f406bfe37a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2469,
+    "size_mb": 1,
+    "created_at": "2016-09-15T13:06:08Z",
+    "last_commit_at": "2026-09-05T01:41:03Z",
+    "releases": 0,
+    "tags": 72,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "41a870887c4c77adf665886e63df08f406bfe37a",
+    "v": 4
+  }
+}

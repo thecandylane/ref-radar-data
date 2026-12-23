@@ -1,0 +1,64 @@
+{
+  "id": "gh:rdatatable/data.table",
+  "kind": "repo",
+  "url": "https://github.com/Rdatatable/data.table",
+  "title": "data.table",
+  "why": "Reads and writes large tables with fread and fwrite, with grouped summaries, rolling functions and in-place column updates.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/dataframes"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/dataframes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Rdatatable/data.table",
+    "sha": "4fbe67c4afdfcd4581fd9ff63202c4b0398e808a",
+    "file_url": "https://cdn.jsdelivr.net/gh/Rdatatable/data.table@4fbe67c4afdfcd4581fd9ff63202c4b0398e808a/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "MPL-2.0",
+    "stars": 3931,
+    "size_mb": 70,
+    "created_at": "2014-06-07T16:38:05Z",
+    "last_commit_at": "2026-12-12T08:22:34Z",
+    "releases": 0,
+    "tags": 77,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4fbe67c4afdfcd4581fd9ff63202c4b0398e808a",
+    "v": 4
+  }
+}

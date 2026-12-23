@@ -1,0 +1,64 @@
+{
+  "id": "gh:khwhk/qsdiff",
+  "kind": "repo",
+  "url": "https://github.com/khwhk/QSDiff",
+  "title": "QSDiff",
+  "why": "Runs irregular time series models such as APN, Warpformer and HyperIMTS on P12, MIMIC_III and USHCN, with a diffusion denoiser for queries.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "data/time-series"
+    ],
+    "lanes": [
+      "ml/training",
+      "data/time-series"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/khwhk/QSDiff",
+    "sha": "8a1b99c0157ea57a4e1ba89ce88cef0b32c6c956",
+    "file_url": "https://cdn.jsdelivr.net/gh/khwhk/QSDiff@8a1b99c0157ea57a4e1ba89ce88cef0b32c6c956/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "size_mb": 1,
+    "created_at": "2026-07-26T06:31:02Z",
+    "last_commit_at": "2026-12-18T05:48:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.28196",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

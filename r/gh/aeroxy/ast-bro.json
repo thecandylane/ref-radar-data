@@ -1,0 +1,71 @@
+{
+  "id": "gh:aeroxy/ast-bro",
+  "kind": "repo",
+  "url": "https://github.com/aeroxy/ast-bro",
+  "title": "ast-bro",
+  "why": "Searches and outlines a codebase by AST, with call graphs and impact analysis, and serves the same queries to agents over MCP.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search",
+      "agents/code-intel/code-graphs",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aeroxy/ast-bro",
+    "sha": "9b2463b8cfd0d6e75f0ace08a4e0d323bf3177ba",
+    "file_url": "https://cdn.jsdelivr.net/gh/aeroxy/ast-bro@9b2463b8cfd0d6e75f0ace08a4e0d323bf3177ba/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 263,
+    "size_mb": 4,
+    "created_at": "2026-04-25T17:25:51Z",
+    "last_commit_at": "2026-12-19T16:14:03Z",
+    "releases": 40,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "4.12.0",
+      "at": "2026-12-19T16:15:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9b2463b8cfd0d6e75f0ace08a4e0d323bf3177ba",
+    "v": 4
+  }
+}

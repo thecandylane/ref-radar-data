@@ -1,0 +1,65 @@
+{
+  "id": "gh:smallstep/autocert",
+  "kind": "repo",
+  "url": "https://github.com/smallstep/autocert",
+  "title": "autocert",
+  "why": "Issues and rotates short-lived certificates for pods as they start, wiring them into service meshes and gRPC.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/smallstep/autocert",
+    "sha": "b4075a0566db110b2448b4cbfb9709ba7f220734",
+    "file_url": "https://cdn.jsdelivr.net/gh/smallstep/autocert@b4075a0566db110b2448b4cbfb9709ba7f220734/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 800,
+    "size_mb": 13,
+    "created_at": "2019-06-07T19:12:12Z",
+    "last_commit_at": "2026-12-16T04:49:49Z",
+    "releases": 44,
+    "tags": 51,
+    "archived": false,
+    "release": {
+      "tag": "v0.20.7",
+      "at": "2026-12-16T04:52:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b4075a0566db110b2448b4cbfb9709ba7f220734",
+    "v": 4
+  }
+}

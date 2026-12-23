@@ -1,0 +1,62 @@
+{
+  "id": "gh:rs/cors",
+  "kind": "repo",
+  "url": "https://github.com/rs/cors",
+  "title": "rs/cors",
+  "why": "Wraps any Go HTTP handler with CORS preflight and header handling, with adapters for the common routers.",
+  "keys": {
+    "races": [
+      "web/http"
+    ],
+    "lanes": [
+      "web/http"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rs/cors",
+    "sha": "ae205904e3ce1c8fc79300faf9c92b85c84fedbf",
+    "file_url": "https://cdn.jsdelivr.net/gh/rs/cors@ae205904e3ce1c8fc79300faf9c92b85c84fedbf/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2902,
+    "size_mb": 0,
+    "created_at": "2014-10-25T03:49:45Z",
+    "last_commit_at": "2026-11-19T12:47:37Z",
+    "releases": 0,
+    "tags": 17,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ae205904e3ce1c8fc79300faf9c92b85c84fedbf",
+    "v": 4
+  }
+}

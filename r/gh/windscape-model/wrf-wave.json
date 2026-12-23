@@ -1,0 +1,56 @@
+{
+  "id": "gh:windscape-model/wrf-wave",
+  "kind": "repo",
+  "url": "https://github.com/windscape-model/WRF-WAVE",
+  "title": "WRF-WAVE",
+  "why": "Runs the WRF weather model in Fortran with NMM dynamics, RRTMG radiation and WSM5 microphysics, over MPI.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/windscape-model/WRF-WAVE",
+    "sha": "e197e7a6028aacc73ae0ec4a0dfd3e3da7a2b99f",
+    "file_url": "https://cdn.jsdelivr.net/gh/windscape-model/WRF-WAVE@e197e7a6028aacc73ae0ec4a0dfd3e3da7a2b99f/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "size_mb": 39,
+    "created_at": "2026-10-12T19:31:27Z",
+    "last_commit_at": "2026-10-21T00:32:12Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

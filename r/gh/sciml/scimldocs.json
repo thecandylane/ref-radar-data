@@ -1,0 +1,67 @@
+{
+  "id": "gh:sciml/scimldocs",
+  "kind": "repo",
+  "url": "https://github.com/SciML/SciMLDocs",
+  "title": "SciMLDocs",
+  "why": "Collects the SciML documentation into one site, with a watchdog script that watches available memory during the run.",
+  "keys": {
+    "races": [
+      "dev-tools/docs",
+      "sci/sciml"
+    ],
+    "lanes": [
+      "dev-tools/docs",
+      "sci/sciml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SciML/SciMLDocs",
+    "sha": "02c0db30b8f212c0ee149073b762bc2ac685f96c",
+    "file_url": "https://cdn.jsdelivr.net/gh/SciML/SciMLDocs@02c0db30b8f212c0ee149073b762bc2ac685f96c/{path}"
+  },
+  "facts": {
+    "lang": "Julia",
+    "license": "MIT",
+    "stars": 100,
+    "size_mb": 7010,
+    "created_at": "2022-06-01T10:49:43Z",
+    "last_commit_at": "2026-12-15T23:04:17Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v1.10.0",
+      "at": "2025-10-12T23:31:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "02c0db30b8f212c0ee149073b762bc2ac685f96c",
+    "v": 4
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:selfagency/utfu",
+  "kind": "repo",
+  "url": "https://github.com/selfagency/utfu",
+  "title": "utfu",
+  "why": "Maps text through character tables, then checks those mappings by parsing the chart HTML they came from.",
+  "keys": {
+    "races": [
+      "media/fonts",
+      "data/text-encoding"
+    ],
+    "lanes": [
+      "media/fonts",
+      "data/text-encoding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/selfagency/utfu",
+    "sha": "0c666a474ef3cace57cb82812fe46627b205c55b",
+    "file_url": "https://cdn.jsdelivr.net/gh/selfagency/utfu@0c666a474ef3cace57cb82812fe46627b205c55b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3,
+    "size_mb": 1,
+    "created_at": "2021-07-10T05:04:39Z",
+    "last_commit_at": "2026-02-22T07:02:44Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2026-02-22T01:51:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

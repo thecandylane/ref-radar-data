@@ -1,0 +1,64 @@
+{
+  "id": "gh:clawpack/geoclaw",
+  "kind": "repo",
+  "url": "https://github.com/clawpack/geoclaw",
+  "title": "geoclaw",
+  "why": "Runs tsunami and storm surge scenarios from setrun files, writing topography and gauge data for Python plots.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/clawpack/geoclaw",
+    "sha": "0d02d4a236effc48ef32c0fc8c2483f3b101c81a",
+    "file_url": "https://cdn.jsdelivr.net/gh/clawpack/geoclaw@0d02d4a236effc48ef32c0fc8c2483f3b101c81a/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "BSD-3-Clause",
+    "stars": 96,
+    "size_mb": 35,
+    "created_at": "2011-04-14T05:00:38Z",
+    "last_commit_at": "2026-12-06T18:25:47Z",
+    "releases": 0,
+    "tags": 29,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0d02d4a236effc48ef32c0fc8c2483f3b101c81a",
+    "v": 4
+  }
+}

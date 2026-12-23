@@ -1,0 +1,64 @@
+{
+  "id": "gh:capitalone/vulnhunter",
+  "kind": "repo",
+  "url": "https://github.com/capitalone/VulnHunter",
+  "title": "VulnHunter",
+  "why": "Runs a coding agent over a repository to find vulnerabilities, then files, dedupes and re-verifies the issues on GitHub.",
+  "keys": {
+    "races": [
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery",
+      "cyber/appsec/auto-remediation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/capitalone/VulnHunter",
+    "sha": "0d524b3b24a9cfcbd74f1543814379d5dfa6da43",
+    "file_url": "https://cdn.jsdelivr.net/gh/capitalone/VulnHunter@0d524b3b24a9cfcbd74f1543814379d5dfa6da43/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1226,
+    "size_mb": 1,
+    "created_at": "2026-07-07T20:24:50Z",
+    "last_commit_at": "2026-12-15T02:21:09Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-07-18T01:10:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0d524b3b24a9cfcbd74f1543814379d5dfa6da43",
+    "v": 4
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:jitsi/jitsi-videobridge",
+  "kind": "repo",
+  "url": "https://github.com/jitsi/jitsi-videobridge",
+  "title": "jitsi-videobridge",
+  "why": "Forwards audio and video streams between conference endpoints, choosing layers by bandwidth estimates, for Jitsi Meet calls.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "media/video-calls"
+    ],
+    "lanes": [
+      "infra/networking",
+      "media/video-calls"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jitsi/jitsi-videobridge",
+    "sha": "884c3d5944f2c3647b5b6e6a0f6408971f34557e",
+    "file_url": "https://cdn.jsdelivr.net/gh/jitsi/jitsi-videobridge@884c3d5944f2c3647b5b6e6a0f6408971f34557e/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "Apache-2.0",
+    "stars": 3116,
+    "size_mb": 230,
+    "created_at": "2013-04-24T21:21:59Z",
+    "last_commit_at": "2026-12-11T20:57:28Z",
+    "releases": 89,
+    "tags": 3917,
+    "archived": false,
+    "release": {
+      "tag": "stable/jitsi-meet_11509",
+      "at": "2026-11-16T14:29:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "884c3d5944f2c3647b5b6e6a0f6408971f34557e",
+    "v": 4
+  }
+}

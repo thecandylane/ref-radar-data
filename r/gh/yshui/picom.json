@@ -1,0 +1,67 @@
+{
+  "id": "gh:yshui/picom",
+  "kind": "repo",
+  "url": "https://github.com/yshui/picom",
+  "title": "picom",
+  "why": "Adds blur, fades and shaders to X windows, with per-window rules that select which effects each window gets.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "desktop/window-managers"
+    ],
+    "lanes": [
+      "systems/os",
+      "desktop/window-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yshui/picom",
+    "sha": "244c795714107402bdc5b95ce82254674c292841",
+    "file_url": "https://cdn.jsdelivr.net/gh/yshui/picom@244c795714107402bdc5b95ce82254674c292841/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 4835,
+    "size_mb": 8,
+    "created_at": "2016-07-14T20:54:51Z",
+    "last_commit_at": "2026-10-27T13:56:44Z",
+    "releases": 43,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v13",
+      "at": "2026-02-07T06:32:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "244c795714107402bdc5b95ce82254674c292841",
+    "v": 4
+  }
+}

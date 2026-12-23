@@ -1,0 +1,67 @@
+{
+  "id": "gh:emersion/go-smtp",
+  "kind": "repo",
+  "url": "https://github.com/emersion/go-smtp",
+  "title": "go-smtp",
+  "why": "Go package with SMTP client and server code, plus a debug server command that runs sessions.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/emersion/go-smtp",
+    "sha": "eb903bcc09670a2b04a7b5f210c29c465289df1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/emersion/go-smtp@eb903bcc09670a2b04a7b5f210c29c465289df1a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2067,
+    "size_mb": 1,
+    "created_at": "2016-07-20T08:00:12Z",
+    "last_commit_at": "2026-11-05T08:37:13Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v0.26.0",
+      "at": "2026-11-14T10:13:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eb903bcc09670a2b04a7b5f210c29c465289df1a",
+    "v": 4
+  }
+}

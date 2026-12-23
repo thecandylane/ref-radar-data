@@ -1,0 +1,72 @@
+{
+  "id": "gh:basecamp/thruster",
+  "kind": "repo",
+  "url": "https://github.com/basecamp/thruster",
+  "title": "thruster",
+  "why": "Proxy in front of an upstream app process that caches responses, compresses them and serves files with sendfile.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/web-servers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/web-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/basecamp/thruster",
+    "sha": "549ad5877a94ee61d367dd09fbd996ce44b1dbe3",
+    "file_url": "https://cdn.jsdelivr.net/gh/basecamp/thruster@549ad5877a94ee61d367dd09fbd996ce44b1dbe3/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1164,
+    "size_mb": 4,
+    "created_at": "2024-01-05T17:19:07Z",
+    "last_commit_at": "2026-11-19T09:32:08Z",
+    "releases": 0,
+    "tags": 32,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "549ad5877a94ee61d367dd09fbd996ce44b1dbe3",
+    "v": 4
+  }
+}

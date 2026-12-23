@@ -1,0 +1,60 @@
+{
+  "id": "gh:kde/ksudoku",
+  "kind": "repo",
+  "url": "https://github.com/KDE/ksudoku",
+  "title": "ksudoku",
+  "why": "Generates and solves Sudoku and Mathdoku puzzles behind a desktop GUI, with cage layouts, undo history and print export.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "games/playable"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "games/playable"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KDE/ksudoku",
+    "sha": "32b756277002616cb2aca00b7fce3dbf87550277",
+    "file_url": "https://cdn.jsdelivr.net/gh/KDE/ksudoku@32b756277002616cb2aca00b7fce3dbf87550277/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 23,
+    "size_mb": 9,
+    "created_at": "2015-09-18T12:52:53Z",
+    "last_commit_at": "2026-11-26T12:48:15Z",
+    "releases": 0,
+    "tags": 372,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

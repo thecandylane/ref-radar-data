@@ -1,0 +1,67 @@
+{
+  "id": "gh:r-lib/processx",
+  "kind": "repo",
+  "url": "https://github.com/r-lib/processx",
+  "title": "processx",
+  "why": "Starts child processes from R and handles their pipes, exit status and signals on Unix and Windows, with pseudo-terminal support.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/r-lib/processx",
+    "sha": "f6ffeff32827cbbebb573a7a8fa9f5320583bfed",
+    "file_url": "https://cdn.jsdelivr.net/gh/r-lib/processx@f6ffeff32827cbbebb573a7a8fa9f5320583bfed/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 248,
+    "size_mb": 12,
+    "created_at": "2016-08-19T13:18:57Z",
+    "last_commit_at": "2026-12-02T12:24:48Z",
+    "releases": 27,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v3.10.0",
+      "at": "2026-11-19T06:52:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f6ffeff32827cbbebb573a7a8fa9f5320583bfed",
+    "v": 4
+  }
+}

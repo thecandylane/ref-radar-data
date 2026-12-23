@@ -1,0 +1,73 @@
+{
+  "id": "gh:brandonyoungdev/tldx",
+  "kind": "repo",
+  "url": "https://github.com/brandonyoungdev/tldx",
+  "title": "tldx",
+  "why": "Checks lists of domain names over RDAP and WHOIS, expands regex patterns into candidate names, and can also run as an MCP server.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "infra/dns"
+    ],
+    "lanes": [
+      "agents/tools",
+      "infra/dns"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/brandonyoungdev/tldx",
+    "sha": "f7e25148d070adc542773c6344cb79dcb0ebd882",
+    "file_url": "https://cdn.jsdelivr.net/gh/brandonyoungdev/tldx@f7e25148d070adc542773c6344cb79dcb0ebd882/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1941,
+    "size_mb": 20,
+    "created_at": "2024-04-24T09:07:11Z",
+    "last_commit_at": "2026-11-15T01:14:37Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.1",
+      "at": "2026-11-15T01:14:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f7e25148d070adc542773c6344cb79dcb0ebd882",
+    "v": 4
+  }
+}

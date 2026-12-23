@@ -1,0 +1,63 @@
+{
+  "id": "gh:octofhir/ucum-rs",
+  "kind": "repo",
+  "url": "https://github.com/octofhir/ucum-rs",
+  "title": "ucum-rs",
+  "why": "Parses, validates and converts units written in UCUM codes, including FHIR quantities, from a Rust library with a WASM build.",
+  "keys": {
+    "races": [
+      "medicine/interoperability",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "medicine/interoperability",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/octofhir/ucum-rs",
+    "sha": "cfb2dafb321784c34ad498f609ef7b3967b12641",
+    "file_url": "https://cdn.jsdelivr.net/gh/octofhir/ucum-rs@cfb2dafb321784c34ad498f609ef7b3967b12641/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "size_mb": 1,
+    "created_at": "2025-07-20T07:49:40Z",
+    "last_commit_at": "2026-11-03T23:05:47Z",
+    "releases": 1,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.3",
+      "at": "2026-11-03T23:40:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

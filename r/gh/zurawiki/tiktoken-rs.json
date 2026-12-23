@@ -1,0 +1,61 @@
+{
+  "id": "gh:zurawiki/tiktoken-rs",
+  "kind": "repo",
+  "url": "https://github.com/zurawiki/tiktoken-rs",
+  "title": "tiktoken-rs",
+  "why": "Counts and splits tokens for OpenAI models in Rust, with the encodings cached as singletons and helpers for chat message overhead.",
+  "keys": {
+    "races": [
+      "llm-infra/tokenizers"
+    ],
+    "lanes": [
+      "llm-infra/tokenizers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zurawiki/tiktoken-rs",
+    "sha": "72a5a800651a1cea1ad609292446ba02c80e3bcd",
+    "file_url": "https://cdn.jsdelivr.net/gh/zurawiki/tiktoken-rs@72a5a800651a1cea1ad609292446ba02c80e3bcd/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 414,
+    "size_mb": 4,
+    "created_at": "2023-02-02T17:20:46Z",
+    "last_commit_at": "2026-09-24T17:11:32Z",
+    "releases": 33,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.1",
+      "at": "2026-09-24T17:15:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "72a5a800651a1cea1ad609292446ba02c80e3bcd",
+    "v": 4
+  }
+}

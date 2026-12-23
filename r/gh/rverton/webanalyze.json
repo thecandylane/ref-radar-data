@@ -1,0 +1,67 @@
+{
+  "id": "gh:rverton/webanalyze",
+  "kind": "repo",
+  "url": "https://github.com/rverton/webanalyze",
+  "title": "webanalyze",
+  "why": "Matches response headers and page content against app signatures to name the technologies a host runs.",
+  "keys": {
+    "races": [
+      "recon/domains",
+      "seo/site-audits"
+    ],
+    "lanes": [
+      "recon/domains",
+      "seo/site-audits"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rverton/webanalyze",
+    "sha": "1c20ce23d4aece1bd3d0fcb3f666e98d2fcd214f",
+    "file_url": "https://cdn.jsdelivr.net/gh/rverton/webanalyze@1c20ce23d4aece1bd3d0fcb3f666e98d2fcd214f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1197,
+    "size_mb": 1,
+    "created_at": "2015-05-12T11:29:14Z",
+    "last_commit_at": "2026-09-19T09:22:33Z",
+    "releases": 16,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.6",
+      "at": "2026-09-19T09:25:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1c20ce23d4aece1bd3d0fcb3f666e98d2fcd214f",
+    "v": 4
+  }
+}

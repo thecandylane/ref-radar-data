@@ -1,0 +1,70 @@
+{
+  "id": "gh:dun/munge",
+  "kind": "repo",
+  "url": "https://github.com/dun/munge",
+  "title": "munge",
+  "why": "Credential service run as a daemon so processes on one host can prove who they are, using ciphers and MACs from its source.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "sci/hpc"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dun/munge",
+    "sha": "00f0e49ec9e2286e8ce86608e0c302ea2d1c368f",
+    "file_url": "https://cdn.jsdelivr.net/gh/dun/munge@00f0e49ec9e2286e8ce86608e0c302ea2d1c368f/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-3.0",
+    "stars": 316,
+    "size_mb": 4,
+    "created_at": "2015-05-15T22:16:19Z",
+    "last_commit_at": "2026-11-15T02:47:58Z",
+    "releases": 26,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "munge-0.5.18",
+      "at": "2026-02-10T18:02:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "00f0e49ec9e2286e8ce86608e0c302ea2d1c368f",
+    "v": 4
+  },
+  "scan_partial": true
+}

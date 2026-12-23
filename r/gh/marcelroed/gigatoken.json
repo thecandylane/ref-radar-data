@@ -1,0 +1,70 @@
+{
+  "id": "gh:marcelroed/gigatoken",
+  "kind": "repo",
+  "url": "https://github.com/marcelroed/gigatoken",
+  "title": "gigatoken",
+  "why": "Encodes batches of text into token ids in Rust with Python bindings, and trains BPE vocabularies too.",
+  "keys": {
+    "races": [
+      "llm-infra/tokenizers"
+    ],
+    "lanes": [
+      "llm-infra/tokenizers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/marcelroed/gigatoken",
+    "sha": "cd5ee648c6202f9e51ac75a2bf9d86cb68d9ba67",
+    "file_url": "https://cdn.jsdelivr.net/gh/marcelroed/gigatoken@cd5ee648c6202f9e51ac75a2bf9d86cb68d9ba67/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 4156,
+    "size_mb": 3,
+    "created_at": "2025-11-10T02:52:34Z",
+    "last_commit_at": "2026-11-02T17:32:53Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "cd5ee648c6202f9e51ac75a2bf9d86cb68d9ba67",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.04325",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

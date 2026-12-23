@@ -1,0 +1,62 @@
+{
+  "id": "gh:meta/time",
+  "kind": "repo",
+  "url": "https://github.com/meta/time",
+  "title": "meta/time",
+  "why": "Keeps hardware clocks in step with GNSS, PPS and PHC sources and shares the time with other programs through shared memory.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta/time",
+    "sha": "293773c91bc93645b3bfd3f649a7fc52c4a75e20",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta/time@293773c91bc93645b3bfd3f649a7fc52c4a75e20/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 687,
+    "size_mb": 4,
+    "created_at": "2020-04-20T11:29:32Z",
+    "last_commit_at": "2026-11-25T11:51:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "293773c91bc93645b3bfd3f649a7fc52c4a75e20",
+    "v": 4
+  }
+}

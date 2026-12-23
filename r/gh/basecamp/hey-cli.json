@@ -1,0 +1,71 @@
+{
+  "id": "gh:basecamp/hey-cli",
+  "kind": "repo",
+  "url": "https://github.com/basecamp/hey-cli",
+  "title": "hey-cli",
+  "why": "Command line client for HEY email with account, attachment and autoresponder commands, and skill sync into coding agent setups.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "business-apps/mail-clients"
+    ],
+    "lanes": [
+      "agents/skills",
+      "business-apps/mail-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/basecamp/hey-cli",
+    "sha": "b8d061a369f19fa5a7adfb03c4514604dd180d6b",
+    "file_url": "https://cdn.jsdelivr.net/gh/basecamp/hey-cli@b8d061a369f19fa5a7adfb03c4514604dd180d6b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 435,
+    "size_mb": 7,
+    "created_at": "2026-03-03T09:17:06Z",
+    "last_commit_at": "2026-12-15T09:42:17Z",
+    "releases": 28,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v1.15.0",
+      "at": "2026-12-14T18:48:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b8d061a369f19fa5a7adfb03c4514604dd180d6b",
+    "v": 4
+  }
+}

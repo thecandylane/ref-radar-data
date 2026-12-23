@@ -1,0 +1,65 @@
+{
+  "id": "gh:ledgetech/lua-resty-http",
+  "kind": "repo",
+  "url": "https://github.com/ledgetech/lua-resty-http",
+  "title": "lua-resty-http",
+  "why": "Gives OpenResty workers an HTTP client over cosockets, with a streaming body reader, keepalive pooling, pipelining and proxy and mTLS support.",
+  "keys": {
+    "races": [
+      "web/http-clients"
+    ],
+    "lanes": [
+      "web/http-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ledgetech/lua-resty-http",
+    "sha": "34c9bf5a0f8c3d89cd0d91bce272174c0b5aa4de",
+    "file_url": "https://cdn.jsdelivr.net/gh/ledgetech/lua-resty-http@34c9bf5a0f8c3d89cd0d91bce272174c0b5aa4de/{path}"
+  },
+  "facts": {
+    "lang": "Lua",
+    "license": "BSD-2-Clause",
+    "stars": 2077,
+    "size_mb": 0,
+    "created_at": "2013-10-10T10:45:15Z",
+    "last_commit_at": "2026-12-08T12:56:36Z",
+    "releases": 19,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.0",
+      "at": "2026-07-06T13:27:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "34c9bf5a0f8c3d89cd0d91bce272174c0b5aa4de",
+    "v": 4
+  }
+}

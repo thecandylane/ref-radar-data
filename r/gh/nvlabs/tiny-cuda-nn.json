@@ -1,0 +1,87 @@
+{
+  "id": "gh:nvlabs/tiny-cuda-nn",
+  "kind": "repo",
+  "url": "https://github.com/NVlabs/tiny-cuda-nn",
+  "title": "tiny-cuda-nn",
+  "why": "Trains small neural networks and hash-grid encodings on the GPU with fused kernels and a PyTorch binding, aimed at fast per-scene fits.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "sci/sciml"
+    ],
+    "lanes": [
+      "ml/training",
+      "sci/sciml"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVlabs/tiny-cuda-nn",
+    "sha": "3daa6e5b8b8e0fa17971a1a20acfbb3754494b38",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVlabs/tiny-cuda-nn@3daa6e5b8b8e0fa17971a1a20acfbb3754494b38/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 4567,
+    "size_mb": 19,
+    "created_at": "2021-04-16T17:53:10Z",
+    "last_commit_at": "2026-09-29T16:39:57Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v2.0",
+      "at": "2025-07-08T11:27:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3daa6e5b8b8e0fa17971a1a20acfbb3754494b38",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2201.05989",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2111.12503",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2106.12372",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

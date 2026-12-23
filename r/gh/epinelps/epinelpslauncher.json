@@ -1,0 +1,56 @@
+{
+  "id": "gh:epinelps/epinelpslauncher",
+  "kind": "repo",
+  "url": "https://github.com/EpinelPS/EpinelPSLauncher",
+  "title": "EpinelPSLauncher",
+  "why": "Starts the game client under Wine and switches between local and online servers by rewriting the hosts file.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "games/launchers"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "games/launchers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EpinelPS/EpinelPSLauncher",
+    "sha": "d219c64347328de627764dcfd2f82f31199a7569",
+    "file_url": "https://cdn.jsdelivr.net/gh/EpinelPS/EpinelPSLauncher@d219c64347328de627764dcfd2f82f31199a7569/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "AGPL-3.0",
+    "stars": 17,
+    "size_mb": 0,
+    "created_at": "2025-07-17T18:15:11Z",
+    "last_commit_at": "2026-10-17T04:18:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

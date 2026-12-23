@@ -1,0 +1,64 @@
+{
+  "id": "gh:cdown/clipmenu",
+  "kind": "repo",
+  "url": "https://github.com/cdown/clipmenu",
+  "title": "clipmenu",
+  "why": "Keeps a clipboard history from X selections and lets you pick an entry through dmenu, with a delete mode for removing them.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "desktop/clipboard"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "desktop/clipboard"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cdown/clipmenu",
+    "sha": "0216a931f3233588835408678505d44a6b12716a",
+    "file_url": "https://cdn.jsdelivr.net/gh/cdown/clipmenu@0216a931f3233588835408678505d44a6b12716a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 1259,
+    "size_mb": 0,
+    "created_at": "2014-02-05T09:13:13Z",
+    "last_commit_at": "2026-11-24T16:03:34Z",
+    "releases": 0,
+    "tags": 28,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0216a931f3233588835408678505d44a6b12716a",
+    "v": 4
+  }
+}

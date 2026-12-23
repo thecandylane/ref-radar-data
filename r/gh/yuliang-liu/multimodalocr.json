@@ -1,0 +1,82 @@
+{
+  "id": "gh:yuliang-liu/multimodalocr",
+  "kind": "repo",
+  "url": "https://github.com/Yuliang-Liu/MultimodalOCR",
+  "title": "MultimodalOCR",
+  "why": "Benchmarks OCR models on full-page documents, scoring text, tables and formulas with scripts that run each model over the same pages.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "ml/vision",
+      "data/document-parsing"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "ml/vision",
+      "data/document-parsing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Yuliang-Liu/MultimodalOCR",
+    "sha": "c84303246e6a1a467ade2983f61349b8e2a8851d",
+    "file_url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/c84303246e6a1a467ade2983f61349b8e2a8851d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 903,
+    "size_mb": 170,
+    "created_at": "2023-05-12T07:39:01Z",
+    "last_commit_at": "2026-12-10T02:11:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c84303246e6a1a467ade2983f61349b8e2a8851d",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2501.00321",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2405.06706",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2305.07895",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:alexrlocke/neorex",
+  "kind": "repo",
+  "url": "https://github.com/alexrlocke/neorex",
+  "title": "neorex",
+  "why": "Hosts a background Neovim inside Rex panes, sharing buffers and language servers, and maps splits, floats and pickers onto Rex's own windows.",
+  "keys": {
+    "races": [
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alexrlocke/neorex",
+    "sha": "30be4ee0212207f323418dcba1d128f8a349ec5f",
+    "file_url": "https://cdn.jsdelivr.net/gh/alexrlocke/neorex@30be4ee0212207f323418dcba1d128f8a349ec5f/{path}"
+  },
+  "facts": {
+    "lang": "Zig",
+    "license": "MIT",
+    "stars": 409,
+    "size_mb": 9,
+    "created_at": "2026-10-27T16:32:41Z",
+    "last_commit_at": "2026-12-17T18:21:32Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-12-13T23:00:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "30be4ee0212207f323418dcba1d128f8a349ec5f",
+    "v": 4
+  }
+}

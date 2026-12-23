@@ -1,0 +1,65 @@
+{
+  "id": "gh:itflow-org/itflow",
+  "kind": "repo",
+  "url": "https://github.com/itflow-org/itflow",
+  "title": "itflow",
+  "why": "Runs an IT service firm's client tickets, racks and networks, then turns the same records into invoices and recurring billing.",
+  "keys": {
+    "races": [
+      "support/helpdesk",
+      "finance/accounting",
+      "finance/billing"
+    ],
+    "lanes": [
+      "support/helpdesk",
+      "finance/accounting",
+      "finance/billing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/itflow-org/itflow",
+    "sha": "bb7f9f07c1776b51c85743a35460a140e1d51213",
+    "file_url": "https://cdn.jsdelivr.net/gh/itflow-org/itflow@bb7f9f07c1776b51c85743a35460a140e1d51213/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "AGPL-3.0",
+    "stars": 1064,
+    "size_mb": 154,
+    "created_at": "2019-03-13T17:47:57Z",
+    "last_commit_at": "2026-11-13T18:29:14Z",
+    "releases": 21,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v26.11",
+      "at": "2026-10-29T16:04:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bb7f9f07c1776b51c85743a35460a140e1d51213",
+    "v": 4
+  }
+}

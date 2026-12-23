@@ -1,0 +1,67 @@
+{
+  "id": "gh:jgcri/hector",
+  "kind": "repo",
+  "url": "https://github.com/JGCRI/hector",
+  "title": "hector",
+  "why": "Carbon-cycle climate model in one C++ core, with forcing and temperature components and R bindings through RcppExports, for projecting warming in code.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "environment/climate"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "environment/climate"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JGCRI/hector",
+    "sha": "cfdd85b08fd53ea9b15595b24ee6cccd5f486700",
+    "file_url": "https://cdn.jsdelivr.net/gh/JGCRI/hector@cfdd85b08fd53ea9b15595b24ee6cccd5f486700/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 129,
+    "size_mb": 83,
+    "created_at": "2014-08-12T21:20:53Z",
+    "last_commit_at": "2026-09-13T17:19:40Z",
+    "releases": 20,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v3.5.5",
+      "at": "2026-09-13T17:25:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "cfdd85b08fd53ea9b15595b24ee6cccd5f486700",
+    "v": 4
+  }
+}

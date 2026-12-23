@@ -1,0 +1,60 @@
+{
+  "id": "gh:owasp/open-sammy",
+  "kind": "repo",
+  "url": "https://github.com/OWASP/open-sammy",
+  "title": "open-sammy",
+  "why": "Symfony app that runs OWASP SAMM assessments, tracking maturity levels, activities and improvements from its YAML sync.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "cyber/compliance"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "cyber/compliance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OWASP/open-sammy",
+    "sha": "437f6920936e4a9c5446e06d6256fbb94f3ce374",
+    "file_url": "https://cdn.jsdelivr.net/gh/OWASP/open-sammy@437f6920936e4a9c5446e06d6256fbb94f3ce374/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "CC-BY-SA-4.0",
+    "stars": 30,
+    "size_mb": 2,
+    "created_at": "2025-02-05T14:59:52Z",
+    "last_commit_at": "2026-11-18T05:43:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

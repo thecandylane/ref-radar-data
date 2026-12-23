@@ -1,0 +1,69 @@
+{
+  "id": "gh:appy-one/acebase",
+  "kind": "repo",
+  "url": "https://github.com/appy-one/acebase",
+  "title": "acebase",
+  "why": "A realtime document database for the browser and Node that persists JSON trees and queries them with indexes and geohashes.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "agents/memory"
+    ],
+    "lanes": [
+      "data/databases",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/appy-one/acebase",
+    "sha": "e7687ab71e31d93b77d5b39c288a8d1d6b2c960a",
+    "file_url": "https://cdn.jsdelivr.net/gh/appy-one/acebase@e7687ab71e31d93b77d5b39c288a8d1d6b2c960a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 524,
+    "size_mb": 8,
+    "created_at": "2018-06-19T09:28:07Z",
+    "last_commit_at": "2026-12-21T12:14:15Z",
+    "releases": 49,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v1.29.19",
+      "at": "2026-12-07T10:56:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e7687ab71e31d93b77d5b39c288a8d1d6b2c960a",
+    "v": 4
+  }
+}

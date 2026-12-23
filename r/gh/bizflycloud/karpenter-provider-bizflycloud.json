@@ -1,0 +1,69 @@
+{
+  "id": "gh:bizflycloud/karpenter-provider-bizflycloud",
+  "kind": "repo",
+  "url": "https://github.com/bizflycloud/karpenter-provider-bizflycloud",
+  "title": "karpenter-provider-bizflycloud",
+  "why": "Runs Karpenter node provisioning against BizflyCloud, sizing pods from flavor CPU and memory and creating servers through the cloud provider API.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bizflycloud/karpenter-provider-bizflycloud",
+    "sha": "fa792c7fca9d54039485c9d3c7660515b9fe0f32",
+    "file_url": "https://cdn.jsdelivr.net/gh/bizflycloud/karpenter-provider-bizflycloud@fa792c7fca9d54039485c9d3c7660515b9fe0f32/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2,
+    "size_mb": 0,
+    "created_at": "2025-04-18T06:45:43Z",
+    "last_commit_at": "2026-12-17T03:05:52Z",
+    "releases": 9,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-10-23T09:30:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

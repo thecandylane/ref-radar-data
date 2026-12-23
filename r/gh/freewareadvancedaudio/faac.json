@@ -1,0 +1,57 @@
+{
+  "id": "gh:freewareadvancedaudio/faac",
+  "kind": "repo",
+  "url": "https://github.com/FreewareAdvancedAudio/faac",
+  "title": "faac",
+  "why": "Encodes PCM audio into AAC streams from the command line, writing ADTS frames and ID3 tags for file metadata.",
+  "keys": {
+    "races": [
+      "media/audio-codecs"
+    ],
+    "lanes": [
+      "media/audio-codecs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FreewareAdvancedAudio/faac",
+    "sha": "8bd7744b1ad7c0d2439befb24c4268b5d03a2841",
+    "file_url": "https://cdn.jsdelivr.net/gh/FreewareAdvancedAudio/faac@8bd7744b1ad7c0d2439befb24c4268b5d03a2841/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-2.1",
+    "stars": 7,
+    "size_mb": 5,
+    "created_at": "2026-08-25T00:51:06Z",
+    "last_commit_at": "2026-11-24T14:37:37Z",
+    "releases": 9,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "faac-3.0",
+      "at": "2026-11-19T02:40:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:go-openapi/runtime",
+  "kind": "repo",
+  "url": "https://github.com/go-openapi/runtime",
+  "title": "go-openapi/runtime",
+  "why": "Ties generated Go API clients and servers together with the transports and middleware an OpenAPI spec describes.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-openapi/runtime",
+    "sha": "660da2ff3f061175a73ce5d125a7931eca4ff7eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-openapi/runtime@660da2ff3f061175a73ce5d125a7931eca4ff7eb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 262,
+    "size_mb": 8,
+    "created_at": "2016-04-17T20:15:21Z",
+    "last_commit_at": "2026-12-15T15:28:29Z",
+    "releases": 24,
+    "tags": 135,
+    "archived": false,
+    "release": {
+      "tag": "v0.34.1",
+      "at": "2026-12-15T15:29:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "660da2ff3f061175a73ce5d125a7931eca4ff7eb",
+    "v": 4
+  }
+}

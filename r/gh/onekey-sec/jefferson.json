@@ -1,0 +1,63 @@
+{
+  "id": "gh:onekey-sec/jefferson",
+  "kind": "repo",
+  "url": "https://github.com/onekey-sec/jefferson",
+  "title": "jefferson",
+  "why": "Extracts JFFS2 flash filesystems with LZMA and rtime decompression, and a command line tool that dumps one to a folder.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "forensics/disk-images"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "forensics/disk-images"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/onekey-sec/jefferson",
+    "sha": "f6c9b1255e6a3bd3e6b24d37b698381fbaa4f87a",
+    "file_url": "https://cdn.jsdelivr.net/gh/onekey-sec/jefferson@f6c9b1255e6a3bd3e6b24d37b698381fbaa4f87a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 99,
+    "size_mb": 0,
+    "created_at": "2022-01-05T08:17:32Z",
+    "last_commit_at": "2026-12-01T09:39:35Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.8",
+      "at": "2026-09-22T08:26:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f6c9b1255e6a3bd3e6b24d37b698381fbaa4f87a",
+    "v": 4
+  }
+}

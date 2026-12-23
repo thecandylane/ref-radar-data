@@ -1,0 +1,72 @@
+{
+  "id": "gh:b-nnett/codex-plusplus",
+  "kind": "repo",
+  "url": "https://github.com/b-nnett/codex-plusplus",
+  "title": "codex-plusplus",
+  "why": "Patches the Codex desktop app to load extensions that swap the browser, sidebar and startup screens, with a menu bar switch and signed self-updates.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding",
+      "agents/skills",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding",
+      "agents/skills",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/coding/plugin-architectures",
+      "agents/skills/plugin-specs",
+      "agents/code-intel/codebase-docs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/b-nnett/codex-plusplus",
+    "sha": "13d0c2421cc4258565710910ca8dfe60344c027e",
+    "file_url": "https://cdn.jsdelivr.net/gh/b-nnett/codex-plusplus@13d0c2421cc4258565710910ca8dfe60344c027e/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 3771,
+    "size_mb": 90,
+    "created_at": "2026-04-28T10:35:16Z",
+    "last_commit_at": "2026-10-15T18:45:07Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-10-14T22:48:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "13d0c2421cc4258565710910ca8dfe60344c027e",
+    "v": 4
+  }
+}

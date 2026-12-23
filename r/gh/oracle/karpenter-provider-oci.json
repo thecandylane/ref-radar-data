@@ -1,0 +1,65 @@
+{
+  "id": "gh:oracle/karpenter-provider-oci",
+  "kind": "repo",
+  "url": "https://github.com/oracle/karpenter-provider-oci",
+  "title": "karpenter-provider-oci",
+  "why": "Backs Karpenter with Oracle Cloud instances, handling capacity reservations, placement groups and boot volume drift checks.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oracle/karpenter-provider-oci",
+    "sha": "dd7b5ed42baa306a41fc4057bb485e2c37c3bed7",
+    "file_url": "https://cdn.jsdelivr.net/gh/oracle/karpenter-provider-oci@dd7b5ed42baa306a41fc4057bb485e2c37c3bed7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "UPL-1.0",
+    "stars": 35,
+    "size_mb": 1,
+    "created_at": "2026-02-26T08:06:35Z",
+    "last_commit_at": "2026-12-18T13:57:45Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0",
+      "at": "2026-11-03T23:32:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

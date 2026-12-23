@@ -1,0 +1,62 @@
+{
+  "id": "gh:apache/commons-pool",
+  "kind": "repo",
+  "url": "https://github.com/apache/commons-pool",
+  "title": "commons-pool",
+  "why": "Lends and recycles expensive objects through configurable pools with eviction, abandonment handling and JMX statistics.",
+  "keys": {
+    "races": [
+      "systems/memory"
+    ],
+    "lanes": [
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/commons-pool",
+    "sha": "14dcfaede09156b991b7cc132eb02b715a6f829f",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/commons-pool@14dcfaede09156b991b7cc132eb02b715a6f829f/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 556,
+    "size_mb": 10,
+    "created_at": "2013-07-08T07:00:28Z",
+    "last_commit_at": "2026-11-17T13:20:52Z",
+    "releases": 0,
+    "tags": 194,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "14dcfaede09156b991b7cc132eb02b715a6f829f",
+    "v": 4
+  }
+}

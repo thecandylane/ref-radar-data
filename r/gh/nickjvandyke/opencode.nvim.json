@@ -1,0 +1,70 @@
+{
+  "id": "gh:nickjvandyke/opencode.nvim",
+  "kind": "repo",
+  "url": "https://github.com/nickjvandyke/opencode.nvim",
+  "title": "opencode.nvim",
+  "why": "Bridges a running OpenCode server into Neovim so you can send buffers, selections and diagnostics as prompts without leaving the editor.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "agents/clients",
+      "agents/coding",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "agents/clients",
+      "agents/coding",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nickjvandyke/opencode.nvim",
+    "sha": "ba6ba8efe67da891499e34901f568281f2d861fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/nickjvandyke/opencode.nvim@ba6ba8efe67da891499e34901f568281f2d861fd/{path}"
+  },
+  "facts": {
+    "lang": "Lua",
+    "license": "MIT",
+    "stars": 3949,
+    "size_mb": 1,
+    "created_at": "2025-07-12T13:52:17Z",
+    "last_commit_at": "2026-12-19T03:32:25Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2026-09-14T14:30:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ba6ba8efe67da891499e34901f568281f2d861fd",
+    "v": 4
+  }
+}

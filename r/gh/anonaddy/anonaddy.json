@@ -1,0 +1,69 @@
+{
+  "id": "gh:anonaddy/anonaddy",
+  "kind": "repo",
+  "url": "https://github.com/anonaddy/anonaddy",
+  "title": "anonaddy",
+  "why": "Forwards mail sent to each alias on to the real inbox, tracks custom domains and reply addresses, and strips banners from forwarded messages.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "web/frameworks",
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "web/frameworks",
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anonaddy/anonaddy",
+    "sha": "6a6fcc063ee674daac5f8842d5e756da4fec5fe6",
+    "file_url": "https://cdn.jsdelivr.net/gh/anonaddy/anonaddy@6a6fcc063ee674daac5f8842d5e756da4fec5fe6/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "AGPL-3.0",
+    "stars": 4970,
+    "size_mb": 5,
+    "created_at": "2019-06-21T13:38:57Z",
+    "last_commit_at": "2026-11-17T09:01:38Z",
+    "releases": 106,
+    "tags": 109,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.4",
+      "at": "2026-10-29T14:55:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6a6fcc063ee674daac5f8842d5e756da4fec5fe6",
+    "v": 4
+  }
+}

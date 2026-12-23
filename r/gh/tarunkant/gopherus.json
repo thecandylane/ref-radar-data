@@ -1,0 +1,67 @@
+{
+  "id": "gh:tarunkant/gopherus",
+  "kind": "repo",
+  "url": "https://github.com/tarunkant/Gopherus",
+  "title": "Gopherus",
+  "why": "Builds gopher payloads that turn an SSRF hole into code execution against MySQL, Redis, FastCGI, Memcached, Zabbix and SMTP.",
+  "keys": {
+    "races": [
+      "exploit/development",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "exploit/development",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tarunkant/Gopherus",
+    "sha": "90a2fd5799342bbd493966ed95ed2489068ea568",
+    "file_url": "https://cdn.jsdelivr.net/gh/tarunkant/Gopherus@90a2fd5799342bbd493966ed95ed2489068ea568/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3438,
+    "size_mb": 0,
+    "created_at": "2018-08-11T20:18:39Z",
+    "last_commit_at": "2022-07-11T12:11:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "90a2fd5799342bbd493966ed95ed2489068ea568",
+    "v": 4
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-12-22T17:19:37.098Z"
+  }
+}

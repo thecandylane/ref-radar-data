@@ -1,0 +1,61 @@
+{
+  "id": "gh:kelindar/bitmap",
+  "kind": "repo",
+  "url": "https://github.com/kelindar/bitmap",
+  "title": "bitmap",
+  "why": "Gives a Go bitmap SIMD paths for AVX, AVX512, NEON and Apple silicon, covering and, or, xor, count, ranges, filters and JSON codecs.",
+  "keys": {
+    "races": [
+      "data/structures"
+    ],
+    "lanes": [
+      "data/structures"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kelindar/bitmap",
+    "sha": "7c356f442d64bb1c2048af7e7521564788ce2485",
+    "file_url": "https://cdn.jsdelivr.net/gh/kelindar/bitmap@7c356f442d64bb1c2048af7e7521564788ce2485/{path}"
+  },
+  "facts": {
+    "lang": "Assembly",
+    "license": "MIT",
+    "stars": 387,
+    "size_mb": 8,
+    "created_at": "2021-05-28T06:51:29Z",
+    "last_commit_at": "2026-09-23T11:30:32Z",
+    "releases": 32,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.7",
+      "at": "2026-09-23T11:30:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7c356f442d64bb1c2048af7e7521564788ce2485",
+    "v": 4
+  }
+}

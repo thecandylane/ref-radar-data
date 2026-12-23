@@ -1,0 +1,67 @@
+{
+  "id": "gh:tess1o/geopulse",
+  "kind": "repo",
+  "url": "https://github.com/tess1o/geopulse",
+  "title": "geopulse",
+  "why": "Serves timeline, trip, stay and place queries as MCP tools, so an assistant can answer questions from GPS history.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "data/geospatial",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "agents/tools",
+      "data/geospatial",
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tess1o/geopulse",
+    "sha": "f02b62286d3e25a2c82d279c995956f3234d871c",
+    "file_url": "https://cdn.jsdelivr.net/gh/tess1o/geopulse@f02b62286d3e25a2c82d279c995956f3234d871c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 1503,
+    "size_mb": 172,
+    "created_at": "2025-07-01T14:10:47Z",
+    "last_commit_at": "2026-11-19T12:33:22Z",
+    "releases": 89,
+    "tags": 89,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2026-11-19T13:05:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f02b62286d3e25a2c82d279c995956f3234d871c",
+    "v": 4
+  }
+}

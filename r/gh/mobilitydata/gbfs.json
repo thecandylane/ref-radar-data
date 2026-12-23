@@ -1,0 +1,65 @@
+{
+  "id": "gh:mobilitydata/gbfs",
+  "kind": "repo",
+  "url": "https://github.com/MobilityData/gbfs",
+  "title": "gbfs",
+  "why": "Specification and schema for shared bikes and scooters feeds, with scripts that check system CSVs and validate feed URLs.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/datasets"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/datasets"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MobilityData/gbfs",
+    "sha": "439ba1e6ddd476c003a9d787bd7ab3869a989ca6",
+    "file_url": "https://cdn.jsdelivr.net/gh/MobilityData/gbfs@439ba1e6ddd476c003a9d787bd7ab3869a989ca6/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 929,
+    "size_mb": 2,
+    "created_at": "2015-12-04T23:43:43Z",
+    "last_commit_at": "2026-11-18T10:25:16Z",
+    "releases": 17,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v3.1",
+      "at": "2026-11-04T14:08:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "439ba1e6ddd476c003a9d787bd7ab3869a989ca6",
+    "v": 4
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:akash-network/node",
+  "kind": "repo",
+  "url": "https://github.com/akash-network/node",
+  "title": "akash-network/node",
+  "why": "Runs the Akash network node and validator, and carries the Solana bridge contracts that relay and settle leases.",
+  "keys": {
+    "races": [
+      "infra/blockchain-nodes"
+    ],
+    "lanes": [
+      "infra/blockchain-nodes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akash-network/node",
+    "sha": "480bb7d3f25eb736433a8bb427f1e12e8160afc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/akash-network/node@480bb7d3f25eb736433a8bb427f1e12e8160afc4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1125,
+    "size_mb": 87,
+    "created_at": "2017-09-15T22:55:19Z",
+    "last_commit_at": "2026-12-16T16:01:26Z",
+    "releases": 474,
+    "tags": 554,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.1",
+      "at": "2026-12-16T17:48:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "480bb7d3f25eb736433a8bb427f1e12e8160afc4",
+    "v": 4
+  }
+}

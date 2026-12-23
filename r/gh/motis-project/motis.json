@@ -1,0 +1,67 @@
+{
+  "id": "gh:motis-project/motis",
+  "kind": "repo",
+  "url": "https://github.com/motis-project/motis",
+  "title": "motis",
+  "why": "Plans door-to-door trips over GTFS and realtime feeds with intermodal routing, geocoding and isochrones, exposed through a C++ server and web map.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "logistics/route-optimization"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "logistics/route-optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/motis-project/motis",
+    "sha": "e19a5cf19a4409a501f7fffbd1566aa3a95e4f52",
+    "file_url": "https://cdn.jsdelivr.net/gh/motis-project/motis@e19a5cf19a4409a501f7fffbd1566aa3a95e4f52/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 628,
+    "size_mb": 30,
+    "created_at": "2020-04-14T16:05:37Z",
+    "last_commit_at": "2026-11-18T20:10:21Z",
+    "releases": 262,
+    "tags": 262,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.4",
+      "at": "2026-10-21T11:41:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e19a5cf19a4409a501f7fffbd1566aa3a95e4f52",
+    "v": 4
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:sparklyr/sparklyr",
+  "kind": "repo",
+  "url": "https://github.com/sparklyr/sparklyr",
+  "title": "sparklyr",
+  "why": "Bridges R to Spark, mapping dplyr verbs and ML pipelines onto the JVM through a Scala backend and Arrow batches.",
+  "keys": {
+    "races": [
+      "data/dataframes",
+      "data/pipelines",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "data/dataframes",
+      "data/pipelines",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sparklyr/sparklyr",
+    "sha": "2249e85d6881c7999e5dfa78b60673c4f0cbc584",
+    "file_url": "https://cdn.jsdelivr.net/gh/sparklyr/sparklyr@2249e85d6881c7999e5dfa78b60673c4f0cbc584/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "Apache-2.0",
+    "stars": 970,
+    "size_mb": 102,
+    "created_at": "2016-05-20T15:28:53Z",
+    "last_commit_at": "2026-11-09T17:04:29Z",
+    "releases": 56,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v.1.9.6",
+      "at": "2026-10-06T13:51:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2249e85d6881c7999e5dfa78b60673c4f0cbc584",
+    "v": 4
+  }
+}

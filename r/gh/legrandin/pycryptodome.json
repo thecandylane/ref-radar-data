@@ -1,0 +1,69 @@
+{
+  "id": "gh:legrandin/pycryptodome",
+  "kind": "repo",
+  "url": "https://github.com/Legrandin/pycryptodome",
+  "title": "pycryptodome",
+  "why": "Gives Python code AES, ChaCha20, Curve25519 and BLAKE2 routines backed by C sources, including AESNI and ARMv8 paths.",
+  "keys": {
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Legrandin/pycryptodome",
+    "sha": "5e0cdb7caa33a2039a808768329d10f331d00853",
+    "file_url": "https://cdn.jsdelivr.net/gh/Legrandin/pycryptodome@5e0cdb7caa33a2039a808768329d10f331d00853/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 3295,
+    "size_mb": 73,
+    "created_at": "2014-05-02T15:11:38Z",
+    "last_commit_at": "2026-11-20T07:36:35Z",
+    "releases": 48,
+    "tags": 131,
+    "archived": false,
+    "release": {
+      "tag": "v4.5.0",
+      "at": "2026-11-15T13:04:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5e0cdb7caa33a2039a808768329d10f331d00853",
+    "v": 4
+  }
+}

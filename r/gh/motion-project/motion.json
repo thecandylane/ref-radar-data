@@ -1,0 +1,67 @@
+{
+  "id": "gh:motion-project/motion",
+  "kind": "repo",
+  "url": "https://github.com/Motion-Project/motion",
+  "title": "Motion-Project/motion",
+  "why": "Runs on a webcam or network camera and records a clip only when pixels move, with masks, zones and motion detection models to cut false alarms.",
+  "keys": {
+    "races": [
+      "media/video",
+      "ml/vision"
+    ],
+    "lanes": [
+      "media/video",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Motion-Project/motion",
+    "sha": "a884ae4778607bb47eae9249097d0129b5e6a09d",
+    "file_url": "https://cdn.jsdelivr.net/gh/Motion-Project/motion@a884ae4778607bb47eae9249097d0129b5e6a09d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 4075,
+    "size_mb": 12,
+    "created_at": "2014-06-14T01:40:55Z",
+    "last_commit_at": "2026-12-10T23:02:37Z",
+    "releases": 17,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "release-4.7.1",
+      "at": "2025-09-19T16:51:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a884ae4778607bb47eae9249097d0129b5e6a09d",
+    "v": 4
+  }
+}

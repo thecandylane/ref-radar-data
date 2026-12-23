@@ -1,0 +1,64 @@
+{
+  "id": "gh:yob/pdf-reader",
+  "kind": "repo",
+  "url": "https://github.com/yob/pdf-reader",
+  "title": "pdf-reader",
+  "why": "Ruby PDF parser that reads metadata and pages, pulls text from a chosen rectangle, and leaves rendering to other tools.",
+  "keys": {
+    "races": [
+      "business-apps/document-management",
+      "data/document-parsing"
+    ],
+    "lanes": [
+      "business-apps/document-management",
+      "data/document-parsing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yob/pdf-reader",
+    "sha": "7b26cb0a8e648cff0c132b62206a7d48860dbae7",
+    "file_url": "https://cdn.jsdelivr.net/gh/yob/pdf-reader@7b26cb0a8e648cff0c132b62206a7d48860dbae7/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 1933,
+    "size_mb": 27,
+    "created_at": "2008-06-03T01:11:36Z",
+    "last_commit_at": "2026-12-14T02:41:25Z",
+    "releases": 0,
+    "tags": 71,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7b26cb0a8e648cff0c132b62206a7d48860dbae7",
+    "v": 4
+  }
+}

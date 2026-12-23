@@ -1,0 +1,62 @@
+{
+  "id": "gh:llnl/dr-decoder",
+  "kind": "repo",
+  "url": "https://github.com/llnl/dr-decoder",
+  "title": "dr-decoder",
+  "why": "Trains a neural decoder that turns grid demand response levels and day types back into electricity load profiles for simulation.",
+  "keys": {
+    "races": [
+      "energy/grid-data",
+      "energy/home-energy",
+      "ml/training"
+    ],
+    "lanes": [
+      "energy/grid-data",
+      "energy/home-energy",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/llnl/dr-decoder",
+    "sha": "14ae28cae901eafc83c320e281612885266f7e0d",
+    "file_url": "https://cdn.jsdelivr.net/gh/llnl/dr-decoder@14ae28cae901eafc83c320e281612885266f7e0d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "size_mb": 2,
+    "created_at": "2026-09-22T00:44:58Z",
+    "last_commit_at": "2026-09-22T00:49:54Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

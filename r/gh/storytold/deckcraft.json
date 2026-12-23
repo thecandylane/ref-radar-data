@@ -1,0 +1,75 @@
+{
+  "id": "gh:storytold/deckcraft",
+  "kind": "repo",
+  "url": "https://github.com/storytold/deckcraft",
+  "title": "deckcraft",
+  "why": "Renders and converts pptx and pdf decks in a Rust workspace, and its MCP server lets agents run the same deck operations.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "desktop/native-ui",
+      "business-apps/office"
+    ],
+    "lanes": [
+      "agents/tools",
+      "desktop/native-ui",
+      "business-apps/office"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/storytold/deckcraft",
+    "sha": "74591abae8e70617b6b7ad092026262d0c562115",
+    "file_url": "https://cdn.jsdelivr.net/gh/storytold/deckcraft@74591abae8e70617b6b7ad092026262d0c562115/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 4988,
+    "size_mb": 14,
+    "created_at": "2026-10-07T05:27:21Z",
+    "last_commit_at": "2026-11-26T13:52:01Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v0.19.1",
+      "at": "2026-11-25T19:29:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "74591abae8e70617b6b7ad092026262d0c562115",
+    "v": 4
+  }
+}

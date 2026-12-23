@@ -1,0 +1,69 @@
+{
+  "id": "gh:audreyfeldroy/cookiecutter-pypackage",
+  "kind": "repo",
+  "url": "https://github.com/audreyfeldroy/cookiecutter-pypackage",
+  "title": "cookiecutter-pypackage",
+  "why": "Generates a Python package from a template, then sets up the GitHub repository and release tooling with prompts for visibility and Pages.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "dev-tools/build",
+      "dev-tools/scaffolding"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "dev-tools/build",
+      "dev-tools/scaffolding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/audreyfeldroy/cookiecutter-pypackage",
+    "sha": "74e369ce9b18975bde5c572b55a06f505cee877f",
+    "file_url": "https://cdn.jsdelivr.net/gh/audreyfeldroy/cookiecutter-pypackage@74e369ce9b18975bde5c572b55a06f505cee877f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4605,
+    "size_mb": 1,
+    "created_at": "2013-07-14T18:52:05Z",
+    "last_commit_at": "2026-09-30T11:07:53Z",
+    "releases": 2,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-03-17T23:30:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "74e369ce9b18975bde5c572b55a06f505cee877f",
+    "v": 4
+  }
+}
