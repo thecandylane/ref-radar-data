@@ -1,4 +1,7 @@
 {
+  "archive": {
+    "swh": "swh:1:rev:a6e1c61f3bbe90c7a6373b56c99e66caf03650ca"
+  },
   "id": "gh:2kxx/proxygenbench",
   "kind": "repo",
   "url": "https://github.com/2kxx/ProxyGenBench",
@@ -22,8 +25,8 @@
   "fetch": {
     "type": "git-sparse",
     "repo": "https://github.com/2kxx/ProxyGenBench",
-    "sha": "98e045918cd5b1c77f2a308cc123b81cd4efc443",
-    "file_url": "https://cdn.jsdelivr.net/gh/2kxx/ProxyGenBench@98e045918cd5b1c77f2a308cc123b81cd4efc443/{path}"
+    "sha": "a6e1c61f3bbe90c7a6373b56c99e66caf03650ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/2kxx/ProxyGenBench@a6e1c61f3bbe90c7a6373b56c99e66caf03650ca/{path}"
   },
   "facts": {
     "lang": "Python",
@@ -53,13 +56,21 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "a6e1c61f3bbe90c7a6373b56c99e66caf03650ca",
+    "v": 4
+  },
+  "pins_before": [
+    "98e045918cd5b1c77f2a308cc123b81cd4efc443"
+  ],
+  "pinned_at": "2026-11-30T15:42:49Z",
   "papers": [
     {
       "id": "arxiv:2611.34457",
       "via": [
-        "hf"
+        "hf",
+        "repo"
       ]
     }
-  ],
-  "fresh": true
+  ]
 }

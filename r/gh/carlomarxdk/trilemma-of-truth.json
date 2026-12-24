@@ -1,4 +1,7 @@
 {
+  "archive": {
+    "swh": "swh:1:rev:945e4b2ac52bad1b64e9bea8a0e936c137c6575e"
+  },
   "id": "gh:carlomarxdk/trilemma-of-truth",
   "kind": "repo",
   "url": "https://github.com/carlomarxdk/trilemma-of-truth",
@@ -33,9 +36,11 @@
     "lang": "Python",
     "license": "MIT",
     "stars": 2,
+    "forks": 0,
+    "watchers": 1,
     "size_mb": 69,
     "created_at": "2025-05-19T21:16:29Z",
-    "last_commit_at": "2026-10-28T14:10:20Z",
+    "last_commit_at": "2026-12-07T19:07:40Z",
     "releases": 16,
     "tags": 18,
     "archived": false,
@@ -43,7 +48,12 @@
       "tag": "v1.1.0",
       "at": "2026-10-19T17:06:31.000Z"
     },
-    "doi": "10.5281/zenodo.17103148"
+    "doi": "10.5281/zenodo.17103148",
+    "citations": {
+      "count": 2,
+      "by": "DataCite",
+      "at": "2026-12-24"
+    }
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -59,11 +69,16 @@
   },
   "tier": "discovered",
   "drafted": true,
+  "pack": {
+    "sha": "945e4b2ac52bad1b64e9bea8a0e936c137c6575e",
+    "v": 4
+  },
   "papers": [
     {
       "id": "arxiv:2506.23921",
       "via": [
-        "pwc"
+        "pwc",
+        "repo"
       ]
     }
   ]

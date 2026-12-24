@@ -1,7 +1,10 @@
 {
+  "archive": {
+    "swh": "swh:1:rev:771b3b5a36c10cbcf4fc3a5d5225d0f64a9c8159"
+  },
   "id": "gh:gotm-model/code",
   "kind": "repo",
-  "url": "https://github.com/gotm-model/code",
+  "url": "https://github.com/gotm-model/gotm",
   "title": "code",
   "why": "Solves the hydrostatic ocean equations on a structured grid, with turbulence closures and biogeochemistry coupling for shelf and coastal studies.",
   "keys": {
@@ -25,17 +28,19 @@
   ],
   "fetch": {
     "type": "git-sparse",
-    "repo": "https://github.com/gotm-model/code",
+    "repo": "https://github.com/gotm-model/gotm",
     "sha": "771b3b5a36c10cbcf4fc3a5d5225d0f64a9c8159",
-    "file_url": "https://cdn.jsdelivr.net/gh/gotm-model/code@771b3b5a36c10cbcf4fc3a5d5225d0f64a9c8159/{path}"
+    "file_url": "https://cdn.jsdelivr.net/gh/gotm-model/gotm@771b3b5a36c10cbcf4fc3a5d5225d0f64a9c8159/{path}"
   },
   "facts": {
     "lang": "Fortran",
     "license": "GPL-2.0",
-    "stars": 67,
-    "size_mb": 9,
+    "stars": 68,
+    "forks": 63,
+    "watchers": 12,
+    "size_mb": 14,
     "created_at": "2015-12-11T10:46:27Z",
-    "last_commit_at": "2026-08-27T15:34:18Z",
+    "last_commit_at": "2026-12-15T07:22:36Z",
     "releases": 9,
     "tags": 15,
     "archived": false,
@@ -57,5 +62,9 @@
     "ranks": {}
   },
   "tier": "discovered",
-  "drafted": true
+  "drafted": true,
+  "pack": {
+    "sha": "771b3b5a36c10cbcf4fc3a5d5225d0f64a9c8159",
+    "v": 4
+  }
 }
