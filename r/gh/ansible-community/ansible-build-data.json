@@ -6,15 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/ansible-community/ansible-build-data",
   "title": "ansible-build-data",
-  "why": "Nox sessions that build the mkdocs site, run lint and scan with zizmor, so one command checks the repo.",
+  "why": "Keeps the generated results of each ansible package build, and tracks release dates and blockers in its issue tracker.",
   "keys": {
     "races": [
-      "dev-tools/linting",
-      "dev-tools/docs"
+      "infra/iac",
+      "dev-tools/build"
     ],
     "lanes": [
-      "dev-tools/linting",
-      "dev-tools/docs"
+      "infra/iac",
+      "dev-tools/build"
     ],
     "capabilities": []
   },

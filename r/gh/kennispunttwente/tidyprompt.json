@@ -3,17 +3,18 @@
   "kind": "repo",
   "url": "https://github.com/KennispuntTwente/tidyprompt",
   "title": "tidyprompt",
-  "why": "Holds the pkgdown site scripts for theme switching, tooltip messages and search, so the docs pages behave the same.",
+  "why": "Wraps LLM prompts in composable R steps that extract and validate each answer, sending feedback so the model can retry.",
   "keys": {
     "races": [
-      "dev-tools/docs",
-      "web/static-sites"
+      "agents/frameworks"
     ],
     "lanes": [
-      "dev-tools/docs",
-      "web/static-sites"
+      "agents/frameworks"
     ],
-    "capabilities": []
+    "capabilities": [
+      "agents/frameworks/structured-io",
+      "agents/frameworks/llm-sdks"
+    ]
   },
   "read": [
     {

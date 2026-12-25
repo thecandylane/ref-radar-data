@@ -6,15 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/bjw-s-labs/home-ops",
   "title": "bjw-s-labs/home-ops",
-  "why": "Forgejo job scripts that collect upgrade evidence for Helm chart bumps, comparing values and selecting releases before a cluster change.",
+  "why": "Runs a home Kubernetes cluster from one repository, with Flux, Renovate and GitHub Actions applying changes the GitOps way.",
   "keys": {
     "races": [
       "infra/kubernetes",
-      "infra/ci-cd"
+      "infra/iac"
     ],
     "lanes": [
       "infra/kubernetes",
-      "infra/ci-cd"
+      "infra/iac"
     ],
     "capabilities": []
   },
@@ -38,7 +38,7 @@
     "watchers": 5,
     "size_mb": 47,
     "created_at": "2020-08-14T09:52:47Z",
-    "last_commit_at": "2026-12-24T08:01:28Z",
+    "last_commit_at": "2026-12-25T09:06:17Z",
     "releases": 0,
     "tags": 0,
     "archived": false,
@@ -60,6 +60,6 @@
   "drafted": true,
   "pack": {
     "sha": "95bc8a6b0d6dd737a05b962c2dda1eec84fb3959",
-    "v": 4
+    "v": 5
   }
 }

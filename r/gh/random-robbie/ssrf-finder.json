@@ -1,0 +1,63 @@
+{
+  "id": "gh:random-robbie/ssrf-finder",
+  "kind": "repo",
+  "url": "https://github.com/random-robbie/ssrf-finder",
+  "title": "ssrf-finder",
+  "why": "Fetches candidate request targets with rotating user agents and reports which ones return server-side fetch behaviour.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "websec/api"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "websec/api"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/random-robbie/ssrf-finder",
+    "sha": "7d6194dd5eb0517e3fda93934d0a502fea08421e",
+    "file_url": "https://cdn.jsdelivr.net/gh/random-robbie/ssrf-finder@7d6194dd5eb0517e3fda93934d0a502fea08421e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 110,
+    "forks": 22,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2020-04-17T14:12:08Z",
+    "last_commit_at": "2026-11-09T08:56:19Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7d6194dd5eb0517e3fda93934d0a502fea08421e",
+    "v": 4
+  },
+  "pinned_at": "2026-11-09T08:56:19Z"
+}

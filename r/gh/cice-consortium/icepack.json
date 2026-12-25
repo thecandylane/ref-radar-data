@@ -6,13 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/CICE-Consortium/Icepack",
   "title": "CICE-Consortium/Icepack",
-  "why": "Checks source files for dependencies and emits makefile rules so a model build compiles its pieces in the right order.",
+  "why": "Holds the column physics of the CICE sea ice model, with a driver and tests for adding it to other host models.",
   "keys": {
     "races": [
-      "dev-tools/build"
+      "environment/oceans",
+      "environment/climate"
     ],
     "lanes": [
-      "dev-tools/build"
+      "environment/oceans",
+      "environment/climate"
     ],
     "capabilities": []
   },

@@ -1,0 +1,67 @@
+{
+  "id": "gh:unidata/metpy",
+  "kind": "repo",
+  "url": "https://github.com/Unidata/MetPy",
+  "title": "MetPy",
+  "why": "Computes dewpoint, vorticity and lifted condensation level from weather arrays, with units checked by pint on each call.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Unidata/MetPy",
+    "sha": "5edfa0186fb0d01ef6d29319c6c2a496a888fb28",
+    "file_url": "https://raw.githubusercontent.com/Unidata/MetPy/5edfa0186fb0d01ef6d29319c6c2a496a888fb28/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 1465,
+    "forks": 475,
+    "watchers": 57,
+    "size_mb": 1134,
+    "created_at": "2011-02-25T04:20:25Z",
+    "last_commit_at": "2026-12-08T01:20:36Z",
+    "releases": 43,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.1",
+      "at": "2025-08-29T23:19:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5edfa0186fb0d01ef6d29319c6c2a496a888fb28",
+    "v": 5
+  }
+}

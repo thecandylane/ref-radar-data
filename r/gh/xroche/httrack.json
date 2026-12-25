@@ -1,0 +1,69 @@
+{
+  "id": "gh:xroche/httrack",
+  "kind": "repo",
+  "url": "https://github.com/xroche/httrack",
+  "title": "httrack",
+  "why": "Copies a website into local folders for offline reading, with libtest callbacks that hook into each mirror step.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "data/web-archives"
+    ],
+    "lanes": [
+      "infra/networking",
+      "data/web-archives"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xroche/httrack",
+    "sha": "62d7fb2babafc15a2ff9f0d6cb88f7baef87c9e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/xroche/httrack@62d7fb2babafc15a2ff9f0d6cb88f7baef87c9e8/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 4888,
+    "forks": 796,
+    "watchers": 130,
+    "size_mb": 57,
+    "created_at": "2015-03-14T08:20:27Z",
+    "last_commit_at": "2026-12-25T10:21:28Z",
+    "releases": 24,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "3.52.0",
+      "at": "2026-11-29T19:30:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "62d7fb2babafc15a2ff9f0d6cb88f7baef87c9e8",
+    "v": 5
+  }
+}

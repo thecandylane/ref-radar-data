@@ -1,0 +1,68 @@
+{
+  "id": "gh:rawify/gps.js",
+  "kind": "repo",
+  "url": "https://github.com/rawify/GPS.js",
+  "title": "GPS.js",
+  "why": "Parses NMEA 0183 sentences and split streams from GPS receivers into events and a running receiver state, plus distance and heading helpers.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "data/serialization",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "data/serialization",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rawify/GPS.js",
+    "sha": "8b98e78af42a2350d27c5300503cf48c8285f8e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/rawify/GPS.js@8b98e78af42a2350d27c5300503cf48c8285f8e4/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 271,
+    "forks": 64,
+    "watchers": 11,
+    "size_mb": 2,
+    "created_at": "2016-01-27T01:01:40Z",
+    "last_commit_at": "2026-12-08T18:48:01Z",
+    "releases": 0,
+    "tags": 15,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8b98e78af42a2350d27c5300503cf48c8285f8e4",
+    "v": 5
+  }
+}

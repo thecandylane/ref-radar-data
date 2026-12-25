@@ -1,0 +1,63 @@
+{
+  "id": "gh:pytorch/extension-cpp",
+  "kind": "repo",
+  "url": "https://github.com/pytorch/extension-cpp",
+  "title": "extension-cpp",
+  "why": "Walks through writing a custom op with forward and backward passes and building it as a native torch extension.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "languages/ffi"
+    ],
+    "lanes": [
+      "ml/training",
+      "languages/ffi"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pytorch/extension-cpp",
+    "sha": "9f8446e25710c83d85ec26fc55f3ebed2b937767",
+    "file_url": "https://cdn.jsdelivr.net/gh/pytorch/extension-cpp@9f8446e25710c83d85ec26fc55f3ebed2b937767/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 1204,
+    "forks": 250,
+    "watchers": 33,
+    "size_mb": 0,
+    "created_at": "2018-03-03T10:46:31Z",
+    "last_commit_at": "2026-11-10T16:42:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9f8446e25710c83d85ec26fc55f3ebed2b937767",
+    "v": 5
+  },
+  "pinned_at": "2026-11-10T16:42:17Z"
+}

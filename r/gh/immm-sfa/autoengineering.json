@@ -1,0 +1,68 @@
+{
+  "id": "gh:immm-sfa/autoengineering",
+  "kind": "repo",
+  "url": "https://github.com/IMMM-SFA/autoengineering",
+  "title": "autoengineering",
+  "why": "Runs an agent loop that searches model setups and logs each benchmark result to a ledger, with wrappers for soil and routing models.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "environment/earth-data"
+    ],
+    "capabilities": [
+      "agents/optimization/harness-optimization"
+    ]
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/IMMM-SFA/autoengineering",
+    "sha": "3a44dc9c1e4457ec208167634a1e3d0df3e862d8",
+    "file_url": "https://raw.githubusercontent.com/IMMM-SFA/autoengineering/3a44dc9c1e4457ec208167634a1e3d0df3e862d8/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 149,
+    "created_at": "2026-03-26T22:00:32Z",
+    "last_commit_at": "2026-11-24T05:51:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3a44dc9c1e4457ec208167634a1e3d0df3e862d8",
+    "v": 4
+  }
+}

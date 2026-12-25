@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e109b4da07679161dab43bd822c28820547b424c"
+  },
+  "id": "gh:maher4ever/wdm",
+  "kind": "repo",
+  "url": "https://github.com/Maher4Ever/wdm",
+  "title": "wdm",
+  "why": "Watches a folder and reports file additions, changes and removals to the host language, tracking a monitor per directory.",
+  "keys": {
+    "races": [
+      "dev-tools/file-watching"
+    ],
+    "lanes": [
+      "dev-tools/file-watching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Maher4Ever/wdm",
+    "sha": "e109b4da07679161dab43bd822c28820547b424c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Maher4Ever/wdm@e109b4da07679161dab43bd822c28820547b424c/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 54,
+    "forks": 16,
+    "watchers": 4,
+    "size_mb": 0,
+    "created_at": "2012-07-11T00:04:18Z",
+    "last_commit_at": "2026-10-30T09:41:08Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2024-09-05T11:22:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e109b4da07679161dab43bd822c28820547b424c",
+    "v": 4
+  },
+  "pinned_at": "2026-10-30T09:41:08Z"
+}

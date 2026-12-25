@@ -1,0 +1,76 @@
+{
+  "id": "gh:pnnl/adept-agentic",
+  "kind": "repo",
+  "url": "https://github.com/pnnl/adept-agentic",
+  "title": "adept-agentic",
+  "why": "LangGraph agents that authenticate through Keycloak, with LiteLLM model calls and MCP tools registered for a Slurm HPC demo.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "cyber/identity",
+      "llm-infra/gateways",
+      "agents/tools",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "cyber/identity",
+      "llm-infra/gateways",
+      "agents/tools",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "cyber/identity/iam",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pnnl/adept-agentic",
+    "sha": "9c603cadc3df8c98c71685829888c221a81a4932",
+    "file_url": "https://cdn.jsdelivr.net/gh/pnnl/adept-agentic@9c603cadc3df8c98c71685829888c221a81a4932/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "forks": 0,
+    "watchers": 1,
+    "size_mb": 12,
+    "created_at": "2026-03-26T20:06:09Z",
+    "last_commit_at": "2026-06-25T17:33:46Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9c603cadc3df8c98c71685829888c221a81a4932",
+    "v": 4
+  },
+  "pinned_at": "2026-06-25T17:33:46Z"
+}

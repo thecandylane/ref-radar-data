@@ -6,19 +6,21 @@
   "kind": "repo",
   "url": "https://github.com/alvinunreal/tmuxai",
   "title": "tmuxai",
-  "why": "Turns tagged YepCode processes into MCP tools with JSON Schema parameters, plus run_code to execute generated code in YepCode.",
+  "why": "Runs shell commands for an AI assistant in tmux panes, scoring each command's risk and asking for confirmation before it executes.",
   "keys": {
     "races": [
+      "agents/clients",
       "agents/tools",
-      "agents/sandboxes"
+      "agents/skills"
     ],
     "lanes": [
+      "agents/clients",
       "agents/tools",
-      "agents/sandboxes"
+      "agents/skills"
     ],
     "capabilities": [
-      "agents/tools/mcp-servers",
-      "agents/sandboxes/code-sandboxes"
+      "agents/clients/terminal-clients",
+      "agents/tools/mcp-servers"
     ]
   },
   "read": [
@@ -40,7 +42,7 @@
   "facts": {
     "lang": "Go",
     "license": "Apache-2.0",
-    "stars": 1998,
+    "stars": 1997,
     "forks": 137,
     "watchers": 13,
     "size_mb": 1,
@@ -62,7 +64,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 2,
+    "star_delta_7d": 1,
     "votes": {},
     "ranks": {}
   },
@@ -70,7 +72,7 @@
   "drafted": true,
   "pack": {
     "sha": "1dd3921dc583eef0f1dbcc661f3755f6d8e772b7",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-12-03T07:37:34Z"
 }

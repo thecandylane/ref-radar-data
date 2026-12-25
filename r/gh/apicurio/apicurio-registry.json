@@ -1,0 +1,72 @@
+{
+  "id": "gh:apicurio/apicurio-registry",
+  "kind": "repo",
+  "url": "https://github.com/Apicurio/apicurio-registry",
+  "title": "apicurio-registry",
+  "why": "Java registry service whose access controller checks owner, admin and role claims before serving artifacts, with OIDC and Kubernetes logins.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "data/serialization",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats",
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Apicurio/apicurio-registry",
+    "sha": "e4b9b3d83088d6abb9f17b871d1402154637fd1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/Apicurio/apicurio-registry@e4b9b3d83088d6abb9f17b871d1402154637fd1a/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 978,
+    "forks": 714,
+    "watchers": 16,
+    "size_mb": 89,
+    "created_at": "2019-07-16T12:44:20Z",
+    "last_commit_at": "2026-12-25T09:11:32Z",
+    "releases": 110,
+    "tags": 200,
+    "archived": false,
+    "release": {
+      "tag": "3.3.7",
+      "at": "2026-12-14T15:12:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e4b9b3d83088d6abb9f17b871d1402154637fd1a",
+    "v": 5
+  }
+}

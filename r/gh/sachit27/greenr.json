@@ -6,13 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/sachit27/greenR",
   "title": "greenR",
-  "why": "Raycasts sky view factor over a surface, with the heavy loop in C++ and exposed to R through exports.",
+  "why": "Scores street greenness from OpenStreetMap, satellite imagery and canopy height to prioritize where a city should plant.",
   "keys": {
     "races": [
-      "data/geospatial"
+      "data/geospatial",
+      "environment/earth-data"
     ],
     "lanes": [
-      "data/geospatial"
+      "data/geospatial",
+      "environment/earth-data"
     ],
     "capabilities": []
   },
@@ -65,7 +67,7 @@
   "drafted": true,
   "pack": {
     "sha": "098d9d6addeea39e0f2f4edea0af0af4a907a0b6",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-10-02T18:42:46Z"
 }

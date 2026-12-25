@@ -1,0 +1,71 @@
+{
+  "id": "gh:footprintjs/footprint",
+  "kind": "repo",
+  "url": "https://github.com/footprintjs/footPrint",
+  "title": "footPrint",
+  "why": "Replays state writes in a TypeScript pipeline with time travel, so you can see which subflow left a bad value behind.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "dev-tools/debugging"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "dev-tools/debugging"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/footprintjs/footPrint",
+    "sha": "e7949bc7f90377ec99d6fb25c20ec07c0dd49bfa",
+    "file_url": "https://cdn.jsdelivr.net/gh/footprintjs/footPrint@e7949bc7f90377ec99d6fb25c20ec07c0dd49bfa/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 21,
+    "forks": 2,
+    "watchers": 3,
+    "size_mb": 21,
+    "created_at": "2025-12-29T00:35:38Z",
+    "last_commit_at": "2026-12-25T08:24:23Z",
+    "releases": 217,
+    "tags": 220,
+    "archived": false,
+    "release": {
+      "tag": "v17.0.0",
+      "at": "2026-12-24T23:41:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e7949bc7f90377ec99d6fb25c20ec07c0dd49bfa",
+    "v": 4
+  }
+}

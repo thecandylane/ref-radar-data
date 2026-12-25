@@ -6,15 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/ESCOMP/CMEPS",
   "title": "CMEPS",
-  "why": "Generates run sequences that order the atm, ocn, lnd and ice components in each coupled time loop.",
+  "why": "Couples Earth system model components as a NUOPC mediator, used in NCAR's CESM and NOAA's UFS seasonal system.",
   "keys": {
     "races": [
-      "environment/earth-data",
-      "environment/climate"
+      "environment/climate",
+      "environment/earth-data"
     ],
     "lanes": [
-      "environment/earth-data",
-      "environment/climate"
+      "environment/climate",
+      "environment/earth-data"
     ],
     "capabilities": []
   },

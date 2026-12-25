@@ -6,13 +6,13 @@
   "kind": "repo",
   "url": "https://github.com/cloudyr/aws.ec2metadata",
   "title": "aws.ec2metadata",
-  "why": "Shell script that adds a package to a drat repository, an R package repo, so it installs from a plain URL.",
+  "why": "Reads instance ID, availability zone and IAM role credentials from inside a running EC2 instance in R, with IMDSv2 tokens optional.",
   "keys": {
     "races": [
-      "dev-tools/package-managers"
+      "infra/cloud-sdks"
     ],
     "lanes": [
-      "dev-tools/package-managers"
+      "infra/cloud-sdks"
     ],
     "capabilities": []
   },

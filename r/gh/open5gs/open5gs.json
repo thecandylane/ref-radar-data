@@ -1,0 +1,71 @@
+{
+  "id": "gh:open5gs/open5gs",
+  "kind": "repo",
+  "url": "https://github.com/open5gs/open5gs",
+  "title": "open5gs",
+  "why": "Stand up mobile core network functions from one C codebase, with a web console for subscriber and profile records.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open5gs/open5gs",
+    "sha": "39120192ce1b27dc30db2929e1b84de90275350b",
+    "file_url": "https://cdn.jsdelivr.net/gh/open5gs/open5gs@39120192ce1b27dc30db2929e1b84de90275350b/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "AGPL-3.0",
+    "stars": 2857,
+    "forks": 1184,
+    "watchers": 116,
+    "size_mb": 91,
+    "created_at": "2017-02-01T10:48:49Z",
+    "last_commit_at": "2026-12-24T14:02:37Z",
+    "releases": 12,
+    "tags": 76,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.0",
+      "at": "2026-06-20T04:12:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "39120192ce1b27dc30db2929e1b84de90275350b",
+    "v": 5
+  }
+}

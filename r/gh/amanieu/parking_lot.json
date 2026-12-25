@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91"
+  },
+  "id": "gh:amanieu/parking_lot",
+  "kind": "repo",
+  "url": "https://github.com/Amanieu/parking_lot",
+  "title": "parking_lot",
+  "why": "Lock and guard types that ship with this crate give Rust code slow-path parking and a deadlock checker without extra glue.",
+  "keys": {
+    "races": [
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "systems/concurrency"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Amanieu/parking_lot",
+    "sha": "85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91",
+    "file_url": "https://cdn.jsdelivr.net/gh/Amanieu/parking_lot@85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 3527,
+    "forks": 306,
+    "watchers": 26,
+    "size_mb": 2,
+    "created_at": "2016-05-13T10:59:24Z",
+    "last_commit_at": "2026-12-20T14:54:06Z",
+    "releases": 9,
+    "tags": 76,
+    "archived": false,
+    "release": {
+      "tag": "parking_lot-v0.13.0",
+      "at": "2026-10-21T10:30:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91",
+    "v": 5
+  }
+}

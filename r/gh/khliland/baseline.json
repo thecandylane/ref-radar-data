@@ -6,12 +6,14 @@
   "kind": "repo",
   "url": "https://github.com/khliland/baseline",
   "title": "baseline",
-  "why": "Exposes the C baseline methods to R through a single init hook, so R scripts can call the compiled baseline code directly.",
+  "why": "Corrects spectrum baselines with methods such as asymmetric least squares and rolling ball, and tunes them for better prediction.",
   "keys": {
     "races": [
+      "engineering/spectroscopy",
       "data/statistics"
     ],
     "lanes": [
+      "engineering/spectroscopy",
       "data/statistics"
     ],
     "capabilities": []

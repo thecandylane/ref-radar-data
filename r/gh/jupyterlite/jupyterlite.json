@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:229465321086cbdbb421303f6eb3e0cb8a74180a"
+  },
+  "id": "gh:jupyterlite/jupyterlite",
+  "kind": "repo",
+  "url": "https://github.com/jupyterlite/jupyterlite",
+  "title": "jupyterlite",
+  "why": "Runs Jupyter kernels and file contents in the browser through a service worker, so a notebook site needs no server at all.",
+  "keys": {
+    "races": [
+      "dev-tools/notebooks",
+      "web/browsers"
+    ],
+    "lanes": [
+      "dev-tools/notebooks",
+      "web/browsers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterlite/jupyterlite",
+    "sha": "229465321086cbdbb421303f6eb3e0cb8a74180a",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterlite/jupyterlite@229465321086cbdbb421303f6eb3e0cb8a74180a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-3-Clause",
+    "stars": 4928,
+    "forks": 474,
+    "watchers": 39,
+    "size_mb": 32,
+    "created_at": "2021-03-27T19:36:52Z",
+    "last_commit_at": "2026-12-23T19:51:00Z",
+    "releases": 159,
+    "tags": 2989,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2026-12-14T18:01:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "229465321086cbdbb421303f6eb3e0cb8a74180a",
+    "v": 5
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:91502aee148774f8e7e701180b928c8e322762f3"
+  },
+  "id": "gh:azure/industrial-iot",
+  "kind": "repo",
+  "url": "https://github.com/Azure/Industrial-IoT",
+  "title": "Industrial-IoT",
+  "why": "Publishes OPC UA nodes to IoTHub from a standalone or edge deployment, with end-to-end tests for each publisher mode.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "industrial/scada"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "industrial/scada"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Azure/Industrial-IoT",
+    "sha": "91502aee148774f8e7e701180b928c8e322762f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Azure/Industrial-IoT@91502aee148774f8e7e701180b928c8e322762f3/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 578,
+    "forks": 223,
+    "watchers": 53,
+    "size_mb": 81,
+    "created_at": "2019-03-04T16:00:01Z",
+    "last_commit_at": "2026-12-25T06:18:57Z",
+    "releases": 47,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "2.9.19",
+      "at": "2026-11-05T12:15:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "91502aee148774f8e7e701180b928c8e322762f3",
+    "v": 5
+  }
+}

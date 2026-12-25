@@ -6,19 +6,23 @@
   "kind": "repo",
   "url": "https://github.com/ropensci/npi",
   "title": "npi",
-  "why": "An R package's pkgdown site, showing how its docs get search and tooltips, for anyone building a similar reference site.",
+  "why": "Looks up American healthcare providers in the NPI registry from R, giving an identifier for joining datasets across organizations.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "medicine/health-data"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "medicine/health-data"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "AGENTS.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],
@@ -53,7 +57,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 1,
+    "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
   },

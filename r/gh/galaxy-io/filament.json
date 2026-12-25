@@ -1,0 +1,75 @@
+{
+  "id": "gh:galaxy-io/filament",
+  "kind": "repo",
+  "url": "https://github.com/galaxy-io/filament",
+  "title": "filament",
+  "why": "Moves data from sources to sinks through a Go control plane and worker, with a CLI for managing connections and pipelines.",
+  "keys": {
+    "races": [
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/galaxy-io/filament",
+    "sha": "c1b7e284c355300dc0b4a86ecbc07e0448d70d43",
+    "file_url": "https://cdn.jsdelivr.net/gh/galaxy-io/filament@c1b7e284c355300dc0b4a86ecbc07e0448d70d43/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 385,
+    "forks": 69,
+    "watchers": 2,
+    "size_mb": 31,
+    "created_at": "2026-06-30T18:01:23Z",
+    "last_commit_at": "2026-12-23T21:16:28Z",
+    "releases": 321,
+    "tags": 322,
+    "archived": false,
+    "release": {
+      "tag": "v0.71.0",
+      "at": "2026-12-23T21:20:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c1b7e284c355300dc0b4a86ecbc07e0448d70d43",
+    "v": 5
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:raphamorim/gameboy",
+  "kind": "repo",
+  "url": "https://github.com/raphamorim/gameboy",
+  "title": "gameboy",
+  "why": "Emulates the handheld console in Rust with desktop, terminal and web front ends, and saves and restores state mid-run.",
+  "keys": {
+    "races": [
+      "games/emulators",
+      "systems/machine-emulators",
+      "games/playable"
+    ],
+    "lanes": [
+      "games/emulators",
+      "systems/machine-emulators",
+      "games/playable"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/raphamorim/gameboy",
+    "sha": "7b5f5982faae78f1a4f6b413d8125eb6d5276274",
+    "file_url": "https://cdn.jsdelivr.net/gh/raphamorim/gameboy@7b5f5982faae78f1a4f6b413d8125eb6d5276274/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MPL-2.0",
+    "stars": 895,
+    "forks": 31,
+    "watchers": 3,
+    "size_mb": 13,
+    "created_at": "2022-07-18T07:58:43Z",
+    "last_commit_at": "2026-10-23T13:46:41Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7b5f5982faae78f1a4f6b413d8125eb6d5276274",
+    "v": 5
+  },
+  "pinned_at": "2026-10-23T13:46:41Z"
+}

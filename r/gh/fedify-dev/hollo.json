@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e4afe09fe00d9671981180154a340b5d586ccc20"
+  },
+  "id": "gh:fedify-dev/hollo",
+  "kind": "repo",
+  "url": "https://github.com/fedify-dev/hollo",
+  "title": "hollo",
+  "why": "Runs a single-user fediverse server with posts, follows, notifications, passkeys and media proxying, built on a TypeScript stack.",
+  "keys": {
+    "races": [
+      "social/fediverse",
+      "infra/web-servers"
+    ],
+    "lanes": [
+      "social/fediverse",
+      "infra/web-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/fedify-dev/hollo",
+    "sha": "e4afe09fe00d9671981180154a340b5d586ccc20",
+    "file_url": "https://cdn.jsdelivr.net/gh/fedify-dev/hollo@e4afe09fe00d9671981180154a340b5d586ccc20/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 500,
+    "forks": 57,
+    "watchers": 6,
+    "size_mb": 11,
+    "created_at": "2024-05-28T02:20:02Z",
+    "last_commit_at": "2026-12-25T05:10:04Z",
+    "releases": 133,
+    "tags": 134,
+    "archived": false,
+    "release": {
+      "tag": "0.9.27",
+      "at": "2026-12-22T08:43:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e4afe09fe00d9671981180154a340b5d586ccc20",
+    "v": 5
+  }
+}

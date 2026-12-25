@@ -6,20 +6,17 @@
   "kind": "repo",
   "url": "https://github.com/ihrpr/mcp-server-jupyter",
   "title": "mcp-server-jupyter",
-  "why": "Runs shell commands for an AI assistant in tmux panes, scoring each command's risk and asking for confirmation before it executes.",
+  "why": "Reads, adds and edits cells in a running Jupyter notebook and executes single cells, so the output returns to the assistant.",
   "keys": {
     "races": [
-      "agents/clients",
-      "agents/tools",
-      "agents/skills"
+      "dev-tools/editors",
+      "agents/tools"
     ],
     "lanes": [
-      "agents/clients",
-      "agents/tools",
-      "agents/skills"
+      "dev-tools/editors",
+      "agents/tools"
     ],
     "capabilities": [
-      "agents/clients/terminal-clients",
       "agents/tools/mcp-servers"
     ]
   },

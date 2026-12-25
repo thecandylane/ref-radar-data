@@ -1,0 +1,63 @@
+{
+  "id": "gh:spiderlabs/owasp-distributed-web-honeypots",
+  "kind": "repo",
+  "url": "https://github.com/SpiderLabs/owasp-distributed-web-honeypots",
+  "title": "owasp-distributed-web-honeypots",
+  "why": "Holds audit logs and code captured by distributed web honeypots during real attacks, so the files are hostile and need caution.",
+  "keys": {
+    "races": [
+      "netsec/honeypot",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "netsec/honeypot",
+      "cyber/threat-intel"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SpiderLabs/owasp-distributed-web-honeypots",
+    "sha": "ac288c552ee39d7066853c427c26586ebf59716a",
+    "file_url": "https://cdn.jsdelivr.net/gh/SpiderLabs/owasp-distributed-web-honeypots@ac288c552ee39d7066853c427c26586ebf59716a/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 37,
+    "forks": 23,
+    "watchers": 13,
+    "size_mb": 0,
+    "created_at": "2015-03-31T18:58:23Z",
+    "last_commit_at": "2015-04-16T19:46:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ac288c552ee39d7066853c427c26586ebf59716a",
+    "v": 4
+  },
+  "pinned_at": "2015-04-16T19:46:25Z"
+}

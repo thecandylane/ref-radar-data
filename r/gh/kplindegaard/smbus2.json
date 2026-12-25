@@ -1,0 +1,66 @@
+{
+  "id": "gh:kplindegaard/smbus2",
+  "kind": "repo",
+  "url": "https://github.com/kplindegaard/smbus2",
+  "title": "smbus2",
+  "why": "Wraps the SMBus ioctl interface in a Python class so a program can read and write I2C registers on a board.",
+  "keys": {
+    "races": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "lanes": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kplindegaard/smbus2",
+    "sha": "e7e3e7064e7b1d6cca8fe313139d21b41bb6b0cb",
+    "file_url": "https://cdn.jsdelivr.net/gh/kplindegaard/smbus2@e7e3e7064e7b1d6cca8fe313139d21b41bb6b0cb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 273,
+    "forks": 70,
+    "watchers": 12,
+    "size_mb": 0,
+    "created_at": "2016-04-03T23:49:03Z",
+    "last_commit_at": "2026-11-25T15:50:09Z",
+    "releases": 12,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "0.6.1",
+      "at": "2026-04-09T20:37:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e7e3e7064e7b1d6cca8fe313139d21b41bb6b0cb",
+    "v": 5
+  },
+  "pinned_at": "2026-11-25T15:50:09Z"
+}

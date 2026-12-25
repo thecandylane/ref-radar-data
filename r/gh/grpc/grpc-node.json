@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ca7f83f719ba1e69ee9b832b84d5375de15eeca6"
+  },
+  "id": "gh:grpc/grpc-node",
+  "kind": "repo",
+  "url": "https://github.com/grpc/grpc-node",
+  "title": "grpc-node",
+  "why": "Node gRPC client and server with xDS load balancing, health checks and a loader that reads proto files at runtime.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "web/rpc-frameworks"
+    ],
+    "lanes": [
+      "data/serialization",
+      "web/rpc-frameworks"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/grpc/grpc-node",
+    "sha": "ca7f83f719ba1e69ee9b832b84d5375de15eeca6",
+    "file_url": "https://cdn.jsdelivr.net/gh/grpc/grpc-node@ca7f83f719ba1e69ee9b832b84d5375de15eeca6/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 4841,
+    "forks": 738,
+    "watchers": 64,
+    "size_mb": 9,
+    "created_at": "2017-08-02T18:20:33Z",
+    "last_commit_at": "2026-12-01T20:33:29Z",
+    "releases": 313,
+    "tags": 315,
+    "archived": false,
+    "release": {
+      "tag": "@grpc/grpc-js@1.14.7",
+      "at": "2026-10-29T15:21:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ca7f83f719ba1e69ee9b832b84d5375de15eeca6",
+    "v": 5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f0a3fd46c7e042531ee221588033fa6c0258bd4f"
+  },
+  "id": "gh:lanl/pyseqm",
+  "kind": "repo",
+  "url": "https://github.com/lanl/PYSEQM",
+  "title": "PYSEQM",
+  "why": "Example script that pulls quantities out of finite difference output, for checking a Python quantum chemistry code by hand.",
+  "keys": {
+    "races": [
+      "engineering/chemistry"
+    ],
+    "lanes": [
+      "engineering/chemistry"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl/PYSEQM",
+    "sha": "f0a3fd46c7e042531ee221588033fa6c0258bd4f",
+    "file_url": "https://raw.githubusercontent.com/lanl/PYSEQM/f0a3fd46c7e042531ee221588033fa6c0258bd4f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 90,
+    "forks": 24,
+    "watchers": 1,
+    "size_mb": 831,
+    "created_at": "2020-06-16T00:32:15Z",
+    "last_commit_at": "2026-12-23T01:31:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f0a3fd46c7e042531ee221588033fa6c0258bd4f",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2303.00689",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

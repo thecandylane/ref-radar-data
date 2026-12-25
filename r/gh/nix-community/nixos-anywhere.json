@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d4613c2d04de3d3e0208f8dc1fcbdd0b655b3d4a"
+  },
+  "id": "gh:nix-community/nixos-anywhere",
+  "kind": "repo",
+  "url": "https://github.com/nix-community/nixos-anywhere",
+  "title": "nixos-anywhere",
+  "why": "Installs a NixOS system onto a remote machine that is already running a live environment, driven from one command.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nix-community/nixos-anywhere",
+    "sha": "d4613c2d04de3d3e0208f8dc1fcbdd0b655b3d4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/nix-community/nixos-anywhere@d4613c2d04de3d3e0208f8dc1fcbdd0b655b3d4a/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 3696,
+    "forks": 220,
+    "watchers": 18,
+    "size_mb": 3,
+    "created_at": "2022-11-09T12:36:38Z",
+    "last_commit_at": "2026-12-23T07:16:20Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "1.14.0",
+      "at": "2026-12-05T11:08:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d4613c2d04de3d3e0208f8dc1fcbdd0b655b3d4a",
+    "v": 5
+  }
+}

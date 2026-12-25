@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9107ff402a715a38eb82fc04e62a8802614b0b37"
+  },
+  "id": "gh:jupyterlab/jupyterlab-desktop",
+  "kind": "repo",
+  "url": "https://github.com/jupyterlab/jupyterlab-desktop",
+  "title": "jupyterlab-desktop",
+  "why": "Packages a Jupyter server, Python environments and file pickers into a self-contained Electron app with offline and remote server sessions.",
+  "keys": {
+    "races": [
+      "dev-tools/notebooks",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "dev-tools/notebooks",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyterlab/jupyterlab-desktop",
+    "sha": "9107ff402a715a38eb82fc04e62a8802614b0b37",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyterlab/jupyterlab-desktop@9107ff402a715a38eb82fc04e62a8802614b0b37/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-3-Clause",
+    "stars": 4358,
+    "forks": 484,
+    "watchers": 53,
+    "size_mb": 22,
+    "created_at": "2017-05-04T20:39:45Z",
+    "last_commit_at": "2026-11-11T08:56:05Z",
+    "releases": 48,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v4.6.3-1",
+      "at": "2026-08-26T08:49:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9107ff402a715a38eb82fc04e62a8802614b0b37",
+    "v": 5
+  },
+  "pinned_at": "2026-11-11T08:56:05Z"
+}

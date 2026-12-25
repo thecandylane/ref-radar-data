@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1b4559c083b77c14e4540d18ea4b684b3f97a6a1"
+  },
+  "id": "gh:lokathor/wide",
+  "kind": "repo",
+  "url": "https://github.com/Lokathor/wide",
+  "title": "wide",
+  "why": "Wraps the platform's SIMD registers in portable lane types so numeric code runs the same width on any target.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "languages/standard-libraries",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lokathor/wide",
+    "sha": "1b4559c083b77c14e4540d18ea4b684b3f97a6a1",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lokathor/wide@1b4559c083b77c14e4540d18ea4b684b3f97a6a1/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 573,
+    "forks": 65,
+    "watchers": 5,
+    "size_mb": 3,
+    "created_at": "2019-09-21T23:19:39Z",
+    "last_commit_at": "2026-12-25T06:01:35Z",
+    "releases": 0,
+    "tags": 84,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1b4559c083b77c14e4540d18ea4b684b3f97a6a1",
+    "v": 5
+  }
+}

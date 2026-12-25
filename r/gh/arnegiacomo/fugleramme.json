@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3c1e76cf2adac6158ee053b6b6244190086f74eb"
+  },
+  "id": "gh:arnegiacomo/fugleramme",
+  "kind": "repo",
+  "url": "https://github.com/arnegiacomo/fugleramme",
+  "title": "fugleramme",
+  "why": "Claude Code skill whose pi.sh script runs target, deploy, verify and release steps for a Pi host.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "agents/skills"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arnegiacomo/fugleramme",
+    "sha": "3c1e76cf2adac6158ee053b6b6244190086f74eb",
+    "file_url": "https://raw.githubusercontent.com/arnegiacomo/fugleramme/3c1e76cf2adac6158ee053b6b6244190086f74eb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4232,
+    "forks": 199,
+    "watchers": 10,
+    "size_mb": 1858,
+    "created_at": "2026-07-08T19:01:49Z",
+    "last_commit_at": "2026-12-25T00:03:27Z",
+    "releases": 72,
+    "tags": 72,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2026-12-20T17:09:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3c1e76cf2adac6158ee053b6b6244190086f74eb",
+    "v": 5
+  }
+}

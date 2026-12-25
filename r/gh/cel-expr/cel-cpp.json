@@ -1,0 +1,69 @@
+{
+  "id": "gh:cel-expr/cel-cpp",
+  "kind": "repo",
+  "url": "https://github.com/cel-expr/cel-cpp",
+  "title": "cel-cpp",
+  "why": "Type-checks and evaluates CEL expressions in C++ with checker libraries, attribute matchers and an arena allocator.",
+  "keys": {
+    "races": [
+      "languages/type-systems",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/type-systems",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cel-expr/cel-cpp",
+    "sha": "3337522359bc1e4b834395bb22b1f0dc03b3f8b1",
+    "file_url": "https://cdn.jsdelivr.net/gh/cel-expr/cel-cpp@3337522359bc1e4b834395bb22b1f0dc03b3f8b1/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 244,
+    "forks": 78,
+    "watchers": 11,
+    "size_mb": 16,
+    "created_at": "2018-02-15T22:25:24Z",
+    "last_commit_at": "2026-12-23T07:15:08Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v0.18.0",
+      "at": "2026-12-23T00:12:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3337522359bc1e4b834395bb22b1f0dc03b3f8b1",
+    "v": 5
+  }
+}

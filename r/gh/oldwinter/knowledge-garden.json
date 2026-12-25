@@ -1,0 +1,73 @@
+{
+  "id": "gh:oldwinter/knowledge-garden",
+  "kind": "repo",
+  "url": "https://github.com/oldwinter/knowledge-garden",
+  "title": "knowledge-garden",
+  "why": "Obsidian vault with bundled plugins for canvas, periodic notes and links, set up for an agent to work through AGENTS.md.",
+  "keys": {
+    "races": [
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/knowledge-brains"
+    ]
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oldwinter/knowledge-garden",
+    "sha": "f37f4db8d1a7f59ca46923132f0a4eb63fa6d701",
+    "file_url": "https://cdn.jsdelivr.net/gh/oldwinter/knowledge-garden@f37f4db8d1a7f59ca46923132f0a4eb63fa6d701/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2475,
+    "forks": 137,
+    "watchers": 15,
+    "size_mb": 370,
+    "created_at": "2022-05-10T13:16:14Z",
+    "last_commit_at": "2026-11-08T16:45:55Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.0",
+      "at": "2025-07-11T09:03:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f37f4db8d1a7f59ca46923132f0a4eb63fa6d701",
+    "v": 5
+  },
+  "pinned_at": "2026-11-08T16:45:55Z",
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-12-23T23:37:42.043Z"
+  }
+}

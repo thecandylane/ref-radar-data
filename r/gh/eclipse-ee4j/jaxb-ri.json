@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:253fdf4b5fce1ec072734dfd78ec99c72bb0b046"
+  },
+  "id": "gh:eclipse-ee4j/jaxb-ri",
+  "kind": "repo",
+  "url": "https://github.com/eclipse-ee4j/jaxb-ri",
+  "title": "jaxb-ri",
+  "why": "Builds Java source files from a code model, with annotations, enums and modules, plus a sample that serializes XML with CDATA sections.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "data/serialization",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eclipse-ee4j/jaxb-ri",
+    "sha": "253fdf4b5fce1ec072734dfd78ec99c72bb0b046",
+    "file_url": "https://cdn.jsdelivr.net/gh/eclipse-ee4j/jaxb-ri@253fdf4b5fce1ec072734dfd78ec99c72bb0b046/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "BSD-3-Clause",
+    "stars": 228,
+    "forks": 140,
+    "watchers": 23,
+    "size_mb": 10,
+    "created_at": "2018-09-11T18:32:38Z",
+    "last_commit_at": "2026-12-23T08:58:30Z",
+    "releases": 30,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "4.0.10-RI",
+      "at": "2026-12-10T22:30:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "253fdf4b5fce1ec072734dfd78ec99c72bb0b046",
+    "v": 5
+  }
+}

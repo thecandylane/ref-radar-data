@@ -3,15 +3,19 @@
   "kind": "repo",
   "url": "https://github.com/renanlido/tia-openness",
   "title": "tia-openness",
-  "why": "Checks a registry manifest against the release version before an app ships, as a gate in its GitHub workflow.",
+  "why": "Drives Siemens TIA Portal V21 over HTTP and JSON, so scripts or AI tools can create devices, compile and download online.",
   "keys": {
     "races": [
-      "desktop/packaging"
+      "industrial/protocols",
+      "agents/tools"
     ],
     "lanes": [
-      "desktop/packaging"
+      "industrial/protocols",
+      "agents/tools"
     ],
-    "capabilities": []
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
   },
   "read": [
     {

@@ -6,18 +6,19 @@
   "kind": "repo",
   "url": "https://github.com/hdresearch/mcp-python",
   "title": "mcp-python",
-  "why": "Writes MATLAB scripts and functions to a folder, runs them through the MATLAB Engine, and returns output text, figures and workspace variables.",
+  "why": "Gives an agent a persistent Python session through execute_python, list_variables and install_package tools, so variables carry over between calls.",
   "keys": {
     "races": [
-      "sci/numerics",
-      "agents/tools"
+      "agents/tools",
+      "agents/sandboxes"
     ],
     "lanes": [
-      "sci/numerics",
-      "agents/tools"
+      "agents/tools",
+      "agents/sandboxes"
     ],
     "capabilities": [
-      "agents/tools/mcp-servers"
+      "agents/tools/mcp-servers",
+      "agents/sandboxes/code-sandboxes"
     ]
   },
   "read": [

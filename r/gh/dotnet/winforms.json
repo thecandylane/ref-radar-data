@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:536b467cbe223021e3e872c43648cc6c35bef0c5"
+  },
+  "id": "gh:dotnet/winforms",
+  "kind": "repo",
+  "url": "https://github.com/dotnet/winforms",
+  "title": "winforms",
+  "why": "Source for Windows Forms on .NET, with project templates for new apps and polyfill helpers behind the framework.",
+  "keys": {
+    "races": [
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotnet/winforms",
+    "sha": "536b467cbe223021e3e872c43648cc6c35bef0c5",
+    "file_url": "https://cdn.jsdelivr.net/gh/dotnet/winforms@536b467cbe223021e3e872c43648cc6c35bef0c5/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 4893,
+    "forks": 1138,
+    "watchers": 301,
+    "size_mb": 275,
+    "created_at": "2018-10-19T01:54:02Z",
+    "last_commit_at": "2026-12-23T15:29:38Z",
+    "releases": 175,
+    "tags": 273,
+    "archived": false,
+    "release": {
+      "tag": "v10.0.8",
+      "at": "2026-05-12T18:41:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "536b467cbe223021e3e872c43648cc6c35bef0c5",
+    "v": 5
+  }
+}

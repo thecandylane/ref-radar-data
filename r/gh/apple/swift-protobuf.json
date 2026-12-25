@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:768a60ff728196cd258f6c5edeb346d2c85f6c79"
+  },
+  "id": "gh:apple/swift-protobuf",
+  "kind": "repo",
+  "url": "https://github.com/apple/swift-protobuf",
+  "title": "swift-protobuf",
+  "why": "Swift runtime and protoc plugin for protobuf messages, with binary decoder and encoder plus JSON and text forms and conformance tests.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apple/swift-protobuf",
+    "sha": "768a60ff728196cd258f6c5edeb346d2c85f6c79",
+    "file_url": "https://cdn.jsdelivr.net/gh/apple/swift-protobuf@768a60ff728196cd258f6c5edeb346d2c85f6c79/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "Apache-2.0",
+    "stars": 4985,
+    "forks": 551,
+    "watchers": 96,
+    "size_mb": 69,
+    "created_at": "2016-09-02T00:51:55Z",
+    "last_commit_at": "2026-12-23T21:23:22Z",
+    "releases": 77,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "1.44.0",
+      "at": "2026-12-16T22:05:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "768a60ff728196cd258f6c5edeb346d2c85f6c79",
+    "v": 5
+  }
+}

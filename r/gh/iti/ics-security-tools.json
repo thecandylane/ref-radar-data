@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bcb93ee1cdf395a457cc08f639cf29aab5975f01"
+  },
+  "id": "gh:iti/ics-security-tools",
+  "kind": "repo",
+  "url": "https://github.com/ITI/ICS-Security-Tools",
+  "title": "ICS-Security-Tools",
+  "why": "GrassMarlin plugins that import offline PCAP and CSV captures from industrial networks and export SVG diagrams.",
+  "keys": {
+    "races": [
+      "industrial/scada",
+      "netsec/capture"
+    ],
+    "lanes": [
+      "industrial/scada",
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ITI/ICS-Security-Tools",
+    "sha": "bcb93ee1cdf395a457cc08f639cf29aab5975f01",
+    "file_url": "https://raw.githubusercontent.com/ITI/ICS-Security-Tools/bcb93ee1cdf395a457cc08f639cf29aab5975f01/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "CC-BY-4.0",
+    "stars": 2100,
+    "forks": 510,
+    "watchers": 164,
+    "size_mb": 66,
+    "created_at": "2015-09-28T18:35:35Z",
+    "last_commit_at": "2026-11-01T19:23:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bcb93ee1cdf395a457cc08f639cf29aab5975f01",
+    "v": 5
+  },
+  "pinned_at": "2026-11-01T19:23:55Z"
+}

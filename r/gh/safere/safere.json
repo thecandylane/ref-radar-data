@@ -1,0 +1,63 @@
+{
+  "id": "gh:safere/safere",
+  "kind": "repo",
+  "url": "https://github.com/safere/safere",
+  "title": "safere",
+  "why": "Java regex engine checked against RE2 behaviour, with scripts that time it beside PCRE2 and the dotnet and Go ports.",
+  "keys": {
+    "races": [
+      "languages/regex-engines"
+    ],
+    "lanes": [
+      "languages/regex-engines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/safere/safere",
+    "sha": "b5fdcb15bc98d55627d5bbfc69e30ff365d381e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/safere/safere@b5fdcb15bc98d55627d5bbfc69e30ff365d381e0/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 28,
+    "forks": 8,
+    "watchers": 2,
+    "size_mb": 25,
+    "created_at": "2026-03-18T03:15:16Z",
+    "last_commit_at": "2026-12-24T22:50:55Z",
+    "releases": 6,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.0",
+      "at": "2026-12-12T00:51:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b5fdcb15bc98d55627d5bbfc69e30ff365d381e0",
+    "v": 4
+  }
+}

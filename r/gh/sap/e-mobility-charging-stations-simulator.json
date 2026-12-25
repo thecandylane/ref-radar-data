@@ -1,0 +1,67 @@
+{
+  "id": "gh:sap/e-mobility-charging-stations-simulator",
+  "kind": "repo",
+  "url": "https://github.com/SAP/e-mobility-charging-stations-simulator",
+  "title": "e-mobility-charging-stations-simulator",
+  "why": "Simulates many charging stations at once over OCPP, with transaction queues, meter values and ID tags, so a backend can be tested without hardware.",
+  "keys": {
+    "races": [
+      "energy/ev-charging"
+    ],
+    "lanes": [
+      "energy/ev-charging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SAP/e-mobility-charging-stations-simulator",
+    "sha": "f8e4f62ccfb4db26bf50618f80cda75c9a83e5b7",
+    "file_url": "https://cdn.jsdelivr.net/gh/SAP/e-mobility-charging-stations-simulator@f8e4f62ccfb4db26bf50618f80cda75c9a83e5b7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 235,
+    "forks": 102,
+    "watchers": 9,
+    "size_mb": 95,
+    "created_at": "2022-05-18T15:42:44Z",
+    "last_commit_at": "2026-12-20T22:15:48Z",
+    "releases": 260,
+    "tags": 431,
+    "archived": false,
+    "release": {
+      "tag": "ocpp-server@v5.2.0",
+      "at": "2026-12-13T16:48:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f8e4f62ccfb4db26bf50618f80cda75c9a83e5b7",
+    "v": 5
+  }
+}

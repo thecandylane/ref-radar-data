@@ -1,0 +1,67 @@
+{
+  "id": "gh:tarantool/tarantool",
+  "kind": "repo",
+  "url": "https://github.com/tarantool/tarantool",
+  "title": "tarantool",
+  "why": "Database server that keeps checkpoints and WAL streams for recovery, with replicas applying streamed rows and C allocators underneath.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tarantool/tarantool",
+    "sha": "df3a728352a0ed2655e48470f073642c34e270e7",
+    "file_url": "https://cdn.jsdelivr.net/gh/tarantool/tarantool@df3a728352a0ed2655e48470f073642c34e270e7/{path}"
+  },
+  "facts": {
+    "lang": "Lua",
+    "license": "NOASSERTION",
+    "stars": 3692,
+    "forks": 451,
+    "watchers": 139,
+    "size_mb": 140,
+    "created_at": "2010-09-15T07:59:26Z",
+    "last_commit_at": "2026-12-25T07:57:25Z",
+    "releases": 122,
+    "tags": 215,
+    "archived": false,
+    "release": {
+      "tag": "3.10.0",
+      "at": "2026-12-24T13:21:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "df3a728352a0ed2655e48470f073642c34e270e7",
+    "v": 5
+  }
+}

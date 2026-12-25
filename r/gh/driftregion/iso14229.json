@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d018adc7015a88d7a4f164418fcb7e7927e5aa77"
+  },
+  "id": "gh:driftregion/iso14229",
+  "kind": "repo",
+  "url": "https://github.com/driftregion/iso14229",
+  "title": "iso14229",
+  "why": "Speaks UDS diagnostics on CAN and other transports, with client, server and a mock link for testing firmware offline.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/driftregion/iso14229",
+    "sha": "d018adc7015a88d7a4f164418fcb7e7927e5aa77",
+    "file_url": "https://cdn.jsdelivr.net/gh/driftregion/iso14229@d018adc7015a88d7a4f164418fcb7e7927e5aa77/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 390,
+    "forks": 135,
+    "watchers": 16,
+    "size_mb": 8,
+    "created_at": "2021-12-18T05:44:01Z",
+    "last_commit_at": "2026-09-29T18:51:05Z",
+    "releases": 10,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "0.11.0",
+      "at": "2026-09-28T09:26:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d018adc7015a88d7a4f164418fcb7e7927e5aa77",
+    "v": 5
+  },
+  "pinned_at": "2026-09-29T18:51:05Z"
+}

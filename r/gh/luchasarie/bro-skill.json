@@ -3,7 +3,7 @@
   "kind": "repo",
   "url": "https://github.com/luchasarie/bro-skill",
   "title": "bro-skill",
-  "why": "Shell installer that adds this skill to an agent setup and writes its command file, run from the terminal.",
+  "why": "Re-explains your coding agent's last dense answer, or any pasted text, in plain language when you type /bro, from one markdown file.",
   "keys": {
     "races": [
       "agents/skills"
@@ -11,7 +11,9 @@
     "lanes": [
       "agents/skills"
     ],
-    "capabilities": []
+    "capabilities": [
+      "agents/skills/writing-skills"
+    ]
   },
   "read": [
     {
@@ -28,8 +30,8 @@
   "facts": {
     "lang": "Shell",
     "license": "MIT",
-    "stars": 510,
-    "forks": 19,
+    "stars": 511,
+    "forks": 20,
     "watchers": 0,
     "size_mb": 2,
     "created_at": "2026-07-25T21:26:27Z",
@@ -55,7 +57,7 @@
   "drafted": true,
   "pack": {
     "sha": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-10-12T21:37:50Z"
 }

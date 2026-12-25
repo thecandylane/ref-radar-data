@@ -1,0 +1,79 @@
+{
+  "id": "gh:nvidia-ai-blueprints/multi-agent-intelligent-warehouse",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse",
+  "title": "Multi-Agent-Intelligent-Warehouse",
+  "why": "Shows warehouse agents reach a decision through a lifecycle with authority checks, reconciliation and fault injection.",
+  "keys": {
+    "races": [
+      "logistics/warehouse",
+      "agents/orchestration",
+      "industrial/protocols"
+    ],
+    "lanes": [
+      "logistics/warehouse",
+      "agents/orchestration",
+      "industrial/protocols"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse",
+    "sha": "a6404ed9d6a408bbbb477a38e9e06bc1a4f40e7e",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse@a6404ed9d6a408bbbb477a38e9e06bc1a4f40e7e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 147,
+    "forks": 61,
+    "watchers": 3,
+    "size_mb": 18,
+    "created_at": "2025-11-03T18:40:01Z",
+    "last_commit_at": "2026-12-20T00:11:21Z",
+    "releases": 5,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.0",
+      "at": "2026-11-16T00:37:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a6404ed9d6a408bbbb477a38e9e06bc1a4f40e7e",
+    "v": 4
+  }
+}

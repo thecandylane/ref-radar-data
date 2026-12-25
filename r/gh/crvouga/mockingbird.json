@@ -1,0 +1,69 @@
+{
+  "id": "gh:crvouga/mockingbird",
+  "kind": "repo",
+  "url": "https://github.com/crvouga-organization/emulates",
+  "title": "crvouga/mockingbird",
+  "why": "Spins up a service stack in the browser or Bun with injected faults and a journal, so a test can fork a timeline and check it.",
+  "keys": {
+    "races": [
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "dev-tools/testing/integration-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/crvouga-organization/emulates",
+    "sha": "2306cb9cc349762c673e59e06d0e9689cc075691",
+    "file_url": "https://cdn.jsdelivr.net/gh/crvouga-organization/emulates@2306cb9cc349762c673e59e06d0e9689cc075691/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 6,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 130,
+    "created_at": "2026-09-04T05:39:03Z",
+    "last_commit_at": "2026-12-23T06:49:33Z",
+    "releases": 6696,
+    "tags": 6696,
+    "archived": false,
+    "release": {
+      "tag": "emulates@1.9.1",
+      "at": "2026-12-23T06:57:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2306cb9cc349762c673e59e06d0e9689cc075691",
+    "v": 4
+  }
+}

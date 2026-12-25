@@ -1,0 +1,69 @@
+{
+  "id": "gh:otterbrowser/otter-browser",
+  "kind": "repo",
+  "url": "https://github.com/OtterBrowser/otter-browser",
+  "title": "otter-browser",
+  "why": "Browser with mouse gestures, adblock content filter profiles and an RSS feed reader built in.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "privacy/anti-tracking"
+    ],
+    "lanes": [
+      "web/browsers",
+      "privacy/anti-tracking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OtterBrowser/otter-browser",
+    "sha": "083baa7ebdb9878115a4394b9221d127ac6aa32f",
+    "file_url": "https://cdn.jsdelivr.net/gh/OtterBrowser/otter-browser@083baa7ebdb9878115a4394b9221d127ac6aa32f/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 1997,
+    "forks": 292,
+    "watchers": 118,
+    "size_mb": 69,
+    "created_at": "2013-06-04T19:50:01Z",
+    "last_commit_at": "2026-12-24T22:12:06Z",
+    "releases": 34,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.03",
+      "at": "2022-02-22T14:36:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "083baa7ebdb9878115a4394b9221d127ac6aa32f",
+    "v": 5
+  }
+}

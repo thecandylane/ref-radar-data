@@ -6,19 +6,23 @@
   "kind": "repo",
   "url": "https://github.com/CornellLabofOrnithology/auk",
   "title": "auk",
-  "why": "Switches the docs site between light and dark themes and runs Fuse-based search over its pages.",
+  "why": "Filters the huge eBird Basic Dataset text file with AWK from R, so only the bird sightings you need are loaded.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "biology/biodiversity"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "biology/biodiversity"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "CLAUDE.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],
@@ -61,7 +65,7 @@
   "drafted": true,
   "pack": {
     "sha": "484fabdc24b0c6cf38f75f30aa0c73852922c643",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-11-19T03:59:23Z"
 }

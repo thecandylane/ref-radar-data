@@ -1,0 +1,73 @@
+{
+  "id": "gh:edge0-ai/edge0",
+  "kind": "repo",
+  "url": "https://github.com/Edge0-AI/Edge0",
+  "title": "Edge0",
+  "why": "Runs models locally in C++ with a desktop chat client that downloads model files, tracks memory and thermal status, and pauses downloads.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Edge0-AI/Edge0",
+    "sha": "64d30fd497b8d28602b4ec1870fcaee7d42c9375",
+    "file_url": "https://cdn.jsdelivr.net/gh/Edge0-AI/Edge0@64d30fd497b8d28602b4ec1870fcaee7d42c9375/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 9726,
+    "forks": 1241,
+    "watchers": 484,
+    "size_mb": 55,
+    "created_at": "2026-09-08T13:41:47Z",
+    "last_commit_at": "2026-12-24T10:48:57Z",
+    "releases": 6,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-11-28T16:02:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "64d30fd497b8d28602b4ec1870fcaee7d42c9375",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2609.18063",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

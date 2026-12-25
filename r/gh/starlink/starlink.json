@@ -1,0 +1,63 @@
+{
+  "id": "gh:starlink/starlink",
+  "kind": "repo",
+  "url": "https://github.com/Starlink/starlink",
+  "title": "starlink",
+  "why": "A Fortran and C astronomy toolkit built from many separate applications, for reducing CCD images and handling NDF data files.",
+  "keys": {
+    "races": [
+      "space/astronomy"
+    ],
+    "lanes": [
+      "space/astronomy"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Starlink/starlink",
+    "sha": "33bd679300349c8fe8c200708f8479ee4d95654f",
+    "file_url": "https://raw.githubusercontent.com/Starlink/starlink/33bd679300349c8fe8c200708f8479ee4d95654f/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "none",
+    "stars": 216,
+    "forks": 73,
+    "watchers": 37,
+    "size_mb": 862,
+    "created_at": "2012-07-24T18:15:25Z",
+    "last_commit_at": "2026-12-19T22:27:52Z",
+    "releases": 4,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "2021A",
+      "at": "2022-03-01T15:09:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "33bd679300349c8fe8c200708f8479ee4d95654f",
+    "v": 5
+  }
+}

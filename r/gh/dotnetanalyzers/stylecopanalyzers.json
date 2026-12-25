@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:059044f51cabd438aa4e80e76ab7bf3fd74d6a9f"
+  },
+  "id": "gh:dotnetanalyzers/stylecopanalyzers",
+  "kind": "repo",
+  "url": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers",
+  "title": "StyleCopAnalyzers",
+  "why": "Flags C# style rule breaks in source and applies fixes for file headers, inheritdoc tags and documentation comments in bulk.",
+  "keys": {
+    "races": [
+      "dev-tools/linting",
+      "dev-tools/docs"
+    ],
+    "lanes": [
+      "dev-tools/linting",
+      "dev-tools/docs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers",
+    "sha": "059044f51cabd438aa4e80e76ab7bf3fd74d6a9f",
+    "file_url": "https://cdn.jsdelivr.net/gh/DotNetAnalyzers/StyleCopAnalyzers@059044f51cabd438aa4e80e76ab7bf3fd74d6a9f/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 2877,
+    "forks": 508,
+    "watchers": 84,
+    "size_mb": 23,
+    "created_at": "2014-11-17T17:29:54Z",
+    "last_commit_at": "2026-12-24T14:55:42Z",
+    "releases": 79,
+    "tags": 80,
+    "archived": false,
+    "release": {
+      "tag": "1.3.180",
+      "at": "2026-11-10T22:35:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "059044f51cabd438aa4e80e76ab7bf3fd74d6a9f",
+    "v": 5
+  }
+}

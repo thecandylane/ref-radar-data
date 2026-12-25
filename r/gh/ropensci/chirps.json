@@ -6,21 +6,25 @@
   "kind": "repo",
   "url": "https://github.com/ropensci/chirps",
   "title": "ropensci/chirps",
-  "why": "Adds search term highlighting and hover tooltips to the pkgdown reference pages of an R package site.",
+  "why": "Reads CHIRPS rainfall and CHIRTS temperature data directly from the Climate Hazards Center as rasters or time series for points and polygons.",
   "keys": {
     "races": [
-      "dev-tools/docs",
-      "web/static-sites"
+      "environment/climate",
+      "environment/earth-data"
     ],
     "lanes": [
-      "dev-tools/docs",
-      "web/static-sites"
+      "environment/climate",
+      "environment/earth-data"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "AGENTS.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],

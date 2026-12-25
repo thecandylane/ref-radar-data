@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9812609576f8da6774c7d309bb2346d261ff211c"
+  },
+  "id": "gh:enquo/active_enquo",
+  "kind": "repo",
+  "url": "https://github.com/enquo/active_enquo",
+  "title": "active_enquo",
+  "why": "Wraps a database adapter so queries execute against encrypted columns and the values come back decrypted on read.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "data/databases",
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/enquo/active_enquo",
+    "sha": "9812609576f8da6774c7d309bb2346d261ff211c",
+    "file_url": "https://cdn.jsdelivr.net/gh/enquo/active_enquo@9812609576f8da6774c7d309bb2346d261ff211c/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 24,
+    "forks": 2,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2022-09-15T03:00:45Z",
+    "last_commit_at": "2023-04-18T02:10:01Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.1",
+      "at": "2023-04-18T02:11:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9812609576f8da6774c7d309bb2346d261ff211c",
+    "v": 4
+  },
+  "pinned_at": "2023-04-18T02:10:01Z"
+}

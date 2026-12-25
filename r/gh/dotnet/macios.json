@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1b3ec107a9a7893c0370ddaea70a9174b8c50311"
+  },
+  "id": "gh:dotnet/macios",
+  "kind": "repo",
+  "url": "https://github.com/dotnet/macios",
+  "title": "macios",
+  "why": "Linker and tuner passes for the iOS SDK build: resolves assemblies, optimizes macros, and classifies SDK profiles.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotnet/macios",
+    "sha": "1b3ec107a9a7893c0370ddaea70a9174b8c50311",
+    "file_url": "https://raw.githubusercontent.com/dotnet/macios/1b3ec107a9a7893c0370ddaea70a9174b8c50311/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "NOASSERTION",
+    "stars": 2918,
+    "forks": 583,
+    "watchers": 158,
+    "size_mb": 452,
+    "created_at": "2016-04-20T18:24:26Z",
+    "last_commit_at": "2026-12-18T17:09:16Z",
+    "releases": 147,
+    "tags": 500,
+    "archived": false,
+    "release": {
+      "tag": "dotnet-11.0.1xx-xcode27.3-11109",
+      "at": "2026-12-18T13:06:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1b3ec107a9a7893c0370ddaea70a9174b8c50311",
+    "v": 5
+  }
+}

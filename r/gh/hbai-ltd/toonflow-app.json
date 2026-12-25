@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:eecf51547af47eb504822186bd3f2dee369125ff"
+  },
+  "id": "gh:hbai-ltd/toonflow-app",
+  "kind": "repo",
+  "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+  "title": "Toonflow-app",
+  "why": "Pairs an ffmpeg worker with a desktop app shell and a server, plus a wallet billing layer for multi-tenant model calls.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/clients"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HBAI-Ltd/Toonflow-app",
+    "sha": "eecf51547af47eb504822186bd3f2dee369125ff",
+    "file_url": "https://cdn.jsdelivr.net/gh/HBAI-Ltd/Toonflow-app@eecf51547af47eb504822186bd3f2dee369125ff/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 25234,
+    "forks": 4615,
+    "watchers": 101,
+    "size_mb": 374,
+    "created_at": "2026-01-29T10:25:45Z",
+    "last_commit_at": "2026-12-19T18:49:20Z",
+    "releases": 34,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2026-12-18T19:03:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eecf51547af47eb504822186bd3f2dee369125ff",
+    "v": 5
+  }
+}

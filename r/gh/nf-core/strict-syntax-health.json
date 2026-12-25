@@ -1,0 +1,66 @@
+{
+  "id": "gh:nf-core/strict-syntax-health",
+  "kind": "repo",
+  "url": "https://github.com/nf-core/strict-syntax-health",
+  "title": "strict-syntax-health",
+  "why": "Tracks how many nf-core pipelines still fail Nextflow strict syntax lint, with error and warning counts for each pipeline.",
+  "keys": {
+    "races": [
+      "dev-tools/linting",
+      "biology/bioinformatics"
+    ],
+    "lanes": [
+      "dev-tools/linting",
+      "biology/bioinformatics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nf-core/strict-syntax-health",
+    "sha": "1d5628d44b2b6219e17b5331dc210aee37569093",
+    "file_url": "https://cdn.jsdelivr.net/gh/nf-core/strict-syntax-health@1d5628d44b2b6219e17b5331dc210aee37569093/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 8,
+    "forks": 4,
+    "watchers": 2,
+    "size_mb": 235,
+    "created_at": "2026-01-12T16:22:34Z",
+    "last_commit_at": "2026-12-14T00:17:16Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1d5628d44b2b6219e17b5331dc210aee37569093",
+    "v": 4
+  }
+}

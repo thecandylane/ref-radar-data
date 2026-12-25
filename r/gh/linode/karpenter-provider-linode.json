@@ -1,0 +1,71 @@
+{
+  "id": "gh:linode/karpenter-provider-linode",
+  "kind": "repo",
+  "url": "https://github.com/linode/karpenter-provider-linode",
+  "title": "karpenter-provider-linode",
+  "why": "Runs Linode compute as nodes behind the karpenter autoscaler, provisioning, draining and repairing instances from node class specs in the cluster.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/linode/karpenter-provider-linode",
+    "sha": "fd53250cebb4487630fd86506e9916523bc7502a",
+    "file_url": "https://cdn.jsdelivr.net/gh/linode/karpenter-provider-linode@fd53250cebb4487630fd86506e9916523bc7502a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 9,
+    "forks": 5,
+    "watchers": 2,
+    "size_mb": 2,
+    "created_at": "2025-12-16T14:47:45Z",
+    "last_commit_at": "2026-12-22T17:20:02Z",
+    "releases": 33,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.2",
+      "at": "2026-12-16T14:24:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "fd53250cebb4487630fd86506e9916523bc7502a",
+    "v": 4
+  }
+}

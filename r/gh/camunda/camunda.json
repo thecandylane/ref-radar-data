@@ -1,0 +1,69 @@
+{
+  "id": "gh:camunda/camunda",
+  "kind": "repo",
+  "url": "https://github.com/camunda/camunda",
+  "title": "camunda",
+  "why": "Scores flaky e2e test runs and keeps a failure board updated on pull requests, the release CI scripts behind this monorepo.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/camunda/camunda",
+    "sha": "83ac6fc55b399c7902f879420f53712aa7594f01",
+    "file_url": "https://raw.githubusercontent.com/camunda/camunda/83ac6fc55b399c7902f879420f53712aa7594f01/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "none",
+    "stars": 4390,
+    "forks": 876,
+    "watchers": 100,
+    "size_mb": 2177,
+    "created_at": "2016-03-20T03:38:04Z",
+    "last_commit_at": "2026-12-25T06:29:28Z",
+    "releases": 732,
+    "tags": 1120,
+    "archived": false,
+    "release": {
+      "tag": "8.10.15",
+      "at": "2026-12-23T13:17:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "83ac6fc55b399c7902f879420f53712aa7594f01",
+    "v": 5
+  }
+}

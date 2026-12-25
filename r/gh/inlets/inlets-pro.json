@@ -6,13 +6,13 @@
   "kind": "repo",
   "url": "https://github.com/inlets/inlets-pro",
   "title": "inlets-pro",
-  "why": "Copies release artifacts and container images between registries, with two shell scripts for a release pipeline.",
+  "why": "Exposes local HTTP and TCP services through a tunnel server you host yourself, as one binary that also runs on Kubernetes.",
   "keys": {
     "races": [
-      "infra/ci-cd"
+      "infra/networking"
     ],
     "lanes": [
-      "infra/ci-cd"
+      "infra/networking"
     ],
     "capabilities": []
   },
@@ -61,7 +61,7 @@
   "drafted": true,
   "pack": {
     "sha": "369549b9b3a6e5cd890be461825972aaf374efe6",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-09-04T08:59:19Z"
 }

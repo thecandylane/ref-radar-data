@@ -1,0 +1,79 @@
+{
+  "id": "gh:zleap-ai/sag-wiki",
+  "kind": "repo",
+  "url": "https://github.com/Zleap-AI/SAG-Wiki",
+  "title": "SAG-Wiki",
+  "why": "Answers questions over your own document library in a desktop app, with each answer tied to the cited span it came from.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Zleap-AI/SAG-Wiki",
+    "sha": "b6940ac834b3b1ec651c0b49dc1b0c45d4d74c4a",
+    "file_url": "https://cdn.jsdelivr.net/gh/Zleap-AI/SAG-Wiki@b6940ac834b3b1ec651c0b49dc1b0c45d4d74c4a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2260,
+    "forks": 246,
+    "watchers": 5,
+    "size_mb": 148,
+    "created_at": "2026-10-18T14:51:30Z",
+    "last_commit_at": "2026-12-24T23:13:18Z",
+    "releases": 55,
+    "tags": 58,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.2",
+      "at": "2026-12-25T01:27:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b6940ac834b3b1ec651c0b49dc1b0c45d4d74c4a",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.22588",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

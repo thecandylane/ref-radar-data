@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b2e65d5a08575486996530f55bea557bae36cba5"
+  },
+  "id": "gh:apostrophecms/apostrophe",
+  "kind": "repo",
+  "url": "https://github.com/apostrophecms/apostrophe",
+  "title": "apostrophe",
+  "why": "Pulls pages, attachments and locales from Apostrophe into Astro at build time, writing static paths and cached config.",
+  "keys": {
+    "races": [
+      "web/cms",
+      "web/static-sites"
+    ],
+    "lanes": [
+      "web/cms",
+      "web/static-sites"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apostrophecms/apostrophe",
+    "sha": "b2e65d5a08575486996530f55bea557bae36cba5",
+    "file_url": "https://cdn.jsdelivr.net/gh/apostrophecms/apostrophe@b2e65d5a08575486996530f55bea557bae36cba5/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "none",
+    "stars": 4687,
+    "forks": 663,
+    "watchers": 110,
+    "size_mb": 56,
+    "created_at": "2013-02-08T20:04:02Z",
+    "last_commit_at": "2026-12-23T17:25:19Z",
+    "releases": 0,
+    "tags": 1305,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b2e65d5a08575486996530f55bea557bae36cba5",
+    "v": 5
+  }
+}

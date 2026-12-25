@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a874b0259a7487737cf92c319d60b66f9913ea1a"
+  },
+  "id": "gh:googleapis/google-cloud-go",
+  "kind": "repo",
+  "url": "https://github.com/googleapis/google-cloud-go",
+  "title": "google-cloud-go",
+  "why": "Go clients for Google Cloud APIs, including Vertex agent engines, memories, sessions and sandboxes, generated per service.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks"
+    ],
+    "lanes": [
+      "infra/cloud-sdks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/googleapis/google-cloud-go",
+    "sha": "a874b0259a7487737cf92c319d60b66f9913ea1a",
+    "file_url": "https://raw.githubusercontent.com/googleapis/google-cloud-go/a874b0259a7487737cf92c319d60b66f9913ea1a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4559,
+    "forks": 1625,
+    "watchers": 261,
+    "size_mb": 643,
+    "created_at": "2014-05-09T11:11:58Z",
+    "last_commit_at": "2026-12-24T05:58:57Z",
+    "releases": 8178,
+    "tags": 8670,
+    "archived": false,
+    "release": {
+      "tag": "storage/v1.72.0",
+      "at": "2026-12-17T11:52:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a874b0259a7487737cf92c319d60b66f9913ea1a",
+    "v": 5
+  }
+}

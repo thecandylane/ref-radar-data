@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f5e49c7a67cdd41c1c5c3a0cbbe6c098d620be29"
+  },
+  "id": "gh:cgboal/sonarsearch",
+  "kind": "repo",
+  "url": "https://github.com/Cgboal/SonarSearch",
+  "title": "SonarSearch",
+  "why": "Queries an indexed corpus of hostnames and reverse DNS records to enumerate subdomains for a domain.",
+  "keys": {
+    "races": [
+      "recon/domains",
+      "data/search",
+      "cyber/threat-intel"
+    ],
+    "lanes": [
+      "recon/domains",
+      "data/search",
+      "cyber/threat-intel"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Cgboal/SonarSearch",
+    "sha": "f5e49c7a67cdd41c1c5c3a0cbbe6c098d620be29",
+    "file_url": "https://cdn.jsdelivr.net/gh/Cgboal/SonarSearch@f5e49c7a67cdd41c1c5c3a0cbbe6c098d620be29/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 649,
+    "forks": 95,
+    "watchers": 17,
+    "size_mb": 10,
+    "created_at": "2020-03-10T17:55:21Z",
+    "last_commit_at": "2023-04-21T22:37:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f5e49c7a67cdd41c1c5c3a0cbbe6c098d620be29",
+    "v": 5
+  },
+  "pinned_at": "2023-04-21T22:37:06Z"
+}

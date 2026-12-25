@@ -1,0 +1,81 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5c8cd5b91929e1592af07dc2b0f44b6c551d5236"
+  },
+  "id": "gh:firoorg/firo",
+  "kind": "repo",
+  "url": "https://github.com/firoorg/firo",
+  "title": "firo",
+  "why": "Full node code for a privacy coin, with address types for zerocoin, sigma, lelantus and spark in its C++ sources.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "finance/payments",
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/firoorg/firo",
+    "sha": "5c8cd5b91929e1592af07dc2b0f44b6c551d5236",
+    "file_url": "https://cdn.jsdelivr.net/gh/firoorg/firo@5c8cd5b91929e1592af07dc2b0f44b6c551d5236/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 805,
+    "forks": 372,
+    "watchers": 97,
+    "size_mb": 219,
+    "created_at": "2016-09-09T22:50:27Z",
+    "last_commit_at": "2026-12-22T13:35:10Z",
+    "releases": 122,
+    "tags": 146,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.18.2",
+      "at": "2026-10-16T15:07:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5c8cd5b91929e1592af07dc2b0f44b6c551d5236",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:1805.11060",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "scan_partial": true
+}

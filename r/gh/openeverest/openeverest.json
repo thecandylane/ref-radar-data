@@ -1,0 +1,77 @@
+{
+  "id": "gh:openeverest/openeverest",
+  "kind": "repo",
+  "url": "https://github.com/openeverest/openeverest",
+  "title": "openeverest",
+  "why": "Creates and manages database instances on Kubernetes from one CLI, with backup, restore and S3 backup storage class commands.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/databases",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openeverest/openeverest",
+    "sha": "b3474acc58aac320864cbd6c519bdace93fd8365",
+    "file_url": "https://cdn.jsdelivr.net/gh/openeverest/openeverest@b3474acc58aac320864cbd6c519bdace93fd8365/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1022,
+    "forks": 267,
+    "watchers": 12,
+    "size_mb": 52,
+    "created_at": "2024-01-04T19:24:05Z",
+    "last_commit_at": "2026-12-25T02:03:24Z",
+    "releases": 37,
+    "tags": 103,
+    "archived": false,
+    "release": {
+      "tag": "v1.18.0",
+      "at": "2026-12-03T07:11:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b3474acc58aac320864cbd6c519bdace93fd8365",
+    "v": 5
+  }
+}

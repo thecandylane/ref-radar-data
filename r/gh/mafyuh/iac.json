@@ -3,15 +3,17 @@
   "kind": "repo",
   "url": "https://github.com/Mafyuh/iac",
   "title": "iac",
-  "why": "Syncs thinking settings for Open WebUI from a Taskfile helper script kept alongside a home infrastructure repo.",
+  "why": "Defines a homelab as code, with Talos Kubernetes managed by Flux and Proxmox VMs running Docker, updated through GitHub Actions.",
   "keys": {
     "races": [
       "infra/iac",
-      "llm-infra/chat-apps"
+      "infra/hosting",
+      "infra/kubernetes"
     ],
     "lanes": [
       "infra/iac",
-      "llm-infra/chat-apps"
+      "infra/hosting",
+      "infra/kubernetes"
     ],
     "capabilities": []
   },
@@ -57,6 +59,6 @@
   "drafted": true,
   "pack": {
     "sha": "d2736ac6c28a30b2c0426438418c6661489334d9",
-    "v": 4
+    "v": 5
   }
 }

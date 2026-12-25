@@ -1,0 +1,69 @@
+{
+  "id": "gh:simsong/bulk_extractor",
+  "kind": "repo",
+  "url": "https://github.com/simsong/bulk_extractor",
+  "title": "bulk_extractor",
+  "why": "Scans disk images and raw media for emails, accounts, GPS coordinates and other artifacts, writing feature files offset by sector.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "forensics/disk-images"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "forensics/disk-images"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/simsong/bulk_extractor",
+    "sha": "219700b76598dd26b9f7ec3491381ed88f4e2c44",
+    "file_url": "https://cdn.jsdelivr.net/gh/simsong/bulk_extractor@219700b76598dd26b9f7ec3491381ed88f4e2c44/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 1462,
+    "forks": 231,
+    "watchers": 64,
+    "size_mb": 77,
+    "created_at": "2012-04-03T04:36:41Z",
+    "last_commit_at": "2026-12-20T01:20:52Z",
+    "releases": 9,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.0",
+      "at": "2026-08-18T10:20:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "219700b76598dd26b9f7ec3491381ed88f4e2c44",
+    "v": 5
+  }
+}

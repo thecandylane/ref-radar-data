@@ -6,16 +6,19 @@
   "kind": "repo",
   "url": "https://github.com/hive-intel/hive-sdk",
   "title": "hive-sdk",
-  "why": "Validates a server artifact by asserting that every entry passes an allowed-entry check before the server ships.",
+  "why": "Gives agents crypto market, wallet, DeFi and security evidence through one hosted MCP server, with sources and freshness attached.",
   "keys": {
     "races": [
-      "agents/tools"
+      "agents/tools",
+      "finance/markets"
     ],
     "lanes": [
-      "agents/tools"
+      "agents/tools",
+      "finance/markets"
     ],
     "capabilities": [
-      "agents/tools/mcp-servers"
+      "agents/tools/mcp-servers",
+      "finance/markets/market-data"
     ]
   },
   "read": [

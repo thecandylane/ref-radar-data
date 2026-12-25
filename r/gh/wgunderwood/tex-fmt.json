@@ -1,0 +1,69 @@
+{
+  "id": "gh:wgunderwood/tex-fmt",
+  "kind": "repo",
+  "url": "https://github.com/WGUNDERWOOD/tex-fmt",
+  "title": "tex-fmt",
+  "why": "Rewrites TeX source to a consistent layout, handling comments, environments, tables and verbatim blocks line by line.",
+  "keys": {
+    "races": [
+      "dev-tools/formatters",
+      "media/typesetting"
+    ],
+    "lanes": [
+      "dev-tools/formatters",
+      "media/typesetting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/WGUNDERWOOD/tex-fmt",
+    "sha": "aaf879c5d8e38a6d840c00fa7679bddc5c18f69e",
+    "file_url": "https://cdn.jsdelivr.net/gh/WGUNDERWOOD/tex-fmt@aaf879c5d8e38a6d840c00fa7679bddc5c18f69e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 908,
+    "forks": 63,
+    "watchers": 4,
+    "size_mb": 13,
+    "created_at": "2024-04-25T00:06:15Z",
+    "last_commit_at": "2026-12-20T21:10:37Z",
+    "releases": 24,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2026-12-20T20:56:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "aaf879c5d8e38a6d840c00fa7679bddc5c18f69e",
+    "v": 5
+  }
+}

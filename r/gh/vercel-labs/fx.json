@@ -1,0 +1,76 @@
+{
+  "id": "gh:vercel-labs/fx",
+  "kind": "repo",
+  "url": "https://github.com/vercel-labs/fx",
+  "title": "fx",
+  "why": "Runs one agent engine in Node, WASM or the browser, with a terminal front end and durable session storage for resuming turns.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/frameworks/embedded-agents",
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vercel-labs/fx",
+    "sha": "a9fe3624d1059becd0932032f18c4226d6cde505",
+    "file_url": "https://cdn.jsdelivr.net/gh/vercel-labs/fx@a9fe3624d1059becd0932032f18c4226d6cde505/{path}"
+  },
+  "facts": {
+    "lang": "Zig",
+    "license": "Apache-2.0",
+    "stars": 4421,
+    "forks": 521,
+    "watchers": 6,
+    "size_mb": 323,
+    "created_at": "2026-08-11T08:57:04Z",
+    "last_commit_at": "2026-12-25T08:16:46Z",
+    "releases": 21,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.21",
+      "at": "2026-12-18T22:13:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a9fe3624d1059becd0932032f18c4226d6cde505",
+    "v": 5
+  }
+}

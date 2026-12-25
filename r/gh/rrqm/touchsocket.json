@@ -1,0 +1,69 @@
+{
+  "id": "gh:rrqm/touchsocket",
+  "kind": "repo",
+  "url": "https://github.com/RRQM/TouchSocket",
+  "title": "TouchSocket",
+  "why": "Sends and receives TCP and UDP messages with custom framing adapters, fixed headers and heartbeat plugins in C#.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "data/serialization"
+    ],
+    "lanes": [
+      "infra/networking",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RRQM/TouchSocket",
+    "sha": "d9647e2555df25a03fbf71d9f50fc32236ddb584",
+    "file_url": "https://cdn.jsdelivr.net/gh/RRQM/TouchSocket@d9647e2555df25a03fbf71d9f50fc32236ddb584/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "Apache-2.0",
+    "stars": 1298,
+    "forks": 208,
+    "watchers": 21,
+    "size_mb": 454,
+    "created_at": "2021-04-06T05:46:46Z",
+    "last_commit_at": "2026-12-23T08:50:15Z",
+    "releases": 1,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v4.0.6",
+      "at": "2021-04-06T06:06:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d9647e2555df25a03fbf71d9f50fc32236ddb584",
+    "v": 5
+  }
+}

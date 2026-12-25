@@ -6,15 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/NorESMhub/BLOM",
   "title": "BLOM",
-  "why": "Setup and restart tools for the BLOM model, generating ocean namelist settings and remapping iHAMOCC restart files between grids.",
+  "why": "Simulates the ocean for the Norwegian Earth System Model, with the iHAMOCC biogeochemistry model included in the source.",
   "keys": {
     "races": [
-      "environment/earth-data",
-      "environment/oceans"
+      "environment/oceans",
+      "environment/climate"
     ],
     "lanes": [
-      "environment/earth-data",
-      "environment/oceans"
+      "environment/oceans",
+      "environment/climate"
     ],
     "capabilities": []
   },

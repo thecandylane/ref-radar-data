@@ -1,0 +1,69 @@
+{
+  "id": "gh:axoflow/axosyslog",
+  "kind": "repo",
+  "url": "https://github.com/axoflow/axosyslog",
+  "title": "axosyslog",
+  "why": "Routes and parses log messages with a config language and FilterX scripts, built as a C daemon with its own lexer and parser.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "dev-tools/logging"
+    ],
+    "lanes": [
+      "infra/observability",
+      "dev-tools/logging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/axoflow/axosyslog",
+    "sha": "c430b54ed56f958731643fdc4381ee9e3a1fc6c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/axoflow/axosyslog@c430b54ed56f958731643fdc4381ee9e3a1fc6c4/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 118,
+    "forks": 37,
+    "watchers": 8,
+    "size_mb": 45,
+    "created_at": "2023-01-17T18:23:33Z",
+    "last_commit_at": "2026-12-23T21:25:49Z",
+    "releases": 59,
+    "tags": 92,
+    "archived": false,
+    "release": {
+      "tag": "axosyslog-4.31.0",
+      "at": "2026-12-09T16:07:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c430b54ed56f958731643fdc4381ee9e3a1fc6c4",
+    "v": 4
+  }
+}

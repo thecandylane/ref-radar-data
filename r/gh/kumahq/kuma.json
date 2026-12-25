@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8d73e835604e3cce354835218d34e2ce2e0ed84f"
+  },
+  "id": "gh:kumahq/kuma",
+  "kind": "repo",
+  "url": "https://github.com/kumahq/kuma",
+  "title": "kuma",
+  "why": "Pairs a control plane binary with per-workload dataplane proxies and a CNI plugin to enforce mesh policies on Kubernetes.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kumahq/kuma",
+    "sha": "8d73e835604e3cce354835218d34e2ce2e0ed84f",
+    "file_url": "https://cdn.jsdelivr.net/gh/kumahq/kuma@8d73e835604e3cce354835218d34e2ce2e0ed84f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4027,
+    "forks": 386,
+    "watchers": 58,
+    "size_mb": 453,
+    "created_at": "2019-03-13T13:20:13Z",
+    "last_commit_at": "2026-12-21T15:25:20Z",
+    "releases": 272,
+    "tags": 312,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.1",
+      "at": "2026-10-30T10:42:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8d73e835604e3cce354835218d34e2ce2e0ed84f",
+    "v": 5
+  }
+}

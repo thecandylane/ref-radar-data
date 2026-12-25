@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:810e54edb20b0e547173b6cfbc40ad0c04fb59e0"
+  },
+  "id": "gh:mw00/project-maya",
+  "kind": "repo",
+  "url": "https://github.com/mw00/project-maya",
+  "title": "project-maya",
+  "why": "Serves models from your own GPU behind a browser chat, with a monitor for GPU memory and speculation drafting.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mw00/project-maya",
+    "sha": "810e54edb20b0e547173b6cfbc40ad0c04fb59e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/mw00/project-maya@810e54edb20b0e547173b6cfbc40ad0c04fb59e0/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 4481,
+    "forks": 689,
+    "watchers": 23,
+    "size_mb": 84,
+    "created_at": "2026-10-06T22:55:13Z",
+    "last_commit_at": "2026-12-25T08:02:26Z",
+    "releases": 171,
+    "tags": 171,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.40",
+      "at": "2026-12-25T08:03:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "810e54edb20b0e547173b6cfbc40ad0c04fb59e0",
+    "v": 5
+  }
+}

@@ -3,13 +3,15 @@
   "kind": "repo",
   "url": "https://github.com/xia-lab/MetaboAnalystR",
   "title": "MetaboAnalystR",
-  "why": "Compiled C code in src/c supplies the nncgc objective and gradient routines that the MetaboAnalystR package calls from R.",
+  "why": "Reproduces MetaboAnalyst web server results locally, taking LC-MS spectra through feature detection to functional interpretation.",
   "keys": {
     "races": [
-      "biology/bioinformatics"
+      "biology/bioinformatics",
+      "biology/mass-spectrometry"
     ],
     "lanes": [
-      "biology/bioinformatics"
+      "biology/bioinformatics",
+      "biology/mass-spectrometry"
     ],
     "capabilities": []
   },
@@ -62,7 +64,7 @@
   "drafted": true,
   "pack": {
     "sha": "9966bfb677bc5a8be94dddcd60ce34974cd770e1",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-12-01T11:23:17Z"
 }

@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:84b4143119fb5b0e4f24936d98b28dd638ca68dc"
+  },
+  "id": "gh:dovecot/core",
+  "kind": "repo",
+  "url": "https://github.com/dovecot/core",
+  "title": "dovecot/core",
+  "why": "Authenticates logins for a mail server core and throttles clients with penalties and per-user connection limits.",
+  "keys": {
+    "races": [
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dovecot/core",
+    "sha": "84b4143119fb5b0e4f24936d98b28dd638ca68dc",
+    "file_url": "https://cdn.jsdelivr.net/gh/dovecot/core@84b4143119fb5b0e4f24936d98b28dd638ca68dc/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1313,
+    "forks": 383,
+    "watchers": 59,
+    "size_mb": 184,
+    "created_at": "2015-12-09T12:39:30Z",
+    "last_commit_at": "2026-12-11T22:16:48Z",
+    "releases": 6,
+    "tags": 229,
+    "archived": false,
+    "release": {
+      "tag": "2.4.5",
+      "at": "2026-08-28T09:33:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "84b4143119fb5b0e4f24936d98b28dd638ca68dc",
+    "v": 5
+  }
+}

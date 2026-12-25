@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3edf5ebe90b1b40a5ed3b065139b3c7727c88b01"
+  },
+  "id": "gh:anthropics/anthropic-sdk-typescript",
+  "kind": "repo",
+  "url": "https://github.com/anthropics/anthropic-sdk-typescript",
+  "title": "anthropic-sdk-typescript",
+  "why": "Calls Anthropic models from TypeScript with streaming, pagination and retryable error handling, plus zod-based structured output helpers.",
+  "keys": {
+    "races": [
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anthropics/anthropic-sdk-typescript",
+    "sha": "3edf5ebe90b1b40a5ed3b065139b3c7727c88b01",
+    "file_url": "https://cdn.jsdelivr.net/gh/anthropics/anthropic-sdk-typescript@3edf5ebe90b1b40a5ed3b065139b3c7727c88b01/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 2230,
+    "forks": 468,
+    "watchers": 152,
+    "size_mb": 44,
+    "created_at": "2023-01-30T14:58:08Z",
+    "last_commit_at": "2026-12-22T18:31:56Z",
+    "releases": 510,
+    "tags": 516,
+    "archived": false,
+    "release": {
+      "tag": "sdk-v1.25.0",
+      "at": "2026-12-22T18:33:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3edf5ebe90b1b40a5ed3b065139b3c7727c88b01",
+    "v": 5
+  }
+}

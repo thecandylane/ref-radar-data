@@ -1,0 +1,75 @@
+{
+  "id": "gh:jkudish/jev-browser",
+  "kind": "repo",
+  "url": "https://github.com/jkudish/jev-browser",
+  "title": "jev-browser",
+  "why": "Points an agent at a real page and lets it read, click and type, keeping passwords out of the model and the transcript.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "agents/tools",
+      "agents/clients"
+    ],
+    "lanes": [
+      "web/browsers",
+      "agents/tools",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jkudish/jev-browser",
+    "sha": "5ca65d678c8699ddc66fcdabc631bc2df3c00b0d",
+    "file_url": "https://cdn.jsdelivr.net/gh/jkudish/jev-browser@5ca65d678c8699ddc66fcdabc631bc2df3c00b0d/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 386,
+    "forks": 36,
+    "watchers": 1,
+    "size_mb": 14,
+    "created_at": "2026-09-17T19:22:28Z",
+    "last_commit_at": "2026-12-16T01:42:40Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.14",
+      "at": "2026-11-30T20:51:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5ca65d678c8699ddc66fcdabc631bc2df3c00b0d",
+    "v": 5
+  },
+  "pinned_at": "2026-12-16T01:42:40Z"
+}

@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bb08083043122349ab897a3b4ae92d3b28971034"
+  },
+  "id": "gh:darccio/mergo",
+  "kind": "repo",
+  "url": "https://github.com/darccio/mergo",
+  "title": "mergo",
+  "why": "Fills one Go struct from another without clobbering fields that already hold values, with options for slices, transformers and type checks.",
+  "keys": {
+    "races": [
+      "dev-tools/object-mapping",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "dev-tools/object-mapping",
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/darccio/mergo",
+    "sha": "bb08083043122349ab897a3b4ae92d3b28971034",
+    "file_url": "https://cdn.jsdelivr.net/gh/darccio/mergo@bb08083043122349ab897a3b4ae92d3b28971034/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 3107,
+    "forks": 287,
+    "watchers": 26,
+    "size_mb": 0,
+    "created_at": "2013-03-11T22:51:11Z",
+    "last_commit_at": "2026-10-12T05:59:12Z",
+    "releases": 26,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2025-05-07T20:19:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "bb08083043122349ab897a3b4ae92d3b28971034",
+    "v": 5
+  },
+  "pinned_at": "2026-10-12T05:59:12Z"
+}

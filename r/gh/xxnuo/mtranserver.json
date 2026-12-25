@@ -1,0 +1,70 @@
+{
+  "id": "gh:xxnuo/mtranserver",
+  "kind": "repo",
+  "url": "https://github.com/xxnuo/MTranServer",
+  "title": "MTranServer",
+  "why": "Runs machine translation models on your own machine through a small service, with a desktop app and a shared server binary.",
+  "keys": {
+    "races": [
+      "media/translation",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "media/translation",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/xxnuo/MTranServer",
+    "sha": "778a5264e755c6df819990855a70e97d20d9881a",
+    "file_url": "https://cdn.jsdelivr.net/gh/xxnuo/MTranServer@778a5264e755c6df819990855a70e97d20d9881a/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 4780,
+    "forks": 314,
+    "watchers": 20,
+    "size_mb": 17,
+    "created_at": "2025-02-06T16:34:43Z",
+    "last_commit_at": "2026-12-04T05:27:40Z",
+    "releases": 70,
+    "tags": 113,
+    "archived": false,
+    "release": {
+      "tag": "v5.7.1",
+      "at": "2026-12-04T05:37:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "778a5264e755c6df819990855a70e97d20d9881a",
+    "v": 5
+  },
+  "pinned_at": "2026-12-04T05:27:40Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:os-copilot/os-omni",
+  "kind": "repo",
+  "url": "https://github.com/OS-Copilot/OS-Omni",
+  "title": "OS-Omni",
+  "why": "Benchmark harness that scores Android agent runs by evaluating app state after each task, with evaluators per scenario.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "mobile/android"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OS-Copilot/OS-Omni",
+    "sha": "6c366014868420acde09a96ea2a4490416d6f365",
+    "file_url": "https://cdn.jsdelivr.net/gh/OS-Copilot/OS-Omni@6c366014868420acde09a96ea2a4490416d6f365/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 135,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 138,
+    "created_at": "2026-05-07T17:13:12Z",
+    "last_commit_at": "2026-11-28T20:30:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6c366014868420acde09a96ea2a4490416d6f365",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2611.34232",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ]
+}

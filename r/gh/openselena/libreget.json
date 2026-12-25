@@ -1,0 +1,69 @@
+{
+  "id": "gh:openselena/libreget",
+  "kind": "repo",
+  "url": "https://github.com/OpenSelena/libreget",
+  "title": "libreget",
+  "why": "Downloads video, audio and documents from many sites, pairing a desktop app with a browser extension that sniffs media and captures cookies.",
+  "keys": {
+    "races": [
+      "infra/file-sharing",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "infra/file-sharing",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenSelena/libreget",
+    "sha": "d12f9a8c4e10c7d69ac1472d1e7ce264a384bdd0",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenSelena/libreget@d12f9a8c4e10c7d69ac1472d1e7ce264a384bdd0/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 8199,
+    "forks": 1032,
+    "watchers": 39,
+    "size_mb": 147,
+    "created_at": "2026-07-08T06:17:59Z",
+    "last_commit_at": "2026-12-24T01:39:00Z",
+    "releases": 26,
+    "tags": 109,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.1",
+      "at": "2026-12-15T02:34:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d12f9a8c4e10c7d69ac1472d1e7ce264a384bdd0",
+    "v": 5
+  }
+}

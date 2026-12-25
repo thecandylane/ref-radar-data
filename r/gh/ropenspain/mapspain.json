@@ -6,7 +6,7 @@
   "kind": "repo",
   "url": "https://github.com/rOpenSpain/mapSpain",
   "title": "mapSpain",
-  "why": "R package for maps of Spain, its leaflet provider options pulled from a JavaScript file.",
+  "why": "Returns Spanish boundaries from regions down to municipalities as sf objects, and fetches map tiles from public administration providers.",
   "keys": {
     "races": [
       "data/geospatial"
@@ -18,7 +18,11 @@
   },
   "read": [
     {
-      "locator": "AGENTS.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],

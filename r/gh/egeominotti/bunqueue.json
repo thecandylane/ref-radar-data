@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:53be601b5b6329a65d3477143a81d87b4eee1c72"
+  },
+  "id": "gh:egeominotti/bunqueue",
+  "kind": "repo",
+  "url": "https://github.com/egeominotti/bunqueue",
+  "title": "bunqueue",
+  "why": "Queues jobs over an embedded storage or a TCP server, and benchmarks each setup against BullMQ with exact delivery checks.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/egeominotti/bunqueue",
+    "sha": "53be601b5b6329a65d3477143a81d87b4eee1c72",
+    "file_url": "https://cdn.jsdelivr.net/gh/egeominotti/bunqueue@53be601b5b6329a65d3477143a81d87b4eee1c72/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 604,
+    "forks": 19,
+    "watchers": 2,
+    "size_mb": 47,
+    "created_at": "2026-01-28T21:26:22Z",
+    "last_commit_at": "2026-12-20T01:18:30Z",
+    "releases": 393,
+    "tags": 418,
+    "archived": false,
+    "release": {
+      "tag": "v2.10.2",
+      "at": "2026-12-20T00:49:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "53be601b5b6329a65d3477143a81d87b4eee1c72",
+    "v": 5
+  }
+}

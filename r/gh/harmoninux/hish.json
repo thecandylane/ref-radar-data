@@ -1,0 +1,67 @@
+{
+  "id": "gh:harmoninux/hish",
+  "kind": "repo",
+  "url": "https://github.com/harmoninux/HiSH",
+  "title": "HiSH",
+  "why": "Runs a guest machine inside a terminal app, with a console view and a display client, snapshot and disk image handling on top.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "infra/virtual-machines",
+      "games/emulators"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "infra/virtual-machines",
+      "games/emulators"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/harmoninux/HiSH",
+    "sha": "96f59b4cfff3aa27b129438a198cdba6b3cf7abf",
+    "file_url": "https://cdn.jsdelivr.net/gh/harmoninux/HiSH@96f59b4cfff3aa27b129438a198cdba6b3cf7abf/{path}"
+  },
+  "facts": {
+    "lang": "ArkTS",
+    "license": "MIT",
+    "stars": 723,
+    "forks": 53,
+    "watchers": 13,
+    "size_mb": 299,
+    "created_at": "2025-09-06T07:43:25Z",
+    "last_commit_at": "2026-12-16T00:30:22Z",
+    "releases": 66,
+    "tags": 71,
+    "archived": false,
+    "release": {
+      "tag": "release-20260516",
+      "at": "2026-05-16T15:22:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "96f59b4cfff3aa27b129438a198cdba6b3cf7abf",
+    "v": 5
+  }
+}

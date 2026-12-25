@@ -3,13 +3,15 @@
   "kind": "repo",
   "url": "https://github.com/simplecov-ruby/simplecov",
   "title": "simplecov",
-  "why": "Renders the HTML coverage report with sortable tables, filters and a source view, and remembers sort choices in preferences.",
+  "why": "Filters, groups and merges Ruby's built-in coverage data across unit and integration suites, with HTML and JSON reports.",
   "keys": {
     "races": [
-      "dev-tools/testing"
+      "dev-tools/testing",
+      "dev-tools/code-metrics"
     ],
     "lanes": [
-      "dev-tools/testing"
+      "dev-tools/testing",
+      "dev-tools/code-metrics"
     ],
     "capabilities": []
   },
@@ -37,7 +39,7 @@
     "watchers": 53,
     "size_mb": 8,
     "created_at": "2010-08-15T15:28:56Z",
-    "last_commit_at": "2026-12-22T18:41:02Z",
+    "last_commit_at": "2026-12-25T00:38:13Z",
     "releases": 41,
     "tags": 81,
     "archived": false,
@@ -62,6 +64,6 @@
   "drafted": true,
   "pack": {
     "sha": "aacb477c7e9981f394fc0a5160cb51e080e17268",
-    "v": 4
+    "v": 5
   }
 }

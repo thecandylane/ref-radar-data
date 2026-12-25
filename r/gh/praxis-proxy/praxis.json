@@ -1,0 +1,64 @@
+{
+  "id": "gh:praxis-proxy/praxis",
+  "kind": "repo",
+  "url": "https://github.com/praxis-proxy/praxis",
+  "title": "praxis",
+  "why": "Proxies requests with circuit breakers, hedging, retry budgets and health checks, and tracks memory and fd pressure.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/praxis-proxy/praxis",
+    "sha": "37c799971639dad1beac160e51bc50a8cb572617",
+    "file_url": "https://cdn.jsdelivr.net/gh/praxis-proxy/praxis@37c799971639dad1beac160e51bc50a8cb572617/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 136,
+    "forks": 124,
+    "watchers": 6,
+    "size_mb": 19,
+    "created_at": "2026-04-01T20:35:25Z",
+    "last_commit_at": "2026-12-23T14:55:25Z",
+    "releases": 22,
+    "tags": 22,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "37c799971639dad1beac160e51bc50a8cb572617",
+    "v": 4
+  }
+}

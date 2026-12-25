@@ -3,15 +3,17 @@
   "kind": "repo",
   "url": "https://github.com/ruby-oauth/oauth2",
   "title": "ruby-oauth/oauth2",
-  "why": "Browser-side docs viewer for the oauth2 gem, with a searchable full list of entries and source links that expand as you navigate.",
+  "why": "Handles OAuth 2.0 and 2.1 authorization flows, including OpenID Connect, as a client gem for Ruby applications.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "cyber/identity"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "cyber/identity"
     ],
-    "capabilities": []
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
   },
   "read": [
     {
@@ -54,7 +56,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 0,
+    "star_delta_7d": 1,
     "votes": {},
     "ranks": {}
   },
@@ -62,6 +64,6 @@
   "drafted": true,
   "pack": {
     "sha": "6182ad2777dbd0d683e46800dd9869b61370af14",
-    "v": 4
+    "v": 5
   }
 }

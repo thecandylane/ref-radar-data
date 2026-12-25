@@ -1,0 +1,76 @@
+{
+  "id": "gh:not-jash/complex-wavelet-earthformer-enso",
+  "kind": "repo",
+  "url": "https://github.com/not-JASH/Complex-Wavelet-Earthformer-ENSO",
+  "title": "Complex-Wavelet-Earthformer-ENSO",
+  "why": "Forecasts ENSO from a complex wavelet Earthformer, with calibrated members, baselines and a release verification script.",
+  "keys": {
+    "races": [
+      "environment/climate",
+      "data/time-series"
+    ],
+    "lanes": [
+      "environment/climate",
+      "data/time-series"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/not-JASH/Complex-Wavelet-Earthformer-ENSO",
+    "sha": "597b356b43f5632c86cefb249815172915a7ff27",
+    "file_url": "https://cdn.jsdelivr.net/gh/not-JASH/Complex-Wavelet-Earthformer-ENSO@597b356b43f5632c86cefb249815172915a7ff27/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 10,
+    "created_at": "2026-07-18T00:29:12Z",
+    "last_commit_at": "2026-10-21T19:10:51Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-10-21T19:22:51.000Z"
+    },
+    "doi": "10.5281/zenodo.21432766",
+    "citations": {
+      "count": 2,
+      "by": "DataCite",
+      "at": "2026-12-25"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "597b356b43f5632c86cefb249815172915a7ff27",
+    "v": 4
+  },
+  "pinned_at": "2026-10-21T19:10:51Z"
+}

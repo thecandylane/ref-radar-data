@@ -3,15 +3,15 @@
   "kind": "repo",
   "url": "https://github.com/redis/redis-rb",
   "title": "redis-rb",
-  "why": "Pre-release checks that pin lock versions and runtime deps against advisories, run from its release skill.",
+  "why": "Talks to Redis from Ruby with methods that match the server commands one to one, over TCP, Unix sockets or ACL logins.",
   "keys": {
     "races": [
-      "data/databases",
-      "data/database-clients"
+      "data/database-clients",
+      "data/databases"
     ],
     "lanes": [
-      "data/databases",
-      "data/database-clients"
+      "data/database-clients",
+      "data/databases"
     ],
     "capabilities": []
   },
@@ -64,6 +64,6 @@
   "drafted": true,
   "pack": {
     "sha": "2f9aaf8974f9ee7e61f393ecb3333906bd175cda",
-    "v": 4
+    "v": 5
   }
 }

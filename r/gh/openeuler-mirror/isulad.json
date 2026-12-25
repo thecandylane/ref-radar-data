@@ -1,0 +1,64 @@
+{
+  "id": "gh:openeuler-mirror/isulad",
+  "kind": "repo",
+  "url": "https://github.com/openeuler-mirror/iSulad",
+  "title": "iSulad",
+  "why": "Lightweight container runtime in C whose CI scripts run crictl and critest cases, with valgrind checks on the daemon.",
+  "keys": {
+    "races": [
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openeuler-mirror/iSulad",
+    "sha": "4aca8a3d2c326707888d5fe09d6c10167ad3f217",
+    "file_url": "https://cdn.jsdelivr.net/gh/openeuler-mirror/iSulad@4aca8a3d2c326707888d5fe09d6c10167ad3f217/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 403,
+    "forks": 34,
+    "watchers": 5,
+    "size_mb": 65,
+    "created_at": "2020-03-09T10:24:29Z",
+    "last_commit_at": "2026-12-24T07:05:57Z",
+    "releases": 0,
+    "tags": 28,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4aca8a3d2c326707888d5fe09d6c10167ad3f217",
+    "v": 5
+  }
+}

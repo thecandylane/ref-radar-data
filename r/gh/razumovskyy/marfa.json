@@ -3,13 +3,15 @@
   "kind": "repo",
   "url": "https://github.com/Razumovskyy/MARFA",
   "title": "MARFA",
-  "why": "Reads a PT table, converts it and plots the results through a command-line entry point built on numpy and matplotlib.",
+  "why": "Computes atmospheric absorption from spectral line databases into lookup tables for radiative transfer codes, first built for Venus.",
   "keys": {
     "races": [
-      "data/visualization"
+      "engineering/spectroscopy",
+      "environment/climate"
     ],
     "lanes": [
-      "data/visualization"
+      "engineering/spectroscopy",
+      "environment/climate"
     ],
     "capabilities": []
   },
@@ -68,5 +70,13 @@
     "sha": "e13feced385ce0df86685baf60d97350811222f3",
     "v": 4
   },
-  "pinned_at": "2026-11-17T17:02:36Z"
+  "pinned_at": "2026-11-17T17:02:36Z",
+  "papers": [
+    {
+      "id": "arxiv:2411.03418",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
 }

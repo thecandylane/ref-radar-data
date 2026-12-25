@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cddbaf55ffe1e782d0802ccff6689999e40829b4"
+  },
+  "id": "gh:bcgov/invasivesbc",
+  "kind": "repo",
+  "url": "https://github.com/bcgov/invasivesbc",
+  "title": "invasivesbc",
+  "why": "Province-wide platform for recording invasive species and treatment activities, with map layers, KML import and batch spreadsheet upload.",
+  "keys": {
+    "races": [
+      "biology/ecology",
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "biology/ecology",
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bcgov/invasivesbc",
+    "sha": "cddbaf55ffe1e782d0802ccff6689999e40829b4",
+    "file_url": "https://cdn.jsdelivr.net/gh/bcgov/invasivesbc@cddbaf55ffe1e782d0802ccff6689999e40829b4/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 13,
+    "forks": 5,
+    "watchers": 8,
+    "size_mb": 74,
+    "created_at": "2020-09-18T17:38:05Z",
+    "last_commit_at": "2026-12-24T02:14:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "cddbaf55ffe1e782d0802ccff6689999e40829b4",
+    "v": 4
+  }
+}

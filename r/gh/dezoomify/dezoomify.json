@@ -1,0 +1,84 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:838f1e3c9e4d3c4beb2a1c6a58cd40e31bbcfe59"
+  },
+  "id": "gh:dezoomify/dezoomify",
+  "kind": "repo",
+  "url": "https://github.com/dezoomify/dezoomify",
+  "title": "dezoomify",
+  "why": "Fetches image tiles from zoomable viewers and assembles them into one full image, with a proxy relay for browser use.",
+  "keys": {
+    "races": [
+      "media/image-processing",
+      "web/http-clients"
+    ],
+    "lanes": [
+      "media/image-processing",
+      "web/http-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dezoomify/dezoomify",
+    "sha": "838f1e3c9e4d3c4beb2a1c6a58cd40e31bbcfe59",
+    "file_url": "https://cdn.jsdelivr.net/gh/dezoomify/dezoomify@838f1e3c9e4d3c4beb2a1c6a58cd40e31bbcfe59/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 872,
+    "forks": 87,
+    "watchers": 18,
+    "size_mb": 29,
+    "created_at": "2013-12-29T01:33:11Z",
+    "last_commit_at": "2026-12-23T19:36:14Z",
+    "releases": 124,
+    "tags": 124,
+    "archived": false,
+    "release": {
+      "tag": "26.12.16",
+      "at": "2026-12-16T13:49:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "838f1e3c9e4d3c4beb2a1c6a58cd40e31bbcfe59",
+    "v": 5
+  }
+}

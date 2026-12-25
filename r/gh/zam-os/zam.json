@@ -1,0 +1,73 @@
+{
+  "id": "gh:zam-os/zam",
+  "kind": "repo",
+  "url": "https://github.com/zam-os/zam",
+  "title": "zam",
+  "why": "Desktop app for due cards and academy cells, with a harness that discusses cards, built on Tauri.",
+  "keys": {
+    "races": [
+      "learning/spaced-repetition",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "learning/spaced-repetition",
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zam-os/zam",
+    "sha": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
+    "file_url": "https://cdn.jsdelivr.net/gh/zam-os/zam@c92f4e383385ee487cd8b30f73b3bf3cb27b0860/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 22,
+    "created_at": "2026-03-22T20:20:45Z",
+    "last_commit_at": "2026-12-23T18:11:49Z",
+    "releases": 39,
+    "tags": 127,
+    "archived": false,
+    "release": {
+      "tag": "v0.73.0",
+      "at": "2026-12-23T20:02:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
+    "v": 4
+  }
+}

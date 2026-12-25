@@ -1,0 +1,75 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:46f8d4af3a5a86eb8490e766564e7d2fda244d52"
+  },
+  "id": "gh:cloudflare/computer",
+  "kind": "repo",
+  "url": "https://github.com/cloudflare/computer",
+  "title": "computer",
+  "why": "Lets an agent run code in a workspace, with examples for MCP tools, egress policy and a JavaScript runner.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudflare/computer",
+    "sha": "46f8d4af3a5a86eb8490e766564e7d2fda244d52",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudflare/computer@46f8d4af3a5a86eb8490e766564e7d2fda244d52/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 10035,
+    "forks": 606,
+    "watchers": 26,
+    "size_mb": 11,
+    "created_at": "2026-06-05T10:38:15Z",
+    "last_commit_at": "2026-12-23T13:54:57Z",
+    "releases": 22,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "@cloudflare/computer@0.11.6",
+      "at": "2026-12-16T16:12:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "46f8d4af3a5a86eb8490e766564e7d2fda244d52",
+    "v": 5
+  }
+}

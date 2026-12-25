@@ -6,17 +6,21 @@
   "kind": "repo",
   "url": "https://github.com/philips/grpc-gateway-example",
   "title": "grpc-gateway-example",
-  "why": "Trains a unified network that tracks robot positions from UWB ranges and anonymous bearings, fine-tuned on a single trajectory.",
+  "why": "A small Go echo service showing one gRPC handler also served as a REST endpoint over HTTPS.",
   "keys": {
     "races": [
-      "embedded/robotics",
-      "ml/training"
+      "web/frameworks",
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
     "lanes": [
-      "embedded/robotics",
-      "ml/training"
+      "web/frameworks",
+      "data/serialization",
+      "web/rpc-frameworks"
     ],
-    "capabilities": []
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
   },
   "read": [
     {
@@ -68,7 +72,7 @@
   "drafted": true,
   "pack": {
     "sha": "a269bcb5931ca92be0ceae6130ac27ae89582ecc",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2017-06-19T01:26:17Z"
 }

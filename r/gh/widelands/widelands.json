@@ -1,0 +1,69 @@
+{
+  "id": "gh:widelands/widelands",
+  "kind": "repo",
+  "url": "https://github.com/widelands/widelands",
+  "title": "widelands",
+  "why": "Runs C++ style rules over source files, flagging things like missing include guards, printf calls and stray using-namespace lines.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "dev-tools/linting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/widelands/widelands",
+    "sha": "ed17072e0203b0718e882dc2acc686db0dab3a4d",
+    "file_url": "https://raw.githubusercontent.com/widelands/widelands/ed17072e0203b0718e882dc2acc686db0dab3a4d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 3162,
+    "forks": 230,
+    "watchers": 23,
+    "size_mb": 3188,
+    "created_at": "2019-09-09T06:24:48Z",
+    "last_commit_at": "2026-12-24T08:24:39Z",
+    "releases": 18,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2026-02-22T08:51:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ed17072e0203b0718e882dc2acc686db0dab3a4d",
+    "v": 5
+  }
+}

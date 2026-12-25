@@ -6,15 +6,15 @@
   "kind": "repo",
   "url": "https://github.com/chef/chef-vault",
   "title": "chef-vault",
-  "why": "Habitat plan scripts set the build and install hooks that package this vault library for each target platform.",
+  "why": "Encrypts a Chef data bag item with the public keys of chosen nodes, so only those nodes can decrypt the values.",
   "keys": {
     "races": [
-      "cyber/identity",
-      "infra/iac"
+      "infra/iac",
+      "cyber/identity"
     ],
     "lanes": [
-      "cyber/identity",
-      "infra/iac"
+      "infra/iac",
+      "cyber/identity"
     ],
     "capabilities": [
       "cyber/identity/secrets-management"
@@ -66,7 +66,7 @@
   "drafted": true,
   "pack": {
     "sha": "761fc2fff144e53e3ff55ab85df478c7dd2bb0bc",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-12-04T18:58:49Z"
 }

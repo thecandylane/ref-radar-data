@@ -1,0 +1,64 @@
+{
+  "id": "gh:ssdeep-project/ssdeep",
+  "kind": "repo",
+  "url": "https://github.com/ssdeep-project/ssdeep",
+  "title": "ssdeep",
+  "why": "Context-triggered piecewise hashing of files, giving a similarity score between two samples for clustering and malware triage.",
+  "keys": {
+    "races": [
+      "data/hashing"
+    ],
+    "lanes": [
+      "data/hashing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ssdeep-project/ssdeep",
+    "sha": "5ae3e5363281eacfac6292aebe77ebb0bde18c6e",
+    "file_url": "https://cdn.jsdelivr.net/gh/ssdeep-project/ssdeep@5ae3e5363281eacfac6292aebe77ebb0bde18c6e/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 804,
+    "forks": 125,
+    "watchers": 28,
+    "size_mb": 7,
+    "created_at": "2017-06-05T02:03:27Z",
+    "last_commit_at": "2026-08-13T03:33:37Z",
+    "releases": 18,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "release-2.14.1",
+      "at": "2017-11-07T02:40:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5ae3e5363281eacfac6292aebe77ebb0bde18c6e",
+    "v": 5
+  },
+  "pinned_at": "2026-08-13T03:33:37Z"
+}

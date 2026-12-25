@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fcc76db20de6e80310a376139030973ed9c72535"
+  },
+  "id": "gh:lanl/bngsim",
+  "kind": "repo",
+  "url": "https://github.com/lanl/bngsim",
+  "title": "bngsim",
+  "why": "Simulate rule-based biochemical reaction networks by ODE or stochastic methods, with benchmark harnesses comparing it against other simulators.",
+  "keys": {
+    "races": [
+      "biology/bioinformatics",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "biology/bioinformatics",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lanl/bngsim",
+    "sha": "fcc76db20de6e80310a376139030973ed9c72535",
+    "file_url": "https://cdn.jsdelivr.net/gh/lanl/bngsim@fcc76db20de6e80310a376139030973ed9c72535/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "forks": 6,
+    "watchers": 0,
+    "size_mb": 57,
+    "created_at": "2026-06-08T03:41:00Z",
+    "last_commit_at": "2026-12-25T08:59:04Z",
+    "releases": 31,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "v0.21.0",
+      "at": "2026-12-21T00:44:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "fcc76db20de6e80310a376139030973ed9c72535",
+    "v": 4
+  }
+}

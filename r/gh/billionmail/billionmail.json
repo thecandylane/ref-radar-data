@@ -6,23 +6,25 @@
   "kind": "repo",
   "url": "https://github.com/Billionmail/BillionMail",
   "title": "BillionMail",
-  "why": "Sets titles, meta tags, Open Graph, Twitter Cards and JSON-LD from Laravel controllers, with facades and views.",
+  "why": "Runs newsletters and transactional mail from your own server with open and click tracking, webmail and no sending cap.",
   "keys": {
     "races": [
-      "seo/meta-sitemaps",
-      "seo/structured-data",
-      "web/frameworks"
+      "marketing/email",
+      "infra/mail-servers"
     ],
     "lanes": [
-      "seo/meta-sitemaps",
-      "seo/structured-data",
-      "web/frameworks"
+      "marketing/email",
+      "infra/mail-servers"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "CLAUDE.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "core",
       "kind": "path"
     }
   ],
@@ -35,8 +37,8 @@
   "facts": {
     "lang": "Go",
     "license": "AGPL-3.0",
-    "stars": 16573,
-    "forks": 1844,
+    "stars": 16576,
+    "forks": 1845,
     "watchers": 66,
     "size_mb": 30,
     "created_at": "2025-02-14T06:25:45Z",
@@ -57,7 +59,7 @@
     "pickers": 0,
     "packs": 0,
     "used_30d": 0,
-    "star_delta_7d": 22,
+    "star_delta_7d": 17,
     "votes": {},
     "ranks": {}
   },
@@ -65,7 +67,7 @@
   "drafted": true,
   "pack": {
     "sha": "fc36c76c050c3775c5e899faf7403cf0262d2744",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-06-11T06:42:43Z"
 }

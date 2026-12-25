@@ -6,19 +6,23 @@
   "kind": "repo",
   "url": "https://github.com/gojiplus/tuber",
   "title": "tuber",
-  "why": "Sphinx docs setup using the furo theme, with a conf.py that reads the package description from its metadata when building the reference.",
+  "why": "Calls the YouTube Data API from R to search videos, pull comments and captions, and moderate or upload with OAuth.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "web/http-clients"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "web/http-clients"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "AGENTS.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],
@@ -61,7 +65,7 @@
   "drafted": true,
   "pack": {
     "sha": "21d18db0c1b4602831ad258558596b68e6f7c5d9",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-11-18T00:22:18Z"
 }

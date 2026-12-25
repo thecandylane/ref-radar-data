@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ee6d570ae806fe3e6533c6e8fa96e1b213ef085e"
+  },
+  "id": "gh:fasterxml/woodstox",
+  "kind": "repo",
+  "url": "https://github.com/FasterXML/woodstox",
+  "title": "woodstox",
+  "why": "Java implementation of the StAX pull API and SAX events for reading and writing XML, with properties set on the factories.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FasterXML/woodstox",
+    "sha": "ee6d570ae806fe3e6533c6e8fa96e1b213ef085e",
+    "file_url": "https://cdn.jsdelivr.net/gh/FasterXML/woodstox@ee6d570ae806fe3e6533c6e8fa96e1b213ef085e/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 266,
+    "forks": 97,
+    "watchers": 11,
+    "size_mb": 9,
+    "created_at": "2014-08-01T19:56:59Z",
+    "last_commit_at": "2026-12-24T05:02:15Z",
+    "releases": 0,
+    "tags": 42,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ee6d570ae806fe3e6533c6e8fa96e1b213ef085e",
+    "v": 5
+  }
+}

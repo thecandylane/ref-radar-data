@@ -3,19 +3,23 @@
   "kind": "repo",
   "url": "https://github.com/ropensci/naijR",
   "title": "naijR",
-  "why": "Marks matched words and updates hit URLs on a pkgdown documentation site, with tooltip text changes.",
+  "why": "Lists Nigeria's states and local government areas in R and plots national or sub-national maps as vector graphics.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "data/geospatial"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "data/geospatial"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "CLAUDE.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],

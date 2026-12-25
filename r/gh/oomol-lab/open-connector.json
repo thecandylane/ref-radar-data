@@ -1,0 +1,69 @@
+{
+  "id": "gh:oomol-lab/open-connector",
+  "kind": "repo",
+  "url": "https://github.com/oomol-lab/open-connector",
+  "title": "open-connector",
+  "why": "Exposes a catalog of connector actions to agents through an MCP server, with OAuth credentials and SaaS connections handled behind a policy layer.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oomol-lab/open-connector",
+    "sha": "a2b1c2c1c0887ae0388091789b656ec174907e52",
+    "file_url": "https://cdn.jsdelivr.net/gh/oomol-lab/open-connector@a2b1c2c1c0887ae0388091789b656ec174907e52/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 6454,
+    "forks": 694,
+    "watchers": 23,
+    "size_mb": 46,
+    "created_at": "2026-06-29T10:49:36Z",
+    "last_commit_at": "2026-12-25T09:00:51Z",
+    "releases": 39,
+    "tags": 39,
+    "archived": false,
+    "release": {
+      "tag": "v1.13.0",
+      "at": "2026-12-23T09:39:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a2b1c2c1c0887ae0388091789b656ec174907e52",
+    "v": 5
+  }
+}

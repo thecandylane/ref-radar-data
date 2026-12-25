@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:eb8d3c8b7fd9ea8fc53640f5ede917f194d34b92"
+  },
+  "id": "gh:apache/httpd",
+  "kind": "repo",
+  "url": "https://github.com/apache/httpd",
+  "title": "httpd",
+  "why": "Serves as the reference HTTP server whose module, MPM and filter internals show how requests, listeners and output chains are wired.",
+  "keys": {
+    "races": [
+      "infra/web-servers",
+      "web/http"
+    ],
+    "lanes": [
+      "infra/web-servers",
+      "web/http"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/httpd",
+    "sha": "eb8d3c8b7fd9ea8fc53640f5ede917f194d34b92",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/httpd@eb8d3c8b7fd9ea8fc53640f5ede917f194d34b92/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 4056,
+    "forks": 1344,
+    "watchers": 230,
+    "size_mb": 394,
+    "created_at": "2009-05-20T02:02:59Z",
+    "last_commit_at": "2026-12-24T21:43:06Z",
+    "releases": 0,
+    "tags": 316,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eb8d3c8b7fd9ea8fc53640f5ede917f194d34b92",
+    "v": 5
+  }
+}

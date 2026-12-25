@@ -1,0 +1,81 @@
+{
+  "id": "gh:cozystack/cozystack",
+  "kind": "repo",
+  "url": "https://github.com/cozystack/cozystack",
+  "title": "cozystack",
+  "why": "Defines Package and PackageSource API types for a Kubernetes platform, with shell scripts that check Helm charts and mirror images.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cozystack/cozystack",
+    "sha": "fba9fa8278a08150215670406c7e6e63832c9dee",
+    "file_url": "https://cdn.jsdelivr.net/gh/cozystack/cozystack@fba9fa8278a08150215670406c7e6e63832c9dee/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2463,
+    "forks": 241,
+    "watchers": 24,
+    "size_mb": 72,
+    "created_at": "2023-11-21T23:14:54Z",
+    "last_commit_at": "2026-12-24T22:14:18Z",
+    "releases": 261,
+    "tags": 334,
+    "archived": false,
+    "release": {
+      "tag": "v1.8.1",
+      "at": "2026-12-22T19:11:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "fba9fa8278a08150215670406c7e6e63832c9dee",
+    "v": 5
+  }
+}

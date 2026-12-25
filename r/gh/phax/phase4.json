@@ -1,0 +1,67 @@
+{
+  "id": "gh:phax/phase4",
+  "kind": "repo",
+  "url": "https://github.com/phax/phase4",
+  "title": "phase4",
+  "why": "Sends and receives AS4 eDelivery messages for Peppol, with sender modules for CEF, BDEW and DBNAlliance networks.",
+  "keys": {
+    "races": [
+      "finance/e-invoicing"
+    ],
+    "lanes": [
+      "finance/e-invoicing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/phax/phase4",
+    "sha": "3aa2cbf750a7df5094ea4f29edbd4d16e8b1c736",
+    "file_url": "https://cdn.jsdelivr.net/gh/phax/phase4@3aa2cbf750a7df5094ea4f29edbd4d16e8b1c736/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 247,
+    "forks": 67,
+    "watchers": 24,
+    "size_mb": 75,
+    "created_at": "2016-06-28T12:14:32Z",
+    "last_commit_at": "2026-12-23T13:15:24Z",
+    "releases": 162,
+    "tags": 167,
+    "archived": false,
+    "release": {
+      "tag": "phase4-parent-pom-5.0.0-rc1",
+      "at": "2026-11-29T23:23:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3aa2cbf750a7df5094ea4f29edbd4d16e8b1c736",
+    "v": 5
+  }
+}

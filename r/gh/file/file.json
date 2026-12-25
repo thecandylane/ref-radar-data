@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4fd573d0b159667fb6ba01c11e79e4276ae9bc5b"
+  },
+  "id": "gh:file/file",
+  "kind": "repo",
+  "url": "https://github.com/file/file",
+  "title": "file",
+  "why": "Identifies a file's type from its contents rather than its name, using a rule database that covers many formats.",
+  "keys": {
+    "races": [
+      "data/file-types"
+    ],
+    "lanes": [
+      "data/file-types"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/file/file",
+    "sha": "4fd573d0b159667fb6ba01c11e79e4276ae9bc5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/file/file@4fd573d0b159667fb6ba01c11e79e4276ae9bc5b/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1715,
+    "forks": 477,
+    "watchers": 60,
+    "size_mb": 12,
+    "created_at": "2011-01-28T15:20:14Z",
+    "last_commit_at": "2026-12-18T15:54:14Z",
+    "releases": 0,
+    "tags": 91,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4fd573d0b159667fb6ba01c11e79e4276ae9bc5b",
+    "v": 5
+  }
+}

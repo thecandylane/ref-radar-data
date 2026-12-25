@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6909eec24d41c1dfce0bb38807a2d3a5e474a945"
+  },
+  "id": "gh:kvtools/valkeyrie",
+  "kind": "repo",
+  "url": "https://github.com/kvtools/valkeyrie",
+  "title": "valkeyrie",
+  "why": "One interface over several key-value stores, with atomic put, watch and lock helpers and a shared test suite.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kvtools/valkeyrie",
+    "sha": "6909eec24d41c1dfce0bb38807a2d3a5e474a945",
+    "file_url": "https://cdn.jsdelivr.net/gh/kvtools/valkeyrie@6909eec24d41c1dfce0bb38807a2d3a5e474a945/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 308,
+    "forks": 40,
+    "watchers": 12,
+    "size_mb": 1,
+    "created_at": "2017-11-13T09:32:49Z",
+    "last_commit_at": "2026-12-01T12:31:36Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.0",
+      "at": "2022-09-08T21:52:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6909eec24d41c1dfce0bb38807a2d3a5e474a945",
+    "v": 5
+  },
+  "pinned_at": "2026-12-01T12:31:36Z"
+}

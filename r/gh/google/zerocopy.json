@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7add63a16524f7d1cc4bb0dae093e3346b283620"
+  },
+  "id": "gh:google/zerocopy",
+  "kind": "repo",
+  "url": "https://github.com/google/zerocopy",
+  "title": "zerocopy",
+  "why": "Runs Kani, Miri and Lean checks on zerocopy from CI scripts, with checks on the release bundle and its provenance.",
+  "keys": {
+    "races": [
+      "systems/memory",
+      "math/formal-proofs"
+    ],
+    "lanes": [
+      "systems/memory",
+      "math/formal-proofs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "zerocopy",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/zerocopy",
+    "sha": "7add63a16524f7d1cc4bb0dae093e3346b283620",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/zerocopy@7add63a16524f7d1cc4bb0dae093e3346b283620/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2691,
+    "forks": 213,
+    "watchers": 13,
+    "size_mb": 976,
+    "created_at": "2022-09-08T19:01:01Z",
+    "last_commit_at": "2026-12-18T23:30:50Z",
+    "releases": 216,
+    "tags": 8160,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.66",
+      "at": "2026-11-25T21:46:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7add63a16524f7d1cc4bb0dae093e3346b283620",
+    "v": 5
+  }
+}

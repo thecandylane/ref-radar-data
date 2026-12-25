@@ -6,19 +6,23 @@
   "kind": "repo",
   "url": "https://github.com/saezlab/OmnipathR",
   "title": "OmnipathR",
-  "why": "Client-side scripts for a documentation site, adding a light and dark theme toggle and page search with Fuse.",
+  "why": "Queries OmniPath from R for protein interactions, complexes and intercellular roles, with clients for UniProt, KEGG and Ensembl BioMart too.",
   "keys": {
     "races": [
-      "dev-tools/docs"
+      "biology/bioinformatics"
     ],
     "lanes": [
-      "dev-tools/docs"
+      "biology/bioinformatics"
     ],
     "capabilities": []
   },
   "read": [
     {
-      "locator": "AGENTS.md",
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "R",
       "kind": "path"
     }
   ],
@@ -61,7 +65,7 @@
   "drafted": true,
   "pack": {
     "sha": "be33ccd2088aeae44d02953fb287daac731ff7f8",
-    "v": 4
+    "v": 5
   },
   "pinned_at": "2026-10-30T00:42:36Z"
 }

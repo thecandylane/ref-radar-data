@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4d3b0a14e59452c62b1ad3876593cfb92da1671d"
+  },
+  "id": "gh:jub0t/concat",
+  "kind": "repo",
+  "url": "https://github.com/jub0t/Concat",
+  "title": "Concat",
+  "why": "Edits video timelines through an API and MCP server, so an agent can cut clips, add captions and export renders.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/tools",
+      "media/speech"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/tools",
+      "media/speech"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jub0t/Concat",
+    "sha": "4d3b0a14e59452c62b1ad3876593cfb92da1671d",
+    "file_url": "https://cdn.jsdelivr.net/gh/jub0t/Concat@4d3b0a14e59452c62b1ad3876593cfb92da1671d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 29652,
+    "forks": 3616,
+    "watchers": 130,
+    "size_mb": 104,
+    "created_at": "2026-08-25T18:34:47Z",
+    "last_commit_at": "2026-12-25T07:19:59Z",
+    "releases": 15,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.14",
+      "at": "2026-12-09T12:59:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4d3b0a14e59452c62b1ad3876593cfb92da1671d",
+    "v": 5
+  }
+}

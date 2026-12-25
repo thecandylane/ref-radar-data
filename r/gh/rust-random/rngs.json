@@ -1,0 +1,60 @@
+{
+  "id": "gh:rust-random/rngs",
+  "kind": "repo",
+  "url": "https://github.com/rust-random/rngs",
+  "title": "rngs",
+  "why": "Collects stream-cipher, xorshift, PCG, HC128 and jitter generators behind the rand traits, with jumping for parallel streams.",
+  "keys": {
+    "races": [
+      "sci/random"
+    ],
+    "lanes": [
+      "sci/random"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rust-random/rngs",
+    "sha": "aeaa3f312f915fdf72f0d43af6a84197b079bf81",
+    "file_url": "https://cdn.jsdelivr.net/gh/rust-random/rngs@aeaa3f312f915fdf72f0d43af6a84197b079bf81/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 56,
+    "forks": 45,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2019-09-19T09:08:19Z",
+    "last_commit_at": "2026-12-20T09:06:41Z",
+    "releases": 0,
+    "tags": 23,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "aeaa3f312f915fdf72f0d43af6a84197b079bf81",
+    "v": 4
+  }
+}

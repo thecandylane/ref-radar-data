@@ -1,0 +1,67 @@
+{
+  "id": "gh:selinuxproject/selinux",
+  "kind": "repo",
+  "url": "https://github.com/SELinuxProject/selinux",
+  "title": "SELinuxProject/selinux",
+  "why": "Compiles source policy into binary policy, plus a libselinux library with an access vector cache and GUI tools.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "systems/os",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SELinuxProject/selinux",
+    "sha": "f0736c7ed19f4cfe31bcd17b356da9244974ca9d",
+    "file_url": "https://cdn.jsdelivr.net/gh/SELinuxProject/selinux@f0736c7ed19f4cfe31bcd17b356da9244974ca9d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1705,
+    "forks": 428,
+    "watchers": 105,
+    "size_mb": 20,
+    "created_at": "2014-06-09T14:09:57Z",
+    "last_commit_at": "2026-12-23T17:01:47Z",
+    "releases": 55,
+    "tags": 989,
+    "archived": false,
+    "release": {
+      "tag": "v3.12.1",
+      "at": "2026-12-14T13:45:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f0736c7ed19f4cfe31bcd17b356da9244974ca9d",
+    "v": 5
+  }
+}

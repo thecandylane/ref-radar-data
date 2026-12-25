@@ -1,0 +1,73 @@
+{
+  "id": "gh:kubeovn/kube-ovn",
+  "kind": "repo",
+  "url": "https://github.com/kubeovn/kube-ovn",
+  "title": "kube-ovn",
+  "why": "Kubernetes network plugin with IPsec, BFD supervision and ACL sampling, plus a kubectl-ko plugin for network diagnostics.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubeovn/kube-ovn",
+    "sha": "3aa8ef37f74db5b5d866b3566690cfa01fd81f7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubeovn/kube-ovn@3aa8ef37f74db5b5d866b3566690cfa01fd81f7c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2431,
+    "forks": 580,
+    "watchers": 56,
+    "size_mb": 92,
+    "created_at": "2019-03-22T04:02:14Z",
+    "last_commit_at": "2026-12-25T01:14:51Z",
+    "releases": 232,
+    "tags": 562,
+    "archived": false,
+    "release": {
+      "tag": "v1.17.5",
+      "at": "2026-12-19T11:54:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3aa8ef37f74db5b5d866b3566690cfa01fd81f7c",
+    "v": 5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:declare-lab/rlvb",
+  "kind": "repo",
+  "url": "https://github.com/declare-lab/RLVB",
+  "title": "RLVB",
+  "why": "Scores agents on robot kitchen and puzzle-box tasks and on game episodes, replaying recorded policy runs to check them.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "embedded/robotics"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "embedded/robotics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/declare-lab/RLVB",
+    "sha": "2d409b40ae3b293c8ad314a141acad19d2dc4d79",
+    "file_url": "https://cdn.jsdelivr.net/gh/declare-lab/RLVB@2d409b40ae3b293c8ad314a141acad19d2dc4d79/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 36,
+    "forks": 2,
+    "watchers": 0,
+    "size_mb": 35,
+    "created_at": "2026-11-17T13:20:23Z",
+    "last_commit_at": "2026-11-29T14:03:13Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2d409b40ae3b293c8ad314a141acad19d2dc4d79",
+    "v": 4
+  },
+  "papers": [
+    {
+      "id": "arxiv:2611.32884",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ]
+}

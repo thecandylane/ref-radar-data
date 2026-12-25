@@ -6,17 +6,17 @@
   "kind": "repo",
   "url": "https://github.com/frappe/frappe_docker",
   "title": "frappe_docker",
-  "why": "Validates compose files and reports image size growth on each pull request, so ERPNext deployment images stay small and tested.",
+  "why": "Ships the official images and Compose overrides for running ERPNext and other Frappe apps, from a throwaway demo to production.",
   "keys": {
     "races": [
-      "finance/accounting",
       "infra/containers",
-      "infra/hosting"
+      "infra/hosting",
+      "finance/accounting"
     ],
     "lanes": [
-      "finance/accounting",
       "infra/containers",
-      "infra/hosting"
+      "infra/hosting",
+      "finance/accounting"
     ],
     "capabilities": [
       "finance/accounting/erp"
@@ -37,12 +37,12 @@
   "facts": {
     "lang": "Python",
     "license": "MIT",
-    "stars": 2671,
+    "stars": 2672,
     "forks": 2842,
     "watchers": 65,
     "size_mb": 11,
     "created_at": "2017-08-03T11:10:41Z",
-    "last_commit_at": "2026-12-23T17:15:43Z",
+    "last_commit_at": "2026-12-24T15:15:59Z",
     "releases": 29,
     "tags": 29,
     "archived": false,
@@ -67,6 +67,6 @@
   "drafted": true,
   "pack": {
     "sha": "2eba6fd84d252e3db6e727786d9150219b704585",
-    "v": 4
+    "v": 5
   }
 }

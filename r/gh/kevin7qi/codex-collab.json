@@ -1,0 +1,72 @@
+{
+  "id": "gh:kevin7qi/codex-collab",
+  "kind": "repo",
+  "url": "https://github.com/Kevin7Qi/codex-collab",
+  "title": "codex-collab",
+  "why": "Lets several coding agents on one machine share a workspace, mail each other questions and hand over a session without stepping on the same files.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams",
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Kevin7Qi/codex-collab",
+    "sha": "b049adcecc20eedab92ebfae5461341241d90978",
+    "file_url": "https://cdn.jsdelivr.net/gh/Kevin7Qi/codex-collab@b049adcecc20eedab92ebfae5461341241d90978/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 100,
+    "forks": 8,
+    "watchers": 0,
+    "size_mb": 3,
+    "created_at": "2026-02-09T12:47:37Z",
+    "last_commit_at": "2026-12-24T06:18:29Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-08-05T04:09:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b049adcecc20eedab92ebfae5461341241d90978",
+    "v": 4
+  }
+}

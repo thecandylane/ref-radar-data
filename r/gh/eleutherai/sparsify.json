@@ -1,0 +1,77 @@
+{
+  "id": "gh:eleutherai/sparsify",
+  "kind": "repo",
+  "url": "https://github.com/EleutherAI/sparsify",
+  "title": "sparsify",
+  "why": "Trains sparse coders and dictionary features over model activations, then pulls single features back out for inspection.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference",
+      "ml/explainability"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference",
+      "ml/explainability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EleutherAI/sparsify",
+    "sha": "05050374d725147a9dca2970629725e2648b1a9d",
+    "file_url": "https://cdn.jsdelivr.net/gh/EleutherAI/sparsify@05050374d725147a9dca2970629725e2648b1a9d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 746,
+    "forks": 114,
+    "watchers": 4,
+    "size_mb": 1,
+    "created_at": "2024-05-24T06:22:26Z",
+    "last_commit_at": "2026-12-06T10:02:45Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.5",
+      "at": "2026-12-06T10:02:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "05050374d725147a9dca2970629725e2648b1a9d",
+    "v": 5
+  },
+  "pinned_at": "2026-12-06T10:02:45Z",
+  "papers": [
+    {
+      "id": "arxiv:2406.04093",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gh:vorner/signal-hook",
+  "kind": "repo",
+  "url": "https://github.com/vorner/signal-hook",
+  "title": "signal-hook",
+  "why": "Lets a program act on signals without running handler code, by flagging or piping them for later reading.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vorner/signal-hook",
+    "sha": "0a1de6b932a20f6e38f0503bca6b2e9bcd12472b",
+    "file_url": "https://cdn.jsdelivr.net/gh/vorner/signal-hook@0a1de6b932a20f6e38f0503bca6b2e9bcd12472b/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 889,
+    "forks": 101,
+    "watchers": 9,
+    "size_mb": 1,
+    "created_at": "2018-06-13T19:14:25Z",
+    "last_commit_at": "2026-12-05T15:07:24Z",
+    "releases": 0,
+    "tags": 81,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0a1de6b932a20f6e38f0503bca6b2e9bcd12472b",
+    "v": 5
+  }
+}

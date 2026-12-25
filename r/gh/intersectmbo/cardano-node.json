@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a50e4069858cdd53c5dee0d56e3c443943c0390d"
+  },
+  "id": "gh:intersectmbo/cardano-node",
+  "kind": "repo",
+  "url": "https://github.com/IntersectMBO/cardano-node",
+  "title": "cardano-node",
+  "why": "Haskell node for the Cardano chain, with a Grafana datasource and a Nix workbench for benchmarking it.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/blockchain-nodes"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/blockchain-nodes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/IntersectMBO/cardano-node",
+    "sha": "a50e4069858cdd53c5dee0d56e3c443943c0390d",
+    "file_url": "https://cdn.jsdelivr.net/gh/IntersectMBO/cardano-node@a50e4069858cdd53c5dee0d56e3c443943c0390d/{path}"
+  },
+  "facts": {
+    "lang": "Haskell",
+    "license": "Apache-2.0",
+    "stars": 3173,
+    "forks": 759,
+    "watchers": 172,
+    "size_mb": 128,
+    "created_at": "2019-05-23T20:12:22Z",
+    "last_commit_at": "2026-12-24T10:39:20Z",
+    "releases": 108,
+    "tags": 229,
+    "archived": false,
+    "release": {
+      "tag": "11.2.4",
+      "at": "2026-12-14T22:55:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a50e4069858cdd53c5dee0d56e3c443943c0390d",
+    "v": 5
+  }
+}

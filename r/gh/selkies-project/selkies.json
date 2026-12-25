@@ -1,0 +1,71 @@
+{
+  "id": "gh:selkies-project/selkies",
+  "kind": "repo",
+  "url": "https://github.com/selkies-project/selkies",
+  "title": "selkies",
+  "why": "Streams a Wayland desktop's screen and audio to a browser, with virtual input devices and window tree tools that agents can call.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "media/video",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "agents/tools",
+      "media/video",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/selkies-project/selkies",
+    "sha": "38e8453baaf8fe864d3ab66af6cb9fa5562fc514",
+    "file_url": "https://cdn.jsdelivr.net/gh/selkies-project/selkies@38e8453baaf8fe864d3ab66af6cb9fa5562fc514/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MPL-2.0",
+    "stars": 2847,
+    "forks": 274,
+    "watchers": 20,
+    "size_mb": 47,
+    "created_at": "2021-09-20T02:40:04Z",
+    "last_commit_at": "2026-12-25T10:15:29Z",
+    "releases": 234,
+    "tags": 234,
+    "archived": false,
+    "release": {
+      "tag": "2.3.1",
+      "at": "2026-12-19T18:13:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "38e8453baaf8fe864d3ab66af6cb9fa5562fc514",
+    "v": 5
+  }
+}

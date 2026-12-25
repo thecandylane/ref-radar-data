@@ -1,0 +1,65 @@
+{
+  "id": "gh:ropensci/cyphr",
+  "kind": "repo",
+  "url": "https://github.com/ropensci/cyphr",
+  "title": "cyphr",
+  "why": "Wraps readRDS and write.csv so files are encrypted on write and decrypted on read, with per-user keys for shared data.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "data/serialization"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "data/serialization"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ropensci/cyphr",
+    "sha": "047d0c7d8bb3a347a2706512fedb7cbb1e2d6d57",
+    "file_url": "https://cdn.jsdelivr.net/gh/ropensci/cyphr@047d0c7d8bb3a347a2706512fedb7cbb1e2d6d57/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "NOASSERTION",
+    "stars": 98,
+    "forks": 10,
+    "watchers": 5,
+    "size_mb": 1,
+    "created_at": "2015-11-17T15:49:25Z",
+    "last_commit_at": "2025-02-07T10:13:36Z",
+    "releases": 0,
+    "tags": 5,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "047d0c7d8bb3a347a2706512fedb7cbb1e2d6d57",
+    "v": 4
+  },
+  "pinned_at": "2025-02-07T10:13:36Z"
+}

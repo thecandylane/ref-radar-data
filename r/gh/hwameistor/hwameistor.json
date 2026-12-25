@@ -1,0 +1,73 @@
+{
+  "id": "gh:hwameistor/hwameistor",
+  "kind": "repo",
+  "url": "https://github.com/hwameistor/hwameistor",
+  "title": "hwameistor",
+  "why": "Kubernetes local disk storage split into an admission webhook, scheduler, evictor and failover assistant binaries.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hwameistor/hwameistor",
+    "sha": "f76bdacfa21dcf1259f441b5b346297b2dd46b0a",
+    "file_url": "https://raw.githubusercontent.com/hwameistor/hwameistor/f76bdacfa21dcf1259f441b5b346297b2dd46b0a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 659,
+    "forks": 100,
+    "watchers": 7,
+    "size_mb": 144,
+    "created_at": "2022-03-07T04:59:30Z",
+    "last_commit_at": "2026-12-03T08:21:04Z",
+    "releases": 86,
+    "tags": 88,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.3",
+      "at": "2026-11-25T03:09:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f76bdacfa21dcf1259f441b5b346297b2dd46b0a",
+    "v": 5
+  }
+}

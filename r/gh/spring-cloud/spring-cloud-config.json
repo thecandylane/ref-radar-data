@@ -1,0 +1,67 @@
+{
+  "id": "gh:spring-cloud/spring-cloud-config",
+  "kind": "repo",
+  "url": "https://github.com/spring-cloud/spring-cloud-config",
+  "title": "spring-cloud-config",
+  "why": "Gives Java clients their properties from a remote config server, with retry on startup, health indicators and a watch for changes.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.adoc",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spring-cloud/spring-cloud-config",
+    "sha": "6c90dc1ed134ab8bb09c5a38fdb1b95433369d7c",
+    "file_url": "https://cdn.jsdelivr.net/gh/spring-cloud/spring-cloud-config@6c90dc1ed134ab8bb09c5a38fdb1b95433369d7c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2050,
+    "forks": 1343,
+    "watchers": 181,
+    "size_mb": 41,
+    "created_at": "2014-06-13T16:59:44Z",
+    "last_commit_at": "2026-12-21T14:32:30Z",
+    "releases": 54,
+    "tags": 183,
+    "archived": false,
+    "release": {
+      "tag": "v5.0.8",
+      "at": "2026-12-18T15:10:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6c90dc1ed134ab8bb09c5a38fdb1b95433369d7c",
+    "v": 5
+  }
+}
