@@ -1,0 +1,73 @@
+{
+  "id": "gh:openbitfun/openbitfun",
+  "kind": "repo",
+  "url": "https://github.com/openBitFun/OpenBitFun",
+  "title": "OpenBitFun",
+  "why": "Wires agent providers and a shared runtime into a Rust app, with MiniApp demos and a design-system lab alongside.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openBitFun/OpenBitFun",
+    "sha": "f70a52db86c85fd517926e7a76cf5ae34cf00e68",
+    "file_url": "https://raw.githubusercontent.com/openBitFun/OpenBitFun/f70a52db86c85fd517926e7a76cf5ae34cf00e68/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 4802,
+    "size_mb": 352,
+    "created_at": "2026-02-02T09:52:10Z",
+    "last_commit_at": "2026-12-14T12:53:01Z",
+    "releases": 60,
+    "tags": 62,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.13",
+      "at": "2026-12-04T18:55:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

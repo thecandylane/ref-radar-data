@@ -1,0 +1,74 @@
+{
+  "id": "gh:per-hr/cli",
+  "kind": "repo",
+  "url": "https://github.com/per-hr/cli",
+  "title": "per-hr/cli",
+  "why": "Records Claude Code sessions to the right client and project, then turns confirmed hours into invoices from the terminal.",
+  "keys": {
+    "races": [
+      "finance/accounting",
+      "hr/time-tracking",
+      "agents/skills"
+    ],
+    "lanes": [
+      "finance/accounting",
+      "hr/time-tracking",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "finance/accounting/bookkeeping",
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/per-hr/cli",
+    "sha": "f09c1260419f9712a278651197ef1db96fd281a6",
+    "file_url": "https://cdn.jsdelivr.net/gh/per-hr/cli@f09c1260419f9712a278651197ef1db96fd281a6/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2026-11-17T05:07:42Z",
+    "last_commit_at": "2026-12-21T20:30:55Z",
+    "releases": 36,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v0.15.1",
+      "at": "2026-12-21T20:31:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f09c1260419f9712a278651197ef1db96fd281a6",
+    "v": 5
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7b7a13d7fa46c3ff60ccc1ffb76d6cb4cffc63b1"
+  },
+  "id": "gh:manageiq/manageiq",
+  "kind": "repo",
+  "url": "https://github.com/ManageIQ/manageiq",
+  "title": "manageiq",
+  "why": "Discovers, monitors and automates containers, virtual machines and storage across hybrid IT from one management platform, with policy-based control.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/observability",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ManageIQ/manageiq",
+    "sha": "7b7a13d7fa46c3ff60ccc1ffb76d6cb4cffc63b1",
+    "file_url": "https://cdn.jsdelivr.net/gh/ManageIQ/manageiq@7b7a13d7fa46c3ff60ccc1ffb76d6cb4cffc63b1/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "Apache-2.0",
+    "stars": 1408,
+    "forks": 945,
+    "watchers": 62,
+    "size_mb": 415,
+    "created_at": "2014-06-13T02:31:26Z",
+    "last_commit_at": "2026-12-23T20:16:43Z",
+    "releases": 0,
+    "tags": 109,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7b7a13d7fa46c3ff60ccc1ffb76d6cb4cffc63b1",
+    "v": 5
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:mikeyobrien/ralph-orchestrator",
+  "kind": "repo",
+  "url": "https://github.com/mikeyobrien/ralph-orchestrator",
+  "title": "ralph-orchestrator",
+  "why": "Runs a Rust orchestrator that loops Claude and Codex backends per hat, with a web server queue to track task runs and their logs.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/long-running"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mikeyobrien/ralph-orchestrator",
+    "sha": "7d36cc76495e2145699d0191d35414f0e9d7a801",
+    "file_url": "https://cdn.jsdelivr.net/gh/mikeyobrien/ralph-orchestrator@7d36cc76495e2145699d0191d35414f0e9d7a801/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 3224,
+    "size_mb": 15,
+    "created_at": "2025-09-07T18:17:13Z",
+    "last_commit_at": "2026-11-13T17:42:42Z",
+    "releases": 46,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v2.12.0",
+      "at": "2026-11-13T18:02:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

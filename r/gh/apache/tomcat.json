@@ -1,0 +1,56 @@
+{
+  "id": "gh:apache/tomcat",
+  "kind": "repo",
+  "url": "https://github.com/apache/tomcat",
+  "title": "tomcat",
+  "why": "Servlet container for Jakarta Servlet and Pages web apps, with its own docs webapp at localhost:8080/docs/ once started.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "infra/web-servers"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "infra/web-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/tomcat",
+    "sha": "1c4969a9964b0c9c498699555d490ece25d51019",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/tomcat@1c4969a9964b0c9c498699555d490ece25d51019/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 8280,
+    "size_mb": 226,
+    "created_at": "2011-10-01T07:00:19Z",
+    "last_commit_at": "2026-11-25T11:31:47Z",
+    "releases": 0,
+    "tags": 544,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

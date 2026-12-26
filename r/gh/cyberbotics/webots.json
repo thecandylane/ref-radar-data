@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1b436004d1132045a8e884d95ce741cdea75b199"
+  },
+  "id": "gh:cyberbotics/webots",
+  "kind": "repo",
+  "url": "https://github.com/cyberbotics/webots",
+  "title": "webots",
+  "why": "Builds the thumbnails and vehicle pages for the simulator's docs from its own source files.",
+  "keys": {
+    "races": [
+      "embedded/robotics"
+    ],
+    "lanes": [
+      "embedded/robotics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cyberbotics/webots",
+    "sha": "1b436004d1132045a8e884d95ce741cdea75b199",
+    "file_url": "https://raw.githubusercontent.com/cyberbotics/webots/1b436004d1132045a8e884d95ce741cdea75b199/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 4845,
+    "forks": 2121,
+    "watchers": 80,
+    "size_mb": 4219,
+    "created_at": "2018-11-05T14:09:10Z",
+    "last_commit_at": "2026-12-24T06:34:41Z",
+    "releases": 18,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "R2027a",
+      "at": "2026-12-03T15:49:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1b436004d1132045a8e884d95ce741cdea75b199",
+    "v": 5
+  }
+}

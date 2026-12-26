@@ -1,0 +1,65 @@
+{
+  "id": "gh:dnscontrol/dnscontrol",
+  "kind": "repo",
+  "url": "https://github.com/DNSControl/dnscontrol",
+  "title": "dnscontrol",
+  "why": "Keeps DNS zones in a config file and pushes the records to many providers, previewing the diff before it applies.",
+  "keys": {
+    "races": [
+      "infra/dns",
+      "infra/iac",
+      "dev-tools/code-generation"
+    ],
+    "lanes": [
+      "infra/dns",
+      "infra/iac",
+      "dev-tools/code-generation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DNSControl/dnscontrol",
+    "sha": "cbd0c1d121c056b6d95a7ce8a29ee7901f8eb763",
+    "file_url": "https://cdn.jsdelivr.net/gh/DNSControl/dnscontrol@cbd0c1d121c056b6d95a7ce8a29ee7901f8eb763/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 4024,
+    "size_mb": 33,
+    "created_at": "2016-08-30T17:42:30Z",
+    "last_commit_at": "2026-11-30T15:03:17Z",
+    "releases": 168,
+    "tags": 191,
+    "archived": false,
+    "release": {
+      "tag": "v5.11.0",
+      "at": "2026-11-29T14:27:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

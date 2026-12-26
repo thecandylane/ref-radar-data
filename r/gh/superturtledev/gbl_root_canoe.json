@@ -1,0 +1,65 @@
+{
+  "id": "gh:superturtledev/gbl_root_canoe",
+  "kind": "repo",
+  "url": "https://github.com/SuperTurtleDev/gbl_root_canoe",
+  "title": "gbl_root_canoe",
+  "why": "Patches an Android bootloader image by decoding arm64 instructions, enabling fastboot and changing the warning shown at boot.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SuperTurtleDev/gbl_root_canoe",
+    "sha": "71e6898e7e548ee86aa3a0c587e24798e19035ee",
+    "file_url": "https://cdn.jsdelivr.net/gh/SuperTurtleDev/gbl_root_canoe@71e6898e7e548ee86aa3a0c587e24798e19035ee/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 1306,
+    "forks": 361,
+    "watchers": 14,
+    "size_mb": 26,
+    "created_at": "2026-03-21T07:32:32Z",
+    "last_commit_at": "2026-12-23T10:29:58Z",
+    "releases": 20,
+    "tags": 33,
+    "archived": false,
+    "release": {
+      "tag": "6.2.216",
+      "at": "2026-10-31T11:25:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "71e6898e7e548ee86aa3a0c587e24798e19035ee",
+    "v": 5
+  }
+}

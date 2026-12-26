@@ -1,0 +1,72 @@
+{
+  "id": "gh:0xpolygonhermez/zisk",
+  "kind": "repo",
+  "url": "https://github.com/0xPolygonHermez/zisk",
+  "title": "zisk",
+  "why": "Proves execution of a program in a virtual machine so the result can be checked without rerunning it, with accelerators for elliptic curves and pairing checks.",
+  "keys": {
+    "races": [
+      "infra/blockchain-nodes",
+      "cyber/cryptography",
+      "sci/quantum"
+    ],
+    "lanes": [
+      "infra/blockchain-nodes",
+      "cyber/cryptography",
+      "sci/quantum"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xPolygonHermez/zisk",
+    "sha": "0df6719f9911e017bccda474dfec327accba687a",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xPolygonHermez/zisk@0df6719f9911e017bccda474dfec327accba687a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 228,
+    "forks": 78,
+    "watchers": 3,
+    "size_mb": 256,
+    "created_at": "2024-07-03T17:47:26Z",
+    "last_commit_at": "2026-12-21T17:37:18Z",
+    "releases": 33,
+    "tags": 34,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0-alpha",
+      "at": "2026-12-21T18:00:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0df6719f9911e017bccda474dfec327accba687a",
+    "v": 5
+  },
+  "pinned_at": "2026-12-21T17:37:18Z"
+}

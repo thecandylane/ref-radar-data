@@ -1,0 +1,61 @@
+{
+  "id": "gh:plaid/plaid-ruby",
+  "kind": "repo",
+  "url": "https://github.com/plaid/plaid-ruby",
+  "title": "plaid-ruby",
+  "why": "Ruby client for Plaid's bank-data API, generated from the OpenAPI schema, with a Legacy namespace to migrate one endpoint at a time.",
+  "keys": {
+    "races": [
+      "finance/payments"
+    ],
+    "lanes": [
+      "finance/payments"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/plaid/plaid-ruby",
+    "sha": "4752a41e8c1cac9386f75caf576c59647a661e3d",
+    "file_url": "https://cdn.jsdelivr.net/gh/plaid/plaid-ruby@4752a41e8c1cac9386f75caf576c59647a661e3d/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 246,
+    "size_mb": 37,
+    "created_at": "2014-02-19T16:21:31Z",
+    "last_commit_at": "2026-12-11T21:26:13Z",
+    "releases": 1,
+    "tags": 144,
+    "archived": false,
+    "release": {
+      "tag": "V1.4.2",
+      "at": "2015-04-07T03:16:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

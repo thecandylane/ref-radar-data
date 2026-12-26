@@ -1,0 +1,67 @@
+{
+  "id": "gh:crynta/terax-ai",
+  "kind": "repo",
+  "url": "https://github.com/crynta/terax-ai",
+  "title": "terax-ai",
+  "why": "Desktop terminal and code editor where agents work beside your files, with a Wasm Ghostty terminal core and CodeMirror panes.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "dev-tools/editors",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/clients",
+      "dev-tools/editors",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/crynta/terax-ai",
+    "sha": "d508ceed9e4689d2c08c82b0baff61830a0adb72",
+    "file_url": "https://cdn.jsdelivr.net/gh/crynta/terax-ai@d508ceed9e4689d2c08c82b0baff61830a0adb72/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 9517,
+    "size_mb": 26,
+    "created_at": "2026-04-21T18:33:12Z",
+    "last_commit_at": "2026-12-11T23:26:18Z",
+    "releases": 17,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.0",
+      "at": "2026-10-16T11:55:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

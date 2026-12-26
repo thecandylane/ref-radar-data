@@ -1,0 +1,73 @@
+{
+  "id": "gh:lexmount/webstone",
+  "kind": "repo",
+  "url": "https://github.com/lexmount/webstone",
+  "title": "webstone",
+  "why": "Scores agent web tasks against recorded cases and checks each run's evidence hashes, so results can be rerun.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lexmount/webstone",
+    "sha": "b4a980a8e96fa743b9b08e8df3254e9a3bb7b58f",
+    "file_url": "https://cdn.jsdelivr.net/gh/lexmount/webstone@b4a980a8e96fa743b9b08e8df3254e9a3bb7b58f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 13,
+    "size_mb": 448,
+    "created_at": "2026-08-31T10:57:31Z",
+    "last_commit_at": "2026-12-18T12:21:38Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2026-12-17T09:08:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.28703",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

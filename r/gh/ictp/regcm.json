@@ -1,0 +1,57 @@
+{
+  "id": "gh:ictp/regcm",
+  "kind": "repo",
+  "url": "https://github.com/ICTP/RegCM",
+  "title": "RegCM",
+  "why": "Regional climate model with a Python pipeline that converts its output to CORDEX format and checks single-column test cases against observations.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ICTP/RegCM",
+    "sha": "b667b72e5228ecde5f6af18ba031ccd9318f0138",
+    "file_url": "https://cdn.jsdelivr.net/gh/ICTP/RegCM@b667b72e5228ecde5f6af18ba031ccd9318f0138/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "MIT",
+    "stars": 77,
+    "size_mb": 115,
+    "created_at": "2019-04-15T15:29:35Z",
+    "last_commit_at": "2026-12-12T19:11:06Z",
+    "releases": 2,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "5.0.0",
+      "at": "2023-01-18T15:25:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

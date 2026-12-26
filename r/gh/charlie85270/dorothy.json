@@ -1,0 +1,75 @@
+{
+  "id": "gh:charlie85270/dorothy",
+  "kind": "repo",
+  "url": "https://github.com/Charlie85270/Dorothy",
+  "title": "Charlie85270/Dorothy",
+  "why": "Electron desktop app that runs coding agents in PTYs with a kanban, schedules and MCP server config for Claude, Gemini and Codex.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Charlie85270/Dorothy",
+    "sha": "787568d5bba83b8ef35baa9ac29912d8eecc44cf",
+    "file_url": "https://cdn.jsdelivr.net/gh/Charlie85270/Dorothy@787568d5bba83b8ef35baa9ac29912d8eecc44cf/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 360,
+    "forks": 60,
+    "watchers": 6,
+    "size_mb": 108,
+    "created_at": "2026-01-24T05:08:03Z",
+    "last_commit_at": "2026-10-23T18:08:46Z",
+    "releases": 38,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "1.2.10",
+      "at": "2026-10-23T18:29:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "787568d5bba83b8ef35baa9ac29912d8eecc44cf",
+    "v": 5
+  },
+  "pinned_at": "2026-10-23T18:08:46Z"
+}

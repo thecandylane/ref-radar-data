@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:528819f0dde5a5eb10be1291f67b3aea09971268"
+  },
+  "id": "gh:avikhagol/avica",
+  "kind": "repo",
+  "url": "https://github.com/avikhagol/avica",
+  "title": "avica",
+  "why": "Takes VLBI visibilities in FITS-IDI format through CASA calibration with rPICARD, rating scans on fringe SNR and logging each step.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/avikhagol/avica",
+    "sha": "528819f0dde5a5eb10be1291f67b3aea09971268",
+    "file_url": "https://cdn.jsdelivr.net/gh/avikhagol/avica@528819f0dde5a5eb10be1291f67b3aea09971268/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 16,
+    "created_at": "2026-03-12T11:30:12Z",
+    "last_commit_at": "2026-12-22T05:30:09Z",
+    "releases": 27,
+    "tags": 32,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.1.22",
+      "at": "2026-12-22T07:04:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "528819f0dde5a5eb10be1291f67b3aea09971268",
+    "v": 5
+  }
+}

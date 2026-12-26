@@ -1,0 +1,56 @@
+{
+  "id": "gh:klimabevaegelsen/landbruget.dk",
+  "kind": "repo",
+  "url": "https://github.com/Klimabevaegelsen/landbruget.dk",
+  "title": "landbruget.dk",
+  "why": "Pipelines that load BBR building, CHR and address registers into DuckDB and Parquet, checked against baseline metrics.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "agriculture/farm-management"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "agriculture/farm-management"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Klimabevaegelsen/landbruget.dk",
+    "sha": "dab265f614890bd399a50fd260a42634a18d067f",
+    "file_url": "https://cdn.jsdelivr.net/gh/Klimabevaegelsen/landbruget.dk@dab265f614890bd399a50fd260a42634a18d067f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 38,
+    "size_mb": 1224,
+    "created_at": "2024-11-16T06:39:09Z",
+    "last_commit_at": "2026-12-14T18:06:05Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

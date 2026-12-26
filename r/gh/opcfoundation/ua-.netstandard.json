@@ -1,0 +1,69 @@
+{
+  "id": "gh:opcfoundation/ua-.netstandard",
+  "kind": "repo",
+  "url": "https://github.com/OPCFoundation/UA-.NETStandard",
+  "title": "UA-.NETStandard",
+  "why": "C# OPC UA stack that ships Aflfuzz and Libfuzz harnesses for its certificate, encoder and network parsers.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "exploit/fuzzing"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "exploit/fuzzing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OPCFoundation/UA-.NETStandard",
+    "sha": "b21a3e18e3c49d9470aab5d5edff477bad581fa8",
+    "file_url": "https://raw.githubusercontent.com/OPCFoundation/UA-.NETStandard/b21a3e18e3c49d9470aab5d5edff477bad581fa8/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 2462,
+    "forks": 1064,
+    "watchers": 146,
+    "size_mb": 210,
+    "created_at": "2016-02-12T14:57:06Z",
+    "last_commit_at": "2026-12-25T11:47:19Z",
+    "releases": 105,
+    "tags": 110,
+    "archived": false,
+    "release": {
+      "tag": "2.0.4",
+      "at": "2026-12-14T05:52:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b21a3e18e3c49d9470aab5d5edff477bad581fa8",
+    "v": 5
+  }
+}

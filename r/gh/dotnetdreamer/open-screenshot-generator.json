@@ -1,0 +1,68 @@
+{
+  "id": "gh:dotnetdreamer/open-screenshot-generator",
+  "kind": "repo",
+  "url": "https://github.com/dotnetdreamer/open-screenshot-generator",
+  "title": "open-screenshot-generator",
+  "why": "Fills screenshot templates and renders promo video from a CLI, with a Claude subscription served as an OpenAI-style endpoint.",
+  "keys": {
+    "races": [
+      "design/tools",
+      "media/video",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "design/tools",
+      "media/video",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "media/video/code-video",
+      "llm-infra/gateways/api-proxy"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotnetdreamer/open-screenshot-generator",
+    "sha": "1439fd5fbc33aec3daf8afccbbf06c55dec0bdb1",
+    "file_url": "https://raw.githubusercontent.com/dotnetdreamer/open-screenshot-generator/1439fd5fbc33aec3daf8afccbbf06c55dec0bdb1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 309,
+    "size_mb": 1534,
+    "created_at": "2025-05-25T19:28:36Z",
+    "last_commit_at": "2026-12-12T20:47:57Z",
+    "releases": 47,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.17",
+      "at": "2026-12-10T15:13:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

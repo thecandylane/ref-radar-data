@@ -1,0 +1,71 @@
+{
+  "id": "gh:openminis/openminis",
+  "kind": "repo",
+  "url": "https://github.com/OpenMinis/OpenMinis",
+  "title": "OpenMinis",
+  "why": "Builds ffmpeg, rclone and an Alpine rootfs under PRoot into a Swift iOS app, so the tools run on the phone.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "mobile/ios"
+    ],
+    "lanes": [
+      "agents/clients",
+      "mobile/ios"
+    ],
+    "capabilities": [
+      "agents/clients/mobile-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenMinis/OpenMinis",
+    "sha": "1a71df0f381cefde80bf912b723de6f9831bc177",
+    "file_url": "https://cdn.jsdelivr.net/gh/OpenMinis/OpenMinis@1a71df0f381cefde80bf912b723de6f9831bc177/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "GPL-3.0",
+    "stars": 6846,
+    "forks": 935,
+    "watchers": 28,
+    "size_mb": 68,
+    "created_at": "2026-04-25T14:35:18Z",
+    "last_commit_at": "2026-12-12T15:18:57Z",
+    "releases": 45,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "1.16",
+      "at": "2026-12-12T15:41:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1a71df0f381cefde80bf912b723de6f9831bc177",
+    "v": 5
+  }
+}

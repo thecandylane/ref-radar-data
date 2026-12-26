@@ -1,0 +1,56 @@
+{
+  "id": "gh:jensvoid/lorg",
+  "kind": "repo",
+  "url": "https://github.com/jensvoid/lorg",
+  "title": "lorg",
+  "why": "Runs over Apache access logs after an incident, flagging suspicious requests and grouping them into sessions that look automated or hand-crafted.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jensvoid/lorg",
+    "sha": "aa4f1a359d3b7cda8913fa55606b73842b70b67a",
+    "file_url": "https://cdn.jsdelivr.net/gh/jensvoid/lorg@aa4f1a359d3b7cda8913fa55606b73842b70b67a/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "GPL-2.0",
+    "stars": 214,
+    "size_mb": 31,
+    "created_at": "2013-06-20T18:33:39Z",
+    "last_commit_at": "2019-02-22T09:29:11Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

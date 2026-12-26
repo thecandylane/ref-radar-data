@@ -1,0 +1,73 @@
+{
+  "id": "gh:tensorflow/tfx",
+  "kind": "repo",
+  "url": "https://github.com/tensorflow/tfx",
+  "title": "tfx",
+  "why": "Chains ML pipeline stages that generate examples, validate data and models, then push them to serving, with benchmark suites.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "ml/training"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tensorflow/tfx",
+    "sha": "d0064e2937ee3ba3854cd71f2a862588fd0f745d",
+    "file_url": "https://cdn.jsdelivr.net/gh/tensorflow/tfx@d0064e2937ee3ba3854cd71f2a862588fd0f745d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2191,
+    "forks": 731,
+    "watchers": 83,
+    "size_mb": 241,
+    "created_at": "2019-02-04T17:14:36Z",
+    "last_commit_at": "2026-12-22T17:47:21Z",
+    "releases": 102,
+    "tags": 105,
+    "archived": false,
+    "release": {
+      "tag": "v1.22.0",
+      "at": "2026-12-22T01:03:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d0064e2937ee3ba3854cd71f2a862588fd0f745d",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2010.02013",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

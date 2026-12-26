@@ -1,0 +1,63 @@
+{
+  "id": "gh:finiteloop/truss",
+  "kind": "repo",
+  "url": "https://github.com/finiteloop/truss",
+  "title": "truss",
+  "why": "Rust bootstrap compiler that elaborates source, checks ownership and emits amd64 ELF images, verifying each artifact.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "languages/type-systems"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "languages/type-systems"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/finiteloop/truss",
+    "sha": "39827b7948392b885abd357d60210ccaee9579a5",
+    "file_url": "https://cdn.jsdelivr.net/gh/finiteloop/truss@39827b7948392b885abd357d60210ccaee9579a5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 955,
+    "forks": 64,
+    "watchers": 8,
+    "size_mb": 9,
+    "created_at": "2026-11-30T05:06:40Z",
+    "last_commit_at": "2026-12-04T17:41:26Z",
+    "releases": 0,
+    "tags": 444,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "39827b7948392b885abd357d60210ccaee9579a5",
+    "v": 5
+  },
+  "fresh": true
+}

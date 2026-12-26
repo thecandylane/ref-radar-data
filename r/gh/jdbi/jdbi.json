@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:567155b46a00ac131fb51e2ffbce92ebe843a639"
+  },
+  "id": "gh:jdbi/jdbi",
+  "kind": "repo",
+  "url": "https://github.com/jdbi/jdbi",
+  "title": "jdbi",
+  "why": "Layers handles, row mappers and named queries over JDBC, with benchmarks that time binding and mapping against plain JDBC calls.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jdbi/jdbi",
+    "sha": "567155b46a00ac131fb51e2ffbce92ebe843a639",
+    "file_url": "https://cdn.jsdelivr.net/gh/jdbi/jdbi@567155b46a00ac131fb51e2ffbce92ebe843a639/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2151,
+    "forks": 375,
+    "watchers": 74,
+    "size_mb": 31,
+    "created_at": "2009-06-17T16:36:36Z",
+    "last_commit_at": "2026-12-23T04:06:48Z",
+    "releases": 61,
+    "tags": 273,
+    "archived": false,
+    "release": {
+      "tag": "v3.56.0",
+      "at": "2026-12-19T18:43:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "567155b46a00ac131fb51e2ffbce92ebe843a639",
+    "v": 5
+  }
+}

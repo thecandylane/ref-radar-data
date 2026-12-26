@@ -1,0 +1,61 @@
+{
+  "id": "gh:earth-mover/icechunk",
+  "kind": "repo",
+  "url": "https://github.com/earth-mover/icechunk",
+  "title": "icechunk",
+  "why": "Stores large array datasets in S3 as versioned snapshots, with branches and tags so sessions can repoint history.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/storage",
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/earth-mover/icechunk",
+    "sha": "156b2d3c75f01053c5aedd745593a7d50d192a4d",
+    "file_url": "https://cdn.jsdelivr.net/gh/earth-mover/icechunk@156b2d3c75f01053c5aedd745593a7d50d192a4d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 710,
+    "size_mb": 24,
+    "created_at": "2024-07-30T02:48:26Z",
+    "last_commit_at": "2026-11-30T19:33:07Z",
+    "releases": 82,
+    "tags": 90,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.1",
+      "at": "2026-11-30T16:07:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh:purpleidea/mgmt",
+  "kind": "repo",
+  "url": "https://github.com/purpleidea/mgmt",
+  "title": "mgmt",
+  "why": "Runs resources in a dependency graph and converges machines toward a declared state, with a Go engine and an etcd cluster for deploys.",
+  "keys": {
+    "races": [
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/purpleidea/mgmt",
+    "sha": "b095acf416db3126221b964f59dc7eaa149f8304",
+    "file_url": "https://cdn.jsdelivr.net/gh/purpleidea/mgmt@b095acf416db3126221b964f59dc7eaa149f8304/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 4369,
+    "forks": 356,
+    "watchers": 91,
+    "size_mb": 17,
+    "created_at": "2015-09-25T05:15:41Z",
+    "last_commit_at": "2026-12-08T01:51:47Z",
+    "releases": 13,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "1.1.0",
+      "at": "2026-06-23T23:07:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b095acf416db3126221b964f59dc7eaa149f8304",
+    "v": 5
+  }
+}

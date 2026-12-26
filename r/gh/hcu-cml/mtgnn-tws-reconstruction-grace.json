@@ -1,0 +1,72 @@
+{
+  "id": "gh:hcu-cml/mtgnn-tws-reconstruction-grace",
+  "kind": "repo",
+  "url": "https://github.com/hcu-cml/MTGNN-TWS-Reconstruction-GRACE",
+  "title": "MTGNN-TWS-Reconstruction-GRACE",
+  "why": "Rebuilds TWS from GRACE data with a graph network, learning from monthly flux series and a lagged correlation adjacency.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hcu-cml/MTGNN-TWS-Reconstruction-GRACE",
+    "sha": "4ddb5e435236ca89c3e50ebcc0550cbad43958dc",
+    "file_url": "https://raw.githubusercontent.com/hcu-cml/MTGNN-TWS-Reconstruction-GRACE/4ddb5e435236ca89c3e50ebcc0550cbad43958dc/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 102,
+    "created_at": "2026-06-14T18:12:06Z",
+    "last_commit_at": "2026-11-04T19:49:57Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4ddb5e435236ca89c3e50ebcc0550cbad43958dc",
+    "v": 5
+  },
+  "pinned_at": "2026-11-04T19:49:57Z",
+  "papers": [
+    {
+      "id": "arxiv:2606.23833",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:core-mate/opengui",
+  "kind": "repo",
+  "url": "https://github.com/Core-Mate/OpenGUI",
+  "title": "OpenGUI",
+  "why": "Runs click, swipe, type and scroll actions on Android through the accessibility service, with screen capture for the agent to read.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "mobile/android"
+    ],
+    "lanes": [
+      "agents/clients",
+      "mobile/android"
+    ],
+    "capabilities": [
+      "agents/clients/mobile-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Core-Mate/OpenGUI",
+    "sha": "785b4b71e51238c280ec25ade2b5a83507960331",
+    "file_url": "https://raw.githubusercontent.com/Core-Mate/OpenGUI/785b4b71e51238c280ec25ade2b5a83507960331/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "NOASSERTION",
+    "stars": 1803,
+    "size_mb": 122,
+    "created_at": "2026-04-18T12:36:00Z",
+    "last_commit_at": "2026-11-16T12:40:39Z",
+    "releases": 18,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "dsh-coremate-mobile-v0.1.13",
+      "at": "2026-09-01T18:05:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

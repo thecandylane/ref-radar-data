@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7c288d1f37f712e20318c92846d9c45fdd5a944d"
+  },
+  "id": "gh:eglantine-community/eglantine",
+  "kind": "repo",
+  "url": "https://github.com/Eglantine-Community/Eglantine",
+  "title": "Eglantine",
+  "why": "Decodes BC1 to BC7 blocks and runs FSR filters, with scripts that dump and relower shaders for triage.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Eglantine-Community/Eglantine",
+    "sha": "7c288d1f37f712e20318c92846d9c45fdd5a944d",
+    "file_url": "https://cdn.jsdelivr.net/gh/Eglantine-Community/Eglantine@7c288d1f37f712e20318c92846d9c45fdd5a944d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 6954,
+    "forks": 740,
+    "watchers": 56,
+    "size_mb": 285,
+    "created_at": "2026-10-29T00:25:18Z",
+    "last_commit_at": "2026-12-24T10:23:59Z",
+    "releases": 84,
+    "tags": 88,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-12-20T19:16:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7c288d1f37f712e20318c92846d9c45fdd5a944d",
+    "v": 5
+  }
+}

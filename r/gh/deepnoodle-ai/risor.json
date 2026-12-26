@@ -1,0 +1,65 @@
+{
+  "id": "gh:deepnoodle-ai/risor",
+  "kind": "repo",
+  "url": "https://github.com/deepnoodle-ai/risor",
+  "title": "risor",
+  "why": "Checks scripts against the Go types of host values before they run, and the Env sets limits on what each script can call.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "languages/type-systems"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "languages/type-systems"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/deepnoodle-ai/risor",
+    "sha": "ca8ccc4f19c2ca0a3ab84f21b16ba99bda94257f",
+    "file_url": "https://cdn.jsdelivr.net/gh/deepnoodle-ai/risor@ca8ccc4f19c2ca0a3ab84f21b16ba99bda94257f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 920,
+    "forks": 43,
+    "watchers": 9,
+    "size_mb": 15,
+    "created_at": "2022-11-03T15:30:27Z",
+    "last_commit_at": "2026-12-10T17:32:08Z",
+    "releases": 48,
+    "tags": 255,
+    "archived": false,
+    "release": {
+      "tag": "go/v3.0.0",
+      "at": "2026-12-10T05:10:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ca8ccc4f19c2ca0a3ab84f21b16ba99bda94257f",
+    "v": 5
+  }
+}

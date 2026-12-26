@@ -1,0 +1,64 @@
+{
+  "id": "gh:dromara/jpom",
+  "kind": "repo",
+  "url": "https://github.com/dromara/Jpom",
+  "title": "Jpom",
+  "why": "Runs builds, processes and containers on your own servers from a web console, and exposes the same controls to agents over an MCP server.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "agents/tools",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "agents/tools",
+      "infra/observability"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dromara/Jpom",
+    "sha": "d31b6e1d9ceb1fa38bf8538c77827cd860ca1cee",
+    "file_url": "https://cdn.jsdelivr.net/gh/dromara/Jpom@d31b6e1d9ceb1fa38bf8538c77827cd860ca1cee/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 1963,
+    "size_mb": 99,
+    "created_at": "2019-01-04T05:38:56Z",
+    "last_commit_at": "2026-12-04T08:30:26Z",
+    "releases": 133,
+    "tags": 149,
+    "archived": false,
+    "release": {
+      "tag": "v2.11.16",
+      "at": "2026-12-04T10:06:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

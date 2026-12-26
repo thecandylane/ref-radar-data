@@ -1,0 +1,67 @@
+{
+  "id": "gh:traceroot-ai/traceroot",
+  "kind": "repo",
+  "url": "https://github.com/traceroot-ai/traceroot",
+  "title": "traceroot",
+  "why": "Records agent runs and tool calls into ClickHouse-backed telemetry, and exposes those traces to agents through an MCP server.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/observability",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/traceroot-ai/traceroot",
+    "sha": "38e94189d59fc07cd59e5489b2cb4ab9fa3382bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/traceroot-ai/traceroot@38e94189d59fc07cd59e5489b2cb4ab9fa3382bc/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 1734,
+    "forks": 572,
+    "watchers": 2,
+    "size_mb": 217,
+    "created_at": "2025-07-22T19:50:15Z",
+    "last_commit_at": "2026-12-25T21:23:50Z",
+    "releases": 65,
+    "tags": 65,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.19",
+      "at": "2026-12-26T05:54:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "38e94189d59fc07cd59e5489b2cb4ab9fa3382bc",
+    "v": 5
+  }
+}

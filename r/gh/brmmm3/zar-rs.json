@@ -1,0 +1,60 @@
+{
+  "id": "gh:brmmm3/zar-rs",
+  "kind": "repo",
+  "url": "https://github.com/brmmm3/zar-rs",
+  "title": "zar-rs",
+  "why": "Archives files with content-addressed commits and encrypted commits, and mounts an archive as a filesystem, with bindings for other languages.",
+  "keys": {
+    "races": [
+      "data/file-compression",
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "data/file-compression",
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/brmmm3/zar-rs",
+    "sha": "ebd097f4c176376ac6b9acdd61b9c4b9553f534f",
+    "file_url": "https://cdn.jsdelivr.net/gh/brmmm3/zar-rs@ebd097f4c176376ac6b9acdd61b9c4b9553f534f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 50,
+    "size_mb": 42,
+    "created_at": "2026-10-26T12:32:48Z",
+    "last_commit_at": "2026-12-01T10:44:44Z",
+    "releases": 12,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "0.18.0",
+      "at": "2026-11-30T05:33:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "scan_partial": true
+}

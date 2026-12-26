@@ -1,0 +1,61 @@
+{
+  "id": "gh:powergridmodel/power-grid-model",
+  "kind": "repo",
+  "url": "https://github.com/PowerGridModel/power-grid-model",
+  "title": "power-grid-model",
+  "why": "Runs grid calculations through a C API over batch datasets, with JSON and msgpack import and validation reports.",
+  "keys": {
+    "races": [
+      "energy/power-grid"
+    ],
+    "lanes": [
+      "energy/power-grid"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PowerGridModel/power-grid-model",
+    "sha": "889ed216b32b4372e2effd56237cfd710a8bb951",
+    "file_url": "https://cdn.jsdelivr.net/gh/PowerGridModel/power-grid-model@889ed216b32b4372e2effd56237cfd710a8bb951/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MPL-2.0",
+    "stars": 266,
+    "size_mb": 24,
+    "created_at": "2022-01-20T12:31:31Z",
+    "last_commit_at": "2026-12-17T13:00:14Z",
+    "releases": 1033,
+    "tags": 1048,
+    "archived": false,
+    "release": {
+      "tag": "v1.13.262",
+      "at": "2026-12-17T14:44:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

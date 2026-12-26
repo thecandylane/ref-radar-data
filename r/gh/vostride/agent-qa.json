@@ -1,0 +1,71 @@
+{
+  "id": "gh:vostride/agent-qa",
+  "kind": "repo",
+  "url": "https://github.com/vostride/agent-qa",
+  "title": "agent-qa",
+  "why": "Has an agent drive Android devices through Appium, with analytics and local run logs for each test session.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vostride/agent-qa",
+    "sha": "41dea29a32176c0c86f4d1ff2a8f25df5b75bd08",
+    "file_url": "https://cdn.jsdelivr.net/gh/vostride/agent-qa@41dea29a32176c0c86f4d1ff2a8f25df5b75bd08/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 847,
+    "forks": 29,
+    "watchers": 4,
+    "size_mb": 93,
+    "created_at": "2026-05-07T20:17:57Z",
+    "last_commit_at": "2026-12-24T12:29:51Z",
+    "releases": 21,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.15",
+      "at": "2026-12-07T10:44:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "41dea29a32176c0c86f4d1ff2a8f25df5b75bd08",
+    "v": 5
+  }
+}

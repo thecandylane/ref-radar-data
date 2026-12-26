@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9a812f7410fd55011a117ba4634663866033efc9"
+  },
+  "id": "gh:gptme/gptme-contrib",
+  "kind": "repo",
+  "url": "https://github.com/gptme/gptme-contrib",
+  "title": "gptme-contrib",
+  "why": "A grab bag of gptme agent packages: a mail client for agents, an aw-watcher tailer and a daily activity summary generator.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gptme/gptme-contrib",
+    "sha": "9a812f7410fd55011a117ba4634663866033efc9",
+    "file_url": "https://cdn.jsdelivr.net/gh/gptme/gptme-contrib@9a812f7410fd55011a117ba4634663866033efc9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 21,
+    "forks": 30,
+    "watchers": 2,
+    "size_mb": 39,
+    "created_at": "2025-01-10T14:03:06Z",
+    "last_commit_at": "2026-12-26T11:16:24Z",
+    "releases": 0,
+    "tags": 14,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9a812f7410fd55011a117ba4634663866033efc9",
+    "v": 5
+  }
+}

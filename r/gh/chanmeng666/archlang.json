@@ -1,0 +1,71 @@
+{
+  "id": "gh:chanmeng666/archlang",
+  "kind": "repo",
+  "url": "https://github.com/ChanMeng666/archlang",
+  "title": "archlang",
+  "why": "Compiles plain-language building briefs into floor plans and reads them back for fidelity, with an eval loop that scores each generated plan against the brief.",
+  "keys": {
+    "races": [
+      "engineering/bim",
+      "languages/compilers",
+      "agents/skills"
+    ],
+    "lanes": [
+      "engineering/bim",
+      "languages/compilers",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/design-skills"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ChanMeng666/archlang",
+    "sha": "db05e2a0e3c2d1b0ba18c89a1668c7a611e0944f",
+    "file_url": "https://cdn.jsdelivr.net/gh/ChanMeng666/archlang@db05e2a0e3c2d1b0ba18c89a1668c7a611e0944f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 288,
+    "size_mb": 228,
+    "created_at": "2026-06-24T14:26:42Z",
+    "last_commit_at": "2026-12-04T18:56:24Z",
+    "releases": 83,
+    "tags": 93,
+    "archived": false,
+    "release": {
+      "tag": "v1.70.0",
+      "at": "2026-12-02T21:24:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

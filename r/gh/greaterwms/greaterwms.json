@@ -1,0 +1,67 @@
+{
+  "id": "gh:greaterwms/greaterwms",
+  "kind": "repo",
+  "url": "https://github.com/GreaterWMS/GreaterWMS",
+  "title": "GreaterWMS",
+  "why": "Tracks goods through receiving, putaway, picking and cycle counts, with serial numbers, suppliers and customer records behind one API.",
+  "keys": {
+    "races": [
+      "logistics/warehouse"
+    ],
+    "lanes": [
+      "logistics/warehouse"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GreaterWMS/GreaterWMS",
+    "sha": "8344f3872155d75acce5c5d5d7d95b5b8e18dfc1",
+    "file_url": "https://cdn.jsdelivr.net/gh/GreaterWMS/GreaterWMS@8344f3872155d75acce5c5d5d7d95b5b8e18dfc1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4504,
+    "forks": 1187,
+    "watchers": 152,
+    "size_mb": 190,
+    "created_at": "2020-05-26T04:07:33Z",
+    "last_commit_at": "2026-12-25T07:08:42Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.55",
+      "at": "2026-12-25T07:16:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8344f3872155d75acce5c5d5d7d95b5b8e18dfc1",
+    "v": 5
+  }
+}

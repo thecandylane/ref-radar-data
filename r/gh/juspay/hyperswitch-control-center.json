@@ -1,0 +1,63 @@
+{
+  "id": "gh:juspay/hyperswitch-control-center",
+  "kind": "repo",
+  "url": "https://github.com/juspay/hyperswitch-control-center",
+  "title": "hyperswitch-control-center",
+  "why": "Admin dashboard for payment connectors, routing and analytics, with Playwright tests that mock the insights data.",
+  "keys": {
+    "races": [
+      "finance/payments",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "finance/payments",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juspay/hyperswitch-control-center",
+    "sha": "40d67b884a76785822098ac09fb1734b2b7a416b",
+    "file_url": "https://cdn.jsdelivr.net/gh/juspay/hyperswitch-control-center@40d67b884a76785822098ac09fb1734b2b7a416b/{path}"
+  },
+  "facts": {
+    "lang": "ReScript",
+    "license": "Apache-2.0",
+    "stars": 108,
+    "size_mb": 173,
+    "created_at": "2023-11-20T07:47:29Z",
+    "last_commit_at": "2026-12-15T19:05:27Z",
+    "releases": 36,
+    "tags": 1026,
+    "archived": false,
+    "release": {
+      "tag": "v1.40.0",
+      "at": "2026-11-23T13:17:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

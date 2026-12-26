@@ -1,0 +1,67 @@
+{
+  "id": "gh:pc2005-cloud/dsh-pet",
+  "kind": "repo",
+  "url": "https://github.com/PC2005-cloud/dsh-pet",
+  "title": "dsh-pet",
+  "why": "Desktop pet sprite run as an Electron app, with X11 and Wayland pointer handling so clicks pass through its empty areas.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PC2005-cloud/dsh-pet",
+    "sha": "36493d92b725fc947ef9f27c6b2138656c4d74c5",
+    "file_url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/36493d92b725fc947ef9f27c6b2138656c4d74c5/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 7437,
+    "forks": 714,
+    "watchers": 9,
+    "size_mb": 144,
+    "created_at": "2026-08-14T00:38:45Z",
+    "last_commit_at": "2026-12-12T04:41:41Z",
+    "releases": 44,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.14",
+      "at": "2026-12-12T04:45:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "36493d92b725fc947ef9f27c6b2138656c4d74c5",
+    "v": 5
+  }
+}

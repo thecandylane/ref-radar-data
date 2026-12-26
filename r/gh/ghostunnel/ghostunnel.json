@@ -1,0 +1,63 @@
+{
+  "id": "gh:ghostunnel/ghostunnel",
+  "kind": "repo",
+  "url": "https://github.com/ghostunnel/ghostunnel",
+  "title": "ghostunnel",
+  "why": "Terminates mutual TLS for a plain TCP service, with Landlock limiting the proxy's sockets and SPIFFE or PKCS11 supplying the certificates.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "infra/networking",
+      "cyber/identity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ghostunnel/ghostunnel",
+    "sha": "cbf8c6d81eda64531bfa52fa8769e8192e94e8ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/ghostunnel/ghostunnel@cbf8c6d81eda64531bfa52fa8769e8192e94e8ea/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2339,
+    "size_mb": 44,
+    "created_at": "2015-10-07T18:53:38Z",
+    "last_commit_at": "2026-12-16T12:46:58Z",
+    "releases": 57,
+    "tags": 57,
+    "archived": false,
+    "release": {
+      "tag": "v1.12.0",
+      "at": "2026-12-09T13:35:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

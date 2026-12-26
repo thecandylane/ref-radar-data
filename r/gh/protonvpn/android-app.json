@@ -1,0 +1,67 @@
+{
+  "id": "gh:protonvpn/android-app",
+  "kind": "repo",
+  "url": "https://github.com/ProtonVPN/android-app",
+  "title": "android-app",
+  "why": "Android UI test harness for a VPN client, with robot page objects and a mock web server behind Hilt test rules.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "infra/networking",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "mobile/android",
+      "infra/networking",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "dev-tools/testing/e2e-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ProtonVPN/android-app",
+    "sha": "ebc6b75397e387145ba2b107c0acf844aa319d2a",
+    "file_url": "https://cdn.jsdelivr.net/gh/ProtonVPN/android-app@ebc6b75397e387145ba2b107c0acf844aa319d2a/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 4428,
+    "size_mb": 332,
+    "created_at": "2019-12-12T13:36:50Z",
+    "last_commit_at": "2026-12-02T07:29:09Z",
+    "releases": 124,
+    "tags": 135,
+    "archived": false,
+    "release": {
+      "tag": "5.22.3.0",
+      "at": "2026-12-02T08:51:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

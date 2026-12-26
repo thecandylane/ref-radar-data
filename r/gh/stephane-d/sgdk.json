@@ -1,0 +1,67 @@
+{
+  "id": "gh:stephane-d/sgdk",
+  "kind": "repo",
+  "url": "https://github.com/Stephane-D/SGDK",
+  "title": "SGDK",
+  "why": "C kit for console games with sprite, tile map, palette and joypad calls over the VDP, so you skip raw register writes.",
+  "keys": {
+    "races": [
+      "games/engines",
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/engines",
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Stephane-D/SGDK",
+    "sha": "d63c5bd24088bf4ef0cdb8ff371e0399ad6023fb",
+    "file_url": "https://raw.githubusercontent.com/Stephane-D/SGDK/d63c5bd24088bf4ef0cdb8ff371e0399ad6023fb/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 2238,
+    "size_mb": 229,
+    "created_at": "2015-03-16T20:22:13Z",
+    "last_commit_at": "2026-11-21T10:20:31Z",
+    "releases": 20,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v2.11",
+      "at": "2025-04-02T22:08:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

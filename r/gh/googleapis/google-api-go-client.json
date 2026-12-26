@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1dc0a47a935b0df4191a05093dbe43a0741e8230"
+  },
+  "id": "gh:googleapis/google-api-go-client",
+  "kind": "repo",
+  "url": "https://github.com/googleapis/google-api-go-client",
+  "title": "google-api-go-client",
+  "why": "Generated Go clients for the whole Google API surface, one package per service version, ready to call from Go programs.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks",
+      "web/http-clients",
+      "dev-tools/code-generation"
+    ],
+    "lanes": [
+      "infra/cloud-sdks",
+      "web/http-clients",
+      "dev-tools/code-generation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/googleapis/google-api-go-client",
+    "sha": "1dc0a47a935b0df4191a05093dbe43a0741e8230",
+    "file_url": "https://raw.githubusercontent.com/googleapis/google-api-go-client/1dc0a47a935b0df4191a05093dbe43a0741e8230/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 4501,
+    "forks": 1451,
+    "watchers": 188,
+    "size_mb": 1969,
+    "created_at": "2014-11-24T21:45:36Z",
+    "last_commit_at": "2026-12-24T08:40:26Z",
+    "releases": 325,
+    "tags": 329,
+    "archived": false,
+    "release": {
+      "tag": "v0.319.0",
+      "at": "2026-12-14T21:32:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1dc0a47a935b0df4191a05093dbe43a0741e8230",
+    "v": 5
+  }
+}

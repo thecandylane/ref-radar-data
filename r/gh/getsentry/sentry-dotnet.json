@@ -1,0 +1,67 @@
+{
+  "id": "gh:getsentry/sentry-dotnet",
+  "kind": "repo",
+  "url": "https://github.com/getsentry/sentry-dotnet",
+  "title": "sentry-dotnet",
+  "why": "Error and performance reporting SDK for .NET apps, with benchmarks for capture overhead and transports.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "infra/observability",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getsentry/sentry-dotnet",
+    "sha": "f97e54f909ff397254a5ba60bfb2a611647f33a8",
+    "file_url": "https://cdn.jsdelivr.net/gh/getsentry/sentry-dotnet@f97e54f909ff397254a5ba60bfb2a611647f33a8/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 775,
+    "size_mb": 133,
+    "created_at": "2018-05-14T14:29:17Z",
+    "last_commit_at": "2026-12-08T00:32:22Z",
+    "releases": 261,
+    "tags": 262,
+    "archived": false,
+    "release": {
+      "tag": "7.1.0",
+      "at": "2026-11-26T07:53:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:cybedefend/cybedefend",
+  "kind": "repo",
+  "url": "https://github.com/CybeDefend/cybedefend",
+  "title": "cybedefend",
+  "why": "Reporting service that collects SAST, SCA, secret, IaC and container findings into reports, cron mail and retention jobs.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "capabilities": [
+      "cyber/appsec/auto-remediation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CybeDefend/cybedefend",
+    "sha": "5968df9893953d3f650a1ca848aa425a0c87cc6e",
+    "file_url": "https://cdn.jsdelivr.net/gh/CybeDefend/cybedefend@5968df9893953d3f650a1ca848aa425a0c87cc6e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 602,
+    "forks": 70,
+    "watchers": 3,
+    "size_mb": 18,
+    "created_at": "2026-11-23T15:36:06Z",
+    "last_commit_at": "2026-12-18T16:29:21Z",
+    "releases": 7,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.0",
+      "at": "2026-12-18T16:40:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5968df9893953d3f650a1ca848aa425a0c87cc6e",
+    "v": 5
+  }
+}

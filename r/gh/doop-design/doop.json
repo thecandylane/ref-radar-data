@@ -1,0 +1,68 @@
+{
+  "id": "gh:doop-design/doop",
+  "kind": "repo",
+  "url": "https://github.com/doop-design/doop",
+  "title": "doop",
+  "why": "Canvas workspace where agents write frames while people comment, approve and share them under per-canvas access rules.",
+  "keys": {
+    "races": [
+      "design/tools",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "lanes": [
+      "design/tools",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/doop-design/doop",
+    "sha": "664f922fe1c82f05e69f784f8d38ed548d6955d9",
+    "file_url": "https://cdn.jsdelivr.net/gh/doop-design/doop@664f922fe1c82f05e69f784f8d38ed548d6955d9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 2739,
+    "size_mb": 25,
+    "created_at": "2026-08-22T15:40:51Z",
+    "last_commit_at": "2026-12-14T09:18:23Z",
+    "releases": 44,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "desktop-v0.17.1",
+      "at": "2026-12-14T09:29:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

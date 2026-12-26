@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3a9ea46b8cf28066caf126c46119dc58f950de5f"
+  },
+  "id": "gh:atomvm/atomvm",
+  "kind": "repo",
+  "url": "https://github.com/atomvm/AtomVM",
+  "title": "AtomVM",
+  "why": "Runs compiled Erlang bytecode from avmpack files on small devices, with its own atom table, ETS tables and BIFs in C.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.Md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/atomvm/AtomVM",
+    "sha": "3a9ea46b8cf28066caf126c46119dc58f950de5f",
+    "file_url": "https://cdn.jsdelivr.net/gh/atomvm/AtomVM@3a9ea46b8cf28066caf126c46119dc58f950de5f/{path}"
+  },
+  "facts": {
+    "lang": "Erlang",
+    "license": "Apache-2.0",
+    "stars": 2283,
+    "forks": 180,
+    "watchers": 52,
+    "size_mb": 15,
+    "created_at": "2017-11-05T11:54:05Z",
+    "last_commit_at": "2026-09-28T20:48:33Z",
+    "releases": 17,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.6",
+      "at": "2025-06-23T23:04:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3a9ea46b8cf28066caf126c46119dc58f950de5f",
+    "v": 5
+  },
+  "pinned_at": "2026-09-28T20:48:33Z"
+}

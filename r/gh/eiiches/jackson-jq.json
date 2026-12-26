@@ -1,0 +1,59 @@
+{
+  "id": "gh:eiiches/jackson-jq",
+  "kind": "repo",
+  "url": "https://github.com/eiiches/jackson-jq",
+  "title": "jackson-jq",
+  "why": "Runs jq filters inside Java on Jackson trees, compiling each query once, checking types and offering a colored command-line tool.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "data/serialization",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eiiches/jackson-jq",
+    "sha": "1efc4d386f6643f1d43760f2eb4da89c793f809b",
+    "file_url": "https://cdn.jsdelivr.net/gh/eiiches/jackson-jq@1efc4d386f6643f1d43760f2eb4da89c793f809b/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 313,
+    "size_mb": 6,
+    "created_at": "2015-11-09T11:01:54Z",
+    "last_commit_at": "2026-10-04T16:41:17Z",
+    "releases": 27,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "1.6.5",
+      "at": "2026-09-07T17:50:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

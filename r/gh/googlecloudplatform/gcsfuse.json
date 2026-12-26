@@ -1,0 +1,67 @@
+{
+  "id": "gh:googlecloudplatform/gcsfuse",
+  "kind": "repo",
+  "url": "https://github.com/GoogleCloudPlatform/gcsfuse",
+  "title": "gcsfuse",
+  "why": "Mounts a Cloud Storage bucket as a local file system, with file cache, parallel downloads and metadata cache sizes set in config.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GoogleCloudPlatform/gcsfuse",
+    "sha": "0edb4032504cbebdea79c166f5c07e6b0eb3078e",
+    "file_url": "https://cdn.jsdelivr.net/gh/GoogleCloudPlatform/gcsfuse@0edb4032504cbebdea79c166f5c07e6b0eb3078e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2323,
+    "size_mb": 161,
+    "created_at": "2015-02-04T22:47:10Z",
+    "last_commit_at": "2026-12-16T18:42:54Z",
+    "releases": 184,
+    "tags": 244,
+    "archived": false,
+    "release": {
+      "tag": "v4.1.0",
+      "at": "2026-12-11T10:01:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

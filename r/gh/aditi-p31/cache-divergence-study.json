@@ -1,0 +1,83 @@
+{
+  "id": "gh:aditi-p31/cache-divergence-study",
+  "kind": "repo",
+  "url": "https://github.com/aditi-p31/cache-divergence-study",
+  "title": "cache-divergence-study",
+  "why": "Checks whether prompt caching changes model answers, replaying episodes on vllm and sglang servers and testing with McNemar and bootstrap.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aditi-p31/cache-divergence-study",
+    "sha": "8d4eb0841e8b000deae1023b88c165bbcb0a0925",
+    "file_url": "https://raw.githubusercontent.com/aditi-p31/cache-divergence-study/8d4eb0841e8b000deae1023b88c165bbcb0a0925/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 376,
+    "created_at": "2026-08-16T22:53:28Z",
+    "last_commit_at": "2026-12-26T06:48:39Z",
+    "releases": 4,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "cachecheck-v0.14.0",
+      "at": "2026-12-26T05:17:22.000Z"
+    },
+    "doi": "10.5281/zenodo.23991587",
+    "citations": {
+      "count": 2,
+      "by": "DataCite",
+      "at": "2026-12-26"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8d4eb0841e8b000deae1023b88c165bbcb0a0925",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2609.04748",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

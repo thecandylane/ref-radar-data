@@ -1,0 +1,57 @@
+{
+  "id": "gh:nasa-lis/lisf",
+  "kind": "repo",
+  "url": "https://github.com/NASA-LIS/LISF",
+  "title": "LISF",
+  "why": "Runs high resolution land surface modeling with data assimilation and a separate toolkit for verifying simulations against in-situ and remote sensing products.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.adoc",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NASA-LIS/LISF",
+    "sha": "09d4762b18ab8bc8ff3a04fd01eb06298c4f6111",
+    "file_url": "https://raw.githubusercontent.com/NASA-LIS/LISF/09d4762b18ab8bc8ff3a04fd01eb06298c4f6111/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "Apache-2.0",
+    "stars": 136,
+    "size_mb": 267,
+    "created_at": "2018-11-07T17:39:35Z",
+    "last_commit_at": "2026-12-04T20:00:21Z",
+    "releases": 68,
+    "tags": 75,
+    "archived": false,
+    "release": {
+      "tag": "v7.8.0-public",
+      "at": "2026-06-09T13:26:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

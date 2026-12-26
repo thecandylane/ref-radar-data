@@ -1,0 +1,54 @@
+{
+  "id": "gh:oracle/solaris-userland",
+  "kind": "repo",
+  "url": "https://github.com/oracle/solaris-userland",
+  "title": "solaris-userland",
+  "why": "Holds the build recipes for Solaris userland packages, including the bind and Firefox wrapper components under its components tree.",
+  "keys": {
+    "races": [
+      "systems/os"
+    ],
+    "lanes": [
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oracle/solaris-userland",
+    "sha": "47f7f5a16f8e6b3be9b6394f0d3f39d409889c04",
+    "file_url": "https://raw.githubusercontent.com/oracle/solaris-userland/47f7f5a16f8e6b3be9b6394f0d3f39d409889c04/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 184,
+    "size_mb": 231,
+    "created_at": "2017-03-14T22:21:25Z",
+    "last_commit_at": "2026-12-12T09:42:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

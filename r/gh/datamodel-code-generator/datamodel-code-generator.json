@@ -1,0 +1,65 @@
+{
+  "id": "gh:datamodel-code-generator/datamodel-code-generator",
+  "kind": "repo",
+  "url": "https://github.com/datamodel-code-generator/datamodel-code-generator",
+  "title": "datamodel-code-generator",
+  "why": "Builds pydantic models from schema files, with black and isort formatting the generated code.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "dev-tools/code-generation"
+    ],
+    "lanes": [
+      "data/serialization",
+      "dev-tools/code-generation"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/datamodel-code-generator/datamodel-code-generator",
+    "sha": "5473ccb97836220296d74b28b329aaa4e8da1fb2",
+    "file_url": "https://cdn.jsdelivr.net/gh/datamodel-code-generator/datamodel-code-generator@5473ccb97836220296d74b28b329aaa4e8da1fb2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4079,
+    "size_mb": 137,
+    "created_at": "2019-05-29T08:01:32Z",
+    "last_commit_at": "2026-12-18T11:50:17Z",
+    "releases": 317,
+    "tags": 318,
+    "archived": false,
+    "release": {
+      "tag": "0.114.0",
+      "at": "2026-12-18T10:49:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

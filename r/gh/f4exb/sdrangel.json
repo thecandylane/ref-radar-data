@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:db0915f3c60cd26cd21c8ae2552e7233144f0beb"
+  },
+  "id": "gh:f4exb/sdrangel",
+  "kind": "repo",
+  "url": "https://github.com/f4exb/sdrangel",
+  "title": "sdrangel",
+  "why": "Drives HackRF, BladeRF, LimeSDR, USRP, PlutoSDR and Soapy devices from one Qt app, plus an appsrv server binary.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/f4exb/sdrangel",
+    "sha": "db0915f3c60cd26cd21c8ae2552e7233144f0beb",
+    "file_url": "https://raw.githubusercontent.com/f4exb/sdrangel/db0915f3c60cd26cd21c8ae2552e7233144f0beb/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 4254,
+    "forks": 651,
+    "watchers": 142,
+    "size_mb": 310,
+    "created_at": "2015-08-30T23:22:30Z",
+    "last_commit_at": "2026-12-26T05:31:47Z",
+    "releases": 334,
+    "tags": 391,
+    "archived": false,
+    "release": {
+      "tag": "v8.4.0",
+      "at": "2026-12-24T15:09:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "db0915f3c60cd26cd21c8ae2552e7233144f0beb",
+    "v": 5
+  }
+}

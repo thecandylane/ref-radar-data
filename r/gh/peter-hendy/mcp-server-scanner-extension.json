@@ -1,0 +1,68 @@
+{
+  "id": "gh:peter-hendy/mcp-server-scanner-extension",
+  "kind": "repo",
+  "url": "https://github.com/peter-hendy/mcp-server-scanner-extension",
+  "title": "mcp-server-scanner-extension",
+  "why": "Fixture servers that reproduce known MCP server flaws, so a scanner's access and session binding findings can be checked.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/peter-hendy/mcp-server-scanner-extension",
+    "sha": "f8deb844ee1c2a0e35338bdbcae88c3f73b47ce1",
+    "file_url": "https://cdn.jsdelivr.net/gh/peter-hendy/mcp-server-scanner-extension@f8deb844ee1c2a0e35338bdbcae88c3f73b47ce1/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "forks": 3,
+    "watchers": 0,
+    "size_mb": 7,
+    "created_at": "2026-11-12T13:00:47Z",
+    "last_commit_at": "2026-12-10T11:34:10Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f8deb844ee1c2a0e35338bdbcae88c3f73b47ce1",
+    "v": 5
+  }
+}

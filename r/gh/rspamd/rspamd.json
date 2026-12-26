@@ -1,0 +1,69 @@
+{
+  "id": "gh:rspamd/rspamd",
+  "kind": "repo",
+  "url": "https://github.com/rspamd/rspamd",
+  "title": "rspamd",
+  "why": "Scores incoming mail for spam in C, with bundled parsers and Aho-Corasick matching for fast pattern checks on each message.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rspamd/rspamd",
+    "sha": "0dd191cb255319cdab239b2ee287f715947c05f1",
+    "file_url": "https://cdn.jsdelivr.net/gh/rspamd/rspamd@0dd191cb255319cdab239b2ee287f715947c05f1/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 2588,
+    "forks": 517,
+    "watchers": 91,
+    "size_mb": 86,
+    "created_at": "2013-04-19T16:00:18Z",
+    "last_commit_at": "2026-12-26T12:02:58Z",
+    "releases": 48,
+    "tags": 192,
+    "archived": false,
+    "release": {
+      "tag": "4.3.4",
+      "at": "2026-12-19T09:32:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0dd191cb255319cdab239b2ee287f715947c05f1",
+    "v": 5
+  }
+}

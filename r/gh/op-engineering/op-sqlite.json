@@ -1,0 +1,69 @@
+{
+  "id": "gh:op-engineering/op-sqlite",
+  "kind": "repo",
+  "url": "https://github.com/OP-Engineering/op-sqlite",
+  "title": "op-sqlite",
+  "why": "Runs SQLite inside mobile apps on Android and iOS through a native bridge, with libsql and Turso sync libraries bundled in.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform",
+      "data/databases"
+    ],
+    "lanes": [
+      "mobile/cross-platform",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OP-Engineering/op-sqlite",
+    "sha": "f7df9b5554a0f4089cb1f677a8b93b8060a4d852",
+    "file_url": "https://raw.githubusercontent.com/OP-Engineering/op-sqlite/f7df9b5554a0f4089cb1f677a8b93b8060a4d852/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 1066,
+    "forks": 97,
+    "watchers": 12,
+    "size_mb": 1066,
+    "created_at": "2023-11-06T12:03:30Z",
+    "last_commit_at": "2026-12-26T00:18:20Z",
+    "releases": 180,
+    "tags": 224,
+    "archived": false,
+    "release": {
+      "tag": "19.1.1",
+      "at": "2026-12-26T00:19:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f7df9b5554a0f4089cb1f677a8b93b8060a4d852",
+    "v": 5
+  }
+}

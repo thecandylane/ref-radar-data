@@ -1,0 +1,73 @@
+{
+  "id": "gh:traccar/traccar-client",
+  "kind": "repo",
+  "url": "https://github.com/traccar/traccar-client",
+  "title": "traccar-client",
+  "why": "Pushes device GPS fixes in the background to a Traccar server you run, with update intervals set for accuracy and data use.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform",
+      "logistics/fleet-freight",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "lanes": [
+      "mobile/cross-platform",
+      "logistics/fleet-freight",
+      "mobile/android",
+      "mobile/ios"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/traccar/traccar-client",
+    "sha": "94dd73f16b00c37cf1a527925efe91e60d3b856f",
+    "file_url": "https://cdn.jsdelivr.net/gh/traccar/traccar-client@94dd73f16b00c37cf1a527925efe91e60d3b856f/{path}"
+  },
+  "facts": {
+    "lang": "Dart",
+    "license": "Apache-2.0",
+    "stars": 224,
+    "forks": 179,
+    "watchers": 9,
+    "size_mb": 1,
+    "created_at": "2025-05-20T14:22:19Z",
+    "last_commit_at": "2026-12-20T23:22:23Z",
+    "releases": 71,
+    "tags": 72,
+    "archived": false,
+    "release": {
+      "tag": "v10.3.1",
+      "at": "2026-12-20T23:36:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "94dd73f16b00c37cf1a527925efe91e60d3b856f",
+    "v": 5
+  }
+}

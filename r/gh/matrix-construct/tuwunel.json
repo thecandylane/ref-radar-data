@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b76800dd64b9b16d508344a767d72551613a5bd5"
+  },
+  "id": "gh:matrix-construct/tuwunel",
+  "kind": "repo",
+  "url": "https://github.com/matrix-construct/tuwunel",
+  "title": "tuwunel",
+  "why": "Federated Matrix homeserver in Rust that runs a team chat on your own hardware and stores state in an embedded key value database.",
+  "keys": {
+    "races": [
+      "business-apps/team-chat",
+      "infra/hosting",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "business-apps/team-chat",
+      "infra/hosting",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/matrix-construct/tuwunel",
+    "sha": "b76800dd64b9b16d508344a767d72551613a5bd5",
+    "file_url": "https://cdn.jsdelivr.net/gh/matrix-construct/tuwunel@b76800dd64b9b16d508344a767d72551613a5bd5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2927,
+    "forks": 258,
+    "watchers": 18,
+    "size_mb": 30,
+    "created_at": "2025-02-21T17:56:00Z",
+    "last_commit_at": "2026-12-25T01:05:42Z",
+    "releases": 33,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.1",
+      "at": "2026-12-15T14:47:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b76800dd64b9b16d508344a767d72551613a5bd5",
+    "v": 5
+  }
+}

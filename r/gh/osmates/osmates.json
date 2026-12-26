@@ -1,0 +1,69 @@
+{
+  "id": "gh:osmates/osmates",
+  "kind": "repo",
+  "url": "https://github.com/osmates/osmates",
+  "title": "osmates",
+  "why": "Mac app that runs agents in virtual machines, with a CLI and MCP server to drive screenshots, keystrokes and credentials.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/osmates/osmates",
+    "sha": "a9d92deff38cff65b705283cde23ea13bfb057bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/osmates/osmates@a9d92deff38cff65b705283cde23ea13bfb057bc/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "MIT",
+    "stars": 559,
+    "forks": 44,
+    "watchers": 4,
+    "size_mb": 262,
+    "created_at": "2026-10-08T10:11:03Z",
+    "last_commit_at": "2026-12-26T10:00:19Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a9d92deff38cff65b705283cde23ea13bfb057bc",
+    "v": 5
+  }
+}

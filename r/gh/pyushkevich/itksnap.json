@@ -1,0 +1,57 @@
+{
+  "id": "gh:pyushkevich/itksnap",
+  "kind": "repo",
+  "url": "https://github.com/pyushkevich/itksnap",
+  "title": "itksnap",
+  "why": "Sorts multi-frame DICOM series by instance number or IPP, then interpolates binary segmentations between slices with ITK filters.",
+  "keys": {
+    "races": [
+      "medicine/medical-imaging"
+    ],
+    "lanes": [
+      "medicine/medical-imaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pyushkevich/itksnap",
+    "sha": "6a84c4cbad46cbc605839afd69cd1862c1033c33",
+    "file_url": "https://cdn.jsdelivr.net/gh/pyushkevich/itksnap@6a84c4cbad46cbc605839afd69cd1862c1033c33/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 474,
+    "size_mb": 19,
+    "created_at": "2014-04-23T06:46:21Z",
+    "last_commit_at": "2026-12-11T12:45:18Z",
+    "releases": 7,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v4.6.0",
+      "at": "2026-11-30T16:35:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

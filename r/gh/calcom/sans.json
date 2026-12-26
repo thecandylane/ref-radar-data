@@ -1,0 +1,61 @@
+{
+  "id": "gh:calcom/sans",
+  "kind": "repo",
+  "url": "https://github.com/calcom/sans",
+  "title": "sans",
+  "why": "Builds the font files from source with fontmake, merging feature variations and dropping glyphs that are not exported.",
+  "keys": {
+    "races": [
+      "media/fonts"
+    ],
+    "lanes": [
+      "media/fonts"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/calcom/sans",
+    "sha": "5f316830c1292e726ed2d619621091bd174ea406",
+    "file_url": "https://raw.githubusercontent.com/calcom/sans/5f316830c1292e726ed2d619621091bd174ea406/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "OFL-1.1",
+    "stars": 1783,
+    "size_mb": 795,
+    "created_at": "2021-11-01T20:02:51Z",
+    "last_commit_at": "2026-12-04T03:00:39Z",
+    "releases": 4,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v2.020",
+      "at": "2026-11-20T10:04:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

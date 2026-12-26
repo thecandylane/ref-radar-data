@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e4455de105e8ad1872254e941ee89962ea577262"
+  },
+  "id": "gh:homebridge/homebridge-config-ui-x",
+  "kind": "repo",
+  "url": "https://github.com/homebridge/homebridge-config-ui-x",
+  "title": "homebridge-config-ui-x",
+  "why": "Web panel for a Homebridge server that edits config and accessories, views logs and restarts the service behind JWT sign-in.",
+  "keys": {
+    "races": [
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/homebridge/homebridge-config-ui-x",
+    "sha": "e4455de105e8ad1872254e941ee89962ea577262",
+    "file_url": "https://cdn.jsdelivr.net/gh/homebridge/homebridge-config-ui-x@e4455de105e8ad1872254e941ee89962ea577262/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2821,
+    "forks": 450,
+    "watchers": 65,
+    "size_mb": 76,
+    "created_at": "2017-12-21T04:20:54Z",
+    "last_commit_at": "2026-12-20T13:56:50Z",
+    "releases": 203,
+    "tags": 281,
+    "archived": false,
+    "release": {
+      "tag": "v5.31.0",
+      "at": "2026-12-20T14:26:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e4455de105e8ad1872254e941ee89962ea577262",
+    "v": 5
+  }
+}

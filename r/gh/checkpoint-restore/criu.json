@@ -1,0 +1,77 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:440391e71b39b648d9d9183e93e238bf471a5cc4"
+  },
+  "id": "gh:checkpoint-restore/criu",
+  "kind": "repo",
+  "url": "https://github.com/checkpoint-restore/criu",
+  "title": "criu",
+  "why": "Dumps running process trees to image files and restores them later, with cgroup, socket and eventfd handling in its C sources.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "systems/processes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/checkpoint-restore/criu",
+    "sha": "440391e71b39b648d9d9183e93e238bf471a5cc4",
+    "file_url": "https://cdn.jsdelivr.net/gh/checkpoint-restore/criu@440391e71b39b648d9d9183e93e238bf471a5cc4/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 4132,
+    "forks": 885,
+    "watchers": 66,
+    "size_mb": 24,
+    "created_at": "2014-01-17T12:53:25Z",
+    "last_commit_at": "2026-12-21T16:39:20Z",
+    "releases": 0,
+    "tags": 75,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "440391e71b39b648d9d9183e93e238bf471a5cc4",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2502.16631",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:qelectrotech/qelectrotech-source-mirror",
+  "kind": "repo",
+  "url": "https://github.com/qelectrotech/qelectrotech-source-mirror",
+  "title": "qelectrotech-source-mirror",
+  "why": "Build scripts that package the QElectroTech schematic editor as an AppImage and as macOS and Windows installers.",
+  "keys": {
+    "races": [
+      "engineering/eda",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "engineering/eda",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/qelectrotech/qelectrotech-source-mirror",
+    "sha": "3603b54a4bec10dc864248a56271d7e2b84ef37f",
+    "file_url": "https://cdn.jsdelivr.net/gh/qelectrotech/qelectrotech-source-mirror@3603b54a4bec10dc864248a56271d7e2b84ef37f/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 694,
+    "forks": 238,
+    "watchers": 24,
+    "size_mb": 279,
+    "created_at": "2019-07-03T07:26:36Z",
+    "last_commit_at": "2026-12-26T11:47:38Z",
+    "releases": 8,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "0.100",
+      "at": "2026-01-25T11:54:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "3603b54a4bec10dc864248a56271d7e2b84ef37f",
+    "v": 5
+  }
+}

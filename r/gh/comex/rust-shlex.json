@@ -1,0 +1,60 @@
+{
+  "id": "gh:comex/rust-shlex",
+  "kind": "repo",
+  "url": "https://github.com/comex/rust-shlex",
+  "title": "rust-shlex",
+  "why": "Splits command lines into shell words the way POSIX sh does, on Rust strings or raw bytes, with no_std support.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/comex/rust-shlex",
+    "sha": "653936e120cdd0a8d1b4f0837e2cce0f347da4c0",
+    "file_url": "https://cdn.jsdelivr.net/gh/comex/rust-shlex@653936e120cdd0a8d1b4f0837e2cce0f347da4c0/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 161,
+    "size_mb": 0,
+    "created_at": "2015-06-22T23:36:18Z",
+    "last_commit_at": "2026-05-17T19:06:50Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

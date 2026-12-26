@@ -1,0 +1,62 @@
+{
+  "id": "gh:googlecloudplatform/golang-samples",
+  "kind": "repo",
+  "url": "https://github.com/GoogleCloudPlatform/golang-samples",
+  "title": "golang-samples",
+  "why": "Collects runnable Go snippets for calling Google Cloud services, from auth and compute to Firestore pipelines, each file a working example.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/cloud-sdks",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/cloud-ops"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GoogleCloudPlatform/golang-samples",
+    "sha": "d9e7e0fa3323c89cf2b1e697dd6a97204b2bb5fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/GoogleCloudPlatform/golang-samples@d9e7e0fa3323c89cf2b1e697dd6a97204b2bb5fe/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4663,
+    "size_mb": 108,
+    "created_at": "2015-09-28T23:20:08Z",
+    "last_commit_at": "2026-12-12T01:49:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

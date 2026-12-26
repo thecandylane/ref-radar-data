@@ -1,0 +1,75 @@
+{
+  "id": "gh:qoderai/better-harness",
+  "kind": "repo",
+  "url": "https://github.com/QoderAI/better-harness",
+  "title": "better-harness",
+  "why": "Scores a git diff's blast radius from a code graph and writes a review message into the agent's hook output.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/skills",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-graphs",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/QoderAI/better-harness",
+    "sha": "c6240a808923630db9d6397ced789eab509f0f66",
+    "file_url": "https://cdn.jsdelivr.net/gh/QoderAI/better-harness@c6240a808923630db9d6397ced789eab509f0f66/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 2514,
+    "forks": 215,
+    "watchers": 5,
+    "size_mb": 11,
+    "created_at": "2026-07-21T12:30:35Z",
+    "last_commit_at": "2026-11-11T15:06:22Z",
+    "releases": 2,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.1",
+      "at": "2026-08-04T09:56:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "c6240a808923630db9d6397ced789eab509f0f66",
+    "v": 5
+  },
+  "pinned_at": "2026-11-11T15:06:22Z"
+}

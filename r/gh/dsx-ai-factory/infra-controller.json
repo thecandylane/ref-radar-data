@@ -1,0 +1,69 @@
+{
+  "id": "gh:dsx-ai-factory/infra-controller",
+  "kind": "repo",
+  "url": "https://github.com/dsx-ai-factory/infra-controller",
+  "title": "infra-controller",
+  "why": "Admin CLI that drives bare-metal machines through their BMC via libredfish, with OpenTelemetry processors for bluefield stats.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/iac",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dsx-ai-factory/infra-controller",
+    "sha": "24b1345e0943add52b1b2928b5151116f1ecaba4",
+    "file_url": "https://raw.githubusercontent.com/dsx-ai-factory/infra-controller/24b1345e0943add52b1b2928b5151116f1ecaba4/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 362,
+    "forks": 270,
+    "watchers": 16,
+    "size_mb": 338,
+    "created_at": "2025-11-05T22:23:34Z",
+    "last_commit_at": "2026-12-24T17:54:14Z",
+    "releases": 34,
+    "tags": 252,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.3",
+      "at": "2026-12-18T01:24:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "24b1345e0943add52b1b2928b5151116f1ecaba4",
+    "v": 5
+  }
+}

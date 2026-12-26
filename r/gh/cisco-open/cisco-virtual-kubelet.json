@@ -1,0 +1,73 @@
+{
+  "id": "gh:cisco-open/cisco-virtual-kubelet",
+  "kind": "repo",
+  "url": "https://github.com/cisco-open/cisco-virtual-kubelet",
+  "title": "cisco-virtual-kubelet",
+  "why": "Runs a controller that reconciles Cisco XE and NXOS devices as custom resources, with gNOI TLS and a config reconciler.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cisco-open/cisco-virtual-kubelet",
+    "sha": "e68dd3d2454485e535fc30468847895044a850dd",
+    "file_url": "https://cdn.jsdelivr.net/gh/cisco-open/cisco-virtual-kubelet@e68dd3d2454485e535fc30468847895044a850dd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 10,
+    "forks": 6,
+    "watchers": 4,
+    "size_mb": 43,
+    "created_at": "2025-12-12T16:24:04Z",
+    "last_commit_at": "2026-12-22T14:03:43Z",
+    "releases": 12,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v2026.12.0",
+      "at": "2026-12-04T09:24:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e68dd3d2454485e535fc30468847895044a850dd",
+    "v": 5
+  }
+}

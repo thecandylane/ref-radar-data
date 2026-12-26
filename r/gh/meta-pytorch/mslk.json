@@ -1,0 +1,54 @@
+{
+  "id": "gh:meta-pytorch/mslk",
+  "kind": "repo",
+  "url": "https://github.com/meta-pytorch/MSLK",
+  "title": "MSLK",
+  "why": "Benchmarks and tuners for fp8, bf16 and grouped GEMM plus paged attention decode kernels, scored against roofline targets per shape.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta-pytorch/MSLK",
+    "sha": "7ee727360ef334ada11eb21bd6e81a384fab2d52",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta-pytorch/MSLK@7ee727360ef334ada11eb21bd6e81a384fab2d52/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 171,
+    "size_mb": 5,
+    "created_at": "2025-11-03T23:07:34Z",
+    "last_commit_at": "2026-12-14T17:10:50Z",
+    "releases": 0,
+    "tags": 13,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

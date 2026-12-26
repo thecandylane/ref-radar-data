@@ -1,0 +1,63 @@
+{
+  "id": "gh:ampproject/amp-wp",
+  "kind": "repo",
+  "url": "https://github.com/ampproject/amp-wp",
+  "title": "amp-wp",
+  "why": "WordPress plugin that serves AMP versions of posts and checks each URL against AMP validation, with a site scan in settings.",
+  "keys": {
+    "races": [
+      "web/cms",
+      "seo/site-audits"
+    ],
+    "lanes": [
+      "web/cms",
+      "seo/site-audits"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ampproject/amp-wp",
+    "sha": "81b0540cde9984cac1b6a490aabf43e8158f8420",
+    "file_url": "https://cdn.jsdelivr.net/gh/ampproject/amp-wp@81b0540cde9984cac1b6a490aabf43e8158f8420/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "GPL-2.0",
+    "stars": 1809,
+    "size_mb": 222,
+    "created_at": "2015-09-22T04:52:15Z",
+    "last_commit_at": "2026-11-20T13:54:20Z",
+    "releases": 110,
+    "tags": 204,
+    "archived": false,
+    "release": {
+      "tag": "2.5.5",
+      "at": "2024-11-12T20:13:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:teikei/teikei",
+  "kind": "repo",
+  "url": "https://github.com/teikei/teikei",
+  "title": "teikei",
+  "why": "Runs a directory of farms, depots and initiatives with role-based permissions and an admin dashboard, backed by Postgres through Kysely.",
+  "keys": {
+    "races": [
+      "agriculture/farm-management",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "agriculture/farm-management",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/teikei/teikei",
+    "sha": "c8aecc950d5788d05a10e92add3118853e14945f",
+    "file_url": "https://cdn.jsdelivr.net/gh/teikei/teikei@c8aecc950d5788d05a10e92add3118853e14945f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 66,
+    "size_mb": 48,
+    "created_at": "2014-05-14T17:25:12Z",
+    "last_commit_at": "2026-12-16T23:11:26Z",
+    "releases": 0,
+    "tags": 29,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

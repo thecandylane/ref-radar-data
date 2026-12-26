@@ -1,0 +1,64 @@
+{
+  "id": "gh:znc/znc",
+  "kind": "repo",
+  "url": "https://github.com/znc/znc",
+  "title": "znc",
+  "why": "Keeps an IRC connection alive while clients come and go, with modules for logging, auto-op and channel automation.",
+  "keys": {
+    "races": [
+      "social/messaging"
+    ],
+    "lanes": [
+      "social/messaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/znc/znc",
+    "sha": "51c9151e056b772a8d801625673f1736cf2a4fe9",
+    "file_url": "https://cdn.jsdelivr.net/gh/znc/znc@51c9151e056b772a8d801625673f1736cf2a4fe9/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 2138,
+    "forks": 417,
+    "watchers": 101,
+    "size_mb": 23,
+    "created_at": "2010-01-09T23:44:05Z",
+    "last_commit_at": "2026-12-25T08:21:58Z",
+    "releases": 0,
+    "tags": 94,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "51c9151e056b772a8d801625673f1736cf2a4fe9",
+    "v": 5
+  }
+}

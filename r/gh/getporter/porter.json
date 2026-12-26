@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f93dc32707c75b5b9f1e4be5656f20ecf518df6c"
+  },
+  "id": "gh:getporter/porter",
+  "kind": "repo",
+  "url": "https://github.com/getporter/porter",
+  "title": "porter",
+  "why": "Packages a deployment as a bundle that installs, upgrades and uninstalls with stored credentials and outputs, using a Dockerfile generator.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getporter/porter",
+    "sha": "f93dc32707c75b5b9f1e4be5656f20ecf518df6c",
+    "file_url": "https://cdn.jsdelivr.net/gh/getporter/porter@f93dc32707c75b5b9f1e4be5656f20ecf518df6c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1442,
+    "forks": 231,
+    "watchers": 24,
+    "size_mb": 42,
+    "created_at": "2018-11-02T16:34:04Z",
+    "last_commit_at": "2026-12-22T23:07:51Z",
+    "releases": 145,
+    "tags": 150,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.0",
+      "at": "2026-11-13T23:37:21.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f93dc32707c75b5b9f1e4be5656f20ecf518df6c",
+    "v": 5
+  }
+}

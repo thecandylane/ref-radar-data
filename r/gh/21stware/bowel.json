@@ -1,0 +1,65 @@
+{
+  "id": "gh:21stware/bowel",
+  "kind": "repo",
+  "url": "https://github.com/21stware/bowel",
+  "title": "bowel",
+  "why": "Go tool for mobile and desktop networking, with a skill for agents and mDNS and DNS helpers.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "infra/networking"
+    ],
+    "lanes": [
+      "agents/tools",
+      "infra/networking"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/21stware/bowel",
+    "sha": "0b9f91fa9a6e2a5aced2462646e912b6799855aa",
+    "file_url": "https://cdn.jsdelivr.net/gh/21stware/bowel@0b9f91fa9a6e2a5aced2462646e912b6799855aa/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 1447,
+    "size_mb": 120,
+    "created_at": "2026-11-07T17:45:52Z",
+    "last_commit_at": "2026-12-13T11:12:14Z",
+    "releases": 25,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.5",
+      "at": "2026-12-13T05:09:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,76 @@
+{
+  "id": "gh:liguobao/ds-harness-remote",
+  "kind": "repo",
+  "url": "https://github.com/liguobao/ds-harness-remote",
+  "title": "ds-harness-remote",
+  "why": "Drives a coding agent on your own machine from a phone or browser, through a relay gateway with encrypted frames.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/clients/mobile-apps",
+      "agents/orchestration/harness-adapters"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/liguobao/ds-harness-remote",
+    "sha": "9ad3404468a3ca0937cf43758a379d57b31b9566",
+    "file_url": "https://cdn.jsdelivr.net/gh/liguobao/ds-harness-remote@9ad3404468a3ca0937cf43758a379d57b31b9566/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 5222,
+    "forks": 388,
+    "watchers": 13,
+    "size_mb": 126,
+    "created_at": "2026-08-14T15:33:53Z",
+    "last_commit_at": "2026-12-26T10:42:58Z",
+    "releases": 45,
+    "tags": 50,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.12",
+      "at": "2026-12-21T09:20:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9ad3404468a3ca0937cf43758a379d57b31b9566",
+    "v": 5
+  }
+}

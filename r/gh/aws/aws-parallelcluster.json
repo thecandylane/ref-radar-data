@@ -1,0 +1,59 @@
+{
+  "id": "gh:aws/aws-parallelcluster",
+  "kind": "repo",
+  "url": "https://github.com/aws/aws-parallelcluster",
+  "title": "aws-parallelcluster",
+  "why": "Provisions clusters on AWS via CloudFormation stacks built with aws-cdk, plus a CLI and API client.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "infra/iac"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws/aws-parallelcluster",
+    "sha": "d54e4e8a7ff91f5ea8efd7d2024b77ba83d5dba5",
+    "file_url": "https://cdn.jsdelivr.net/gh/aws/aws-parallelcluster@d54e4e8a7ff91f5ea8efd7d2024b77ba83d5dba5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 885,
+    "size_mb": 30,
+    "created_at": "2014-05-12T22:42:19Z",
+    "last_commit_at": "2026-12-17T23:11:52Z",
+    "releases": 104,
+    "tags": 113,
+    "archived": false,
+    "release": {
+      "tag": "v3.16.3",
+      "at": "2026-11-17T20:46:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

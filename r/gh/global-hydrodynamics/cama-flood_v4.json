@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:9f9660ff45f1362f1d185b7776a4258f04d1f2d6"
+  },
+  "id": "gh:global-hydrodynamics/cama-flood_v4",
+  "kind": "repo",
+  "url": "https://github.com/global-hydrodynamics/CaMa-Flood_v4",
+  "title": "CaMa-Flood_v4",
+  "why": "Simulates river routing and floodplain inundation from runoff inputs, with scripts for preparing forcing data and validating flood depth against observations.",
+  "keys": {
+    "races": [
+      "environment/earth-data"
+    ],
+    "lanes": [
+      "environment/earth-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/global-hydrodynamics/CaMa-Flood_v4",
+    "sha": "9f9660ff45f1362f1d185b7776a4258f04d1f2d6",
+    "file_url": "https://raw.githubusercontent.com/global-hydrodynamics/CaMa-Flood_v4/9f9660ff45f1362f1d185b7776a4258f04d1f2d6/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "Apache-2.0",
+    "stars": 121,
+    "forks": 57,
+    "watchers": 9,
+    "size_mb": 179,
+    "created_at": "2021-01-06T02:46:16Z",
+    "last_commit_at": "2026-11-26T01:00:03Z",
+    "releases": 13,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v4.31",
+      "at": "2026-03-22T01:23:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9f9660ff45f1362f1d185b7776a4258f04d1f2d6",
+    "v": 5
+  },
+  "pinned_at": "2026-11-26T01:00:03Z"
+}

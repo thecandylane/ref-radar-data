@@ -1,0 +1,65 @@
+{
+  "id": "gh:openebs/mayastor",
+  "kind": "repo",
+  "url": "https://github.com/openebs/mayastor",
+  "title": "mayastor",
+  "why": "Runs replicated block storage for clusters on top of local disks, exposing volumes over NVMe to pods that need them.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openebs/mayastor",
+    "sha": "34ea4a749722fbe9b96b9262c546575f0108ee3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/openebs/mayastor@34ea4a749722fbe9b96b9262c546575f0108ee3e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1089,
+    "forks": 147,
+    "watchers": 23,
+    "size_mb": 14,
+    "created_at": "2019-08-27T09:54:38Z",
+    "last_commit_at": "2026-12-21T21:06:06Z",
+    "releases": 59,
+    "tags": 66,
+    "archived": false,
+    "release": {
+      "tag": "v2.12.2",
+      "at": "2026-10-06T08:20:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "34ea4a749722fbe9b96b9262c546575f0108ee3e",
+    "v": 5
+  }
+}

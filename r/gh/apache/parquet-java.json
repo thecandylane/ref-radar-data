@@ -1,0 +1,71 @@
+{
+  "id": "gh:apache/parquet-java",
+  "kind": "repo",
+  "url": "https://github.com/apache/parquet-java",
+  "title": "parquet-java",
+  "why": "Reads and writes Parquet columnar files from Java, with Avro and Hadoop bindings and a shared set of read options.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/storage"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/storage"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/parquet-java",
+    "sha": "819631ce45f38498fd9b66b1402624c2f1039b4c",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/parquet-java@819631ce45f38498fd9b66b1402624c2f1039b4c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 3100,
+    "forks": 1611,
+    "watchers": 92,
+    "size_mb": 86,
+    "created_at": "2014-06-10T07:00:07Z",
+    "last_commit_at": "2026-12-23T02:12:14Z",
+    "releases": 32,
+    "tags": 123,
+    "archived": false,
+    "release": {
+      "tag": "apache-parquet-1.18.2",
+      "at": "2026-11-11T02:51:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "819631ce45f38498fd9b66b1402624c2f1039b4c",
+    "v": 5
+  }
+}

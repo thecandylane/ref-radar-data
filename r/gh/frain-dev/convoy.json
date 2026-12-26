@@ -1,0 +1,82 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8ef1429cb83c12749e8b327b163d65ff9796e951"
+  },
+  "id": "gh:frain-dev/convoy",
+  "kind": "repo",
+  "url": "https://github.com/frain-dev/convoy",
+  "title": "convoy",
+  "why": "Fans webhook events out to endpoints from a queue, with batch retry and a Postgres queue option set in config.",
+  "keys": {
+    "races": [
+      "data/queues"
+    ],
+    "lanes": [
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/frain-dev/convoy",
+    "sha": "8ef1429cb83c12749e8b327b163d65ff9796e951",
+    "file_url": "https://cdn.jsdelivr.net/gh/frain-dev/convoy@8ef1429cb83c12749e8b327b163d65ff9796e951/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 2898,
+    "forks": 193,
+    "watchers": 21,
+    "size_mb": 86,
+    "created_at": "2021-04-17T17:37:17Z",
+    "last_commit_at": "2026-12-23T10:33:27Z",
+    "releases": 224,
+    "tags": 273,
+    "archived": false,
+    "release": {
+      "tag": "v26.11.1",
+      "at": "2026-12-23T10:44:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8ef1429cb83c12749e8b327b163d65ff9796e951",
+    "v": 5
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gh:meta/openzl",
+  "kind": "repo",
+  "url": "https://github.com/meta/openzl",
+  "title": "openzl",
+  "why": "Compresses data with transforms like float deconstruction and sorted runs, benchmarked against gzip and zstd by the zli tool.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta/openzl",
+    "sha": "4205864cf96d8d07729290244be458285f30bcf5",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta/openzl@4205864cf96d8d07729290244be458285f30bcf5/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 3334,
+    "size_mb": 33,
+    "created_at": "2025-09-30T18:30:07Z",
+    "last_commit_at": "2026-12-19T01:06:14Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.0",
+      "at": "2026-09-29T15:48:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

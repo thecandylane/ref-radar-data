@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f15c9bb8947979fc88764b8b4cb73f3beaef0553"
+  },
+  "id": "gh:bcgov/cciss_shinyapp",
+  "kind": "repo",
+  "url": "https://github.com/bcgov/CCISS_ShinyApp",
+  "title": "CCISS_ShinyApp",
+  "why": "R Shiny tool projecting tree species suitability for any BC site in 20-year periods out to 2100, compared with the Chief Foresters guide.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bcgov/CCISS_ShinyApp",
+    "sha": "f15c9bb8947979fc88764b8b4cb73f3beaef0553",
+    "file_url": "https://raw.githubusercontent.com/bcgov/CCISS_ShinyApp/f15c9bb8947979fc88764b8b4cb73f3beaef0553/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "Apache-2.0",
+    "stars": 20,
+    "forks": 4,
+    "watchers": 1,
+    "size_mb": 1324,
+    "created_at": "2021-02-19T17:46:10Z",
+    "last_commit_at": "2026-12-17T20:14:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f15c9bb8947979fc88764b8b4cb73f3beaef0553",
+    "v": 5
+  }
+}

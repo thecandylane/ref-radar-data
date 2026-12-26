@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a436146a07576ac81c0b2e02afb7b5e88114951b"
+  },
+  "id": "gh:defenxor/dsiem",
+  "kind": "repo",
+  "url": "https://github.com/defenxor/dsiem",
+  "title": "dsiem",
+  "why": "Go security information and event management suite that correlates alarms from incoming events against asset and directive rules.",
+  "keys": {
+    "races": [
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/defenxor/dsiem",
+    "sha": "a436146a07576ac81c0b2e02afb7b5e88114951b",
+    "file_url": "https://cdn.jsdelivr.net/gh/defenxor/dsiem@a436146a07576ac81c0b2e02afb7b5e88114951b/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 449,
+    "forks": 104,
+    "watchers": 27,
+    "size_mb": 23,
+    "created_at": "2018-11-04T07:03:43Z",
+    "last_commit_at": "2024-02-25T12:13:39Z",
+    "releases": 133,
+    "tags": 133,
+    "archived": false,
+    "release": {
+      "tag": "v0.34.0",
+      "at": "2023-01-30T14:00:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a436146a07576ac81c0b2e02afb7b5e88114951b",
+    "v": 5
+  },
+  "pinned_at": "2024-02-25T12:13:39Z"
+}

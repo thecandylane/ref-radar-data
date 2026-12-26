@@ -1,0 +1,68 @@
+{
+  "id": "gh:vectorspacelab/search-engine-bench",
+  "kind": "repo",
+  "url": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+  "title": "Search-Engine-Bench",
+  "why": "Runs agents on search tasks inside cgroup-limited containers behind an egress gateway, and reports measured CPU and memory use.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "infra/isolation"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+    "sha": "adb1197c0a711446cff81262d02f05f92a2d08e1",
+    "file_url": "https://raw.githubusercontent.com/VectorSpaceLab/Search-Engine-Bench/adb1197c0a711446cff81262d02f05f92a2d08e1/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 35,
+    "size_mb": 229,
+    "created_at": "2026-08-25T12:13:49Z",
+    "last_commit_at": "2026-12-11T04:19:42Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.16984",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

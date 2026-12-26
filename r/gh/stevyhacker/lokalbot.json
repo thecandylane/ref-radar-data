@@ -1,0 +1,67 @@
+{
+  "id": "gh:stevyhacker/lokalbot",
+  "kind": "repo",
+  "url": "https://github.com/stevyhacker/LokalBot",
+  "title": "LokalBot",
+  "why": "Runs a local model for typing completions and screen-text search on your Mac, with benchmark suites for autocomplete latency and OCR.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "agents/clients"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stevyhacker/LokalBot",
+    "sha": "35c4a43dbf24e81c24e5d8abd796b39e58592717",
+    "file_url": "https://raw.githubusercontent.com/stevyhacker/LokalBot/35c4a43dbf24e81c24e5d8abd796b39e58592717/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "GPL-3.0",
+    "stars": 155,
+    "forks": 25,
+    "watchers": 1,
+    "size_mb": 721,
+    "created_at": "2026-06-23T07:14:56Z",
+    "last_commit_at": "2026-12-26T12:28:28Z",
+    "releases": 72,
+    "tags": 78,
+    "archived": false,
+    "release": {
+      "tag": "v0.17.0",
+      "at": "2026-12-25T15:57:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "35c4a43dbf24e81c24e5d8abd796b39e58592717",
+    "v": 5
+  }
+}

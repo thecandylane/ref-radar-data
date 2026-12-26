@@ -1,0 +1,63 @@
+{
+  "id": "gh:agentbay-ai/wuying-agentbay-sdk",
+  "kind": "repo",
+  "url": "https://github.com/agentbay-ai/wuying-agentbay-sdk",
+  "title": "wuying-agentbay-sdk",
+  "why": "Gives Go and Python clients a way to bind contexts and call MCP tools inside cloud sandbox sessions, with cookbook examples for each.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agentbay-ai/wuying-agentbay-sdk",
+    "sha": "36eedd88ad2176e419a0b6a77c7b486dab9851d6",
+    "file_url": "https://cdn.jsdelivr.net/gh/agentbay-ai/wuying-agentbay-sdk@36eedd88ad2176e419a0b6a77c7b486dab9851d6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1148,
+    "size_mb": 72,
+    "created_at": "2025-05-26T02:26:30Z",
+    "last_commit_at": "2026-11-03T12:58:42Z",
+    "releases": 44,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "golang/v0.23.0",
+      "at": "2026-11-03T14:47:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

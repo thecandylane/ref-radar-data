@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b16842897e23167e63bd52f87b5297ca05739e69"
+  },
+  "id": "gh:apache/orc",
+  "kind": "repo",
+  "url": "https://github.com/apache/orc",
+  "title": "apache/orc",
+  "why": "C++ library for reading and writing ORC files, with compression, dictionary and RLE encoders for column data.",
+  "keys": {
+    "races": [
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/serialization"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/orc",
+    "sha": "b16842897e23167e63bd52f87b5297ca05739e69",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/orc@b16842897e23167e63bd52f87b5297ca05739e69/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 776,
+    "forks": 526,
+    "watchers": 41,
+    "size_mb": 61,
+    "created_at": "2015-05-06T07:00:05Z",
+    "last_commit_at": "2026-12-01T03:12:36Z",
+    "releases": 53,
+    "tags": 201,
+    "archived": false,
+    "release": {
+      "tag": "v2.3.1",
+      "at": "2026-07-16T21:35:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b16842897e23167e63bd52f87b5297ca05739e69",
+    "v": 5
+  },
+  "pinned_at": "2026-12-01T03:12:36Z"
+}

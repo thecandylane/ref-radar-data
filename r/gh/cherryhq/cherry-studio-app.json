@@ -1,0 +1,67 @@
+{
+  "id": "gh:cherryhq/cherry-studio-app",
+  "kind": "repo",
+  "url": "https://github.com/CherryHQ/cherry-studio-app",
+  "title": "cherry-studio-app",
+  "why": "App that calls many model providers through one ai-runtime package, with native modules for voice input and PDF text extraction.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps",
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps",
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CherryHQ/cherry-studio-app",
+    "sha": "905e795884ae816040b55c0031b11c92b4407d87",
+    "file_url": "https://cdn.jsdelivr.net/gh/CherryHQ/cherry-studio-app@905e795884ae816040b55c0031b11c92b4407d87/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 4126,
+    "size_mb": 135,
+    "created_at": "2025-03-01T16:26:52Z",
+    "last_commit_at": "2026-12-12T11:31:33Z",
+    "releases": 35,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.1",
+      "at": "2026-12-12T08:31:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

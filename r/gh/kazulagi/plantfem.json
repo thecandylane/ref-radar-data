@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:618bf0953012bb602850af08c63892846995fa24"
+  },
+  "id": "gh:kazulagi/plantfem",
+  "kind": "repo",
+  "url": "https://github.com/kazulagi/plantFEM",
+  "title": "plantFEM",
+  "why": "Meshes soybean plants and soil, runs the finite element solve, and places seeds and soil in Blender through an add-on.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "agriculture/crop-models"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "agriculture/crop-models"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kazulagi/plantFEM",
+    "sha": "618bf0953012bb602850af08c63892846995fa24",
+    "file_url": "https://cdn.jsdelivr.net/gh/kazulagi/plantFEM@618bf0953012bb602850af08c63892846995fa24/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "MIT",
+    "stars": 47,
+    "forks": 5,
+    "watchers": 2,
+    "size_mb": 314,
+    "created_at": "2019-09-22T16:31:08Z",
+    "last_commit_at": "2026-11-27T05:38:29Z",
+    "releases": 3,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "22.04",
+      "at": "2022-04-21T07:15:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "618bf0953012bb602850af08c63892846995fa24",
+    "v": 5
+  },
+  "pinned_at": "2026-11-27T05:38:29Z"
+}

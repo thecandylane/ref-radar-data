@@ -1,0 +1,59 @@
+{
+  "id": "gh:pgcentralfoundation/pgrx",
+  "kind": "repo",
+  "url": "https://github.com/pgcentralfoundation/pgrx",
+  "title": "pgrx",
+  "why": "Lets Rust code build Postgres extensions, with cargo subcommands that package bundles and generate bindings for each Postgres version.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "data/databases",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pgcentralfoundation/pgrx",
+    "sha": "357d7580436f0b637d81741aa68fdb1a4c3d394d",
+    "file_url": "https://cdn.jsdelivr.net/gh/pgcentralfoundation/pgrx@357d7580436f0b637d81741aa68fdb1a4c3d394d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 4845,
+    "size_mb": 66,
+    "created_at": "2019-12-18T19:30:29Z",
+    "last_commit_at": "2026-11-22T16:08:39Z",
+    "releases": 141,
+    "tags": 154,
+    "archived": false,
+    "release": {
+      "tag": "v0.20.1",
+      "at": "2026-11-22T16:09:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

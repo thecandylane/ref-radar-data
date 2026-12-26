@@ -1,0 +1,75 @@
+{
+  "id": "gh:getlago/lago-cli",
+  "kind": "repo",
+  "url": "https://github.com/getlago/lago-cli",
+  "title": "lago-cli",
+  "why": "Command-line client for Lago billing, with apply files that sync plans, a doctor check and seed test fixtures.",
+  "keys": {
+    "races": [
+      "finance/billing"
+    ],
+    "lanes": [
+      "finance/billing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getlago/lago-cli",
+    "sha": "66da10ef1e8211b5155fb25a8d9808b8cafb47eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/getlago/lago-cli@66da10ef1e8211b5155fb25a8d9808b8cafb47eb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3,
+    "forks": 4,
+    "watchers": 0,
+    "size_mb": 2,
+    "created_at": "2026-08-31T20:08:35Z",
+    "last_commit_at": "2026-12-24T14:39:38Z",
+    "releases": 8,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v1.4.0",
+      "at": "2026-12-24T14:40:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "66da10ef1e8211b5155fb25a8d9808b8cafb47eb",
+    "v": 5
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "gh:bytepioneer-ai/codex-host",
+  "kind": "repo",
+  "url": "https://github.com/BytePioneer-AI/codex-host",
+  "title": "codex-host",
+  "why": "Drives Codex sessions and their subagents from a desktop window, with job following and archived-session gates in a Tauri shell.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/clients",
+      "agents/orchestration",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/clients",
+      "agents/orchestration",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BytePioneer-AI/codex-host",
+    "sha": "a671e7a9c4923e102ec9cbce41487416066b88d3",
+    "file_url": "https://cdn.jsdelivr.net/gh/BytePioneer-AI/codex-host@a671e7a9c4923e102ec9cbce41487416066b88d3/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "LGPL-3.0",
+    "stars": 4452,
+    "forks": 474,
+    "watchers": 8,
+    "size_mb": 326,
+    "created_at": "2026-07-24T08:06:43Z",
+    "last_commit_at": "2026-12-26T10:37:55Z",
+    "releases": 129,
+    "tags": 137,
+    "archived": false,
+    "release": {
+      "tag": "v0.62.0",
+      "at": "2026-12-26T06:01:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a671e7a9c4923e102ec9cbce41487416066b88d3",
+    "v": 5
+  }
+}

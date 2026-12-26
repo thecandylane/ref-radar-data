@@ -1,0 +1,63 @@
+{
+  "id": "gh:akrherz/pyiem",
+  "kind": "repo",
+  "url": "https://github.com/akrherz/pyIEM",
+  "title": "pyIEM",
+  "why": "Parses NWS text products, METAR and VTEC warnings for the weather archive, with plotting and database helpers.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "data/geospatial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/akrherz/pyIEM",
+    "sha": "8d5b5be4fc6be78098c2341dafd1bd06949e7878",
+    "file_url": "https://cdn.jsdelivr.net/gh/akrherz/pyIEM@8d5b5be4fc6be78098c2341dafd1bd06949e7878/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 55,
+    "size_mb": 255,
+    "created_at": "2013-01-05T13:30:58Z",
+    "last_commit_at": "2026-12-08T04:20:14Z",
+    "releases": 41,
+    "tags": 42,
+    "archived": false,
+    "release": {
+      "tag": "v1.29.0",
+      "at": "2026-11-20T21:04:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

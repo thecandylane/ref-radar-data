@@ -1,0 +1,75 @@
+{
+  "id": "gh:croffasia/itsaplan",
+  "kind": "repo",
+  "url": "https://github.com/croffasia/itsaplan",
+  "title": "itsaplan",
+  "why": "Its MCP tool catalog lets an agent search tools and call them, alongside burnup forecasts for initiatives.",
+  "keys": {
+    "races": [
+      "practice/process",
+      "agents/tools"
+    ],
+    "lanes": [
+      "practice/process",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/croffasia/itsaplan",
+    "sha": "d445e422894033803f611f76488b74e3efdb4d5b",
+    "file_url": "https://cdn.jsdelivr.net/gh/croffasia/itsaplan@d445e422894033803f611f76488b74e3efdb4d5b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 3493,
+    "forks": 472,
+    "watchers": 12,
+    "size_mb": 33,
+    "created_at": "2026-07-14T22:24:55Z",
+    "last_commit_at": "2026-12-25T22:27:38Z",
+    "releases": 37,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0",
+      "at": "2026-12-21T20:50:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d445e422894033803f611f76488b74e3efdb4d5b",
+    "v": 5
+  }
+}

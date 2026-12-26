@@ -1,0 +1,71 @@
+{
+  "id": "gh:kai-scheduler/kai-scheduler",
+  "kind": "repo",
+  "url": "https://github.com/kai-scheduler/KAI-Scheduler",
+  "title": "KAI-Scheduler",
+  "why": "Schedules pods with queues, fair-share sharing and gang placement, plus a simulator for tuning the policy.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kai-scheduler/KAI-Scheduler",
+    "sha": "8d110364b97e1cdcb358b40f4b091dc4775eeddd",
+    "file_url": "https://cdn.jsdelivr.net/gh/kai-scheduler/KAI-Scheduler@8d110364b97e1cdcb358b40f4b091dc4775eeddd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1710,
+    "forks": 385,
+    "watchers": 22,
+    "size_mb": 32,
+    "created_at": "2025-02-26T20:39:42Z",
+    "last_commit_at": "2026-12-24T21:11:50Z",
+    "releases": 205,
+    "tags": 226,
+    "archived": false,
+    "release": {
+      "tag": "v0.22.0",
+      "at": "2026-12-22T11:39:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8d110364b97e1cdcb358b40f4b091dc4775eeddd",
+    "v": 5
+  }
+}

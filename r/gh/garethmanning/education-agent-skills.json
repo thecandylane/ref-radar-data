@@ -1,0 +1,69 @@
+{
+  "id": "gh:garethmanning/education-agent-skills",
+  "kind": "repo",
+  "url": "https://github.com/GarethManning/education-agent-skills",
+  "title": "education-agent-skills",
+  "why": "MCP server that exposes the education skills to agents through list, find, suggest and detail tools, with OAuth for hosted access.",
+  "keys": {
+    "races": [
+      "learning/courses",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "learning/courses",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GarethManning/education-agent-skills",
+    "sha": "f1a496e012e9efe3fe2969d238b667d0bf710653",
+    "file_url": "https://cdn.jsdelivr.net/gh/GarethManning/education-agent-skills@f1a496e012e9efe3fe2969d238b667d0bf710653/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 1187,
+    "forks": 162,
+    "watchers": 16,
+    "size_mb": 3,
+    "created_at": "2026-03-01T19:34:44Z",
+    "last_commit_at": "2026-12-05T21:50:04Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2026-11-29T21:28:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f1a496e012e9efe3fe2969d238b667d0bf710653",
+    "v": 5
+  }
+}

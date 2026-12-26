@@ -1,0 +1,59 @@
+{
+  "id": "gh:apache/streampark",
+  "kind": "repo",
+  "url": "https://github.com/apache/streampark",
+  "title": "streampark",
+  "why": "Deploys and runs Flink and Spark jobs in YARN or Kubernetes modes from one console, with each job's config parsed on start.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/streampark",
+    "sha": "aa9cc9f2d1771f3a249e4b5d44c47481011a303e",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/streampark@aa9cc9f2d1771f3a249e4b5d44c47481011a303e/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4358,
+    "size_mb": 49,
+    "created_at": "2019-05-27T05:56:03Z",
+    "last_commit_at": "2026-12-10T10:17:28Z",
+    "releases": 17,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.7",
+      "at": "2025-11-05T08:50:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

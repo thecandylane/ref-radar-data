@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6371909a0249b19373f5923af44ce75792346e36"
+  },
+  "id": "gh:lrberge/fixest",
+  "kind": "repo",
+  "url": "https://github.com/lrberge/fixest",
+  "title": "fixest",
+  "why": "Runs OLS, IV and GLM models with fixed effects through one feols syntax, and exports publication-ready tables with etable.",
+  "keys": {
+    "races": [
+      "data/statistics"
+    ],
+    "lanes": [
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lrberge/fixest",
+    "sha": "6371909a0249b19373f5923af44ce75792346e36",
+    "file_url": "https://raw.githubusercontent.com/lrberge/fixest/6371909a0249b19373f5923af44ce75792346e36/{path}"
+  },
+  "facts": {
+    "lang": "R",
+    "license": "none",
+    "stars": 467,
+    "forks": 86,
+    "watchers": 8,
+    "size_mb": 256,
+    "created_at": "2019-08-02T09:19:18Z",
+    "last_commit_at": "2026-12-20T13:55:46Z",
+    "releases": 7,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v0.14.2",
+      "at": "2026-06-29T06:41:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "6371909a0249b19373f5923af44ce75792346e36",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.21749",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

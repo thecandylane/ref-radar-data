@@ -1,0 +1,59 @@
+{
+  "id": "gh:jushengzhang/robot-weight-debugging",
+  "kind": "repo",
+  "url": "https://github.com/jushengzhang/robot-weight-debugging",
+  "title": "robot-weight-debugging",
+  "why": "Replays robot policy checkpoints in sharded rollouts, applying weight overrides, and checks variant differences with McNemar tests.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jushengzhang/robot-weight-debugging",
+    "sha": "d9cf19d973c63203b68e25c94a2831d680779fb6",
+    "file_url": "https://cdn.jsdelivr.net/gh/jushengzhang/robot-weight-debugging@d9cf19d973c63203b68e25c94a2831d680779fb6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 811,
+    "size_mb": 35,
+    "created_at": "2026-11-09T05:00:18Z",
+    "last_commit_at": "2026-11-09T05:30:42Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-11-09T05:01:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

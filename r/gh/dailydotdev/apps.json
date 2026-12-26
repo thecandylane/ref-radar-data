@@ -1,0 +1,65 @@
+{
+  "id": "gh:dailydotdev/apps",
+  "kind": "repo",
+  "url": "https://github.com/dailydotdev/apps",
+  "title": "apps",
+  "why": "Newtab feed and a companion panel that shows discussion beside the page you are reading, with shared components reused across apps.",
+  "keys": {
+    "races": [
+      "media/news",
+      "web/ui-components"
+    ],
+    "lanes": [
+      "media/news",
+      "web/ui-components"
+    ],
+    "capabilities": [
+      "media/news/news-digests"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dailydotdev/apps",
+    "sha": "bac1ab7491472e34d4877413fc3191e3606cf0fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/dailydotdev/apps@bac1ab7491472e34d4877413fc3191e3606cf0fe/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 1004,
+    "size_mb": 279,
+    "created_at": "2020-07-30T09:31:11Z",
+    "last_commit_at": "2026-12-13T12:52:46Z",
+    "releases": 25,
+    "tags": 322,
+    "archived": false,
+    "release": {
+      "tag": "v3.47.29",
+      "at": "2026-12-09T20:37:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

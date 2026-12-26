@@ -1,0 +1,65 @@
+{
+  "id": "gh:penecho/penecho",
+  "kind": "repo",
+  "url": "https://github.com/penecho/penecho",
+  "title": "penecho",
+  "why": "Ink canvas app that runs its own agent server in the background, with tray, auto-update and window recovery built in.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "agents/clients",
+      "desktop/app-shells"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/penecho/penecho",
+    "sha": "170bd6591209a2b3d58dee3ad4a376d355b0f615",
+    "file_url": "https://cdn.jsdelivr.net/gh/penecho/penecho@170bd6591209a2b3d58dee3ad4a376d355b0f615/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "AGPL-3.0",
+    "stars": 2536,
+    "size_mb": 38,
+    "created_at": "2026-07-14T14:45:23Z",
+    "last_commit_at": "2026-12-03T17:25:33Z",
+    "releases": 16,
+    "tags": 18,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.1",
+      "at": "2026-12-03T18:05:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

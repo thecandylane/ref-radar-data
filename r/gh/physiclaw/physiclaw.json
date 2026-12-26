@@ -1,0 +1,65 @@
+{
+  "id": "gh:physiclaw/physiclaw",
+  "kind": "repo",
+  "url": "https://github.com/physiclaw/PhysiClaw",
+  "title": "PhysiClaw",
+  "why": "Builds PCB fabrication files, firmware images and assembly drawings for each hardware release, with checks run before anything is published.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "engineering/eda",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "engineering/eda",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/physiclaw/PhysiClaw",
+    "sha": "db3b2b54c399dbf9879dbf88c165824d83b038b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/physiclaw/PhysiClaw@db3b2b54c399dbf9879dbf88c165824d83b038b5/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 475,
+    "size_mb": 19,
+    "created_at": "2026-03-15T05:53:57Z",
+    "last_commit_at": "2026-12-12T13:16:10Z",
+    "releases": 90,
+    "tags": 215,
+    "archived": false,
+    "release": {
+      "tag": "physiclaw-hardware-v0.80",
+      "at": "2026-12-12T12:26:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

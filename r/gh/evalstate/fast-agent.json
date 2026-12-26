@@ -1,0 +1,73 @@
+{
+  "id": "gh:evalstate/fast-agent",
+  "kind": "repo",
+  "url": "https://github.com/evalstate/fast-agent",
+  "title": "fast-agent",
+  "why": "Lets you define agents in Python and run them against A2A, ACP and Docker-shell harnesses, with function tools and a FastAPI endpoint.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/orchestration/harness-adapters"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/evalstate/fast-agent",
+    "sha": "ccff3c43d6517177d13a8bfa9496abc8c0088fa2",
+    "file_url": "https://cdn.jsdelivr.net/gh/evalstate/fast-agent@ccff3c43d6517177d13a8bfa9496abc8c0088fa2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4020,
+    "forks": 496,
+    "watchers": 23,
+    "size_mb": 118,
+    "created_at": "2025-01-18T20:39:51Z",
+    "last_commit_at": "2026-12-26T11:20:32Z",
+    "releases": 125,
+    "tags": 360,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.0",
+      "at": "2026-12-20T23:16:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ccff3c43d6517177d13a8bfa9496abc8c0088fa2",
+    "v": 5
+  }
+}

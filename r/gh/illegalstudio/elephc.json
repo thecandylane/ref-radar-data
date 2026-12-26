@@ -1,0 +1,72 @@
+{
+  "id": "gh:illegalstudio/elephc",
+  "kind": "repo",
+  "url": "https://github.com/illegalstudio/elephc",
+  "title": "elephc",
+  "why": "Compiles PHP programs ahead of time, and its benchmark suite times the result against PHP's own runtime.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/illegalstudio/elephc",
+    "sha": "133d514f31a320f7788678224c08c20a9452f451",
+    "file_url": "https://raw.githubusercontent.com/illegalstudio/elephc/133d514f31a320f7788678224c08c20a9452f451/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 915,
+    "size_mb": 191,
+    "created_at": "2026-03-21T12:13:22Z",
+    "last_commit_at": "2026-12-12T07:49:24Z",
+    "releases": 222,
+    "tags": 229,
+    "archived": false,
+    "release": {
+      "tag": "v0.27.11",
+      "at": "2026-12-05T10:10:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-25T20:44:08.451Z"
+  }
+}

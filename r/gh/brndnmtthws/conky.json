@@ -1,0 +1,65 @@
+{
+  "id": "gh:brndnmtthws/conky",
+  "kind": "repo",
+  "url": "https://github.com/brndnmtthws/conky",
+  "title": "conky",
+  "why": "Draws CPU, memory, disk and network stats on your X or Wayland desktop, with Lua scripts for custom widgets.",
+  "keys": {
+    "races": [
+      "desktop/status-bars"
+    ],
+    "lanes": [
+      "desktop/status-bars"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/brndnmtthws/conky",
+    "sha": "f2f88b26ae309bb8bce7357820af6a086ba41a13",
+    "file_url": "https://cdn.jsdelivr.net/gh/brndnmtthws/conky@f2f88b26ae309bb8bce7357820af6a086ba41a13/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 8580,
+    "size_mb": 24,
+    "created_at": "2012-12-26T19:50:17Z",
+    "last_commit_at": "2026-11-24T16:44:41Z",
+    "releases": 69,
+    "tags": 95,
+    "archived": false,
+    "release": {
+      "tag": "v1.26.2",
+      "at": "2026-11-22T16:56:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f2f88b26ae309bb8bce7357820af6a086ba41a13",
+    "v": 5
+  }
+}

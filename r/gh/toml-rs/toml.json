@@ -1,0 +1,66 @@
+{
+  "id": "gh:toml-rs/toml",
+  "kind": "repo",
+  "url": "https://github.com/toml-rs/toml",
+  "title": "toml",
+  "why": "Parse, edit and serialize TOML config files while keeping comments and layout, and deserialize them into typed structs.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "data/serialization",
+      "dev-tools/configuration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/toml-rs/toml",
+    "sha": "9270d2e74b9530b039977d292aecec77dc81e3c9",
+    "file_url": "https://cdn.jsdelivr.net/gh/toml-rs/toml@9270d2e74b9530b039977d292aecec77dc81e3c9/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1106,
+    "forks": 168,
+    "watchers": 6,
+    "size_mb": 5,
+    "created_at": "2017-06-30T15:37:36Z",
+    "last_commit_at": "2026-12-24T04:39:29Z",
+    "releases": 0,
+    "tags": 280,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9270d2e74b9530b039977d292aecec77dc81e3c9",
+    "v": 5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a2988987751a6ab1f30d71e0d002b7af148c5c79"
+  },
+  "id": "gh:0xawali/virtual-host",
+  "kind": "repo",
+  "url": "https://github.com/0xAwali/Virtual-Host",
+  "title": "Virtual-Host",
+  "why": "Nuclei templates that FUZZ the Host header, so one IP can reveal the other virtual sites it serves during bug bounty scans.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "cyber/appsec"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xAwali/Virtual-Host",
+    "sha": "a2988987751a6ab1f30d71e0d002b7af148c5c79",
+    "file_url": "https://cdn.jsdelivr.net/gh/0xAwali/Virtual-Host@a2988987751a6ab1f30d71e0d002b7af148c5c79/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 52,
+    "forks": 16,
+    "watchers": 4,
+    "size_mb": 1,
+    "created_at": "2022-01-09T22:39:04Z",
+    "last_commit_at": "2022-01-10T02:13:28Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "nuclei-2.5.3-dev",
+      "at": "2022-01-11T19:34:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a2988987751a6ab1f30d71e0d002b7af148c5c79",
+    "v": 5
+  },
+  "pinned_at": "2022-01-10T02:13:28Z"
+}

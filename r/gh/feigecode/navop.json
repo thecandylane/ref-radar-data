@@ -1,0 +1,72 @@
+{
+  "id": "gh:feigecode/navop",
+  "kind": "repo",
+  "url": "https://github.com/feigeCode/navop",
+  "title": "navop",
+  "why": "Drives agent tool calls, confirmations and workspace skills from a Rust desktop chat view, backed by a runtime that tracks resources.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "desktop/native-ui",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/clients",
+      "desktop/native-ui",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/feigeCode/navop",
+    "sha": "cc7f72f2dbac971c95947a683d18498b90f1545f",
+    "file_url": "https://cdn.jsdelivr.net/gh/feigeCode/navop@cc7f72f2dbac971c95947a683d18498b90f1545f/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 2403,
+    "size_mb": 100,
+    "created_at": "2026-07-10T06:01:54Z",
+    "last_commit_at": "2026-12-12T01:50:43Z",
+    "releases": 82,
+    "tags": 127,
+    "archived": false,
+    "release": {
+      "tag": "v0.28.0",
+      "at": "2026-12-09T12:58:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,73 @@
+{
+  "id": "gh:voyager-so/vork",
+  "kind": "repo",
+  "url": "https://github.com/voyager-so/vork",
+  "title": "vork",
+  "why": "Renders scenes on the GPU with wgpu and pipes them through ffmpeg, rasterizing SVG and text assets along the way.",
+  "keys": {
+    "races": [
+      "games/graphics",
+      "media/video"
+    ],
+    "lanes": [
+      "games/graphics",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/voyager-so/vork",
+    "sha": "e4981c2d23bb4ed36992747f7a5ea807b3820ec3",
+    "file_url": "https://cdn.jsdelivr.net/gh/voyager-so/vork@e4981c2d23bb4ed36992747f7a5ea807b3820ec3/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 2844,
+    "forks": 261,
+    "watchers": 9,
+    "size_mb": 74,
+    "created_at": "2026-11-05T22:37:07Z",
+    "last_commit_at": "2026-12-22T02:56:57Z",
+    "releases": 19,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.5",
+      "at": "2026-12-22T05:25:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e4981c2d23bb4ed36992747f7a5ea807b3820ec3",
+    "v": 5
+  }
+}

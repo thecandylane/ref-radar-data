@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1933e289ec145bd0b957f2b0f78bc98e0d3fb572"
+  },
+  "id": "gh:kcp-dev/kcp",
+  "kind": "repo",
+  "url": "https://github.com/kcp-dev/kcp",
+  "title": "kcp-dev/kcp",
+  "why": "Runs many control planes on one cluster by syncing API objects across them for multi-tenant platform teams.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kcp-dev/kcp",
+    "sha": "1933e289ec145bd0b957f2b0f78bc98e0d3fb572",
+    "file_url": "https://cdn.jsdelivr.net/gh/kcp-dev/kcp@1933e289ec145bd0b957f2b0f78bc98e0d3fb572/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2866,
+    "forks": 487,
+    "watchers": 34,
+    "size_mb": 76,
+    "created_at": "2021-03-31T13:20:20Z",
+    "last_commit_at": "2026-12-21T00:52:11Z",
+    "releases": 70,
+    "tags": 147,
+    "archived": false,
+    "release": {
+      "tag": "v0.34.1",
+      "at": "2026-12-09T14:24:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1933e289ec145bd0b957f2b0f78bc98e0d3fb572",
+    "v": 5
+  }
+}

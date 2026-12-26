@@ -1,0 +1,59 @@
+{
+  "id": "gh:thehive-project/cortex-analyzers",
+  "kind": "repo",
+  "url": "https://github.com/TheHive-Project/Cortex-Analyzers",
+  "title": "Cortex-Analyzers",
+  "why": "Each analyzer checks an IP, hash or domain against one vendor's threat feed or sandbox and returns a summary and artifacts.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "forensics/triage"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TheHive-Project/Cortex-Analyzers",
+    "sha": "b8e4b1797c784635865ccf86ec8648b043419fab",
+    "file_url": "https://cdn.jsdelivr.net/gh/TheHive-Project/Cortex-Analyzers@b8e4b1797c784635865ccf86ec8648b043419fab/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 493,
+    "size_mb": 213,
+    "created_at": "2017-01-10T13:23:10Z",
+    "last_commit_at": "2026-12-04T17:53:47Z",
+    "releases": 89,
+    "tags": 189,
+    "archived": false,
+    "release": {
+      "tag": "3.10.7",
+      "at": "2026-12-04T18:12:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

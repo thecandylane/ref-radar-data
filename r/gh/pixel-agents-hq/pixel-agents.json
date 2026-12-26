@@ -1,0 +1,63 @@
+{
+  "id": "gh:pixel-agents-hq/pixel-agents",
+  "kind": "repo",
+  "url": "https://github.com/pixel-agents-hq/pixel-agents",
+  "title": "pixel-agents",
+  "why": "Shows each coding agent as a pixel character in a VS Code office view, launching its terminal and tracking its status.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/clients/terminal-clients",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pixel-agents-hq/pixel-agents",
+    "sha": "746663cbc0a35ac7a9ed27b2e5f26f1ad5fe38bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/pixel-agents-hq/pixel-agents@746663cbc0a35ac7a9ed27b2e5f26f1ad5fe38bc/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 10707,
+    "size_mb": 8,
+    "created_at": "2026-02-08T19:14:11Z",
+    "last_commit_at": "2026-12-14T23:22:41Z",
+    "releases": 10,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.0",
+      "at": "2026-12-14T22:38:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

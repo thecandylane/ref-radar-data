@@ -1,0 +1,63 @@
+{
+  "id": "gh:adafruit/circuitpython",
+  "kind": "repo",
+  "url": "https://github.com/adafruit/circuitpython",
+  "title": "circuitpython",
+  "why": "Python runtime with asyncio, json, hashlib, deflate and random modules, plus FAT and LFS filesystem backends.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/adafruit/circuitpython",
+    "sha": "0d0e01ed5e3e460afb39ba791e935238da6fe187",
+    "file_url": "https://cdn.jsdelivr.net/gh/adafruit/circuitpython@0d0e01ed5e3e460afb39ba791e935238da6fe187/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 4608,
+    "size_mb": 249,
+    "created_at": "2016-08-20T20:10:40Z",
+    "last_commit_at": "2026-12-17T02:32:11Z",
+    "releases": 279,
+    "tags": 388,
+    "archived": false,
+    "release": {
+      "tag": "11.0.0",
+      "at": "2026-12-08T02:27:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

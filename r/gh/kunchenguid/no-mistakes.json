@@ -1,0 +1,80 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:21e899784b6319ed095f184aa8e812c9bb7ee26c"
+  },
+  "id": "gh:kunchenguid/no-mistakes",
+  "kind": "repo",
+  "url": "https://github.com/kunchenguid/no-mistakes",
+  "title": "no-mistakes",
+  "why": "Wraps Claude, Codex, Copilot and other coding agent CLIs behind one runner that retries and switches on usage limits, logging each attempt.",
+  "keys": {
+    "races": [
+      "dev-tools/vcs",
+      "agents/coding",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "dev-tools/vcs",
+      "agents/coding",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/orchestration/harness-adapters"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kunchenguid/no-mistakes",
+    "sha": "21e899784b6319ed095f184aa8e812c9bb7ee26c",
+    "file_url": "https://cdn.jsdelivr.net/gh/kunchenguid/no-mistakes@21e899784b6319ed095f184aa8e812c9bb7ee26c/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 9459,
+    "forks": 903,
+    "watchers": 24,
+    "size_mb": 18,
+    "created_at": "2026-04-05T06:43:05Z",
+    "last_commit_at": "2026-12-26T02:01:10Z",
+    "releases": 208,
+    "tags": 210,
+    "archived": false,
+    "release": {
+      "tag": "v1.106.1",
+      "at": "2026-10-31T05:17:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "21e899784b6319ed095f184aa8e812c9bb7ee26c",
+    "v": 5
+  }
+}

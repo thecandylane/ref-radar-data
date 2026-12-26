@@ -1,0 +1,65 @@
+{
+  "id": "gh:nimbalyst/nimbalyst",
+  "kind": "repo",
+  "url": "https://github.com/nimbalyst/nimbalyst",
+  "title": "nimbalyst",
+  "why": "A desktop coding workspace where agents edit files in Monaco, run terminal commands and share a session with collaborators.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/clients",
+      "dev-tools/editors"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/clients",
+      "dev-tools/editors"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nimbalyst/nimbalyst",
+    "sha": "ba5517c05cf1bf37a6729156f2935221600b9097",
+    "file_url": "https://cdn.jsdelivr.net/gh/nimbalyst/nimbalyst@ba5517c05cf1bf37a6729156f2935221600b9097/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2135,
+    "size_mb": 103,
+    "created_at": "2025-10-30T21:28:59Z",
+    "last_commit_at": "2026-11-29T17:19:59Z",
+    "releases": 139,
+    "tags": 513,
+    "archived": false,
+    "release": {
+      "tag": "v0.84.5",
+      "at": "2026-11-27T17:10:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

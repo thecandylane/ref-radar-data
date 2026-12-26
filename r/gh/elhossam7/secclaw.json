@@ -1,0 +1,78 @@
+{
+  "id": "gh:elhossam7/secclaw",
+  "kind": "repo",
+  "url": "https://github.com/elhossam7/SecClaw",
+  "title": "SecClaw",
+  "why": "Watches auth and web logs against SIGMA rules and queues each blocking response for approval over Telegram or the web dashboard.",
+  "keys": {
+    "races": [
+      "cyber/detection",
+      "infra/observability"
+    ],
+    "lanes": [
+      "cyber/detection",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/elhossam7/SecClaw",
+    "sha": "696eeda8360438b742f2a60bbdcc544d6b21c8eb",
+    "file_url": "https://cdn.jsdelivr.net/gh/elhossam7/SecClaw@696eeda8360438b742f2a60bbdcc544d6b21c8eb/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 11,
+    "created_at": "2026-02-10T03:32:20Z",
+    "last_commit_at": "2026-03-01T15:54:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "696eeda8360438b742f2a60bbdcc544d6b21c8eb",
+    "v": 5
+  },
+  "pinned_at": "2026-03-01T15:54:27Z",
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-12-24T23:14:48.900Z"
+  }
+}

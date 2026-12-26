@@ -1,0 +1,75 @@
+{
+  "id": "gh:nvlabs/usdcraft",
+  "kind": "repo",
+  "url": "https://github.com/NVlabs/USDCraft",
+  "title": "USDCraft",
+  "why": "Builds USD scenes of robot links and joints from cadquery models, then previews them in a web viewer.",
+  "keys": {
+    "races": [
+      "engineering/cad",
+      "embedded/robotics"
+    ],
+    "lanes": [
+      "engineering/cad",
+      "embedded/robotics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVlabs/USDCraft",
+    "sha": "8522224eb333df7752bd7b8fe291720e3e54e467",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVlabs/USDCraft@8522224eb333df7752bd7b8fe291720e3e54e467/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 371,
+    "forks": 33,
+    "watchers": 3,
+    "size_mb": 107,
+    "created_at": "2026-10-20T21:16:17Z",
+    "last_commit_at": "2026-12-03T06:10:16Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8522224eb333df7752bd7b8fe291720e3e54e467",
+    "v": 5
+  },
+  "pinned_at": "2026-12-03T06:10:16Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.03411",
+      "via": [
+        "hf"
+      ]
+    }
+  ]
+}

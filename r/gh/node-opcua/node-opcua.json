@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:07bffe93f9843292bbcf6f5a8f72e89bac885a2d"
+  },
+  "id": "gh:node-opcua/node-opcua",
+  "kind": "repo",
+  "url": "https://github.com/node-opcua/node-opcua",
+  "title": "node-opcua",
+  "why": "Implements the industrial automation protocol in TypeScript, from address space and session handling down to the low-level binary encoding.",
+  "keys": {
+    "races": [
+      "industrial/protocols"
+    ],
+    "lanes": [
+      "industrial/protocols"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/node-opcua/node-opcua",
+    "sha": "07bffe93f9843292bbcf6f5a8f72e89bac885a2d",
+    "file_url": "https://cdn.jsdelivr.net/gh/node-opcua/node-opcua@07bffe93f9843292bbcf6f5a8f72e89bac885a2d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1687,
+    "forks": 517,
+    "watchers": 75,
+    "size_mb": 67,
+    "created_at": "2014-01-22T21:48:45Z",
+    "last_commit_at": "2026-12-23T21:05:13Z",
+    "releases": 265,
+    "tags": 533,
+    "archived": false,
+    "release": {
+      "tag": "v2.197.0",
+      "at": "2026-12-21T11:44:40.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "07bffe93f9843292bbcf6f5a8f72e89bac885a2d",
+    "v": 5
+  }
+}

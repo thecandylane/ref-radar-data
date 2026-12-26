@@ -1,0 +1,80 @@
+{
+  "id": "gh:m0n0x41d/haft",
+  "kind": "repo",
+  "url": "https://github.com/m0n0x41d/haft",
+  "title": "haft",
+  "why": "Keeps architecture decision records with their evidence and waivers in a SQLite store with schema migrations.",
+  "keys": {
+    "races": [
+      "practice/architecture",
+      "agents/memory"
+    ],
+    "lanes": [
+      "practice/architecture",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/project-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/m0n0x41d/haft",
+    "sha": "e0c63f4b6e53c51e4867bdab0148b42d7e7a8d38",
+    "file_url": "https://cdn.jsdelivr.net/gh/m0n0x41d/haft@e0c63f4b6e53c51e4867bdab0148b42d7e7a8d38/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 1410,
+    "forks": 104,
+    "watchers": 14,
+    "size_mb": 363,
+    "created_at": "2025-12-10T19:16:51Z",
+    "last_commit_at": "2026-09-28T16:12:51Z",
+    "releases": 29,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v9.1.0",
+      "at": "2026-08-11T17:01:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e0c63f4b6e53c51e4867bdab0148b42d7e7a8d38",
+    "v": 5
+  },
+  "pinned_at": "2026-09-28T16:12:51Z"
+}

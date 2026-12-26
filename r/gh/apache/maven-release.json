@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:831febc0e0a39ea5ee515ec899d2cedfae4ddfcc"
+  },
+  "id": "gh:apache/maven-release",
+  "kind": "repo",
+  "url": "https://github.com/apache/maven-release",
+  "title": "maven-release",
+  "why": "Automates releasing Java projects, moving versions and tags through SCM before the build publishes artifacts.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/maven-release",
+    "sha": "831febc0e0a39ea5ee515ec899d2cedfae4ddfcc",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/maven-release@831febc0e0a39ea5ee515ec899d2cedfae4ddfcc/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 129,
+    "forks": 153,
+    "watchers": 25,
+    "size_mb": 5,
+    "created_at": "2009-05-21T00:59:16Z",
+    "last_commit_at": "2026-12-23T18:13:53Z",
+    "releases": 14,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "maven-release-3.3.1",
+      "at": "2025-12-13T08:24:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "831febc0e0a39ea5ee515ec899d2cedfae4ddfcc",
+    "v": 5
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e7aaa4dbeeed023e690a3a52c025e5a7d4fc7534"
+  },
+  "id": "gh:google/xnnpack",
+  "kind": "repo",
+  "url": "https://github.com/google/XNNPACK",
+  "title": "XNNPACK",
+  "why": "Turns neural network operators into tiny kernels for phones and laptops, with quantized and low-bit paths for cheap inference.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/XNNPACK",
+    "sha": "e7aaa4dbeeed023e690a3a52c025e5a7d4fc7534",
+    "file_url": "https://raw.githubusercontent.com/google/XNNPACK/e7aaa4dbeeed023e690a3a52c025e5a7d4fc7534/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 2551,
+    "forks": 618,
+    "watchers": 56,
+    "size_mb": 219,
+    "created_at": "2019-09-13T23:48:37Z",
+    "last_commit_at": "2026-12-26T08:30:43Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e7aaa4dbeeed023e690a3a52c025e5a7d4fc7534",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2001.04438",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2001.03288",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1911.09723",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1907.02129",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

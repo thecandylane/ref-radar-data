@@ -1,0 +1,80 @@
+{
+  "id": "gh:0xshug0/audio.cpp",
+  "kind": "repo",
+  "url": "https://github.com/0xShug0/audio.cpp",
+  "title": "audio.cpp",
+  "why": "Runs speech models locally from one C++ CLI and server, with a batch mode for text files and a VAD chunking option.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "media/speech",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech",
+      "media/speech/voice-cloning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/0xShug0/audio.cpp",
+    "sha": "20d2a8fee3fe09f69b9b4715049f2d1768b89f0b",
+    "file_url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/20d2a8fee3fe09f69b9b4715049f2d1768b89f0b/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 5157,
+    "forks": 686,
+    "watchers": 37,
+    "size_mb": 163,
+    "created_at": "2026-06-23T15:40:46Z",
+    "last_commit_at": "2026-12-26T06:24:50Z",
+    "releases": 31,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.9",
+      "at": "2026-12-21T23:18:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "20d2a8fee3fe09f69b9b4715049f2d1768b89f0b",
+    "v": 5
+  },
+  "pins_before": [
+    "9c105c0378a88b8b74fbed2c8f1bbe079cff490c"
+  ],
+  "pinned_at": "2026-12-25T06:27:01Z"
+}

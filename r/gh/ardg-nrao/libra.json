@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7925a46888e2a985118a39d0d1853a5703dd1469"
+  },
+  "id": "gh:ardg-nrao/libra",
+  "kind": "repo",
+  "url": "https://github.com/ARDG-NRAO/LibRA",
+  "title": "ARDG-NRAO/LibRA",
+  "why": "Runs radio interferometry imaging jobs across a cluster, chaining gridding, deconvolution and cube reweighting steps through Slurm and containers.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ARDG-NRAO/LibRA",
+    "sha": "7925a46888e2a985118a39d0d1853a5703dd1469",
+    "file_url": "https://cdn.jsdelivr.net/gh/ARDG-NRAO/LibRA@7925a46888e2a985118a39d0d1853a5703dd1469/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 21,
+    "forks": 7,
+    "watchers": 4,
+    "size_mb": 199,
+    "created_at": "2023-04-03T17:05:56Z",
+    "last_commit_at": "2026-12-11T07:37:31Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7925a46888e2a985118a39d0d1853a5703dd1469",
+    "v": 5
+  }
+}

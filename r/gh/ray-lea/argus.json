@@ -1,0 +1,69 @@
+{
+  "id": "gh:ray-lea/argus",
+  "kind": "repo",
+  "url": "https://github.com/Ray-lea/Argus",
+  "title": "Ray-lea/Argus",
+  "why": "Native Rust Windows app built on gpui-kit, with an NSIS installer and update signature checks wired into its build scripts.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Ray-lea/Argus",
+    "sha": "1f67d4103c74849e60cebcfff26df995b51b8de5",
+    "file_url": "https://cdn.jsdelivr.net/gh/Ray-lea/Argus@1f67d4103c74849e60cebcfff26df995b51b8de5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 38073,
+    "forks": 1240,
+    "watchers": 64,
+    "size_mb": 73,
+    "created_at": "2026-10-12T12:11:07Z",
+    "last_commit_at": "2026-12-26T10:42:02Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.2",
+      "at": "2026-12-21T16:51:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1f67d4103c74849e60cebcfff26df995b51b8de5",
+    "v": 5
+  }
+}

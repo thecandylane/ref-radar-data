@@ -1,0 +1,63 @@
+{
+  "id": "gh:zabaca/peat",
+  "kind": "repo",
+  "url": "https://github.com/Zabaca/peat",
+  "title": "peat",
+  "why": "Runs Postgres clusters on your own machines, cutting over a database to a fresh volume and rehearsing the recovery path.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Zabaca/peat",
+    "sha": "a0de9db8d08b0bb5108b7c33ce7ff3e354dc0d89",
+    "file_url": "https://cdn.jsdelivr.net/gh/Zabaca/peat@a0de9db8d08b0bb5108b7c33ce7ff3e354dc0d89/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 236,
+    "forks": 13,
+    "watchers": 3,
+    "size_mb": 58,
+    "created_at": "2026-11-18T07:39:37Z",
+    "last_commit_at": "2026-12-26T12:05:37Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "release-2026-12-25",
+      "at": "2026-12-25T08:28:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a0de9db8d08b0bb5108b7c33ce7ff3e354dc0d89",
+    "v": 5
+  }
+}

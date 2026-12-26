@@ -1,0 +1,68 @@
+{
+  "id": "gh:clickhouse/clickbench",
+  "kind": "repo",
+  "url": "https://github.com/ClickHouse/ClickBench",
+  "title": "ClickBench",
+  "why": "Runs the same queries against Athena, BigQuery, chDB and ClickHouse Cloud scripts to compare their query times side by side.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/analytics",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ClickHouse/ClickBench",
+    "sha": "a1d7c0a1aba7d38e5bfe8cb28f6873e3c4b58b8c",
+    "file_url": "https://raw.githubusercontent.com/ClickHouse/ClickBench/a1d7c0a1aba7d38e5bfe8cb28f6873e3c4b58b8c/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "NOASSERTION",
+    "stars": 1186,
+    "size_mb": 209,
+    "created_at": "2022-07-11T20:36:51Z",
+    "last_commit_at": "2026-12-17T11:30:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2204.09795",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

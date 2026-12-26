@@ -1,0 +1,62 @@
+{
+  "id": "gh:sgl-project/specforge",
+  "kind": "repo",
+  "url": "https://github.com/sgl-project/SpecForge",
+  "title": "SpecForge",
+  "why": "Trains draft models for speculative decoding, with dataset prep and checkpoint conversion scripts, then exports them for serving.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sgl-project/SpecForge",
+    "sha": "daeb05c5538010166febac668a4d0370effa4599",
+    "file_url": "https://cdn.jsdelivr.net/gh/sgl-project/SpecForge@daeb05c5538010166febac668a4d0370effa4599/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1342,
+    "forks": 442,
+    "watchers": 13,
+    "size_mb": 35,
+    "created_at": "2025-06-09T05:28:34Z",
+    "last_commit_at": "2026-12-24T16:41:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "daeb05c5538010166febac668a4d0370effa4599",
+    "v": 5
+  }
+}

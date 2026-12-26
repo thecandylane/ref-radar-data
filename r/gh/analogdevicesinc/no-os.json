@@ -1,0 +1,59 @@
+{
+  "id": "gh:analogdevicesinc/no-os",
+  "kind": "repo",
+  "url": "https://github.com/analogdevicesinc/no-OS",
+  "title": "no-OS",
+  "why": "Hardware abstraction calls for clocks, DMA, I2C, SPI, UART and timers, so the same device drivers build on several boards.",
+  "keys": {
+    "races": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/firmware",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/analogdevicesinc/no-OS",
+    "sha": "c9863cc60308bb4e0eaa1a49b87464308de986d7",
+    "file_url": "https://cdn.jsdelivr.net/gh/analogdevicesinc/no-OS@c9863cc60308bb4e0eaa1a49b87464308de986d7/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1428,
+    "size_mb": 124,
+    "created_at": "2012-12-05T09:02:58Z",
+    "last_commit_at": "2026-12-15T06:57:24Z",
+    "releases": 5,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "last_commit",
+      "at": "2026-07-02T11:52:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

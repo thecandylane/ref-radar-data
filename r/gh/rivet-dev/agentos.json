@@ -1,0 +1,68 @@
+{
+  "id": "gh:rivet-dev/agentos",
+  "kind": "repo",
+  "url": "https://github.com/rivet-dev/agentos",
+  "title": "agentos",
+  "why": "Runs untrusted agent code in isolated runtimes with frozen filesystem and network permissions, benchmarking boot time and memory.",
+  "keys": {
+    "races": [
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "agents/sandboxes/code-sandboxes"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rivet-dev/agentos",
+    "sha": "8001bd2a3c6fa87b53777f30ce4529b2aae502b6",
+    "file_url": "https://cdn.jsdelivr.net/gh/rivet-dev/agentos@8001bd2a3c6fa87b53777f30ce4529b2aae502b6/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 4943,
+    "size_mb": 600,
+    "created_at": "2024-02-07T01:06:25Z",
+    "last_commit_at": "2026-12-03T10:20:52Z",
+    "releases": 61,
+    "tags": 61,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.9",
+      "at": "2026-11-19T22:49:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

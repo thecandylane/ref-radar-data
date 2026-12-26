@@ -1,0 +1,65 @@
+{
+  "id": "gh:invoiceshelf/invoiceshelf",
+  "kind": "repo",
+  "url": "https://github.com/InvoiceShelf/InvoiceShelf",
+  "title": "InvoiceShelf",
+  "why": "Credit notes, compound tax and payment allocations are computed in dedicated PHP support classes, so partial payments reconcile against invoices.",
+  "keys": {
+    "races": [
+      "finance/accounting",
+      "finance/billing"
+    ],
+    "lanes": [
+      "finance/accounting",
+      "finance/billing"
+    ],
+    "capabilities": [
+      "finance/accounting/bookkeeping"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/InvoiceShelf/InvoiceShelf",
+    "sha": "59a418750d0869542a9ddc09d04d095de53a8257",
+    "file_url": "https://cdn.jsdelivr.net/gh/InvoiceShelf/InvoiceShelf@59a418750d0869542a9ddc09d04d095de53a8257/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "AGPL-3.0",
+    "stars": 2129,
+    "size_mb": 63,
+    "created_at": "2024-01-26T23:09:28Z",
+    "last_commit_at": "2026-12-06T17:32:42Z",
+    "releases": 48,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "2.4.9",
+      "at": "2026-12-05T19:28:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

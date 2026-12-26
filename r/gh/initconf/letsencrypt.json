@@ -1,0 +1,56 @@
+{
+  "id": "gh:initconf/letsencrypt",
+  "kind": "repo",
+  "url": "https://github.com/initconf/LetsEncrypt",
+  "title": "LetsEncrypt",
+  "why": "Zeek policy that raises notices when LetsEncrypt certbots hit ACME validation paths or present their user agent.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/initconf/LetsEncrypt",
+    "sha": "e20e31a73efae4e040a46e238e11697c000907bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/initconf/LetsEncrypt@e20e31a73efae4e040a46e238e11697c000907bc/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 1,
+    "created_at": "2020-09-03T23:20:38Z",
+    "last_commit_at": "2020-11-17T19:05:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

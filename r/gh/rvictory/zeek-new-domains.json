@@ -1,0 +1,63 @@
+{
+  "id": "gh:rvictory/zeek-new-domains",
+  "kind": "repo",
+  "url": "https://github.com/rvictory/zeek-new-domains",
+  "title": "zeek-new-domains",
+  "why": "Watches DNS queries for second level domains that have not been seen before and raises a notice, keeping history across restarts.",
+  "keys": {
+    "races": [
+      "cyber/detection",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "cyber/detection",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rvictory/zeek-new-domains",
+    "sha": "28ba03c016fa5ebc6f42ced5313ae26334e858bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/rvictory/zeek-new-domains@28ba03c016fa5ebc6f42ced5313ae26334e858bd/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "BSD-3-Clause",
+    "stars": 3,
+    "forks": 0,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2020-07-24T14:21:36Z",
+    "last_commit_at": "2020-07-27T15:10:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "28ba03c016fa5ebc6f42ced5313ae26334e858bd",
+    "v": 5
+  },
+  "pinned_at": "2020-07-27T15:10:58Z"
+}

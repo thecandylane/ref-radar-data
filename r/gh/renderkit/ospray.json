@@ -1,0 +1,71 @@
+{
+  "id": "gh:renderkit/ospray",
+  "kind": "repo",
+  "url": "https://github.com/RenderKit/ospray",
+  "title": "ospray",
+  "why": "Ray-traces through a CPU device with a denoiser and a multi-device load balancer, checked by a test suite against baseline images.",
+  "keys": {
+    "races": [
+      "data/visualization",
+      "media/animation-vfx"
+    ],
+    "lanes": [
+      "data/visualization",
+      "media/animation-vfx"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RenderKit/ospray",
+    "sha": "a74e2670136d664eb1bf185b95c80829e2f859d7",
+    "file_url": "https://cdn.jsdelivr.net/gh/RenderKit/ospray@a74e2670136d664eb1bf185b95c80829e2f859d7/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 1109,
+    "forks": 201,
+    "watchers": 63,
+    "size_mb": 31,
+    "created_at": "2013-06-20T19:16:51Z",
+    "last_commit_at": "2026-12-08T12:05:04Z",
+    "releases": 49,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2024-07-23T23:27:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a74e2670136d664eb1bf185b95c80829e2f859d7",
+    "v": 5
+  },
+  "pinned_at": "2026-12-08T12:05:04Z",
+  "scan_partial": true
+}

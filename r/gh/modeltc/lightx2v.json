@@ -1,0 +1,61 @@
+{
+  "id": "gh:modeltc/lightx2v",
+  "kind": "repo",
+  "url": "https://github.com/ModelTC/LightX2V",
+  "title": "LightX2V",
+  "why": "Holds Intel XPU kernels for fp16 GEMM, SDP and w8a16 GEMV, packaged as skills so an agent can follow them while tuning kernels.",
+  "keys": {
+    "races": [
+      "media/video",
+      "llm-infra/inference",
+      "agents/skills"
+    ],
+    "lanes": [
+      "media/video",
+      "llm-infra/inference",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ModelTC/LightX2V",
+    "sha": "a013679eae617b47e5db207b253d8f018297e172",
+    "file_url": "https://cdn.jsdelivr.net/gh/ModelTC/LightX2V@a013679eae617b47e5db207b253d8f018297e172/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3103,
+    "size_mb": 27,
+    "created_at": "2025-03-24T10:27:56Z",
+    "last_commit_at": "2026-12-18T09:09:05Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "0.6.1",
+      "at": "2026-11-09T08:50:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

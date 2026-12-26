@@ -1,0 +1,63 @@
+{
+  "id": "gh:bernardo31p/fastdownloader",
+  "kind": "repo",
+  "url": "https://github.com/BERNARDO31P/FastDownloader",
+  "title": "FastDownloader",
+  "why": "Downloads queued YouTube links in parallel, with a tray icon, notifications and self-updates inside an Electron window.",
+  "keys": {
+    "races": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "media/video",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/BERNARDO31P/FastDownloader",
+    "sha": "fec7981d41c4ea20425d09880afa4caae748018f",
+    "file_url": "https://raw.githubusercontent.com/BERNARDO31P/FastDownloader/fec7981d41c4ea20425d09880afa4caae748018f/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "GPL-3.0",
+    "stars": 44,
+    "size_mb": 838,
+    "created_at": "2022-02-18T11:51:22Z",
+    "last_commit_at": "2026-11-17T19:18:34Z",
+    "releases": 74,
+    "tags": 74,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.1",
+      "at": "2026-11-17T19:39:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

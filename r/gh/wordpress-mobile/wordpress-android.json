@@ -1,0 +1,65 @@
+{
+  "id": "gh:wordpress-mobile/wordpress-android",
+  "kind": "repo",
+  "url": "https://github.com/wordpress-mobile/WordPress-Android",
+  "title": "WordPress-Android",
+  "why": "Android app for WordPress sites that calls versioned REST clients and stores content in a local database with a test mock layer.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "web/cms"
+    ],
+    "lanes": [
+      "mobile/android",
+      "web/cms"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wordpress-mobile/WordPress-Android",
+    "sha": "a00799eb64c55f3d481629754e3d23b1ce46b7e1",
+    "file_url": "https://cdn.jsdelivr.net/gh/wordpress-mobile/WordPress-Android@a00799eb64c55f3d481629754e3d23b1ce46b7e1/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-2.0",
+    "stars": 3166,
+    "forks": 1363,
+    "watchers": 195,
+    "size_mb": 685,
+    "created_at": "2013-04-08T20:52:40Z",
+    "last_commit_at": "2026-12-23T19:53:13Z",
+    "releases": 745,
+    "tags": 1139,
+    "archived": false,
+    "release": {
+      "tag": "28.3",
+      "at": "2026-12-21T18:17:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a00799eb64c55f3d481629754e3d23b1ce46b7e1",
+    "v": 5
+  }
+}

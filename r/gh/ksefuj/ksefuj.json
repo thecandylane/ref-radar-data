@@ -1,0 +1,73 @@
+{
+  "id": "gh:ksefuj/ksefuj",
+  "kind": "repo",
+  "url": "https://github.com/ksefuj/ksefuj",
+  "title": "ksefuj",
+  "why": "Checks FA(3) invoice XML against the XSD schemas and Ministry of Finance rules, all in the browser with nothing uploaded.",
+  "keys": {
+    "races": [
+      "finance/e-invoicing",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "finance/e-invoicing",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "CLAUDE.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ksefuj/ksefuj",
+    "sha": "dc944d7ceb02424c961c83451b9dbfadf9949255",
+    "file_url": "https://cdn.jsdelivr.net/gh/ksefuj/ksefuj@dc944d7ceb02424c961c83451b9dbfadf9949255/{path}"
+  },
+  "facts": {
+    "lang": "MDX",
+    "license": "Apache-2.0",
+    "stars": 9,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 10,
+    "created_at": "2026-03-12T10:45:58Z",
+    "last_commit_at": "2026-12-26T10:19:13Z",
+    "releases": 3,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "validator-v0.4.0",
+      "at": "2026-10-08T09:44:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "dc944d7ceb02424c961c83451b9dbfadf9949255",
+    "v": 5
+  }
+}

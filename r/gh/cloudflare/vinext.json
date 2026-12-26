@@ -1,0 +1,75 @@
+{
+  "id": "gh:cloudflare/vinext",
+  "kind": "repo",
+  "url": "https://github.com/cloudflare/vinext",
+  "title": "vinext",
+  "why": "Runs an existing page and app route layout on a serverless worker, adding cacheability probes, warm paths and asset handling for it.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "infra/serverless",
+      "web/static-sites"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "infra/serverless",
+      "web/static-sites"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudflare/vinext",
+    "sha": "eb205cb37567659050200a8f3822e7b0aac72c19",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudflare/vinext@eb205cb37567659050200a8f3822e7b0aac72c19/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 9487,
+    "forks": 528,
+    "watchers": 40,
+    "size_mb": 92,
+    "created_at": "2026-02-24T05:07:41Z",
+    "last_commit_at": "2026-12-25T00:57:58Z",
+    "releases": 127,
+    "tags": 149,
+    "archived": false,
+    "release": {
+      "tag": "create-vinext-app@1.4.9",
+      "at": "2026-12-14T10:05:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eb205cb37567659050200a8f3822e7b0aac72c19",
+    "v": 5
+  }
+}

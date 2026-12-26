@@ -1,0 +1,76 @@
+{
+  "id": "gh:sandbaseai/sandbase-harness",
+  "kind": "repo",
+  "url": "https://github.com/sandbaseai/sandbase-harness",
+  "title": "sandbase-harness",
+  "why": "Runs managed agents inside your own Docker or Kubernetes sandboxes, with a worker poller and webhook handler to drive them.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/sandboxes",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/sandboxes",
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/assistants/task-automation",
+      "agents/sandboxes/secure-runtimes",
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sandbaseai/sandbase-harness",
+    "sha": "58d48004631a432ef98278f6ec688afc3b58ca36",
+    "file_url": "https://cdn.jsdelivr.net/gh/sandbaseai/sandbase-harness@58d48004631a432ef98278f6ec688afc3b58ca36/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 643,
+    "size_mb": 12,
+    "created_at": "2026-07-11T08:48:07Z",
+    "last_commit_at": "2026-11-18T03:37:33Z",
+    "releases": 1,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.8",
+      "at": "2026-08-30T04:35:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

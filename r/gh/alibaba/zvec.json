@@ -1,0 +1,71 @@
+{
+  "id": "gh:alibaba/zvec",
+  "kind": "repo",
+  "url": "https://github.com/alibaba/zvec",
+  "title": "zvec",
+  "why": "Collection store in C++ with Python bindings for dense and sparse vector queries, full-text search and filters.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "llm-infra/rag",
+      "data/search"
+    ],
+    "lanes": [
+      "data/databases",
+      "llm-infra/rag",
+      "data/search"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alibaba/zvec",
+    "sha": "9af55fa511602b82ef168b11c9da8659d9a5f2fa",
+    "file_url": "https://cdn.jsdelivr.net/gh/alibaba/zvec@9af55fa511602b82ef168b11c9da8659d9a5f2fa/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 16287,
+    "size_mb": 12,
+    "created_at": "2025-12-05T07:45:38Z",
+    "last_commit_at": "2026-11-25T08:41:02Z",
+    "releases": 16,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.1",
+      "at": "2026-11-06T10:06:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9af55fa511602b82ef168b11c9da8659d9a5f2fa",
+    "v": 5
+  }
+}

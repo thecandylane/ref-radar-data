@@ -1,0 +1,57 @@
+{
+  "id": "gh:spring-projects/spring-batch",
+  "kind": "repo",
+  "url": "https://github.com/spring-projects/spring-batch",
+  "title": "spring-batch",
+  "why": "Runs batch jobs as named steps with restartable executions, job parameters, and exit status tracking in Java.",
+  "keys": {
+    "races": [
+      "data/pipelines"
+    ],
+    "lanes": [
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/spring-projects/spring-batch",
+    "sha": "c6d67d9c8cf287f4f86932c6593f58d29c0b41f6",
+    "file_url": "https://cdn.jsdelivr.net/gh/spring-projects/spring-batch@c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 2982,
+    "size_mb": 111,
+    "created_at": "2010-11-17T17:53:45Z",
+    "last_commit_at": "2026-12-18T13:49:33Z",
+    "releases": 76,
+    "tags": 174,
+    "archived": false,
+    "release": {
+      "tag": "v6.1.1",
+      "at": "2026-12-17T19:26:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

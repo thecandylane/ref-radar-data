@@ -1,0 +1,71 @@
+{
+  "id": "gh:morapelker/hive",
+  "kind": "repo",
+  "url": "https://github.com/morapelker/hive",
+  "title": "morapelker/hive",
+  "why": "Runs Claude and OpenCode sessions in git worktrees beside a kanban board, with Claude and Codex accounts managed in one desktop app.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/morapelker/hive",
+    "sha": "0908a23b64bb5c15605edff54faa750d12207f4b",
+    "file_url": "https://raw.githubusercontent.com/morapelker/hive/0908a23b64bb5c15605edff54faa750d12207f4b/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 482,
+    "forks": 59,
+    "watchers": 3,
+    "size_mb": 327,
+    "created_at": "2026-02-04T08:43:35Z",
+    "last_commit_at": "2026-12-22T08:49:56Z",
+    "releases": 225,
+    "tags": 241,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.12",
+      "at": "2026-12-22T09:04:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0908a23b64bb5c15605edff54faa750d12207f4b",
+    "v": 5
+  }
+}

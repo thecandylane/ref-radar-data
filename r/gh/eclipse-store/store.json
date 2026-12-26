@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:34f9c972362b8b013e497e59979a31defc4dfed7"
+  },
+  "id": "gh:eclipse-store/store",
+  "kind": "repo",
+  "url": "https://github.com/eclipse-store/store",
+  "title": "store",
+  "why": "Stores Java object graphs with a cache layer whose eviction policies rank entries by recent use, frequency or byte size.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eclipse-store/store",
+    "sha": "34f9c972362b8b013e497e59979a31defc4dfed7",
+    "file_url": "https://cdn.jsdelivr.net/gh/eclipse-store/store@34f9c972362b8b013e497e59979a31defc4dfed7/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "EPL-2.0",
+    "stars": 350,
+    "forks": 36,
+    "watchers": 13,
+    "size_mb": 11,
+    "created_at": "2023-04-28T15:46:25Z",
+    "last_commit_at": "2026-12-15T14:31:25Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "4.4.0",
+      "at": "2026-12-15T08:16:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "34f9c972362b8b013e497e59979a31defc4dfed7",
+    "v": 5
+  }
+}

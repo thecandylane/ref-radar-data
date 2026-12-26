@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5684da2cb9ac28a52d37d6d34bd4c3f311475c98"
+  },
+  "id": "gh:detachhead/basedpyright",
+  "kind": "repo",
+  "url": "https://github.com/DetachHead/basedpyright",
+  "title": "basedpyright",
+  "why": "Type-checks Python and filters out baselined diagnostics, so only new errors show, and runs in browser workers too.",
+  "keys": {
+    "races": [
+      "languages/type-systems",
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "languages/type-systems",
+      "dev-tools/linting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/DetachHead/basedpyright",
+    "sha": "5684da2cb9ac28a52d37d6d34bd4c3f311475c98",
+    "file_url": "https://cdn.jsdelivr.net/gh/DetachHead/basedpyright@5684da2cb9ac28a52d37d6d34bd4c3f311475c98/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 3677,
+    "forks": 143,
+    "watchers": 7,
+    "size_mb": 134,
+    "created_at": "2023-12-02T01:04:06Z",
+    "last_commit_at": "2026-12-25T10:09:40Z",
+    "releases": 123,
+    "tags": 124,
+    "archived": false,
+    "release": {
+      "tag": "v1.40.3",
+      "at": "2026-12-23T13:09:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5684da2cb9ac28a52d37d6d34bd4c3f311475c98",
+    "v": 5
+  }
+}

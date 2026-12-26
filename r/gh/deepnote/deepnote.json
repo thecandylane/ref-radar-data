@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:37aaf346384b0430a39219798b1cc957ee1ac43c"
+  },
+  "id": "gh:deepnote/deepnote",
+  "kind": "repo",
+  "url": "https://github.com/deepnote/deepnote",
+  "title": "deepnote",
+  "why": "Converts each notebook block into Python code and deserializes .deepnote files, so the CLI can render outputs and check a project.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "agents/tools"
+    ],
+    "lanes": [
+      "data/analytics",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/deepnote/deepnote",
+    "sha": "37aaf346384b0430a39219798b1cc957ee1ac43c",
+    "file_url": "https://cdn.jsdelivr.net/gh/deepnote/deepnote@37aaf346384b0430a39219798b1cc957ee1ac43c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 3039,
+    "forks": 210,
+    "watchers": 10,
+    "size_mb": 119,
+    "created_at": "2025-09-29T15:24:25Z",
+    "last_commit_at": "2026-12-21T10:34:11Z",
+    "releases": 162,
+    "tags": 169,
+    "archived": false,
+    "release": {
+      "tag": "@deepnote/mcp@0.8.0",
+      "at": "2026-12-11T09:01:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "37aaf346384b0430a39219798b1cc957ee1ac43c",
+    "v": 5
+  }
+}

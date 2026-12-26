@@ -1,0 +1,68 @@
+{
+  "id": "gh:nyldn/claude-octopus",
+  "kind": "repo",
+  "url": "https://github.com/nyldn/claude-octopus",
+  "title": "claude-octopus",
+  "why": "Splits one task across several AI providers from a shell script, with an MCP server that exposes the skills to Claude Code.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nyldn/claude-octopus",
+    "sha": "eb4c28c51a057cd873f7cadb0710e80c2cbfc297",
+    "file_url": "https://cdn.jsdelivr.net/gh/nyldn/claude-octopus@eb4c28c51a057cd873f7cadb0710e80c2cbfc297/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 4616,
+    "forks": 428,
+    "watchers": 23,
+    "size_mb": 28,
+    "created_at": "2026-01-15T08:49:38Z",
+    "last_commit_at": "2026-12-26T09:35:44Z",
+    "releases": 389,
+    "tags": 411,
+    "archived": false,
+    "release": {
+      "tag": "v12.3.1",
+      "at": "2026-12-26T09:09:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "eb4c28c51a057cd873f7cadb0710e80c2cbfc297",
+    "v": 5
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:moby/swarmkit",
+  "kind": "repo",
+  "url": "https://github.com/moby/swarmkit",
+  "title": "swarmkit",
+  "why": "Runs the manager and agent processes of a container cluster, with node certificates and task status reports sent back to the manager.",
+  "keys": {
+    "races": [
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "infra/job-scheduling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/moby/swarmkit",
+    "sha": "a34f01e8c294ace05ffbfc2aef669f8fb8b7e8d5",
+    "file_url": "https://cdn.jsdelivr.net/gh/moby/swarmkit@a34f01e8c294ace05ffbfc2aef669f8fb8b7e8d5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 3659,
+    "size_mb": 48,
+    "created_at": "2016-02-12T00:02:15Z",
+    "last_commit_at": "2026-11-03T19:56:07Z",
+    "releases": 1,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.2",
+      "at": "2026-04-23T18:21:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

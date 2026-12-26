@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a1ccaae7be8365633766cd3009fef0265af86f24"
+  },
+  "id": "gh:knifelemon/filee",
+  "kind": "repo",
+  "url": "https://github.com/KnifeLemon/Filee",
+  "title": "Filee",
+  "why": "Converts and compresses files through a desktop app or its Cli, with presets, jobs, and an Explorer context menu and Thunar shortcut.",
+  "keys": {
+    "races": [
+      "data/file-compression",
+      "desktop/native-ui",
+      "media/video"
+    ],
+    "lanes": [
+      "data/file-compression",
+      "desktop/native-ui",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KnifeLemon/Filee",
+    "sha": "a1ccaae7be8365633766cd3009fef0265af86f24",
+    "file_url": "https://cdn.jsdelivr.net/gh/KnifeLemon/Filee@a1ccaae7be8365633766cd3009fef0265af86f24/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 39605,
+    "forks": 2244,
+    "watchers": 81,
+    "size_mb": 82,
+    "created_at": "2026-09-29T20:05:15Z",
+    "last_commit_at": "2026-12-25T13:59:40Z",
+    "releases": 37,
+    "tags": 37,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.0",
+      "at": "2026-12-23T18:20:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a1ccaae7be8365633766cd3009fef0265af86f24",
+    "v": 5
+  }
+}

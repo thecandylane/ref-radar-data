@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f4b9580abcc815726df7ac661b389eed9cf00b38"
+  },
+  "id": "gh:mongodb/mongo-python-driver",
+  "kind": "repo",
+  "url": "https://github.com/mongodb/mongo-python-driver",
+  "title": "mongo-python-driver",
+  "why": "Python client for MongoDB that handles BSON encoding in a C extension and runs fuzz tests on the decoder.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/serialization"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mongodb/mongo-python-driver",
+    "sha": "f4b9580abcc815726df7ac661b389eed9cf00b38",
+    "file_url": "https://cdn.jsdelivr.net/gh/mongodb/mongo-python-driver@f4b9580abcc815726df7ac661b389eed9cf00b38/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 4360,
+    "forks": 1171,
+    "watchers": 223,
+    "size_mb": 36,
+    "created_at": "2009-01-15T15:18:06Z",
+    "last_commit_at": "2026-12-23T21:19:05Z",
+    "releases": 69,
+    "tags": 199,
+    "archived": false,
+    "release": {
+      "tag": "4.20.3",
+      "at": "2026-12-10T22:16:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f4b9580abcc815726df7ac661b389eed9cf00b38",
+    "v": 5
+  }
+}

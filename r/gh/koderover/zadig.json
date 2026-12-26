@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e110eab5ff1159c7bad5d132801bad76e3b7258e"
+  },
+  "id": "gh:koderover/zadig",
+  "kind": "repo",
+  "url": "https://github.com/koderover/zadig",
+  "title": "zadig",
+  "why": "Build agents, a zgctl command line and an upgrade assistant that migrates stored data between versions, all written in Go.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/koderover/zadig",
+    "sha": "e110eab5ff1159c7bad5d132801bad76e3b7258e",
+    "file_url": "https://cdn.jsdelivr.net/gh/koderover/zadig@e110eab5ff1159c7bad5d132801bad76e3b7258e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 3302,
+    "forks": 914,
+    "watchers": 43,
+    "size_mb": 46,
+    "created_at": "2021-05-12T15:31:02Z",
+    "last_commit_at": "2026-12-25T07:35:26Z",
+    "releases": 42,
+    "tags": 45,
+    "archived": false,
+    "release": {
+      "tag": "v5.1.1",
+      "at": "2026-12-24T03:18:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e110eab5ff1159c7bad5d132801bad76e3b7258e",
+    "v": 5
+  }
+}

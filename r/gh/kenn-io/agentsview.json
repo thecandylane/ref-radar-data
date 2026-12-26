@@ -1,0 +1,75 @@
+{
+  "id": "gh:kenn-io/agentsview",
+  "kind": "repo",
+  "url": "https://github.com/kenn-io/agentsview",
+  "title": "agentsview",
+  "why": "Desktop viewer for past agent sessions that adds activity reports, friction digests and insights from imported chat history.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "data/analytics"
+    ],
+    "lanes": [
+      "agents/clients",
+      "data/analytics"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kenn-io/agentsview",
+    "sha": "5e1b7e25a080b7e6a8fabfbb0283489d42764281",
+    "file_url": "https://cdn.jsdelivr.net/gh/kenn-io/agentsview@5e1b7e25a080b7e6a8fabfbb0283489d42764281/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 6793,
+    "forks": 663,
+    "watchers": 15,
+    "size_mb": 105,
+    "created_at": "2026-02-19T19:33:24Z",
+    "last_commit_at": "2026-12-26T11:31:35Z",
+    "releases": 91,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v0.53.0",
+      "at": "2026-12-22T22:39:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5e1b7e25a080b7e6a8fabfbb0283489d42764281",
+    "v": 5
+  }
+}

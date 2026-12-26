@@ -1,0 +1,75 @@
+{
+  "id": "gh:agegr/pi-web",
+  "kind": "repo",
+  "url": "https://github.com/agegr/pi-web",
+  "title": "pi-web",
+  "why": "Serves a browser chat UI for pi agent sessions, opens the page once the server answers, and keeps run records for each server.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/cli-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agegr/pi-web",
+    "sha": "2ca2638e95d3381ae7f4a6404a63b09f031be2f3",
+    "file_url": "https://cdn.jsdelivr.net/gh/agegr/pi-web@2ca2638e95d3381ae7f4a6404a63b09f031be2f3/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 9236,
+    "forks": 1410,
+    "watchers": 23,
+    "size_mb": 14,
+    "created_at": "2026-03-22T13:46:04Z",
+    "last_commit_at": "2026-12-26T09:09:29Z",
+    "releases": 58,
+    "tags": 77,
+    "archived": false,
+    "release": {
+      "tag": "v0.25.0",
+      "at": "2026-12-24T11:29:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "2ca2638e95d3381ae7f4a6404a63b09f031be2f3",
+    "v": 5
+  }
+}

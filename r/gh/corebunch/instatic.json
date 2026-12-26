@@ -1,0 +1,63 @@
+{
+  "id": "gh:corebunch/instatic",
+  "kind": "repo",
+  "url": "https://github.com/CoreBunch/Instatic",
+  "title": "Instatic",
+  "why": "Self-hosted CMS where the admin app, public forms, members area and an MCP endpoint all run from one Bun server.",
+  "keys": {
+    "races": [
+      "web/cms",
+      "data/databases"
+    ],
+    "lanes": [
+      "web/cms",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CoreBunch/Instatic",
+    "sha": "fab9cacbaa96e45b294067acc5a79a4ec95145d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/CoreBunch/Instatic@fab9cacbaa96e45b294067acc5a79a4ec95145d2/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 9196,
+    "size_mb": 196,
+    "created_at": "2026-04-30T15:48:54Z",
+    "last_commit_at": "2026-12-10T15:47:19Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.24",
+      "at": "2026-11-24T19:30:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:flectar/mail",
+  "kind": "repo",
+  "url": "https://github.com/flectar/mail",
+  "title": "mail",
+  "why": "Sets OAuth sign-in per platform in the build script, so Android and winit builds bundle their own registrations.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "desktop/native-ui",
+      "business-apps/mail-clients"
+    ],
+    "lanes": [
+      "mobile/android",
+      "desktop/native-ui",
+      "business-apps/mail-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/flectar/mail",
+    "sha": "0f77aa9c1abadf7914e30d725594a61d26460eac",
+    "file_url": "https://cdn.jsdelivr.net/gh/flectar/mail@0f77aa9c1abadf7914e30d725594a61d26460eac/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 3673,
+    "size_mb": 313,
+    "created_at": "2026-09-03T00:12:32Z",
+    "last_commit_at": "2026-12-09T12:40:53Z",
+    "releases": 5,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0-beta.1",
+      "at": "2026-12-03T22:38:06.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

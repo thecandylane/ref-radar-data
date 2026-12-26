@@ -1,0 +1,61 @@
+{
+  "id": "gh:vortex-data/vortex",
+  "kind": "repo",
+  "url": "https://github.com/vortex-data/vortex",
+  "title": "vortex-data/vortex",
+  "why": "Stores columnar arrays in a compressed file layout with its own encoding tree, and ships a browser viewer for inspecting a file's segments and buffers.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/file-compression"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vortex-data/vortex",
+    "sha": "f5f317512c939612859a32fff10774e349921c3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/vortex-data/vortex@f5f317512c939612859a32fff10774e349921c3e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 3377,
+    "size_mb": 114,
+    "created_at": "2024-02-27T10:40:00Z",
+    "last_commit_at": "2026-12-05T11:31:07Z",
+    "releases": 113,
+    "tags": 114,
+    "archived": false,
+    "release": {
+      "tag": "0.96.0",
+      "at": "2026-12-01T12:03:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

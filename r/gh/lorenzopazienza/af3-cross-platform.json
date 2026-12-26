@@ -1,0 +1,71 @@
+{
+  "id": "gh:lorenzopazienza/af3-cross-platform",
+  "kind": "repo",
+  "url": "https://github.com/lorenzopazienza/af3-cross-platform",
+  "title": "af3-cross-platform",
+  "why": "Ports the AF3 protein structure model to TPU, with analysis scripts comparing run cost and outputs across a100, h100 and cpu machines.",
+  "keys": {
+    "races": [
+      "biology/bioinformatics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "biology/bioinformatics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lorenzopazienza/af3-cross-platform",
+    "sha": "9400c50567072f809be7f1ab58142ac8e1b54cc2",
+    "file_url": "https://cdn.jsdelivr.net/gh/lorenzopazienza/af3-cross-platform@9400c50567072f809be7f1ab58142ac8e1b54cc2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 7,
+    "created_at": "2026-11-25T14:39:17Z",
+    "last_commit_at": "2026-11-29T23:29:09Z",
+    "releases": 1,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "zenodo-v1",
+      "at": "2026-11-25T15:04:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2611.34462",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:srpadmanabhuni/agentest",
+  "kind": "repo",
+  "url": "https://github.com/srpadmanabhuni/agentest",
+  "title": "agentest",
+  "why": "Scores agent traces from labelled failure scenarios, with adapters that import runs from adk, agno, crewai and dspy.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "infra/observability",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "infra/observability",
+      "cyber/agent-security"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/srpadmanabhuni/agentest",
+    "sha": "237a2f3390e99e65912b5a3b83a5dcdf31d070d6",
+    "file_url": "https://cdn.jsdelivr.net/gh/srpadmanabhuni/agentest@237a2f3390e99e65912b5a3b83a5dcdf31d070d6/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 80,
+    "size_mb": 16,
+    "created_at": "2026-10-23T16:40:52Z",
+    "last_commit_at": "2026-12-12T12:35:13Z",
+    "releases": 13,
+    "tags": 20,
+    "archived": false,
+    "release": {
+      "tag": "v3.9.0",
+      "at": "2026-12-06T05:05:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

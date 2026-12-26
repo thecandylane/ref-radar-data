@@ -1,0 +1,56 @@
+{
+  "id": "gh:grapheneos/platform_bionic",
+  "kind": "repo",
+  "url": "https://github.com/GrapheneOS/platform_bionic",
+  "title": "platform_bionic",
+  "why": "Android's C library and dynamic linker, packaged for GrapheneOS with hardened allocator and benchmark suites for malloc, atomics and threads.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "systems/memory"
+    ],
+    "lanes": [
+      "mobile/android",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GrapheneOS/platform_bionic",
+    "sha": "e93ce48518dc0fba69878cb4ace37a3525862cbe",
+    "file_url": "https://raw.githubusercontent.com/GrapheneOS/platform_bionic/e93ce48518dc0fba69878cb4ace37a3525862cbe/{path}"
+  },
+  "facts": {
+    "lang": "Assembly",
+    "license": "none",
+    "stars": 190,
+    "size_mb": 183,
+    "created_at": "2015-12-15T23:55:35Z",
+    "last_commit_at": "2026-09-27T02:45:27Z",
+    "releases": 0,
+    "tags": 916,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:danieldaeschle/rusty-teams",
+  "kind": "repo",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "title": "rusty-teams",
+  "why": "Routes messages from Teams chats into local agent sessions such as Claude, Codex and Copilot, WSL ones included.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "agents/clients",
+      "desktop/native-ui"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/danieldaeschle/rusty-teams",
+    "sha": "21a4e389625742cad1aee8aa1edf4a2b1ee40969",
+    "file_url": "https://cdn.jsdelivr.net/gh/danieldaeschle/rusty-teams@21a4e389625742cad1aee8aa1edf4a2b1ee40969/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 3317,
+    "size_mb": 61,
+    "created_at": "2026-10-07T16:00:48Z",
+    "last_commit_at": "2026-12-19T12:56:59Z",
+    "releases": 21,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.0",
+      "at": "2026-12-18T22:43:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

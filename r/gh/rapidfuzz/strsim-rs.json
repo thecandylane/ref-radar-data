@@ -1,0 +1,63 @@
+{
+  "id": "gh:rapidfuzz/strsim-rs",
+  "kind": "repo",
+  "url": "https://github.com/rapidfuzz/strsim-rs",
+  "title": "strsim-rs",
+  "why": "Computes edit distance, Jaro-Winkler and Damerau-Levenshtein scores in Rust, with normalized versions between 0.0 and 1.0.",
+  "keys": {
+    "races": [
+      "data/search",
+      "data/string-matching"
+    ],
+    "lanes": [
+      "data/search",
+      "data/string-matching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rapidfuzz/strsim-rs",
+    "sha": "dacc84c0dc61eff0ee0ff66962bcf2e17018ad26",
+    "file_url": "https://cdn.jsdelivr.net/gh/rapidfuzz/strsim-rs@dacc84c0dc61eff0ee0ff66962bcf2e17018ad26/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 495,
+    "size_mb": 1,
+    "created_at": "2015-02-10T01:04:10Z",
+    "last_commit_at": "2025-11-27T21:49:25Z",
+    "releases": 3,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.1",
+      "at": "2024-04-02T22:16:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

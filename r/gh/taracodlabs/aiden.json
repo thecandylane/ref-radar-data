@@ -1,0 +1,68 @@
+{
+  "id": "gh:taracodlabs/aiden",
+  "kind": "repo",
+  "url": "https://github.com/taracodlabs/aiden",
+  "title": "aiden",
+  "why": "Personal agent that sends chats to several model providers, keeps conversation memory and exposes its tools over MCP.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/tools",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/tools",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/taracodlabs/aiden",
+    "sha": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+    "file_url": "https://cdn.jsdelivr.net/gh/taracodlabs/aiden@bfb5c6a205acfb84180975d89e9cb4405e39046e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 919,
+    "size_mb": 139,
+    "created_at": "2026-03-07T19:31:05Z",
+    "last_commit_at": "2026-12-16T14:08:58Z",
+    "releases": 64,
+    "tags": 83,
+    "archived": false,
+    "release": {
+      "tag": "v4.22.0",
+      "at": "2026-12-07T06:45:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

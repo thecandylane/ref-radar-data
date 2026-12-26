@@ -1,0 +1,56 @@
+{
+  "id": "gh:archlinuxcn/repo",
+  "kind": "repo",
+  "url": "https://github.com/archlinuxcn/repo",
+  "title": "repo",
+  "why": "Per-package build scripts for an Arch Linux repo, where hooks fetch sources and set versions before each build runs.",
+  "keys": {
+    "races": [
+      "dev-tools/package-managers",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/package-managers",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/archlinuxcn/repo",
+    "sha": "0bd947115f56869801baf8fd637d4385d1b587cc",
+    "file_url": "https://cdn.jsdelivr.net/gh/archlinuxcn/repo@0bd947115f56869801baf8fd637d4385d1b587cc/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 1982,
+    "size_mb": 308,
+    "created_at": "2013-03-09T14:41:10Z",
+    "last_commit_at": "2026-12-19T11:54:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

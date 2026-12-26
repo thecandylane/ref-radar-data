@@ -1,0 +1,73 @@
+{
+  "id": "gh:flohoss/gocron",
+  "kind": "repo",
+  "url": "https://github.com/flohoss/gocron",
+  "title": "gocron",
+  "why": "Schedules shell jobs from a web panel, streaming each run's output live and keeping history in SQLite with health checks and OIDC login.",
+  "keys": {
+    "races": [
+      "infra/job-scheduling",
+      "infra/observability"
+    ],
+    "lanes": [
+      "infra/job-scheduling",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/flohoss/gocron",
+    "sha": "b68d007b9d50e64b8bfb5b5fd458ae97a1c4aff5",
+    "file_url": "https://cdn.jsdelivr.net/gh/flohoss/gocron@b68d007b9d50e64b8bfb5b5fd458ae97a1c4aff5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 632,
+    "forks": 26,
+    "watchers": 2,
+    "size_mb": 16,
+    "created_at": "2025-02-24T21:28:31Z",
+    "last_commit_at": "2026-12-26T06:31:56Z",
+    "releases": 64,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "v0.15.4",
+      "at": "2026-12-17T19:33:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "b68d007b9d50e64b8bfb5b5fd458ae97a1c4aff5",
+    "v": 5
+  }
+}

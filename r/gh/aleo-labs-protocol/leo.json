@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:593acddc4d8bfff132e40de5c27e0bf17c67b424"
+  },
+  "id": "gh:aleo-labs-protocol/leo",
+  "kind": "repo",
+  "url": "https://github.com/aleo-labs-protocol/leo",
+  "title": "leo",
+  "why": "Rust compiler for the Leo language on Aleo, with a bytecode disassembler and an lsp crate in the same workspace.",
+  "keys": {
+    "races": [
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aleo-labs-protocol/leo",
+    "sha": "593acddc4d8bfff132e40de5c27e0bf17c67b424",
+    "file_url": "https://cdn.jsdelivr.net/gh/aleo-labs-protocol/leo@593acddc4d8bfff132e40de5c27e0bf17c67b424/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 4838,
+    "forks": 724,
+    "watchers": 37,
+    "size_mb": 257,
+    "created_at": "2020-03-10T03:54:41Z",
+    "last_commit_at": "2026-12-22T20:41:17Z",
+    "releases": 108,
+    "tags": 258,
+    "archived": false,
+    "release": {
+      "tag": "leo-lang-v4.5.0",
+      "at": "2026-12-02T21:42:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "593acddc4d8bfff132e40de5c27e0bf17c67b424",
+    "v": 5
+  }
+}

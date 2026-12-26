@@ -1,0 +1,77 @@
+{
+  "id": "gh:ekkolearnai/ekko-studio",
+  "kind": "repo",
+  "url": "https://github.com/EKKOLearnAI/ekko-studio",
+  "title": "ekko-studio",
+  "why": "Desktop client that runs coding agents and a personal agent, exposing an MCP server and a browser for their tasks.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding",
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding",
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/assistants/personal-agents",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/EKKOLearnAI/ekko-studio",
+    "sha": "ed30cd9eed87f6dfa417f9773d93e66dec47dc1c",
+    "file_url": "https://cdn.jsdelivr.net/gh/EKKOLearnAI/ekko-studio@ed30cd9eed87f6dfa417f9773d93e66dec47dc1c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 12149,
+    "forks": 1502,
+    "watchers": 48,
+    "size_mb": 233,
+    "created_at": "2026-04-11T07:38:18Z",
+    "last_commit_at": "2026-12-26T05:46:40Z",
+    "releases": 212,
+    "tags": 221,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.49",
+      "at": "2026-12-25T02:58:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ed30cd9eed87f6dfa417f9773d93e66dec47dc1c",
+    "v": 5
+  }
+}

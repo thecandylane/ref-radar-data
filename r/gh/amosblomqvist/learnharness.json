@@ -1,0 +1,80 @@
+{
+  "id": "gh:amosblomqvist/learnharness",
+  "kind": "repo",
+  "url": "https://github.com/amosblomqvist/learnharness",
+  "title": "learnharness",
+  "why": "Study workspace where you import notes, cite and comment on sources, and chat with an agent that works across a node graph.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/assistants"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/assistants/personal-agents"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/amosblomqvist/learnharness",
+    "sha": "58553c6a980ac0f396524c7ae462cf497d0dbd29",
+    "file_url": "https://cdn.jsdelivr.net/gh/amosblomqvist/learnharness@58553c6a980ac0f396524c7ae462cf497d0dbd29/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 19279,
+    "forks": 2246,
+    "watchers": 49,
+    "size_mb": 19,
+    "created_at": "2026-10-16T19:35:33Z",
+    "last_commit_at": "2026-12-26T09:58:24Z",
+    "releases": 19,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.3",
+      "at": "2026-12-21T00:44:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "58553c6a980ac0f396524c7ae462cf497d0dbd29",
+    "v": 5
+  }
+}

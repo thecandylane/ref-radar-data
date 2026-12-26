@@ -1,0 +1,63 @@
+{
+  "id": "gh:simplyzee/kube-rclone",
+  "kind": "repo",
+  "url": "https://github.com/simplyzee/kube-rclone",
+  "title": "kube-rclone",
+  "why": "Syncs object storage buckets into pods as volumes so containers can read remote files as local paths.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/simplyzee/kube-rclone",
+    "sha": "4a85e3c5148755dda744a2dce7e4919fc23fd6fd",
+    "file_url": "https://cdn.jsdelivr.net/gh/simplyzee/kube-rclone@4a85e3c5148755dda744a2dce7e4919fc23fd6fd/{path}"
+  },
+  "facts": {
+    "lang": "Mustache",
+    "license": "Apache-2.0",
+    "stars": 147,
+    "forks": 21,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2019-06-26T18:12:06Z",
+    "last_commit_at": "2026-10-17T13:04:54Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4a85e3c5148755dda744a2dce7e4919fc23fd6fd",
+    "v": 5
+  },
+  "pinned_at": "2026-10-17T13:04:54Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:pranavnagrecha/awesomesalesforceskills",
+  "kind": "repo",
+  "url": "https://github.com/PranavNagrecha/AwesomeSalesforceSkills",
+  "title": "AwesomeSalesforceSkills",
+  "why": "Measures whether a retrieval step finds the right skill for an agent query, and checks CLI and MCP parity for the same skill set.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/skills/engineering-skills",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PranavNagrecha/AwesomeSalesforceSkills",
+    "sha": "450bcdeaff3e5ce7a86ef4d66129e0e62612b7b3",
+    "file_url": "https://cdn.jsdelivr.net/gh/PranavNagrecha/AwesomeSalesforceSkills@450bcdeaff3e5ce7a86ef4d66129e0e62612b7b3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "forks": 6,
+    "watchers": 1,
+    "size_mb": 147,
+    "created_at": "2026-06-17T17:22:18Z",
+    "last_commit_at": "2026-10-19T19:28:35Z",
+    "releases": 6,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "mcp-v0.5.1",
+      "at": "2026-10-19T20:41:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "450bcdeaff3e5ce7a86ef4d66129e0e62612b7b3",
+    "v": 5
+  },
+  "pinned_at": "2026-10-19T19:28:35Z"
+}

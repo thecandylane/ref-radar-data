@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5e5475c3492797613e232f28168f6396911f2af4"
+  },
+  "id": "gh:knative/eventing",
+  "kind": "repo",
+  "url": "https://github.com/knative/eventing",
+  "title": "eventing",
+  "why": "Kubernetes controllers that move events from SQS, S3 and DynamoDB sources to sinks, with a CloudEvents client, auth proxy and a job sink.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/queues",
+      "infra/serverless"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/queues",
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/knative/eventing",
+    "sha": "5e5475c3492797613e232f28168f6396911f2af4",
+    "file_url": "https://cdn.jsdelivr.net/gh/knative/eventing@5e5475c3492797613e232f28168f6396911f2af4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1565,
+    "forks": 644,
+    "watchers": 30,
+    "size_mb": 94,
+    "created_at": "2018-03-12T21:08:29Z",
+    "last_commit_at": "2026-12-21T18:02:07Z",
+    "releases": 253,
+    "tags": 407,
+    "archived": false,
+    "release": {
+      "tag": "knative-v1.24.1",
+      "at": "2026-12-01T12:09:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5e5475c3492797613e232f28168f6396911f2af4",
+    "v": 5
+  }
+}

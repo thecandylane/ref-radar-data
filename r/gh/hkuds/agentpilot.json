@@ -1,0 +1,70 @@
+{
+  "id": "gh:hkuds/agentpilot",
+  "kind": "repo",
+  "url": "https://github.com/HKUDS/AgentPilot",
+  "title": "AgentPilot",
+  "why": "Tracks skill lineage and evolution jobs for agents in a dashboard, with a TUI for permission prompts and agent event feeds.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "agents/skills",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "agents/skills",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/optimization/prompt-optimization",
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HKUDS/AgentPilot",
+    "sha": "e5a81e7635009869d34dde8fbfd045d191296f3f",
+    "file_url": "https://raw.githubusercontent.com/HKUDS/AgentPilot/e5a81e7635009869d34dde8fbfd045d191296f3f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 8211,
+    "forks": 961,
+    "watchers": 48,
+    "size_mb": 191,
+    "created_at": "2026-03-24T08:01:49Z",
+    "last_commit_at": "2026-12-23T13:52:26Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "agentpilot-v1.0.0",
+      "at": "2026-11-01T18:06:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e5a81e7635009869d34dde8fbfd045d191296f3f",
+    "v": 5
+  }
+}

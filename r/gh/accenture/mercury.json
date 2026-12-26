@@ -1,0 +1,67 @@
+{
+  "id": "gh:accenture/mercury",
+  "kind": "repo",
+  "url": "https://github.com/Accenture/mercury",
+  "title": "Accenture/mercury",
+  "why": "Compiles event-script flows and JSON path mappings in Rust, with Kafka and Avro support, and ships scripts that lint and archive agent memory.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "data/queues",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "data/queues",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Accenture/mercury",
+    "sha": "3be25984ec35d1fb2b3ef502e6dac7aad2cddcd4",
+    "file_url": "https://cdn.jsdelivr.net/gh/Accenture/mercury@3be25984ec35d1fb2b3ef502e6dac7aad2cddcd4/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 94,
+    "size_mb": 26,
+    "created_at": "2018-11-19T15:48:19Z",
+    "last_commit_at": "2026-12-18T21:59:13Z",
+    "releases": 84,
+    "tags": 84,
+    "archived": false,
+    "release": {
+      "tag": "v4.12.33",
+      "at": "2026-12-11T04:50:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

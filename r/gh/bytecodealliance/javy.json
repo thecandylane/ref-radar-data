@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ee538fed56e408eb69db9be1f9967071014eaaf5"
+  },
+  "id": "gh:bytecodealliance/javy",
+  "kind": "repo",
+  "url": "https://github.com/bytecodealliance/javy",
+  "title": "javy",
+  "why": "Compiles a script to bytecode and wraps it into a plugin that a host runtime loads, with a profiler for the generated module.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bytecodealliance/javy",
+    "sha": "ee538fed56e408eb69db9be1f9967071014eaaf5",
+    "file_url": "https://cdn.jsdelivr.net/gh/bytecodealliance/javy@ee538fed56e408eb69db9be1f9967071014eaaf5/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 2780,
+    "forks": 141,
+    "watchers": 201,
+    "size_mb": 105,
+    "created_at": "2021-04-22T13:36:40Z",
+    "last_commit_at": "2026-12-09T21:13:59Z",
+    "releases": 39,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v9.1.0",
+      "at": "2026-07-30T18:36:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ee538fed56e408eb69db9be1f9967071014eaaf5",
+    "v": 5
+  }
+}

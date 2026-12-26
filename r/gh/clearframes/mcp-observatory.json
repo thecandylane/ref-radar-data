@@ -1,0 +1,68 @@
+{
+  "id": "gh:clearframes/mcp-observatory",
+  "kind": "repo",
+  "url": "https://github.com/clearframes/mcp-observatory",
+  "title": "mcp-observatory",
+  "why": "Checks MCP servers for permission changes and schema drift, scoring each release so a server update can be reviewed before an agent trusts it.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "cyber/agent-security",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/tools",
+      "cyber/agent-security",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "cyber/agent-security/skill-scanning"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/clearframes/mcp-observatory",
+    "sha": "85bf947d6591ca7855963f623ad4d5c7351f1399",
+    "file_url": "https://cdn.jsdelivr.net/gh/clearframes/mcp-observatory@85bf947d6591ca7855963f623ad4d5c7351f1399/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 113,
+    "size_mb": 11,
+    "created_at": "2026-03-19T00:28:30Z",
+    "last_commit_at": "2026-12-08T05:44:31Z",
+    "releases": 125,
+    "tags": 133,
+    "archived": false,
+    "release": {
+      "tag": "v1.51.0",
+      "at": "2026-12-08T05:47:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

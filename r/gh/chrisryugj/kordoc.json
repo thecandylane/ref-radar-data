@@ -1,0 +1,69 @@
+{
+  "id": "gh:chrisryugj/kordoc",
+  "kind": "repo",
+  "url": "https://github.com/chrisryugj/kordoc",
+  "title": "kordoc",
+  "why": "Parses HWP, PDF, DOCX and XLSX files into markdown and serves those parsers to agents over MCP.",
+  "keys": {
+    "races": [
+      "business-apps/document-management",
+      "agents/tools"
+    ],
+    "lanes": [
+      "business-apps/document-management",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chrisryugj/kordoc",
+    "sha": "32570cf246210554b631a9b4e34f962bd07d082c",
+    "file_url": "https://cdn.jsdelivr.net/gh/chrisryugj/kordoc@32570cf246210554b631a9b4e34f962bd07d082c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3290,
+    "size_mb": 32,
+    "created_at": "2026-03-28T08:33:25Z",
+    "last_commit_at": "2026-12-09T13:24:56Z",
+    "releases": 307,
+    "tags": 334,
+    "archived": false,
+    "release": {
+      "tag": "v4.25.64",
+      "at": "2026-12-09T10:59:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

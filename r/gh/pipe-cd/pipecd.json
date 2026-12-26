@@ -1,0 +1,73 @@
+{
+  "id": "gh:pipe-cd/pipecd",
+  "kind": "repo",
+  "url": "https://github.com/pipe-cd/pipecd",
+  "title": "pipecd",
+  "why": "Control plane and piped agents written in Go, with a pipectl command line for driving each release from the terminal.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pipe-cd/pipecd",
+    "sha": "46a85f66ec4544c189d6576c895e5c48027d3988",
+    "file_url": "https://raw.githubusercontent.com/pipe-cd/pipecd/46a85f66ec4544c189d6576c895e5c48027d3988/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1384,
+    "forks": 433,
+    "watchers": 17,
+    "size_mb": 124,
+    "created_at": "2020-06-12T05:19:20Z",
+    "last_commit_at": "2026-12-25T10:18:44Z",
+    "releases": 217,
+    "tags": 227,
+    "archived": false,
+    "release": {
+      "tag": "v0.58.0",
+      "at": "2026-08-23T03:22:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "46a85f66ec4544c189d6576c895e5c48027d3988",
+    "v": 5
+  }
+}

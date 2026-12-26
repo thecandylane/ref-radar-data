@@ -1,0 +1,56 @@
+{
+  "id": "gh:firehol/blocklist-ipsets",
+  "kind": "repo",
+  "url": "https://github.com/firehol/blocklist-ipsets",
+  "title": "blocklist-ipsets",
+  "why": "Supplies IP blocklists for firewall ipsets, refreshed by update-ipsets.sh while the firewall runs, and sorted into levels by false positives.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "infra/networking"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/firehol/blocklist-ipsets",
+    "sha": "8585112e131f4c854cb65ffa7cff728d98ee4db6",
+    "file_url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/8585112e131f4c854cb65ffa7cff728d98ee4db6/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 4023,
+    "size_mb": 140,
+    "created_at": "2015-05-12T22:32:45Z",
+    "last_commit_at": "2026-12-13T10:38:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
