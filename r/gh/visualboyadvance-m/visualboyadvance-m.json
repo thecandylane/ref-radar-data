@@ -1,0 +1,65 @@
+{
+  "id": "gh:visualboyadvance-m/visualboyadvance-m",
+  "kind": "repo",
+  "url": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+  "title": "visualboyadvance-m",
+  "why": "Emulates handheld consoles with save states, filtering and a core that other frontends can load.",
+  "keys": {
+    "races": [
+      "games/emulators",
+      "games/playable",
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "games/emulators",
+      "games/playable",
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+    "sha": "73ed0d870463c5f5a6dd404d7224ab0497735aff",
+    "file_url": "https://raw.githubusercontent.com/visualboyadvance-m/visualboyadvance-m/73ed0d870463c5f5a6dd404d7224ab0497735aff/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 3966,
+    "size_mb": 968,
+    "created_at": "2015-06-10T23:43:02Z",
+    "last_commit_at": "2026-12-11T22:32:49Z",
+    "releases": 18,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.3",
+      "at": "2025-10-25T17:09:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

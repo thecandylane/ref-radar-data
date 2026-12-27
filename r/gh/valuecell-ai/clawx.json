@@ -1,0 +1,65 @@
+{
+  "id": "gh:valuecell-ai/clawx",
+  "kind": "repo",
+  "url": "https://github.com/ValueCell-ai/ClawX",
+  "title": "ClawX",
+  "why": "Desktop client that drives a bundled coding agent, with extensions, a skill marketplace and gateway plumbing for local model providers.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ValueCell-ai/ClawX",
+    "sha": "8c6a42e4bbc8fc17c9b4288a82f38680978f2b29",
+    "file_url": "https://cdn.jsdelivr.net/gh/ValueCell-ai/ClawX@8c6a42e4bbc8fc17c9b4288a82f38680978f2b29/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 7584,
+    "size_mb": 52,
+    "created_at": "2026-02-05T13:58:36Z",
+    "last_commit_at": "2026-12-18T09:57:27Z",
+    "releases": 218,
+    "tags": 248,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.1",
+      "at": "2026-11-23T11:16:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

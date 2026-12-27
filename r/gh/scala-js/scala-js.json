@@ -1,0 +1,59 @@
+{
+  "id": "gh:scala-js/scala-js",
+  "kind": "repo",
+  "url": "https://github.com/scala-js/scala-js",
+  "title": "scala-js",
+  "why": "Compiles Scala source into runnable output and ships the runtime library that backs it, with its own test and linking tooling.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scala-js/scala-js",
+    "sha": "f7f4313b9faf4957b458d6c51588ff00182404c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/scala-js/scala-js@f7f4313b9faf4957b458d6c51588ff00182404c4/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "Apache-2.0",
+    "stars": 4713,
+    "size_mb": 32,
+    "created_at": "2013-02-18T16:33:55Z",
+    "last_commit_at": "2026-12-09T20:16:03Z",
+    "releases": 37,
+    "tags": 111,
+    "archived": false,
+    "release": {
+      "tag": "v1.23.0",
+      "at": "2026-11-18T08:59:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

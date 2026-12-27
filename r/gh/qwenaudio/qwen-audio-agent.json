@@ -1,0 +1,65 @@
+{
+  "id": "gh:qwenaudio/qwen-audio-agent",
+  "kind": "repo",
+  "url": "https://github.com/QwenAudio/qwen-audio-agent",
+  "title": "qwen-audio-agent",
+  "why": "A voice and text assistant for the desktop and phone that answers by talking, sees the screen, and holds a conversation across turns without a cloud service.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/clients",
+      "media/speech"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/clients",
+      "media/speech"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/QwenAudio/qwen-audio-agent",
+    "sha": "cafb2c577e6637d37197e70cf0e727b9ed55e652",
+    "file_url": "https://cdn.jsdelivr.net/gh/QwenAudio/qwen-audio-agent@cafb2c577e6637d37197e70cf0e727b9ed55e652/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 3416,
+    "size_mb": 67,
+    "created_at": "2026-07-27T05:04:26Z",
+    "last_commit_at": "2026-12-18T02:35:13Z",
+    "releases": 31,
+    "tags": 31,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.0",
+      "at": "2026-12-06T13:58:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

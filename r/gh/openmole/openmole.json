@@ -1,0 +1,59 @@
+{
+  "id": "gh:openmole/openmole",
+  "kind": "repo",
+  "url": "https://github.com/openmole/openmole",
+  "title": "openmole",
+  "why": "Runs NetLogo models across many machines, uploading archives to storage and saving results back to the workspace.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "data/pipelines"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "data/pipelines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openmole/openmole",
+    "sha": "b4a2f2ce29f1fdbe9b1abf1e3c481247b0195487",
+    "file_url": "https://cdn.jsdelivr.net/gh/openmole/openmole@b4a2f2ce29f1fdbe9b1abf1e3c481247b0195487/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "AGPL-3.0",
+    "stars": 162,
+    "size_mb": 155,
+    "created_at": "2014-10-08T09:37:00Z",
+    "last_commit_at": "2026-12-04T15:19:45Z",
+    "releases": 4,
+    "tags": 148,
+    "archived": false,
+    "release": {
+      "tag": "v17.0-RC1",
+      "at": "2024-07-15T20:56:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

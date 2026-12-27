@@ -1,0 +1,59 @@
+{
+  "id": "gh:databricks/sjsonnet",
+  "kind": "repo",
+  "url": "https://github.com/databricks/sjsonnet",
+  "title": "sjsonnet",
+  "why": "Evaluates Jsonnet configuration from the command line, rendering JSON and YAML, and runs the same code in interpreted mode.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "dev-tools/configuration",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/databricks/sjsonnet",
+    "sha": "df536b250da6296a73e2274e065e54061c5b7410",
+    "file_url": "https://cdn.jsdelivr.net/gh/databricks/sjsonnet@df536b250da6296a73e2274e065e54061c5b7410/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "Apache-2.0",
+    "stars": 318,
+    "size_mb": 6,
+    "created_at": "2018-06-15T03:57:54Z",
+    "last_commit_at": "2026-12-03T19:48:47Z",
+    "releases": 66,
+    "tags": 68,
+    "archived": false,
+    "release": {
+      "tag": "0.7.6",
+      "at": "2026-12-03T20:56:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

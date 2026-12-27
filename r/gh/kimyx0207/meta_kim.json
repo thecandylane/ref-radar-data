@@ -1,0 +1,66 @@
+{
+  "id": "gh:kimyx0207/meta_kim",
+  "kind": "repo",
+  "url": "https://github.com/KimYx0207/Meta_Kim",
+  "title": "Meta_Kim",
+  "why": "Installs and governs a roster of agent skills across hosts, checking hooks, capability profiles and release binding.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/skills/agent-configs",
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KimYx0207/Meta_Kim",
+    "sha": "3e674f3561d24944e72a351f40a47139c63182cb",
+    "file_url": "https://cdn.jsdelivr.net/gh/KimYx0207/Meta_Kim@3e674f3561d24944e72a351f40a47139c63182cb/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 295,
+    "size_mb": 39,
+    "created_at": "2026-03-23T11:19:21Z",
+    "last_commit_at": "2026-12-16T16:13:52Z",
+    "releases": 205,
+    "tags": 226,
+    "archived": false,
+    "release": {
+      "tag": "v3.16.3",
+      "at": "2026-11-16T10:11:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

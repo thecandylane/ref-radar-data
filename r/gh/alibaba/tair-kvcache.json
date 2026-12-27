@@ -1,0 +1,60 @@
+{
+  "id": "gh:alibaba/tair-kvcache",
+  "kind": "repo",
+  "url": "https://github.com/alibaba/tair-kvcache",
+  "title": "tair-kvcache",
+  "why": "A distributed key-value cache service that keeps model weights and KV blocks across many nodes so inference servers do not reload them per request.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alibaba/tair-kvcache",
+    "sha": "7ab1f064917bb15d44d667821678be1ccd6ccc84",
+    "file_url": "https://cdn.jsdelivr.net/gh/alibaba/tair-kvcache@7ab1f064917bb15d44d667821678be1ccd6ccc84/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 297,
+    "size_mb": 32,
+    "created_at": "2025-12-29T06:34:44Z",
+    "last_commit_at": "2026-12-20T09:50:17Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

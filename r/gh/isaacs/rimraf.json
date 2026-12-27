@@ -1,0 +1,58 @@
+{
+  "id": "gh:isaacs/rimraf",
+  "kind": "repo",
+  "url": "https://github.com/isaacs/rimraf",
+  "title": "rimraf",
+  "why": "Deletes a directory tree from node with retries and a glob option, following the Unix rm -rf command on any platform.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/isaacs/rimraf",
+    "sha": "e4f6f89612781e194d06c605a05f61e2a7633663",
+    "file_url": "https://cdn.jsdelivr.net/gh/isaacs/rimraf@e4f6f89612781e194d06c605a05f61e2a7633663/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BlueOak-1.0.0",
+    "stars": 5860,
+    "size_mb": 1,
+    "created_at": "2011-02-08T08:58:20Z",
+    "last_commit_at": "2026-11-03T18:31:55Z",
+    "releases": 0,
+    "tags": 86,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:alibaba/tengine",
+  "kind": "repo",
+  "url": "https://github.com/alibaba/tengine",
+  "title": "tengine",
+  "why": "Swaps in for nginx as a reverse proxy when you need HTTP/3, active upstream health checks or Lua scripting, with nginx compatibility kept.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/kubernetes",
+      "infra/web-servers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/kubernetes",
+      "infra/web-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.markdown",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alibaba/tengine",
+    "sha": "c6f6a2756ffed0ceca4859f26277a9d694fa04cb",
+    "file_url": "https://cdn.jsdelivr.net/gh/alibaba/tengine@c6f6a2756ffed0ceca4859f26277a9d694fa04cb/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-2-Clause",
+    "stars": 13436,
+    "size_mb": 27,
+    "created_at": "2012-03-21T06:34:37Z",
+    "last_commit_at": "2026-11-27T07:20:17Z",
+    "releases": 19,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "3.1.0",
+      "at": "2023-10-27T11:16:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

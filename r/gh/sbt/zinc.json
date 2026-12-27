@@ -1,0 +1,63 @@
+{
+  "id": "gh:sbt/zinc",
+  "kind": "repo",
+  "url": "https://github.com/sbt/zinc",
+  "title": "sbt/zinc",
+  "why": "Tracks which source and class files a build must recompile, so only the affected code is rebuilt.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sbt/zinc",
+    "sha": "d466bf9d1656ff8e9157f991096215175c2bf5be",
+    "file_url": "https://cdn.jsdelivr.net/gh/sbt/zinc@d466bf9d1656ff8e9157f991096215175c2bf5be/{path}"
+  },
+  "facts": {
+    "lang": "Scala",
+    "license": "Apache-2.0",
+    "stars": 355,
+    "size_mb": 35,
+    "created_at": "2015-08-04T21:32:58Z",
+    "last_commit_at": "2026-12-11T09:30:19Z",
+    "releases": 129,
+    "tags": 179,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.1",
+      "at": "2026-11-30T02:23:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

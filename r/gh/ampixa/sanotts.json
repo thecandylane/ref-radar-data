@@ -1,0 +1,65 @@
+{
+  "id": "gh:ampixa/sanotts",
+  "kind": "repo",
+  "url": "https://github.com/Ampixa/sanoTTS",
+  "title": "sanoTTS",
+  "why": "Runs neural text to speech on microcontrollers and in the browser from compressed voice packs, with scripts that calibrate and evaluate the voices.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "media/speech",
+      "embedded/firmware"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Ampixa/sanoTTS",
+    "sha": "f53d841da07c7329a45d2ee8bfb4052f8f6caf16",
+    "file_url": "https://raw.githubusercontent.com/Ampixa/sanoTTS/f53d841da07c7329a45d2ee8bfb4052f8f6caf16/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 1009,
+    "size_mb": 166,
+    "created_at": "2026-07-11T15:13:22Z",
+    "last_commit_at": "2026-12-20T16:18:59Z",
+    "releases": 7,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "voices-v3",
+      "at": "2026-12-13T12:51:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

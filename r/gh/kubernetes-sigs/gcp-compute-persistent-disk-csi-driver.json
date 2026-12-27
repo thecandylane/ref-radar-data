@@ -1,0 +1,67 @@
+{
+  "id": "gh:kubernetes-sigs/gcp-compute-persistent-disk-csi-driver",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver",
+  "title": "gcp-compute-persistent-disk-csi-driver",
+  "why": "CSI driver that mounts GCE persistent disks into Kubernetes pods, handling dynamic provisioning, snapshots, local SSD RAID caching and device paths.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver",
+    "sha": "7c316248d1ac5392682d9b6c62447985caa75489",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver@7c316248d1ac5392682d9b6c62447985caa75489/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 185,
+    "size_mb": 67,
+    "created_at": "2018-06-11T20:24:46Z",
+    "last_commit_at": "2026-12-18T22:29:50Z",
+    "releases": 347,
+    "tags": 362,
+    "archived": false,
+    "release": {
+      "tag": "v1.30.0",
+      "at": "2026-12-17T21:57:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

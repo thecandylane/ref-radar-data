@@ -1,0 +1,58 @@
+{
+  "id": "gh:image-rs/image-png",
+  "kind": "repo",
+  "url": "https://github.com/image-rs/image-png",
+  "title": "image-png",
+  "why": "Encodes and decodes PNG images in Rust, with benches for unfilter and paletted expansion and a pngcheck example.",
+  "keys": {
+    "races": [
+      "media/image-processing"
+    ],
+    "lanes": [
+      "media/image-processing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/image-rs/image-png",
+    "sha": "b2f10c6a7e3127d4aaf231f3eae731a33e6eb0bc",
+    "file_url": "https://cdn.jsdelivr.net/gh/image-rs/image-png@b2f10c6a7e3127d4aaf231f3eae731a33e6eb0bc/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 529,
+    "size_mb": 16,
+    "created_at": "2015-05-03T16:55:38Z",
+    "last_commit_at": "2026-09-23T19:53:43Z",
+    "releases": 0,
+    "tags": 30,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gh:prismml-eng/llama.cpp",
+  "kind": "repo",
+  "url": "https://github.com/PrismML-Eng/llama.cpp",
+  "title": "PrismML-Eng/llama.cpp",
+  "why": "Runs quantized language models locally with a web UI, model downloads and MCP tool support.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PrismML-Eng/llama.cpp",
+    "sha": "cefef7c9d1415814ef2d00ca721ee1b8a6984d55",
+    "file_url": "https://raw.githubusercontent.com/PrismML-Eng/llama.cpp/cefef7c9d1415814ef2d00ca721ee1b8a6984d55/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 1141,
+    "size_mb": 468,
+    "created_at": "2026-02-25T20:00:33Z",
+    "last_commit_at": "2026-12-10T07:40:34Z",
+    "releases": 51,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "prism-b12368-cefef7c",
+      "at": "2026-12-10T15:06:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

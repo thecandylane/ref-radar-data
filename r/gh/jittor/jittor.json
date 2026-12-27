@@ -1,0 +1,65 @@
+{
+  "id": "gh:jittor/jittor",
+  "kind": "repo",
+  "url": "https://github.com/Jittor/jittor",
+  "title": "jittor",
+  "why": "Trains and runs deep learning models in Python with just-in-time compiled operators, and mirrors enough of the PyTorch API to run that code.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "languages/ffi",
+      "practice/performance"
+    ],
+    "lanes": [
+      "ml/training",
+      "languages/ffi",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Jittor/jittor",
+    "sha": "586269aba5ef2bdcc78691c2679542a3b6029ba2",
+    "file_url": "https://cdn.jsdelivr.net/gh/Jittor/jittor@586269aba5ef2bdcc78691c2679542a3b6029ba2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3241,
+    "size_mb": 94,
+    "created_at": "2020-03-18T14:06:07Z",
+    "last_commit_at": "2026-12-20T09:29:20Z",
+    "releases": 329,
+    "tags": 331,
+    "archived": false,
+    "release": {
+      "tag": "1.3.10.0",
+      "at": "2025-07-28T10:51:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

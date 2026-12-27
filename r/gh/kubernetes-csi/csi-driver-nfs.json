@@ -1,0 +1,67 @@
+{
+  "id": "gh:kubernetes-csi/csi-driver-nfs",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-csi/csi-driver-nfs",
+  "title": "csi-driver-nfs",
+  "why": "Mounts NFS shares as Kubernetes volumes through the CSI interface, handling dynamic provisioning and snapshots for shared storage.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-csi/csi-driver-nfs",
+    "sha": "996f0e391e40f5214e4f5c18e923b8bbdcff9f82",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-csi/csi-driver-nfs@996f0e391e40f5214e4f5c18e923b8bbdcff9f82/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1352,
+    "size_mb": 49,
+    "created_at": "2018-09-18T18:46:54Z",
+    "last_commit_at": "2026-12-19T01:14:05Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v4.13.6",
+      "at": "2026-10-23T08:51:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

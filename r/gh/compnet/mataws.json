@@ -1,0 +1,77 @@
+{
+  "id": "gh:compnet/mataws",
+  "kind": "repo",
+  "url": "https://github.com/CompNet/mataws",
+  "title": "mataws",
+  "why": "Automatic semantic annotation of web service descriptions, combining syntactic parsing with WordNet and Sigma concepts from a paper.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "data/linked-data"
+    ],
+    "lanes": [
+      "data/serialization",
+      "data/linked-data"
+    ],
+    "capabilities": [
+      "data/serialization/schema-formats"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CompNet/mataws",
+    "sha": "26660b5cd75181b2cc047df16fff0b8df5d7a0af",
+    "file_url": "https://cdn.jsdelivr.net/gh/CompNet/mataws@26660b5cd75181b2cc047df16fff0b8df5d7a0af/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "size_mb": 79,
+    "created_at": "2015-03-13T07:06:43Z",
+    "last_commit_at": "2024-10-16T09:06:51Z",
+    "releases": 5,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "version-1.4.0",
+      "at": "2015-03-13T10:43:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1305.0194",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

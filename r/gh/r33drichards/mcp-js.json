@@ -1,0 +1,63 @@
+{
+  "id": "gh:r33drichards/mcp-js",
+  "kind": "repo",
+  "url": "https://github.com/r33drichards/mcp-js",
+  "title": "mcp-js",
+  "why": "Runs sandboxed code for agents behind a sandbox protocol, with a scheduler, a policy layer and bindings for several host languages.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/sandboxes/code-sandboxes",
+      "agents/sandboxes/secure-runtimes",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/r33drichards/mcp-js",
+    "sha": "37030285ddb4531368004f8dc4f8e58e1d6be830",
+    "file_url": "https://cdn.jsdelivr.net/gh/r33drichards/mcp-js@37030285ddb4531368004f8dc4f8e58e1d6be830/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 65,
+    "size_mb": 50,
+    "created_at": "2025-04-06T01:52:12Z",
+    "last_commit_at": "2026-12-09T05:52:10Z",
+    "releases": 69,
+    "tags": 94,
+    "archived": false,
+    "release": {
+      "tag": "v0.23.2",
+      "at": "2026-11-29T01:31:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

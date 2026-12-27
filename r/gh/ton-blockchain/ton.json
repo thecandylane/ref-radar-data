@@ -1,0 +1,59 @@
+{
+  "id": "gh:ton-blockchain/ton",
+  "kind": "repo",
+  "url": "https://github.com/ton-blockchain/ton",
+  "title": "ton",
+  "why": "Peer-to-peer ADNL network layer for the TON node, with encrypted channels, peer tables and queries between nodes.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/blockchain-nodes"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/blockchain-nodes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ton-blockchain/ton",
+    "sha": "99143587e6babb2e577eadea0fc741cb1b413fab",
+    "file_url": "https://cdn.jsdelivr.net/gh/ton-blockchain/ton@99143587e6babb2e577eadea0fc741cb1b413fab/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 4265,
+    "size_mb": 41,
+    "created_at": "2019-09-07T09:33:40Z",
+    "last_commit_at": "2026-11-23T11:41:51Z",
+    "releases": 60,
+    "tags": 76,
+    "archived": false,
+    "release": {
+      "tag": "v2026.11",
+      "at": "2026-11-23T14:22:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

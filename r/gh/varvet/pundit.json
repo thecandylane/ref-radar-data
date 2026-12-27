@@ -1,0 +1,62 @@
+{
+  "id": "gh:varvet/pundit",
+  "kind": "repo",
+  "url": "https://github.com/varvet/pundit",
+  "title": "pundit",
+  "why": "Plain Ruby policy classes decide who can update or view each record, checked from controllers and views.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "web/frameworks"
+    ],
+    "capabilities": [
+      "cyber/identity/iam"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/varvet/pundit",
+    "sha": "ea9e31a2d7993f038ee52b94ccc9c7411637ba89",
+    "file_url": "https://cdn.jsdelivr.net/gh/varvet/pundit@ea9e31a2d7993f038ee52b94ccc9c7411637ba89/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 8517,
+    "size_mb": 1,
+    "created_at": "2012-11-04T09:20:19Z",
+    "last_commit_at": "2026-10-16T11:27:53Z",
+    "releases": 0,
+    "tags": 22,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

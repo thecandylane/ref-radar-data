@@ -1,0 +1,69 @@
+{
+  "id": "gh:netease-youdao/lobsterai",
+  "kind": "repo",
+  "url": "https://github.com/netease-youdao/LobsterAI",
+  "title": "LobsterAI",
+  "why": "Desktop client that drives agents with skills for office documents, browser automation and file tools.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/netease-youdao/LobsterAI",
+    "sha": "129c2f0e83e9bdc46fb06c1f61e492a113a9c9d8",
+    "file_url": "https://cdn.jsdelivr.net/gh/netease-youdao/LobsterAI@129c2f0e83e9bdc46fb06c1f61e492a113a9c9d8/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 6600,
+    "size_mb": 153,
+    "created_at": "2026-02-12T09:56:20Z",
+    "last_commit_at": "2026-12-11T16:21:58Z",
+    "releases": 89,
+    "tags": 89,
+    "archived": false,
+    "release": {
+      "tag": "2026.12.11",
+      "at": "2026-12-11T15:22:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

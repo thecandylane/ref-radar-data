@@ -1,0 +1,70 @@
+{
+  "id": "gh:compnet/orleans",
+  "kind": "repo",
+  "url": "https://github.com/CompNet/Orleans",
+  "title": "CompNet/Orleans",
+  "why": "Collects clustering and community detection methods for networks, with serial and parallel k-means and role measures over graph partitions.",
+  "keys": {
+    "races": [
+      "data/graphs",
+      "data/statistics"
+    ],
+    "lanes": [
+      "data/graphs",
+      "data/statistics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/CompNet/Orleans",
+    "sha": "4561863e20baeb10271354c9b705f7e4712c901b",
+    "file_url": "https://cdn.jsdelivr.net/gh/CompNet/Orleans@4561863e20baeb10271354c9b705f7e4712c901b/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "size_mb": 2,
+    "created_at": "2013-06-08T08:52:40Z",
+    "last_commit_at": "2024-10-05T21:17:49Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1506.04571",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1406.6611",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

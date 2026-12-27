@@ -1,0 +1,65 @@
+{
+  "id": "gh:typescript-eslint/typescript-eslint",
+  "kind": "repo",
+  "url": "https://github.com/typescript-eslint/typescript-eslint",
+  "title": "typescript-eslint",
+  "why": "Gives ESLint TypeScript support, so rule plugins can run static analysis over JavaScript and TypeScript code.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "dev-tools/linting"
+    ],
+    "capabilities": [
+      "cyber/appsec/static-analysis"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/typescript-eslint/typescript-eslint",
+    "sha": "904973196321a8b480ae4da7414c7dfbd2dbc9ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/typescript-eslint/typescript-eslint@904973196321a8b480ae4da7414c7dfbd2dbc9ac/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 16477,
+    "size_mb": 84,
+    "created_at": "2019-01-13T17:52:15Z",
+    "last_commit_at": "2026-11-26T10:36:37Z",
+    "releases": 412,
+    "tags": 422,
+    "archived": false,
+    "release": {
+      "tag": "v8.74.0",
+      "at": "2026-11-23T17:04:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

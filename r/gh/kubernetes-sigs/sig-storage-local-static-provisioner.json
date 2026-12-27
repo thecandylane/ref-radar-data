@@ -1,0 +1,67 @@
+{
+  "id": "gh:kubernetes-sigs/sig-storage-local-static-provisioner",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner",
+  "title": "sig-storage-local-static-provisioner",
+  "why": "Turns local disks on Kubernetes nodes into persistent volumes, watching mount points and cleaning up volumes when nodes are deleted.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "data/storage",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner",
+    "sha": "37d7903f4aa3c9f4861574f7a5b667c7c958da96",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/sig-storage-local-static-provisioner@37d7903f4aa3c9f4861574f7a5b667c7c958da96/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1212,
+    "size_mb": 48,
+    "created_at": "2018-12-17T00:22:31Z",
+    "last_commit_at": "2026-12-19T03:09:09Z",
+    "releases": 17,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "node-cleanup-controller-2.10.0",
+      "at": "2026-11-03T13:32:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

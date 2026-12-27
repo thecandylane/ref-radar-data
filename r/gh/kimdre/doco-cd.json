@@ -1,0 +1,67 @@
+{
+  "id": "gh:kimdre/doco-cd",
+  "kind": "repo",
+  "url": "https://github.com/kimdre/doco-cd",
+  "title": "doco-cd",
+  "why": "Polls a Git repository and redeploys Docker Compose and Swarm stacks when it changes, keeping a self-hosted deployment in sync with the repo.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/containers"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kimdre/doco-cd",
+    "sha": "25c343dbe825e74565ea169397521e6665ae85ec",
+    "file_url": "https://cdn.jsdelivr.net/gh/kimdre/doco-cd@25c343dbe825e74565ea169397521e6665ae85ec/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 2007,
+    "size_mb": 45,
+    "created_at": "2024-07-18T16:03:24Z",
+    "last_commit_at": "2026-12-20T11:35:16Z",
+    "releases": 293,
+    "tags": 294,
+    "archived": false,
+    "release": {
+      "tag": "v0.142.0",
+      "at": "2026-12-17T15:37:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

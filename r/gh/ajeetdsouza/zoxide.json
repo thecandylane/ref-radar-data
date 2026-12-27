@@ -1,0 +1,61 @@
+{
+  "id": "gh:ajeetdsouza/zoxide",
+  "kind": "repo",
+  "url": "https://github.com/ajeetdsouza/zoxide",
+  "title": "zoxide",
+  "why": "Remembers the directories you visit most, so a short z query jumps to the top match from any supported shell.",
+  "keys": {
+    "races": [
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ajeetdsouza/zoxide",
+    "sha": "473ac4f3d0cfdfba0ca35439d765cfc682f84074",
+    "file_url": "https://cdn.jsdelivr.net/gh/ajeetdsouza/zoxide@473ac4f3d0cfdfba0ca35439d765cfc682f84074/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 40767,
+    "size_mb": 5,
+    "created_at": "2020-03-05T13:11:40Z",
+    "last_commit_at": "2026-11-25T22:20:39Z",
+    "releases": 38,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.0",
+      "at": "2026-07-04T12:41:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

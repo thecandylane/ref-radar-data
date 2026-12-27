@@ -1,0 +1,72 @@
+{
+  "id": "gh:windsander/mebular",
+  "kind": "repo",
+  "url": "https://github.com/Windsander/Mebular",
+  "title": "Mebular",
+  "why": "Runs a local assistant daemon from a desktop tray app, with a setup wizard and phone pairing for controllers.",
+  "keys": {
+    "races": [
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/clients/mobile-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Windsander/Mebular",
+    "sha": "6b1c5075fdfe64c368bfdd8e51089a48326090bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/Windsander/Mebular@6b1c5075fdfe64c368bfdd8e51089a48326090bb/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 496,
+    "size_mb": 86,
+    "created_at": "2026-08-19T14:54:43Z",
+    "last_commit_at": "2026-12-16T11:32:48Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.9",
+      "at": "2026-12-08T17:52:03.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

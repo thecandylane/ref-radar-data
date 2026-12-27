@@ -1,0 +1,77 @@
+{
+  "id": "gh:robotecai/rai",
+  "kind": "repo",
+  "url": "https://github.com/RobotecAI/rai",
+  "title": "rai",
+  "why": "Lets a ROS robot reason about its own capabilities so an LLM can plan and act on it, with benchmarks for tool calling, manipulation and vision tasks.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RobotecAI/rai",
+    "sha": "0b19ba94a1c6420113b4767396b588e02f53656f",
+    "file_url": "https://cdn.jsdelivr.net/gh/RobotecAI/rai@0b19ba94a1c6420113b4767396b588e02f53656f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 650,
+    "forks": 88,
+    "watchers": 10,
+    "size_mb": 55,
+    "created_at": "2024-06-04T15:34:14Z",
+    "last_commit_at": "2026-12-06T10:44:30Z",
+    "releases": 20,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "2.12.4",
+      "at": "2026-09-08T11:30:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2505.07532",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

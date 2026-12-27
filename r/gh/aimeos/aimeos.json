@@ -1,0 +1,68 @@
+{
+  "id": "gh:aimeos/aimeos",
+  "kind": "repo",
+  "url": "https://github.com/aimeos/aimeos",
+  "title": "aimeos",
+  "why": "Laravel shop with a JSON API and an MCP endpoint that lets AI agents search, create, update and delete products, orders and customers.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "web/frameworks",
+      "business-apps/ecommerce"
+    ],
+    "lanes": [
+      "agents/tools",
+      "web/frameworks",
+      "business-apps/ecommerce"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aimeos/aimeos",
+    "sha": "ecafc628b0b0e9edca5792d540760b129fd77637",
+    "file_url": "https://cdn.jsdelivr.net/gh/aimeos/aimeos@ecafc628b0b0e9edca5792d540760b129fd77637/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 5478,
+    "size_mb": 4,
+    "created_at": "2017-09-10T08:36:51Z",
+    "last_commit_at": "2026-11-13T18:28:55Z",
+    "releases": 0,
+    "tags": 60,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

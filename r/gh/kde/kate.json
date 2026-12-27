@@ -1,0 +1,62 @@
+{
+  "id": "gh:kde/kate",
+  "kind": "repo",
+  "url": "https://github.com/KDE/kate",
+  "title": "kate",
+  "why": "Kate carries a plugin host, an ACP client for agent chat, and shared JSON and readtags libraries you can embed elsewhere.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KDE/kate",
+    "sha": "779de43ad5f08e668598fc60b6282d149bee09f8",
+    "file_url": "https://cdn.jsdelivr.net/gh/KDE/kate@779de43ad5f08e668598fc60b6282d149bee09f8/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "none",
+    "stars": 1190,
+    "size_mb": 363,
+    "created_at": "2015-09-18T12:19:22Z",
+    "last_commit_at": "2026-12-19T20:16:06Z",
+    "releases": 0,
+    "tags": 300,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

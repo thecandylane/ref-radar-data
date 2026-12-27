@@ -1,0 +1,72 @@
+{
+  "id": "gh:tencent/digitalhuman",
+  "kind": "repo",
+  "url": "https://github.com/Tencent/digitalhuman",
+  "title": "digitalhuman",
+  "why": "Builds talking digital humans with speech features, TTS and role-play evaluation harnesses that score each character's turns.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "agents/coding"
+    ],
+    "lanes": [
+      "media/speech",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/plugin-architectures"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Tencent/digitalhuman",
+    "sha": "989eb4c9d787f411abc0bbb68533f4f4a55f3f12",
+    "file_url": "https://raw.githubusercontent.com/Tencent/digitalhuman/989eb4c9d787f411abc0bbb68533f4f4a55f3f12/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 366,
+    "size_mb": 175,
+    "created_at": "2025-04-30T02:46:20Z",
+    "last_commit_at": "2026-12-07T03:26:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2507.03112",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2505.02847",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:kardolus/chatgpt-cli",
+  "kind": "repo",
+  "url": "https://github.com/kardolus/chatgpt-cli",
+  "title": "chatgpt-cli",
+  "why": "Talks to the completions endpoint from the terminal with model selection, history threads and a tool-calling agent loop.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "agents/clients",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": [
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kardolus/chatgpt-cli",
+    "sha": "a9a8b1526970d9275928da6289cddd25e283ba87",
+    "file_url": "https://cdn.jsdelivr.net/gh/kardolus/chatgpt-cli@a9a8b1526970d9275928da6289cddd25e283ba87/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 971,
+    "size_mb": 14,
+    "created_at": "2023-05-01T15:40:34Z",
+    "last_commit_at": "2026-11-13T01:11:20Z",
+    "releases": 77,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v1.11.0",
+      "at": "2026-07-31T11:18:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

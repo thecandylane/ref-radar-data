@@ -1,0 +1,63 @@
+{
+  "id": "gh:ohdsi/webapi",
+  "kind": "repo",
+  "url": "https://github.com/OHDSI/WebAPI",
+  "title": "WebAPI",
+  "why": "Java web service running batch jobs that cache drilldown reports by concept for CDM analyses.",
+  "keys": {
+    "races": [
+      "medicine/health-data",
+      "data/analytics"
+    ],
+    "lanes": [
+      "medicine/health-data",
+      "data/analytics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OHDSI/WebAPI",
+    "sha": "1d7a97bb5ae5d7635456f8113ab8f4ea6a8616c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/OHDSI/WebAPI@1d7a97bb5ae5d7635456f8113ab8f4ea6a8616c4/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 154,
+    "size_mb": 31,
+    "created_at": "2014-12-03T19:49:51Z",
+    "last_commit_at": "2026-12-08T11:54:30Z",
+    "releases": 55,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v3.0.2",
+      "at": "2026-12-09T05:29:26.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

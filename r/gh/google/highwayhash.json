@@ -1,0 +1,62 @@
+{
+  "id": "gh:google/highwayhash",
+  "kind": "repo",
+  "url": "https://github.com/google/highwayhash",
+  "title": "highwayhash",
+  "why": "SipHash and HighwayHash in C++, choosing the SSE4.1 or AVX2 path at runtime, with frozen 64 to 256 bit outputs.",
+  "keys": {
+    "races": [
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/highwayhash",
+    "sha": "f8381f3331d9c56a9792f9b4a35f61c41108c39e",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/highwayhash@f8381f3331d9c56a9792f9b4a35f61c41108c39e/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 1603,
+    "size_mb": 1,
+    "created_at": "2016-02-17T16:29:40Z",
+    "last_commit_at": "2024-04-18T16:08:14Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:1612.06257",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

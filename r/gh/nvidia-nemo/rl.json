@@ -1,0 +1,63 @@
+{
+  "id": "gh:nvidia-nemo/rl",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA-NeMo/RL",
+  "title": "RL",
+  "why": "Runs GRPO, DPO and SFT recipes for large models on Ray clusters, with checkpoints and weight transfer between the trainer and the generation engine.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "agents/optimization",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "ml/training",
+      "agents/optimization",
+      "sci/hpc"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA-NeMo/RL",
+    "sha": "8532444a5e916f1a6af7ded3a3b59e123a3e4133",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA-NeMo/RL@8532444a5e916f1a6af7ded3a3b59e123a3e4133/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2208,
+    "size_mb": 222,
+    "created_at": "2025-03-16T17:43:21Z",
+    "last_commit_at": "2026-12-20T06:08:09Z",
+    "releases": 11,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.0",
+      "at": "2026-11-06T22:22:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

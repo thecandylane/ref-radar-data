@@ -1,0 +1,68 @@
+{
+  "id": "gh:openrewrite/rewrite",
+  "kind": "repo",
+  "url": "https://github.com/openrewrite/rewrite",
+  "title": "rewrite",
+  "why": "Rewrites source and config with versioned recipes, so you can apply a codebase-wide migration and inspect the diff it produces.",
+  "keys": {
+    "races": [
+      "dev-tools/code-review",
+      "agents/skills"
+    ],
+    "lanes": [
+      "dev-tools/code-review",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "dev-tools/code-review/ai-code-review"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openrewrite/rewrite",
+    "sha": "68ef1872d3c726f8057671c21aeb09bbb5880bbf",
+    "file_url": "https://cdn.jsdelivr.net/gh/openrewrite/rewrite@68ef1872d3c726f8057671c21aeb09bbb5880bbf/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4048,
+    "size_mb": 182,
+    "created_at": "2020-05-12T20:16:14Z",
+    "last_commit_at": "2026-12-21T12:35:34Z",
+    "releases": 650,
+    "tags": 701,
+    "archived": false,
+    "release": {
+      "tag": "v8.139.0",
+      "at": "2026-12-21T05:59:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-26T18:18:29.735Z"
+  }
+}

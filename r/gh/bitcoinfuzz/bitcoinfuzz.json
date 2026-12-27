@@ -1,0 +1,60 @@
+{
+  "id": "gh:bitcoinfuzz/bitcoinfuzz",
+  "kind": "repo",
+  "url": "https://github.com/bitcoinfuzz/bitcoinfuzz",
+  "title": "bitcoinfuzz",
+  "why": "Differential fuzzing across Bitcoin and Lightning implementations, comparing script, address, PSBT and invoice parsers for divergences.",
+  "keys": {
+    "races": [
+      "exploit/fuzzing",
+      "infra/blockchain-nodes",
+      "cyber/cryptography"
+    ],
+    "lanes": [
+      "exploit/fuzzing",
+      "infra/blockchain-nodes",
+      "cyber/cryptography"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bitcoinfuzz/bitcoinfuzz",
+    "sha": "2833bbe3a8b14ce0a531c5877242689f8ff61b91",
+    "file_url": "https://cdn.jsdelivr.net/gh/bitcoinfuzz/bitcoinfuzz@2833bbe3a8b14ce0a531c5877242689f8ff61b91/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 99,
+    "forks": 106,
+    "watchers": 7,
+    "size_mb": 29,
+    "created_at": "2023-07-29T15:15:40Z",
+    "last_commit_at": "2026-12-22T18:29:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

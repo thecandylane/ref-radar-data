@@ -1,0 +1,65 @@
+{
+  "id": "gh:victoriametrics/mcp-victoriametrics",
+  "kind": "repo",
+  "url": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
+  "title": "mcp-victoriametrics",
+  "why": "Exposes a VictoriaMetrics instance over MCP so an agent can run queries, inspect TSDB status and pull bundled docs while debugging.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/observability",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
+    "sha": "e8003cb922dccdc81b0aa6c1ad2fec10aa05215f",
+    "file_url": "https://cdn.jsdelivr.net/gh/VictoriaMetrics/mcp-victoriametrics@e8003cb922dccdc81b0aa6c1ad2fec10aa05215f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 253,
+    "size_mb": 79,
+    "created_at": "2025-05-08T20:25:27Z",
+    "last_commit_at": "2026-12-18T11:07:20Z",
+    "releases": 40,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v1.23.0",
+      "at": "2026-12-18T11:15:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

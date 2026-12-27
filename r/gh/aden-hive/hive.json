@@ -1,0 +1,69 @@
+{
+  "id": "gh:aden-hive/hive",
+  "kind": "repo",
+  "url": "https://github.com/aden-hive/hive",
+  "title": "hive",
+  "why": "Turns a goal into a graph of agent sessions with a runtime, memory store, tool and MCP panels, and scheduled triggers.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/assistants",
+      "agents/memory",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/assistants",
+      "agents/memory",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aden-hive/hive",
+    "sha": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+    "file_url": "https://cdn.jsdelivr.net/gh/aden-hive/hive@7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 11234,
+    "size_mb": 63,
+    "created_at": "2026-01-12T00:04:22Z",
+    "last_commit_at": "2026-12-10T00:33:54Z",
+    "releases": 54,
+    "tags": 54,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.16",
+      "at": "2026-11-29T22:56:14.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

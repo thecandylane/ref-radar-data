@@ -1,0 +1,61 @@
+{
+  "id": "gh:skyrl-project/skyrl",
+  "kind": "repo",
+  "url": "https://github.com/skyrl-project/SkyRL",
+  "title": "SkyRL",
+  "why": "Trains language agents on multi-turn tasks with reinforcement learning, wiring rollout workers, reward models and a JSON backend into one pipeline.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "ml/training",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/skyrl-project/SkyRL",
+    "sha": "d1825567b64cf0745b20095670f233234644b3c4",
+    "file_url": "https://cdn.jsdelivr.net/gh/skyrl-project/SkyRL@d1825567b64cf0745b20095670f233234644b3c4/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2632,
+    "size_mb": 61,
+    "created_at": "2025-04-22T17:33:31Z",
+    "last_commit_at": "2026-12-20T02:13:10Z",
+    "releases": 9,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "skyrl-v0.5.0",
+      "at": "2026-11-17T08:58:42.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

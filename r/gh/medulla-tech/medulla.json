@@ -1,0 +1,61 @@
+{
+  "id": "gh:medulla-tech/medulla",
+  "kind": "repo",
+  "url": "https://github.com/medulla-tech/medulla",
+  "title": "medulla",
+  "why": "Deploys software and configuration to desktops and servers from a PHP console, with inventory, packages and remote actions in one place.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "business-apps/bpm",
+      "support/helpdesk"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "business-apps/bpm",
+      "support/helpdesk"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/medulla-tech/medulla",
+    "sha": "1575340f76f16c3771938462bc633e17fca16dbb",
+    "file_url": "https://cdn.jsdelivr.net/gh/medulla-tech/medulla@1575340f76f16c3771938462bc633e17fca16dbb/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "GPL-2.0",
+    "stars": 52,
+    "size_mb": 187,
+    "created_at": "2017-03-28T15:02:44Z",
+    "last_commit_at": "2026-12-15T13:01:08Z",
+    "releases": 30,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "5.6.6",
+      "at": "2026-11-19T12:52:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

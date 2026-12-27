@@ -1,0 +1,66 @@
+{
+  "id": "gh:golang/vulndb",
+  "kind": "repo",
+  "url": "https://github.com/golang/vulndb",
+  "title": "vulndb",
+  "why": "Indexes Go module vulnerabilities as OSV and CVE reports, with tooling to triage, review and publish each advisory record.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "cyber/supply-chain"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golang/vulndb",
+    "sha": "f764e30d5e27e614a783fcc8692f29c18c7a55e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/golang/vulndb@f764e30d5e27e614a783fcc8692f29c18c7a55e5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 614,
+    "size_mb": 55,
+    "created_at": "2021-04-16T11:56:49Z",
+    "last_commit_at": "2026-12-16T21:59:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

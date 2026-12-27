@@ -1,0 +1,71 @@
+{
+  "id": "gh:ushahidi/platform",
+  "kind": "repo",
+  "url": "https://github.com/ushahidi/platform",
+  "title": "platform",
+  "why": "Collects and maps citizen reports and surveys, with roles, geodata and exports, so a city can run a crowdmap of incidents without paid infrastructure.",
+  "keys": {
+    "races": [
+      "civic/service-delivery",
+      "web/frameworks"
+    ],
+    "lanes": [
+      "civic/service-delivery",
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ushahidi/platform",
+    "sha": "908f242de8759faed6341c05ba8031293653008a",
+    "file_url": "https://raw.githubusercontent.com/ushahidi/platform/908f242de8759faed6341c05ba8031293653008a/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "NOASSERTION",
+    "stars": 739,
+    "size_mb": 47,
+    "created_at": "2012-10-08T15:40:14Z",
+    "last_commit_at": "2026-11-27T11:39:02Z",
+    "releases": 118,
+    "tags": 182,
+    "archived": false,
+    "release": {
+      "tag": "v2025.04.0",
+      "at": "2025-02-14T12:25:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}
