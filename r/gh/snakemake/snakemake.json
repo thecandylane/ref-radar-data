@@ -1,0 +1,67 @@
+{
+  "id": "gh:snakemake/snakemake",
+  "kind": "repo",
+  "url": "https://github.com/snakemake/snakemake",
+  "title": "snakemake",
+  "why": "Builds a dependency graph from rules and shell commands, then runs the jobs locally, in containers, or on a cluster.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/snakemake/snakemake",
+    "sha": "15c9ee16dfd9497fffbc9750f12c22bee97ea1af",
+    "file_url": "https://cdn.jsdelivr.net/gh/snakemake/snakemake@15c9ee16dfd9497fffbc9750f12c22bee97ea1af/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2921,
+    "size_mb": 96,
+    "created_at": "2019-10-04T14:58:11Z",
+    "last_commit_at": "2026-12-20T19:21:30Z",
+    "releases": 373,
+    "tags": 451,
+    "archived": false,
+    "release": {
+      "tag": "v9.27.2",
+      "at": "2026-11-15T12:11:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "15c9ee16dfd9497fffbc9750f12c22bee97ea1af",
+    "v": 5
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:kubernetes-sigs/node-feature-discovery",
+  "kind": "repo",
+  "url": "https://github.com/kubernetes-sigs/node-feature-discovery",
+  "title": "node-feature-discovery",
+  "why": "Labels cluster nodes from CPU flags, devices and topology, and exposes the discovered features so workloads can schedule against them.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubernetes-sigs/node-feature-discovery",
+    "sha": "4d543ec7ad9c733bc894653c5047d53596169889",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubernetes-sigs/node-feature-discovery@4d543ec7ad9c733bc894653c5047d53596169889/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1097,
+    "size_mb": 133,
+    "created_at": "2016-07-23T05:07:52Z",
+    "last_commit_at": "2026-12-17T20:31:46Z",
+    "releases": 67,
+    "tags": 95,
+    "archived": false,
+    "release": {
+      "tag": "v0.20.1",
+      "at": "2026-10-23T09:55:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

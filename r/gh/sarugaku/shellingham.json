@@ -1,0 +1,61 @@
+{
+  "id": "gh:sarugaku/shellingham",
+  "kind": "repo",
+  "url": "https://github.com/sarugaku/shellingham",
+  "title": "shellingham",
+  "why": "Detects the shell that launched a Python process, returning its lowercased name and path, with SHELL or COMSPEC as fallback.",
+  "keys": {
+    "races": [
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sarugaku/shellingham",
+    "sha": "926401c4543b84f9f579932d30fb52a104639398",
+    "file_url": "https://cdn.jsdelivr.net/gh/sarugaku/shellingham@926401c4543b84f9f579932d30fb52a104639398/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "ISC",
+    "stars": 321,
+    "size_mb": 0,
+    "created_at": "2018-06-14T20:18:56Z",
+    "last_commit_at": "2026-03-13T18:42:59Z",
+    "releases": 16,
+    "tags": 21,
+    "archived": false,
+    "release": {
+      "tag": "1.5.4",
+      "at": "2023-10-24T01:50:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gh:fable2recomp/fable-return-to-albion",
+  "kind": "repo",
+  "url": "https://github.com/Fable2Recomp/Fable-Return-to-Albion",
+  "title": "Fable-Return-to-Albion",
+  "why": "Recompiles a console action game to run natively, with host modules for audio, input and saves, plus tools to parse its shaders, scripts and assets.",
+  "keys": {
+    "races": [
+      "games/playable",
+      "games/engines"
+    ],
+    "lanes": [
+      "games/playable",
+      "games/engines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Fable2Recomp/Fable-Return-to-Albion",
+    "sha": "279be2503b3e1a8bae48b43bdead2e367c753b43",
+    "file_url": "https://raw.githubusercontent.com/Fable2Recomp/Fable-Return-to-Albion/279be2503b3e1a8bae48b43bdead2e367c753b43/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "NOASSERTION",
+    "stars": 734,
+    "size_mb": 626,
+    "created_at": "2025-03-07T03:00:11Z",
+    "last_commit_at": "2026-12-17T14:27:38Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

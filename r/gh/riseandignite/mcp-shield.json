@@ -1,0 +1,62 @@
+{
+  "id": "gh:riseandignite/mcp-shield",
+  "kind": "repo",
+  "url": "https://github.com/riseandignite/mcp-shield",
+  "title": "mcp-shield",
+  "why": "Scans your installed MCP server configs for tool poisoning and exfiltration channels, with an optional Claude API key for deeper analysis.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/riseandignite/mcp-shield",
+    "sha": "379140c3555bf35c6f8f451ee320da24302e792e",
+    "file_url": "https://cdn.jsdelivr.net/gh/riseandignite/mcp-shield@379140c3555bf35c6f8f451ee320da24302e792e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 555,
+    "size_mb": 0,
+    "created_at": "2025-04-15T04:07:44Z",
+    "last_commit_at": "2025-04-26T05:50:22Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

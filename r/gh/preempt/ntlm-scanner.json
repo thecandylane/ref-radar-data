@@ -1,0 +1,56 @@
+{
+  "id": "gh:preempt/ntlm-scanner",
+  "kind": "repo",
+  "url": "https://github.com/preempt/ntlm-scanner",
+  "title": "ntlm-scanner",
+  "why": "Sends invalid NTLM authentication over SMB to see if a server accepts it, and tries empty passwords on DCs to catch ZeroLogon.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/preempt/ntlm-scanner",
+    "sha": "4b29329cdefd96bca1290183a65995c5474a7d97",
+    "file_url": "https://cdn.jsdelivr.net/gh/preempt/ntlm-scanner@4b29329cdefd96bca1290183a65995c5474a7d97/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 201,
+    "size_mb": 0,
+    "created_at": "2020-03-05T10:24:32Z",
+    "last_commit_at": "2020-09-17T16:07:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

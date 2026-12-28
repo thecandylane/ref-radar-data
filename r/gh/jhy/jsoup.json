@@ -1,0 +1,69 @@
+{
+  "id": "gh:jhy/jsoup",
+  "kind": "repo",
+  "url": "https://github.com/jhy/jsoup",
+  "title": "jsoup",
+  "why": "Parses real-world HTML into the same DOM browsers build and selects nodes with CSS selectors, or cleans user input against a safelist.",
+  "keys": {
+    "races": [
+      "web/html-parsing",
+      "web/css",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "web/html-parsing",
+      "web/css",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jhy/jsoup",
+    "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+    "file_url": "https://cdn.jsdelivr.net/gh/jhy/jsoup@d90d57521d931db7bf7ee464a4c0a1a9293db088/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 11422,
+    "size_mb": 8,
+    "created_at": "2009-12-19T01:29:58Z",
+    "last_commit_at": "2026-11-04T06:53:44Z",
+    "releases": 25,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "jsoup-1.24.1",
+      "at": "2026-11-03T03:53:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+    "v": 5
+  }
+}

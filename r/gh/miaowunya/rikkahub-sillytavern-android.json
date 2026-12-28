@@ -1,0 +1,67 @@
+{
+  "id": "gh:miaowunya/rikkahub-sillytavern-android",
+  "kind": "repo",
+  "url": "https://github.com/MiaoWuNYA/rikkahub-sillytavern-android",
+  "title": "rikkahub-sillytavern-android",
+  "why": "An Android chat app for local models that renders character cards, lorebooks and scripted chat behaviour from desktop front-end runtimes.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "llm-infra/chat-apps",
+      "agents/memory"
+    ],
+    "lanes": [
+      "mobile/android",
+      "llm-infra/chat-apps",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MiaoWuNYA/rikkahub-sillytavern-android",
+    "sha": "423db80b151b68ae728ad30f88a1eb7f6139a07b",
+    "file_url": "https://cdn.jsdelivr.net/gh/MiaoWuNYA/rikkahub-sillytavern-android@423db80b151b68ae728ad30f88a1eb7f6139a07b/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "AGPL-3.0",
+    "stars": 307,
+    "size_mb": 456,
+    "created_at": "2026-09-20T03:25:10Z",
+    "last_commit_at": "2026-12-21T20:54:32Z",
+    "releases": 16,
+    "tags": 246,
+    "archived": false,
+    "release": {
+      "tag": "v3.3.1-huadeng",
+      "at": "2026-11-22T11:32:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

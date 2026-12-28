@@ -1,0 +1,56 @@
+{
+  "id": "gh:jschicht/mftrcrd",
+  "kind": "repo",
+  "url": "https://github.com/jschicht/MftRcrd",
+  "title": "MftRcrd",
+  "why": "Decodes raw master file table records from a disk image on the command line, so a triage pass can read file entries without a full parser.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "forensics/disk-images"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "forensics/disk-images"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "readme.txt",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jschicht/MftRcrd",
+    "sha": "35c3ac2fc413a0b69168d55e938224d823cdcfcf",
+    "file_url": "https://cdn.jsdelivr.net/gh/jschicht/MftRcrd@35c3ac2fc413a0b69168d55e938224d823cdcfcf/{path}"
+  },
+  "facts": {
+    "lang": "AutoIt",
+    "license": "MIT",
+    "stars": 12,
+    "size_mb": 9,
+    "created_at": "2014-02-19T21:47:30Z",
+    "last_commit_at": "2017-05-20T20:38:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

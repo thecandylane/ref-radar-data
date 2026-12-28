@@ -1,0 +1,63 @@
+{
+  "id": "gh:dinhvh/libetpan",
+  "kind": "repo",
+  "url": "https://github.com/dinhvh/libetpan",
+  "title": "libetpan",
+  "why": "A C library that connects to mail servers and parses mailboxes, with its own base64, JSON, hash table and string buffer code for portability.",
+  "keys": {
+    "races": [
+      "infra/mail-servers",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "infra/mail-servers",
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dinhvh/libetpan",
+    "sha": "404efbd1981d99b2480163997c728262391d94da",
+    "file_url": "https://cdn.jsdelivr.net/gh/dinhvh/libetpan@404efbd1981d99b2480163997c728262391d94da/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 635,
+    "size_mb": 25,
+    "created_at": "2011-07-17T09:20:55Z",
+    "last_commit_at": "2026-12-09T05:00:25Z",
+    "releases": 15,
+    "tags": 19,
+    "archived": false,
+    "release": {
+      "tag": "2.0.1",
+      "at": "2026-11-24T01:20:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

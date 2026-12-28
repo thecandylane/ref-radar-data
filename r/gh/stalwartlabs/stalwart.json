@@ -1,0 +1,67 @@
+{
+  "id": "gh:stalwartlabs/stalwart",
+  "kind": "repo",
+  "url": "https://github.com/stalwartlabs/stalwart",
+  "title": "stalwart",
+  "why": "Mail server written in Rust that speaks IMAP, JMAP and SMTP, with built-in spam filtering and OpenPGP and S/MIME encryption.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stalwartlabs/stalwart",
+    "sha": "0b1342eda2eb8a211f44e1d6308cbf9d7ed61aeb",
+    "file_url": "https://cdn.jsdelivr.net/gh/stalwartlabs/stalwart@0b1342eda2eb8a211f44e1d6308cbf9d7ed61aeb/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 16448,
+    "size_mb": 51,
+    "created_at": "2023-03-06T13:37:23Z",
+    "last_commit_at": "2026-11-25T21:52:06Z",
+    "releases": 105,
+    "tags": 105,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.1",
+      "at": "2026-11-26T02:36:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "0b1342eda2eb8a211f44e1d6308cbf9d7ed61aeb",
+    "v": 5
+  }
+}

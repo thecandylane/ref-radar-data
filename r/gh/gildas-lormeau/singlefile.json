@@ -1,0 +1,69 @@
+{
+  "id": "gh:gildas-lormeau/singlefile",
+  "kind": "repo",
+  "url": "https://github.com/gildas-lormeau/SingleFile",
+  "title": "SingleFile",
+  "why": "Packs a live web page, styles and images included, into one HTML file you can open offline, from the browser or CLI.",
+  "keys": {
+    "races": [
+      "data/web-archives"
+    ],
+    "lanes": [
+      "data/web-archives"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.MD",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gildas-lormeau/SingleFile",
+    "sha": "9dc1a0be1cf9e062f515b6f33df57ae5c761b1d3",
+    "file_url": "https://cdn.jsdelivr.net/gh/gildas-lormeau/SingleFile@9dc1a0be1cf9e062f515b6f33df57ae5c761b1d3/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "AGPL-3.0",
+    "stars": 23021,
+    "size_mb": 352,
+    "created_at": "2010-09-12T23:50:21Z",
+    "last_commit_at": "2026-11-28T03:19:05Z",
+    "releases": 58,
+    "tags": 119,
+    "archived": false,
+    "release": {
+      "tag": "v1.42.0",
+      "at": "2026-11-27T17:29:48.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9dc1a0be1cf9e062f515b6f33df57ae5c761b1d3",
+    "v": 5
+  }
+}

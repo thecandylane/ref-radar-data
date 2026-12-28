@@ -1,0 +1,67 @@
+{
+  "id": "gh:bytedeco/javacpp",
+  "kind": "repo",
+  "url": "https://github.com/bytedeco/javacpp",
+  "title": "javacpp",
+  "why": "Lets Java call C++ classes and functions directly, generating the JNI glue and building the native library at load time.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "languages/ffi"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "languages/ffi"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bytedeco/javacpp",
+    "sha": "867ad70096386ae3b33342276d336b75a160b860",
+    "file_url": "https://cdn.jsdelivr.net/gh/bytedeco/javacpp@867ad70096386ae3b33342276d336b75a160b860/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "NOASSERTION",
+    "stars": 4706,
+    "size_mb": 11,
+    "created_at": "2014-04-21T12:47:21Z",
+    "last_commit_at": "2026-08-10T23:18:49Z",
+    "releases": 15,
+    "tags": 47,
+    "archived": false,
+    "release": {
+      "tag": "1.5.14",
+      "at": "2026-08-10T13:13:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "867ad70096386ae3b33342276d336b75a160b860",
+    "v": 5
+  }
+}

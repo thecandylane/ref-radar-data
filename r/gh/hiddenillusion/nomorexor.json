@@ -1,0 +1,54 @@
+{
+  "id": "gh:hiddenillusion/nomorexor",
+  "kind": "repo",
+  "url": "https://github.com/hiddenillusion/NoMoreXOR",
+  "title": "NoMoreXOR",
+  "why": "Guesses the 256 byte XOR key of a file via frequency analysis, then scans each candidate with YARA rules.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hiddenillusion/NoMoreXOR",
+    "sha": "84489f9ce9f145de9786bfa5e360ffb29701efec",
+    "file_url": "https://cdn.jsdelivr.net/gh/hiddenillusion/NoMoreXOR@84489f9ce9f145de9786bfa5e360ffb29701efec/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 88,
+    "size_mb": 0,
+    "created_at": "2013-01-22T21:09:50Z",
+    "last_commit_at": "2018-06-11T11:16:36Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:khellang/scrutor",
+  "kind": "repo",
+  "url": "https://github.com/khellang/Scrutor",
+  "title": "Scrutor",
+  "why": "Scans .NET assemblies and registers classes by interface and lifetime, and adds Decorate to wrap registered services.",
+  "keys": {
+    "races": [
+      "languages/dependency-injection"
+    ],
+    "lanes": [
+      "languages/dependency-injection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/khellang/Scrutor",
+    "sha": "7f315dab5b0f7134a6be58941db1da8c904507e2",
+    "file_url": "https://cdn.jsdelivr.net/gh/khellang/Scrutor@7f315dab5b0f7134a6be58941db1da8c904507e2/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 4357,
+    "size_mb": 0,
+    "created_at": "2015-11-14T01:26:41Z",
+    "last_commit_at": "2025-11-24T19:38:00Z",
+    "releases": 44,
+    "tags": 53,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.0",
+      "at": "2025-11-24T19:23:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7f315dab5b0f7134a6be58941db1da8c904507e2",
+    "v": 5
+  }
+}
