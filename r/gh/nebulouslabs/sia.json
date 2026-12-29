@@ -1,0 +1,68 @@
+{
+  "id": "gh:nebulouslabs/sia",
+  "kind": "repo",
+  "url": "https://github.com/NebulousLabs/Sia",
+  "title": "Sia",
+  "why": "This archived repo only points to the GitLab move, so check there for the file storage network built on blockchain.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NebulousLabs/Sia",
+    "sha": "a25183288df2fc0ba6e43ef2d1b9644d0ec29ba1",
+    "file_url": "https://cdn.jsdelivr.net/gh/NebulousLabs/Sia@a25183288df2fc0ba6e43ef2d1b9644d0ec29ba1/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2687,
+    "forks": 427,
+    "watchers": 6,
+    "size_mb": 18,
+    "created_at": "2014-10-17T17:50:25Z",
+    "last_commit_at": "2018-08-12T20:12:14Z",
+    "releases": 39,
+    "tags": 47,
+    "archived": true,
+    "release": {
+      "tag": "v1.3.7",
+      "at": "2018-10-22T22:05:36.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a25183288df2fc0ba6e43ef2d1b9644d0ec29ba1",
+    "v": 5
+  },
+  "pinned_at": "2018-08-12T20:12:14Z"
+}

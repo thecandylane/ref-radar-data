@@ -1,0 +1,80 @@
+{
+  "id": "gh:kubestellar/console",
+  "kind": "repo",
+  "url": "https://github.com/kubestellar/console",
+  "title": "kubestellar/console",
+  "why": "A web console for watching Kubernetes clusters across contexts, with a test harness that collects ground truth from kubectl.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "agents/tools"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "infra/kubernetes/desktop-clients",
+      "agents/tools/cloud-ops"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kubestellar/console",
+    "sha": "e635ca53d384e2075147e3de676eabffa437eb6f",
+    "file_url": "https://cdn.jsdelivr.net/gh/kubestellar/console@e635ca53d384e2075147e3de676eabffa437eb6f/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 164,
+    "forks": 158,
+    "watchers": 0,
+    "size_mb": 525,
+    "created_at": "2026-01-16T06:32:19Z",
+    "last_commit_at": "2026-12-29T07:49:53Z",
+    "releases": 318,
+    "tags": 329,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.3",
+      "at": "2026-12-20T08:17:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e635ca53d384e2075147e3de676eabffa437eb6f",
+    "v": 5
+  }
+}

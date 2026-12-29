@@ -1,0 +1,71 @@
+{
+  "id": "gh:mgba-emu/mgba",
+  "kind": "repo",
+  "url": "https://github.com/mgba-emu/mgba",
+  "title": "mgba",
+  "why": "Emulates Game Boy Advance and Game Boy ROMs, with a GDB remote debugger, Lua scripting and savestates in Qt or SDL frontends.",
+  "keys": {
+    "races": [
+      "games/emulators"
+    ],
+    "lanes": [
+      "games/emulators"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mgba-emu/mgba",
+    "sha": "b01b4455babc57f8c7f425783ac149e97eec1dd1",
+    "file_url": "https://cdn.jsdelivr.net/gh/mgba-emu/mgba@b01b4455babc57f8c7f425783ac149e97eec1dd1/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MPL-2.0",
+    "stars": 7757,
+    "forks": 1239,
+    "watchers": 163,
+    "size_mb": 61,
+    "created_at": "2014-12-09T21:37:23Z",
+    "last_commit_at": "2026-12-29T06:11:39Z",
+    "releases": 41,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "0.11.0",
+      "at": "2026-12-24T04:30:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b01b4455babc57f8c7f425783ac149e97eec1dd1",
+    "v": 5
+  },
+  "pins_before": [
+    "134f58970928c8459f628e931f8ce00e70c4912f"
+  ],
+  "pinned_at": "2026-12-29T06:11:39Z"
+}

@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b010434a14ad650923ba3e8f784112f6b3ce56c3"
+  },
+  "id": "gh:idunham/tinyxserver",
+  "kind": "repo",
+  "url": "https://github.com/idunham/tinyxserver",
+  "title": "tinyxserver",
+  "why": "Serves X11 windows from a trimmed Xorg 1.2 base with CVE backports, and it builds on musl.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/window-managers"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/window-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/idunham/tinyxserver",
+    "sha": "b010434a14ad650923ba3e8f784112f6b3ce56c3",
+    "file_url": "https://cdn.jsdelivr.net/gh/idunham/tinyxserver@b010434a14ad650923ba3e8f784112f6b3ce56c3/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 110,
+    "forks": 13,
+    "watchers": 15,
+    "size_mb": 2,
+    "created_at": "2013-02-06T05:28:20Z",
+    "last_commit_at": "2014-05-18T02:27:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b010434a14ad650923ba3e8f784112f6b3ce56c3",
+    "v": 5
+  },
+  "pinned_at": "2014-05-18T02:27:31Z"
+}

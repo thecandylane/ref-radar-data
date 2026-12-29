@@ -1,0 +1,73 @@
+{
+  "id": "gh:autoark/gpa",
+  "kind": "repo",
+  "url": "https://github.com/AutoArk/GPA",
+  "title": "GPA",
+  "why": "One autoregressive transformer covers speech recognition and text-to-speech, and GPA-TTS adds INT8 and INT4 quantization for edge devices.",
+  "keys": {
+    "races": [
+      "media/speech",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "media/speech",
+      "ml/open-models"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AutoArk/GPA",
+    "sha": "3ec1efb402d8598cbaa26e6156cc148a04c60d50",
+    "file_url": "https://cdn.jsdelivr.net/gh/AutoArk/GPA@3ec1efb402d8598cbaa26e6156cc148a04c60d50/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2978,
+    "forks": 191,
+    "watchers": 220,
+    "size_mb": 164,
+    "created_at": "2025-12-16T05:20:34Z",
+    "last_commit_at": "2026-05-25T08:02:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "3ec1efb402d8598cbaa26e6156cc148a04c60d50",
+    "v": 5
+  },
+  "pinned_at": "2026-05-25T08:02:34Z",
+  "papers": [
+    {
+      "id": "arxiv:2601.10770",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

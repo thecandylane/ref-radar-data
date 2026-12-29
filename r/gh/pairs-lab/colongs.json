@@ -1,0 +1,72 @@
+{
+  "id": "gh:pairs-lab/colongs",
+  "kind": "repo",
+  "url": "https://github.com/pairs-lab/colonGS",
+  "title": "colonGS",
+  "why": "Reconstructs deformable 3D colon surfaces from endoscopy video frames by training Gaussian splats with a deformation graph.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/context"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/context"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pairs-lab/colonGS",
+    "sha": "ab5d9a5e5576c643428b26dc8ed455d5ef9a0e0a",
+    "file_url": "https://cdn.jsdelivr.net/gh/pairs-lab/colonGS@ab5d9a5e5576c643428b26dc8ed455d5ef9a0e0a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 3,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 25,
+    "created_at": "2026-11-01T17:05:35Z",
+    "last_commit_at": "2026-12-08T08:08:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ab5d9a5e5576c643428b26dc8ed455d5ef9a0e0a",
+    "v": 5
+  },
+  "pinned_at": "2026-12-08T08:08:24Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.11546",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gh:vsergeev/c-periphery",
+  "kind": "repo",
+  "url": "https://github.com/vsergeev/c-periphery",
+  "title": "c-periphery",
+  "why": "Talks to GPIO, I2C, SPI, PWM, LED, MMIO and serial hardware from C with one handle API per bus.",
+  "keys": {
+    "races": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "lanes": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vsergeev/c-periphery",
+    "sha": "e7ed35f5736215550414ce14c8b4dfb31bdefa6d",
+    "file_url": "https://cdn.jsdelivr.net/gh/vsergeev/c-periphery@e7ed35f5736215550414ce14c8b4dfb31bdefa6d/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 1081,
+    "forks": 306,
+    "watchers": 31,
+    "size_mb": 0,
+    "created_at": "2014-05-14T17:11:58Z",
+    "last_commit_at": "2026-11-04T08:47:41Z",
+    "releases": 22,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v2.5.2",
+      "at": "2026-11-04T08:58:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e7ed35f5736215550414ce14c8b4dfb31bdefa6d",
+    "v": 5
+  },
+  "pinned_at": "2026-11-04T08:47:41Z"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh:kiln-ai/kiln",
+  "kind": "repo",
+  "url": "https://github.com/Kiln-AI/Kiln",
+  "title": "Kiln",
+  "why": "Runs evals, prompt optimization, fine-tuning and RAG against one dataset in a desktop app, then ships the same tasks through the Python library.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "ml/training",
+      "llm-infra/rag",
+      "agents/frameworks",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "ml/training",
+      "llm-infra/rag",
+      "agents/frameworks",
+      "agents/tools",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Kiln-AI/Kiln",
+    "sha": "c63bc152d2729a36f2b2f1e2c2a4c9c304236f4c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Kiln-AI/Kiln@c63bc152d2729a36f2b2f1e2c2a4c9c304236f4c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 5370,
+    "forks": 415,
+    "watchers": 33,
+    "size_mb": 90,
+    "created_at": "2024-07-23T23:10:13Z",
+    "last_commit_at": "2026-12-24T02:46:57Z",
+    "releases": 39,
+    "tags": 56,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2026-12-03T22:50:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c63bc152d2729a36f2b2f1e2c2a4c9c304236f4c",
+    "v": 5
+  },
+  "pins_before": [
+    "5137628392d8aaf0c5189862d7299576ff35f85f"
+  ],
+  "pinned_at": "2026-12-24T02:46:57Z"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gh:flyfish-dev/file-viewer",
+  "kind": "repo",
+  "url": "https://github.com/flyfish-dev/file-viewer",
+  "title": "file-viewer",
+  "why": "Embeds document previews in a web page as a component, with a demo app that loads files by URL and checks offline builds.",
+  "keys": {
+    "races": [
+      "web/ui-components"
+    ],
+    "lanes": [
+      "web/ui-components"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/flyfish-dev/file-viewer",
+    "sha": "afc181bd14d6f4251d7d2da2b7decd7cd1497938",
+    "file_url": "https://raw.githubusercontent.com/flyfish-dev/file-viewer/afc181bd14d6f4251d7d2da2b7decd7cd1497938/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 3373,
+    "forks": 343,
+    "watchers": 15,
+    "size_mb": 280,
+    "created_at": "2026-05-18T08:59:25Z",
+    "last_commit_at": "2026-12-27T05:47:51Z",
+    "releases": 83,
+    "tags": 93,
+    "archived": false,
+    "release": {
+      "tag": "v3.4.3",
+      "at": "2026-12-23T21:00:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "afc181bd14d6f4251d7d2da2b7decd7cd1497938",
+    "v": 5
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-24T00:51:00.217Z"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:ventoy/ventoy",
+  "kind": "repo",
+  "url": "https://github.com/ventoy/Ventoy",
+  "title": "Ventoy",
+  "why": "Copy many ISO and WIM images onto one USB drive and pick them from a boot menu, with no need to format the disk over and over.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/boot"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/boot"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ventoy/Ventoy",
+    "sha": "26980f9d59192657b66c57d85157f44a08b24cc6",
+    "file_url": "https://cdn.jsdelivr.net/gh/ventoy/Ventoy@26980f9d59192657b66c57d85157f44a08b24cc6/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 82682,
+    "forks": 5198,
+    "watchers": 778,
+    "size_mb": 222,
+    "created_at": "2020-03-10T15:19:19Z",
+    "last_commit_at": "2026-12-07T10:07:50Z",
+    "releases": 117,
+    "tags": 117,
+    "archived": false,
+    "release": {
+      "tag": "v1.1.19",
+      "at": "2026-12-04T11:46:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "26980f9d59192657b66c57d85157f44a08b24cc6",
+    "v": 5
+  }
+}

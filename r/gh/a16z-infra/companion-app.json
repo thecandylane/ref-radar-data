@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a50c9371816440196049cca0eba9b1373341600e"
+  },
+  "id": "gh:a16z-infra/companion-app",
+  "kind": "repo",
+  "url": "https://github.com/a16z-infra/companion-app",
+  "title": "companion-app",
+  "why": "Keeps companion chats deep by pulling similar past exchanges from a vector database, plus a queue of recent conversation for each prompt.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "agents/memory",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/a16z-infra/companion-app",
+    "sha": "a50c9371816440196049cca0eba9b1373341600e",
+    "file_url": "https://cdn.jsdelivr.net/gh/a16z-infra/companion-app@a50c9371816440196049cca0eba9b1373341600e/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 5985,
+    "forks": 940,
+    "watchers": 60,
+    "size_mb": 5,
+    "created_at": "2023-06-22T04:25:35Z",
+    "last_commit_at": "2023-09-19T03:57:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a50c9371816440196049cca0eba9b1373341600e",
+    "v": 5
+  },
+  "pinned_at": "2023-09-19T03:57:56Z"
+}

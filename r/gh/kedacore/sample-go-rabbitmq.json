@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ce5dcd6a1a8050847bd0f136b15bb68a5aadcfd8"
+  },
+  "id": "gh:kedacore/sample-go-rabbitmq",
+  "kind": "repo",
+  "url": "https://github.com/kedacore/sample-go-rabbitmq",
+  "title": "sample-go-rabbitmq",
+  "why": "Shows KEDA scaling a Go RabbitMQ consumer from zero to 30 replicas by queue length, with a publisher job and cleanup steps.",
+  "keys": {
+    "races": [
+      "infra/kubernetes",
+      "data/queues"
+    ],
+    "lanes": [
+      "infra/kubernetes",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kedacore/sample-go-rabbitmq",
+    "sha": "ce5dcd6a1a8050847bd0f136b15bb68a5aadcfd8",
+    "file_url": "https://cdn.jsdelivr.net/gh/kedacore/sample-go-rabbitmq@ce5dcd6a1a8050847bd0f136b15bb68a5aadcfd8/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 118,
+    "forks": 60,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2019-04-24T22:40:30Z",
+    "last_commit_at": "2023-10-05T19:22:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ce5dcd6a1a8050847bd0f136b15bb68a5aadcfd8",
+    "v": 5
+  },
+  "pinned_at": "2023-10-05T19:22:56Z"
+}

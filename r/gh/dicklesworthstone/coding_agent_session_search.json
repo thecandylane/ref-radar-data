@@ -1,0 +1,75 @@
+{
+  "id": "gh:dicklesworthstone/coding_agent_session_search",
+  "kind": "repo",
+  "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+  "title": "coding_agent_session_search",
+  "why": "Searches and replays local coding agent session transcripts so past runs can be found, browsed and reused as context.",
+  "keys": {
+    "races": [
+      "agents/code-intel",
+      "agents/context",
+      "agents/sandboxes"
+    ],
+    "lanes": [
+      "agents/code-intel",
+      "agents/context",
+      "agents/sandboxes"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search",
+      "agents/context/context-compaction",
+      "agents/sandboxes/run-replay"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+    "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+    "file_url": "https://cdn.jsdelivr.net/gh/Dicklesworthstone/coding_agent_session_search@a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 1378,
+    "forks": 163,
+    "watchers": 5,
+    "size_mb": 579,
+    "created_at": "2025-11-21T01:22:15Z",
+    "last_commit_at": "2026-12-28T09:38:55Z",
+    "releases": 55,
+    "tags": 121,
+    "archived": false,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2026-12-07T06:29:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+    "v": 5
+  }
+}

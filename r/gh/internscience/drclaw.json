@@ -1,0 +1,63 @@
+{
+  "id": "gh:internscience/drclaw",
+  "kind": "repo",
+  "url": "https://github.com/InternScience/DrClaw",
+  "title": "DrClaw",
+  "why": "Sends a set of 10+ research agents to pull new papers, run experiments on remote servers and draft reports, all from one daemon.",
+  "keys": {
+    "races": [
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/InternScience/DrClaw",
+    "sha": "4f96df0d9df0eae24a992afabe08edec5fc575f0",
+    "file_url": "https://raw.githubusercontent.com/InternScience/DrClaw/4f96df0d9df0eae24a992afabe08edec5fc575f0/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 174,
+    "forks": 10,
+    "watchers": 0,
+    "size_mb": 167,
+    "created_at": "2026-03-11T14:52:01Z",
+    "last_commit_at": "2026-03-20T09:05:34Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4f96df0d9df0eae24a992afabe08edec5fc575f0",
+    "v": 5
+  },
+  "pinned_at": "2026-03-20T09:05:34Z"
+}

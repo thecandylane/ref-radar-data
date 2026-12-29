@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6f1fa68eaf776d0112aeb107c4f9a36b35b501b9"
+  },
+  "id": "gh:artifacthub/hub",
+  "kind": "repo",
+  "url": "https://github.com/artifacthub/hub",
+  "title": "artifacthub/hub",
+  "why": "Catalog and web hub for Kubernetes packages, chart templates and policies, with security reports and install instructions per package.",
+  "keys": {
+    "races": [
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/artifacthub/hub",
+    "sha": "6f1fa68eaf776d0112aeb107c4f9a36b35b501b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/artifacthub/hub@6f1fa68eaf776d0112aeb107c4f9a36b35b501b9/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 2130,
+    "forks": 307,
+    "watchers": 31,
+    "size_mb": 91,
+    "created_at": "2020-01-14T09:53:51Z",
+    "last_commit_at": "2026-12-17T09:53:12Z",
+    "releases": 48,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "v1.26.0",
+      "at": "2026-12-14T16:45:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6f1fa68eaf776d0112aeb107c4f9a36b35b501b9",
+    "v": 5
+  }
+}

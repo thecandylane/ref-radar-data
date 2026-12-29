@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5a2ed941f8987c5955f6b8e64f10f9a3b7b65cf9"
+  },
+  "id": "gh:drone/charts",
+  "kind": "repo",
+  "url": "https://github.com/drone/charts",
+  "title": "drone/charts",
+  "why": "Helm charts that deploy the Drone server and its Docker runner to Kubernetes, with Helm 3 required.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/drone/charts",
+    "sha": "5a2ed941f8987c5955f6b8e64f10f9a3b7b65cf9",
+    "file_url": "https://cdn.jsdelivr.net/gh/drone/charts@5a2ed941f8987c5955f6b8e64f10f9a3b7b65cf9/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 174,
+    "forks": 108,
+    "watchers": 3,
+    "size_mb": 1,
+    "created_at": "2020-01-26T16:44:09Z",
+    "last_commit_at": "2024-08-14T18:44:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5a2ed941f8987c5955f6b8e64f10f9a3b7b65cf9",
+    "v": 5
+  },
+  "pinned_at": "2024-08-14T18:44:46Z"
+}

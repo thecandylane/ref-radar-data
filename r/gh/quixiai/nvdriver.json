@@ -1,0 +1,67 @@
+{
+  "id": "gh:quixiai/nvdriver",
+  "kind": "repo",
+  "url": "https://github.com/nvdriver/nvdriver",
+  "title": "nvdriver",
+  "why": "Rust driver layer for NVIDIA GPUs, with adapters for DMA, clock and modeset calls under kernel-open.",
+  "keys": {
+    "races": [
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nvdriver/nvdriver",
+    "sha": "faf69d527585e6e98b866774df315481265a6566",
+    "file_url": "https://raw.githubusercontent.com/nvdriver/nvdriver/faf69d527585e6e98b866774df315481265a6566/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 10696,
+    "forks": 1345,
+    "watchers": 87,
+    "size_mb": 136,
+    "created_at": "2026-11-27T20:42:34Z",
+    "last_commit_at": "2026-12-29T07:36:12Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.0",
+      "at": "2026-12-17T01:58:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "faf69d527585e6e98b866774df315481265a6566",
+    "v": 5
+  }
+}

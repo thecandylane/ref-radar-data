@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ce31201d56a434568d67b708eb301dfde3204a59"
+  },
+  "id": "gh:code-cp/llama2-burn",
+  "kind": "repo",
+  "url": "https://github.com/code-cp/llama2-burn",
+  "title": "llama2-burn",
+  "why": "Runs llama2.c models on the Burn framework in Rust, reporting 69.06784 tok/s on one run of the sample.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/code-cp/llama2-burn",
+    "sha": "ce31201d56a434568d67b708eb301dfde3204a59",
+    "file_url": "https://cdn.jsdelivr.net/gh/code-cp/llama2-burn@ce31201d56a434568d67b708eb301dfde3204a59/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 19,
+    "forks": 0,
+    "watchers": 2,
+    "size_mb": 1,
+    "created_at": "2024-04-28T05:43:10Z",
+    "last_commit_at": "2024-05-30T15:02:05Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ce31201d56a434568d67b708eb301dfde3204a59",
+    "v": 5
+  },
+  "pinned_at": "2024-05-30T15:02:05Z"
+}

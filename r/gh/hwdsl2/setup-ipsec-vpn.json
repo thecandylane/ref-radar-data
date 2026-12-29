@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ab2c4290e41f03921595657157e03d29ffb70a65"
+  },
+  "id": "gh:hwdsl2/setup-ipsec-vpn",
+  "kind": "repo",
+  "url": "https://github.com/hwdsl2/setup-ipsec-vpn",
+  "title": "setup-ipsec-vpn",
+  "why": "Installs a Libreswan IPsec server with L2TP and IKEv2 on a fresh Linux box in one run, and generates client VPN profiles.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/hosting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hwdsl2/setup-ipsec-vpn",
+    "sha": "ab2c4290e41f03921595657157e03d29ffb70a65",
+    "file_url": "https://cdn.jsdelivr.net/gh/hwdsl2/setup-ipsec-vpn@ab2c4290e41f03921595657157e03d29ffb70a65/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "NOASSERTION",
+    "stars": 29442,
+    "forks": 6507,
+    "watchers": 646,
+    "size_mb": 12,
+    "created_at": "2016-01-07T16:44:12Z",
+    "last_commit_at": "2026-12-13T22:19:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ab2c4290e41f03921595657157e03d29ffb70a65",
+    "v": 5
+  },
+  "pinned_at": "2026-12-13T22:19:48Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gh:loxilb-io/loxilb",
+  "kind": "repo",
+  "url": "https://github.com/loxilb-io/loxilb",
+  "title": "loxilb",
+  "why": "Exposes IP pool, BGP neighbor and IPVS load balancer config through a Swagger-described API that a script can drive.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/loxilb-io/loxilb",
+    "sha": "0b43dfc1bedca5e67b2fd5df5e1d395e83b18f63",
+    "file_url": "https://cdn.jsdelivr.net/gh/loxilb-io/loxilb@0b43dfc1bedca5e67b2fd5df5e1d395e83b18f63/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 1902,
+    "forks": 161,
+    "watchers": 36,
+    "size_mb": 40,
+    "created_at": "2022-06-27T04:17:44Z",
+    "last_commit_at": "2026-11-24T02:57:05Z",
+    "releases": 27,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.8.8",
+      "at": "2026-08-07T07:11:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0b43dfc1bedca5e67b2fd5df5e1d395e83b18f63",
+    "v": 5
+  },
+  "pinned_at": "2026-11-24T02:57:05Z"
+}

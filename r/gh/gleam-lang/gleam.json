@@ -1,0 +1,69 @@
+{
+  "id": "gh:gleam-lang/gleam",
+  "kind": "repo",
+  "url": "https://github.com/gleam-lang/gleam",
+  "title": "gleam-lang/gleam",
+  "why": "Statically typed code compiled to Erlang, with the compiler written in Rust, so Erlang systems get type checks before they run.",
+  "keys": {
+    "races": [
+      "languages/compilers",
+      "languages/type-systems"
+    ],
+    "lanes": [
+      "languages/compilers",
+      "languages/type-systems"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gleam-lang/gleam",
+    "sha": "484db4dc2c93dca9362201998f8c1d3183a7d117",
+    "file_url": "https://cdn.jsdelivr.net/gh/gleam-lang/gleam@484db4dc2c93dca9362201998f8c1d3183a7d117/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 22157,
+    "forks": 1053,
+    "watchers": 86,
+    "size_mb": 30,
+    "created_at": "2016-06-30T20:52:30Z",
+    "last_commit_at": "2026-12-28T15:54:14Z",
+    "releases": 222,
+    "tags": 225,
+    "archived": false,
+    "release": {
+      "tag": "v1.19.2",
+      "at": "2026-10-12T10:30:24.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "484db4dc2c93dca9362201998f8c1d3183a7d117",
+    "v": 5
+  },
+  "pins_before": [
+    "162f84e3b39da3562e8c4ebfd101a325ccb45a82"
+  ],
+  "pinned_at": "2026-12-28T15:54:14Z"
+}

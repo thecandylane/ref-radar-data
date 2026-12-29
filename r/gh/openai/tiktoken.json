@@ -1,0 +1,72 @@
+{
+  "id": "gh:openai/tiktoken",
+  "kind": "repo",
+  "url": "https://github.com/openai/tiktoken",
+  "title": "tiktoken",
+  "why": "Encodes text into the token IDs OpenAI models read and decodes them back losslessly, so you can pick the tokeniser for a model by name.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "llm-infra/tokenizers"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "llm-infra/tokenizers"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openai/tiktoken",
+    "sha": "79dc2c0533685b893616c78160b5d9e40876e724",
+    "file_url": "https://cdn.jsdelivr.net/gh/openai/tiktoken@79dc2c0533685b893616c78160b5d9e40876e724/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 19944,
+    "forks": 1750,
+    "watchers": 211,
+    "size_mb": 0,
+    "created_at": "2022-12-01T23:22:11Z",
+    "last_commit_at": "2026-11-08T08:48:19Z",
+    "releases": 15,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "0.14.0",
+      "at": "2026-08-17T05:25:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "79dc2c0533685b893616c78160b5d9e40876e724",
+    "v": 5
+  },
+  "pinned_at": "2026-11-08T08:48:19Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "gh:serviceweaver/weaver",
+  "kind": "repo",
+  "url": "https://github.com/ServiceWeaver/weaver",
+  "title": "weaver",
+  "why": "Lets you write a distributed Go app as ordinary components, run it locally with go run, then deploy it to the cloud with one command.",
+  "keys": {
+    "races": [
+      "infra/serverless"
+    ],
+    "lanes": [
+      "infra/serverless"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ServiceWeaver/weaver",
+    "sha": "656901ccf43e1ffce053e83e573643697680c223",
+    "file_url": "https://cdn.jsdelivr.net/gh/ServiceWeaver/weaver@656901ccf43e1ffce053e83e573643697680c223/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4806,
+    "forks": 261,
+    "watchers": 66,
+    "size_mb": 55,
+    "created_at": "2023-01-04T16:54:28Z",
+    "last_commit_at": "2024-11-08T18:29:36Z",
+    "releases": 8,
+    "tags": 43,
+    "archived": true,
+    "release": {
+      "tag": "v0.24.3",
+      "at": "2024-07-12T18:24:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "656901ccf43e1ffce053e83e573643697680c223",
+    "v": 5
+  },
+  "pinned_at": "2024-11-08T18:29:36Z"
+}

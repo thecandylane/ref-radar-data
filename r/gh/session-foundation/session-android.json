@@ -1,0 +1,87 @@
+{
+  "label": "compromised",
+  "labels": [
+    "compromised"
+  ],
+  "trap": {
+    "signs": [
+      {
+        "rule": "T7",
+        "path": "app/src/main/java/org/session/libsession/messaging/file_server/FileServerApis.kt",
+        "note": "a known worm's token in its text",
+        "mark": "compromised"
+      }
+    ],
+    "files": [
+      "app/src/main/java/org/session/libsession/messaging/file_server/FileServerApis.kt"
+    ],
+    "marks": [
+      "compromised"
+    ]
+  },
+  "id": "gh:session-foundation/session-android",
+  "kind": "repo",
+  "url": "https://github.com/session-foundation/session-android",
+  "title": "session-android",
+  "why": "Android messenger client with a screen lock, a share sheet and push token handling for both Firebase and Huawei builds.",
+  "keys": {
+    "races": [
+      "mobile/android"
+    ],
+    "lanes": [
+      "mobile/android"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/session-foundation/session-android",
+    "sha": "0232972cef77bb4ebb53d55d819bbbae2dbc680c",
+    "file_url": "https://cdn.jsdelivr.net/gh/session-foundation/session-android@0232972cef77bb4ebb53d55d819bbbae2dbc680c/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 996,
+    "forks": 131,
+    "watchers": 10,
+    "size_mb": 476,
+    "created_at": "2024-10-24T05:34:28Z",
+    "last_commit_at": "2026-12-18T05:32:07Z",
+    "releases": 55,
+    "tags": 947,
+    "archived": false,
+    "release": {
+      "tag": "1.33.12",
+      "at": "2026-12-18T05:31:28.000Z"
+    }
+  },
+  "reuse": "study",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0232972cef77bb4ebb53d55d819bbbae2dbc680c",
+    "v": 5
+  }
+}

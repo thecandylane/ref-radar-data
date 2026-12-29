@@ -1,0 +1,61 @@
+{
+  "id": "gh:mozilla/mig",
+  "kind": "repo",
+  "url": "https://github.com/mozilla/mig",
+  "title": "mig",
+  "why": "Queries agents on many endpoints in real time for file hashes, network state and memory, returning answers rather than raw data.",
+  "keys": {
+    "races": [
+      "forensics/triage"
+    ],
+    "lanes": [
+      "forensics/triage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mozilla/mig",
+    "sha": "9e7e4f5258051e9edc94e407821f693e9d8c85ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/mozilla/mig@9e7e4f5258051e9edc94e407821f693e9d8c85ea/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MPL-2.0",
+    "stars": 1199,
+    "forks": 226,
+    "watchers": 4,
+    "size_mb": 31,
+    "created_at": "2013-09-10T04:04:40Z",
+    "last_commit_at": "2019-09-13T23:40:10Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9e7e4f5258051e9edc94e407821f693e9d8c85ea",
+    "v": 5
+  },
+  "pinned_at": "2019-09-13T23:40:10Z"
+}

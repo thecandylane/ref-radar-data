@@ -1,0 +1,77 @@
+{
+  "id": "gh:konnectsuite/dsh-engineering",
+  "kind": "repo",
+  "url": "https://github.com/KonnectSuite/dsh-engineering",
+  "title": "dsh-engineering",
+  "why": "Reads L5x PLC exports, alarm databases and display files, cross-referencing tags so an agent can check screens against logic.",
+  "keys": {
+    "races": [
+      "industrial/protocols",
+      "industrial/scada"
+    ],
+    "lanes": [
+      "industrial/protocols",
+      "industrial/scada"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/KonnectSuite/dsh-engineering",
+    "sha": "411747acec142b41634ee7182066f695aace9007",
+    "file_url": "https://cdn.jsdelivr.net/gh/KonnectSuite/dsh-engineering@411747acec142b41634ee7182066f695aace9007/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 73,
+    "created_at": "2026-10-23T02:16:36Z",
+    "last_commit_at": "2026-12-17T21:06:07Z",
+    "releases": 25,
+    "tags": 157,
+    "archived": false,
+    "release": {
+      "tag": "v0.114.0",
+      "at": "2026-12-17T21:06:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "411747acec142b41634ee7182066f695aace9007",
+    "v": 5
+  }
+}

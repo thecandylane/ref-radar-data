@@ -1,0 +1,72 @@
+{
+  "id": "gh:uudashr/gopkgs",
+  "kind": "repo",
+  "url": "https://github.com/uudashr/gopkgs",
+  "title": "gopkgs",
+  "why": "Lists importable Go packages on disk, skipping vendor dependencies when given a workDir, and runs faster than go list all.",
+  "keys": {
+    "races": [
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/package-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/uudashr/gopkgs",
+    "sha": "ce38b62741ae8573fbbff5e6b21ae5551b037763",
+    "file_url": "https://cdn.jsdelivr.net/gh/uudashr/gopkgs@ce38b62741ae8573fbbff5e6b21ae5551b037763/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 120,
+    "forks": 34,
+    "watchers": 6,
+    "size_mb": 0,
+    "created_at": "2017-09-15T09:39:04Z",
+    "last_commit_at": "2022-03-29T03:43:26Z",
+    "releases": 12,
+    "tags": 12,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.2",
+      "at": "2020-02-18T07:21:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ce38b62741ae8573fbbff5e6b21ae5551b037763",
+    "v": 5
+  },
+  "pinned_at": "2022-03-29T03:43:26Z"
+}

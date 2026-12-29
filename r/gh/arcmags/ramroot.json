@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fc25dd434882c2be704c0653431f0785d5247226"
+  },
+  "id": "gh:arcmags/ramroot",
+  "kind": "repo",
+  "url": "https://github.com/arcmags/ramroot",
+  "title": "ramroot",
+  "why": "Puts the Arch root filesystem into zram during initramfs, so the system boots from RAM with a prompt to opt out.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/boot"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/boot"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/arcmags/ramroot",
+    "sha": "fc25dd434882c2be704c0653431f0785d5247226",
+    "file_url": "https://cdn.jsdelivr.net/gh/arcmags/ramroot@fc25dd434882c2be704c0653431f0785d5247226/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "GPL-3.0",
+    "stars": 305,
+    "forks": 29,
+    "watchers": 12,
+    "size_mb": 0,
+    "created_at": "2017-09-20T13:13:26Z",
+    "last_commit_at": "2026-01-06T11:42:39Z",
+    "releases": 13,
+    "tags": 13,
+    "archived": false,
+    "release": {
+      "tag": "2.1.0",
+      "at": "2025-12-28T07:18:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fc25dd434882c2be704c0653431f0785d5247226",
+    "v": 5
+  },
+  "pinned_at": "2026-01-06T11:42:39Z"
+}

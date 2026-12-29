@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e3da79581df4356c0052e8771f572d1825e35024"
+  },
+  "id": "gh:dotless-de/vagrant-vbguest",
+  "kind": "repo",
+  "url": "https://github.com/dotless-de/vagrant-vbguest",
+  "title": "vagrant-vbguest",
+  "why": "Keeps VirtualBox guest additions in step with the host inside Vagrant boxes, reinstalling them on boot when versions differ.",
+  "keys": {
+    "races": [
+      "infra/virtual-machines"
+    ],
+    "lanes": [
+      "infra/virtual-machines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dotless-de/vagrant-vbguest",
+    "sha": "e3da79581df4356c0052e8771f572d1825e35024",
+    "file_url": "https://cdn.jsdelivr.net/gh/dotless-de/vagrant-vbguest@e3da79581df4356c0052e8771f572d1825e35024/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 2857,
+    "forks": 218,
+    "watchers": 1,
+    "size_mb": 1,
+    "created_at": "2011-09-06T20:41:41Z",
+    "last_commit_at": "2023-12-17T15:08:00Z",
+    "releases": 0,
+    "tags": 63,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e3da79581df4356c0052e8771f572d1825e35024",
+    "v": 5
+  },
+  "pinned_at": "2023-12-17T15:08:00Z"
+}

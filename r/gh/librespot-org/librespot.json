@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:15e02e86c72d96dd39d548e3749f00abe39ffdde"
+  },
+  "id": "gh:librespot-org/librespot",
+  "kind": "repo",
+  "url": "https://github.com/librespot-org/librespot",
+  "title": "librespot",
+  "why": "Headless Rust Spotify Connect receiver and client library with a choice of audio backends, so a Linux box can play Spotify as a speaker.",
+  "keys": {
+    "races": [
+      "media/music-players"
+    ],
+    "lanes": [
+      "media/music-players"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/librespot-org/librespot",
+    "sha": "15e02e86c72d96dd39d548e3749f00abe39ffdde",
+    "file_url": "https://cdn.jsdelivr.net/gh/librespot-org/librespot@15e02e86c72d96dd39d548e3749f00abe39ffdde/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 7448,
+    "forks": 997,
+    "watchers": 60,
+    "size_mb": 5,
+    "created_at": "2017-11-15T00:04:11Z",
+    "last_commit_at": "2026-11-07T10:06:23Z",
+    "releases": 11,
+    "tags": 17,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.0",
+      "at": "2025-11-10T16:58:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "15e02e86c72d96dd39d548e3749f00abe39ffdde",
+    "v": 5
+  },
+  "pinned_at": "2026-11-07T10:06:23Z"
+}

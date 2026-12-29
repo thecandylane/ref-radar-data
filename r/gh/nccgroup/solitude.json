@@ -1,0 +1,63 @@
+{
+  "id": "gh:nccgroup/solitude",
+  "kind": "repo",
+  "url": "https://github.com/nccgroup/Solitude",
+  "title": "Solitude",
+  "why": "Runs a mitm proxy and a VPN so you can search an app's HTTP traffic for your own data, with Yara rules built from a JSON file.",
+  "keys": {
+    "races": [
+      "netsec/capture",
+      "privacy/anti-tracking"
+    ],
+    "lanes": [
+      "netsec/capture",
+      "privacy/anti-tracking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nccgroup/Solitude",
+    "sha": "8c2c77abfa3d5c945c6498e52e51f13b762cf226",
+    "file_url": "https://cdn.jsdelivr.net/gh/nccgroup/Solitude@8c2c77abfa3d5c945c6498e52e51f13b762cf226/{path}"
+  },
+  "facts": {
+    "lang": "CSS",
+    "license": "AGPL-3.0",
+    "stars": 376,
+    "forks": 29,
+    "watchers": 22,
+    "size_mb": 0,
+    "created_at": "2020-12-23T22:27:03Z",
+    "last_commit_at": "2021-04-20T23:32:10Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8c2c77abfa3d5c945c6498e52e51f13b762cf226",
+    "v": 5
+  },
+  "pinned_at": "2021-04-20T23:32:10Z"
+}

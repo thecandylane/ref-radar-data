@@ -1,0 +1,99 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:47698dadf0010abff6a848e02642f55f806d4842"
+  },
+  "id": "gh:google/lyra",
+  "kind": "repo",
+  "url": "https://github.com/google/lyra",
+  "title": "google/lyra",
+  "why": "Encodes speech at 3.2kbps to 9.2kbps and rebuilds it with a generative model that runs on low-end phones in real time.",
+  "keys": {
+    "races": [
+      "media/audio-codecs"
+    ],
+    "lanes": [
+      "media/audio-codecs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/lyra",
+    "sha": "47698dadf0010abff6a848e02642f55f806d4842",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/lyra@47698dadf0010abff6a848e02642f55f806d4842/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 3991,
+    "forks": 373,
+    "watchers": 110,
+    "size_mb": 20,
+    "created_at": "2021-03-19T18:38:34Z",
+    "last_commit_at": "2022-12-20T19:16:26Z",
+    "releases": 6,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.2",
+      "at": "2022-12-20T19:17:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "47698dadf0010abff6a848e02642f55f806d4842",
+    "v": 5
+  },
+  "pinned_at": "2022-12-20T19:16:26Z",
+  "papers": [
+    {
+      "id": "arxiv:2107.03312",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2102.11906",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2102.09660",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1802.08435",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1712.01120",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

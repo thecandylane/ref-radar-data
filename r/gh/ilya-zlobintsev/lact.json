@@ -1,0 +1,73 @@
+{
+  "id": "gh:ilya-zlobintsev/lact",
+  "kind": "repo",
+  "url": "https://github.com/ilya-zlobintsev/LACT",
+  "title": "LACT",
+  "why": "Sets clocks, undervolts, power caps and custom fan curves on AMD, Nvidia and Intel GPUs from a service that runs without a graphical session.",
+  "keys": {
+    "races": [
+      "infra/observability",
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "infra/observability",
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ilya-zlobintsev/LACT",
+    "sha": "8a04261e26d0fc3dc3960828d0d1c9d1d209a68e",
+    "file_url": "https://cdn.jsdelivr.net/gh/ilya-zlobintsev/LACT@8a04261e26d0fc3dc3960828d0d1c9d1d209a68e/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 6146,
+    "forks": 181,
+    "watchers": 30,
+    "size_mb": 13,
+    "created_at": "2020-10-17T14:11:55Z",
+    "last_commit_at": "2026-12-28T21:47:11Z",
+    "releases": 37,
+    "tags": 41,
+    "archived": false,
+    "release": {
+      "tag": "v0.10.2",
+      "at": "2026-12-21T20:39:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8a04261e26d0fc3dc3960828d0d1c9d1d209a68e",
+    "v": 5
+  },
+  "pins_before": [
+    "984a7043538fea1b017ffa2a7767f1e4790d7e37"
+  ],
+  "pinned_at": "2026-12-28T21:47:11Z"
+}

@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7f33d3461dbf064f3afaa45c35c868b724c8bb26"
+  },
+  "id": "gh:flowable/flowable.github.io",
+  "kind": "repo",
+  "url": "https://github.com/flowable/flowable.github.io",
+  "title": "flowable.github.io",
+  "why": "Serves the Flowable Helm charts and Eclipse Designer plugin artifacts from GitHub Pages, so the builds download without cloning any code.",
+  "keys": {
+    "races": [
+      "business-apps/bpm"
+    ],
+    "lanes": [
+      "business-apps/bpm"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/flowable/flowable.github.io",
+    "sha": "7f33d3461dbf064f3afaa45c35c868b724c8bb26",
+    "file_url": "https://cdn.jsdelivr.net/gh/flowable/flowable.github.io@7f33d3461dbf064f3afaa45c35c868b724c8bb26/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "none",
+    "stars": 17,
+    "forks": 12,
+    "watchers": 9,
+    "size_mb": 38,
+    "created_at": "2016-10-13T07:00:07Z",
+    "last_commit_at": "2022-08-16T08:27:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7f33d3461dbf064f3afaa45c35c868b724c8bb26",
+    "v": 5
+  },
+  "pinned_at": "2022-08-16T08:27:23Z"
+}

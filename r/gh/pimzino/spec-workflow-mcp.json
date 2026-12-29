@@ -1,0 +1,69 @@
+{
+  "id": "gh:pimzino/spec-workflow-mcp",
+  "kind": "repo",
+  "url": "https://github.com/Pimzino/spec-workflow-mcp",
+  "title": "spec-workflow-mcp",
+  "why": "Walks an agent through requirements, design and tasks in order, with approval rounds and revisions tracked on a live dashboard.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Pimzino/spec-workflow-mcp",
+    "sha": "d38e82eaa8a6a2f5480285fa1feb8cf8378c86e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/Pimzino/spec-workflow-mcp@d38e82eaa8a6a2f5480285fa1feb8cf8378c86e0/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "GPL-3.0",
+    "stars": 4304,
+    "forks": 357,
+    "watchers": 31,
+    "size_mb": 64,
+    "created_at": "2025-08-07T13:18:06Z",
+    "last_commit_at": "2026-07-03T19:19:12Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d38e82eaa8a6a2f5480285fa1feb8cf8378c86e0",
+    "v": 5
+  },
+  "pinned_at": "2026-07-03T19:19:12Z"
+}

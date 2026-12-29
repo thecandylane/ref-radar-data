@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:615f1cc28713af378fabdee81df9f055bc843265"
+  },
+  "id": "gh:kelindar/event",
+  "kind": "repo",
+  "url": "https://github.com/kelindar/event",
+  "title": "kelindar/event",
+  "why": "Publishes typed events to subscribers inside one Go process, each handled in its own goroutine, so modules stay decoupled without channels.",
+  "keys": {
+    "races": [
+      "practice/architecture",
+      "dev-tools/event-buses"
+    ],
+    "lanes": [
+      "practice/architecture",
+      "dev-tools/event-buses"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kelindar/event",
+    "sha": "615f1cc28713af378fabdee81df9f055bc843265",
+    "file_url": "https://cdn.jsdelivr.net/gh/kelindar/event@615f1cc28713af378fabdee81df9f055bc843265/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 560,
+    "forks": 10,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2020-06-17T05:56:52Z",
+    "last_commit_at": "2025-06-30T11:14:57Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.2",
+      "at": "2025-05-29T20:20:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "615f1cc28713af378fabdee81df9f055bc843265",
+    "v": 5
+  },
+  "pinned_at": "2025-06-30T11:14:57Z"
+}

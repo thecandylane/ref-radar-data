@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4ebe83d5908626f8da43b5f749ef5ec407aff02f"
+  },
+  "id": "gh:cespare/reflex",
+  "kind": "repo",
+  "url": "https://github.com/cespare/reflex",
+  "title": "cespare/reflex",
+  "why": "Reruns a build or test after saves, batching the write bursts from an editor so one edit triggers one run.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "dev-tools/file-watching"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "dev-tools/file-watching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cespare/reflex",
+    "sha": "4ebe83d5908626f8da43b5f749ef5ec407aff02f",
+    "file_url": "https://cdn.jsdelivr.net/gh/cespare/reflex@4ebe83d5908626f8da43b5f749ef5ec407aff02f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 3550,
+    "forks": 145,
+    "watchers": 36,
+    "size_mb": 1,
+    "created_at": "2013-05-21T03:26:29Z",
+    "last_commit_at": "2026-02-26T23:46:42Z",
+    "releases": 2,
+    "tags": 5,
+    "archived": false,
+    "release": {
+      "tag": "v0.3.2",
+      "at": "2026-02-26T23:46:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4ebe83d5908626f8da43b5f749ef5ec407aff02f",
+    "v": 5
+  },
+  "pinned_at": "2026-02-26T23:46:42Z"
+}

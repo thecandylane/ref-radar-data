@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4d9cd1e22da6c4fac519146e457d46b9005da9a5"
+  },
+  "id": "gh:felixkratz/sketchybar",
+  "kind": "repo",
+  "url": "https://github.com/FelixKratz/SketchyBar",
+  "title": "SketchyBar",
+  "why": "Scriptable macOS status bar that redraws its items from shell plugins on events, so the bar can change while it runs.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/status-bars"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/status-bars"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FelixKratz/SketchyBar",
+    "sha": "4d9cd1e22da6c4fac519146e457d46b9005da9a5",
+    "file_url": "https://cdn.jsdelivr.net/gh/FelixKratz/SketchyBar@4d9cd1e22da6c4fac519146e457d46b9005da9a5/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-3.0",
+    "stars": 12711,
+    "forks": 215,
+    "watchers": 29,
+    "size_mb": 16,
+    "created_at": "2021-08-13T14:28:04Z",
+    "last_commit_at": "2026-12-15T15:48:19Z",
+    "releases": 81,
+    "tags": 101,
+    "archived": false,
+    "release": {
+      "tag": "v2.24.1",
+      "at": "2026-10-09T21:14:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4d9cd1e22da6c4fac519146e457d46b9005da9a5",
+    "v": 5
+  }
+}

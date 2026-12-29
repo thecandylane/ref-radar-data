@@ -1,0 +1,64 @@
+{
+  "id": "gh:timvisee/send",
+  "kind": "repo",
+  "url": "https://github.com/timvisee/send",
+  "title": "send",
+  "why": "Sends encrypted files to other users from a web page, and stays compatible with the ffsend command-line client.",
+  "keys": {
+    "races": [
+      "infra/file-sharing"
+    ],
+    "lanes": [
+      "infra/file-sharing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/timvisee/send",
+    "sha": "b3fef6f577eb8934714cb9ee495714d28dad3d41",
+    "file_url": "https://cdn.jsdelivr.net/gh/timvisee/send@b3fef6f577eb8934714cb9ee495714d28dad3d41/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MPL-2.0",
+    "stars": 5995,
+    "forks": 359,
+    "watchers": 30,
+    "size_mb": 28,
+    "created_at": "2020-10-01T15:56:00Z",
+    "last_commit_at": "2026-12-13T15:32:57Z",
+    "releases": 0,
+    "tags": 103,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b3fef6f577eb8934714cb9ee495714d28dad3d41",
+    "v": 5
+  }
+}

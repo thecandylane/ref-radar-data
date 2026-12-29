@@ -1,0 +1,60 @@
+{
+  "id": "hf:unsloth/qwen-image-2.1-turbo-gguf",
+  "kind": "model",
+  "url": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF",
+  "title": "Qwen-Image-2.1-Turbo-GGUF",
+  "why": "Turbo 8-step Qwen image model in GGUF builds from Q2_K to F16, each scored by LPIPS against bf16 at 8 steps.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "media/image-generation"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "media/image-generation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF",
+    "sha": "bd53e520a64472adaff780da0b2f2d7eb1605e30",
+    "file_url": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF/raw/bd53e520a64472adaff780da0b2f2d7eb1605e30/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 64839,
+    "created_at": "2026-10-10T05:33:27.000Z",
+    "last_commit_at": "2026-11-11T04:53:20.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 164,
+    "downloads_30d": 2943889
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-11T04:53:20.000Z"
+}

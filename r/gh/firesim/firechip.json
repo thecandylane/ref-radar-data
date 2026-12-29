@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:acd465111b3ead6b84f0dd2334f9bd61462a15bf"
+  },
+  "id": "gh:firesim/firechip",
+  "kind": "repo",
+  "url": "https://github.com/firesim/firechip",
+  "title": "firechip",
+  "why": "Generates a RISC-V SoC from Chisel with MMIO peripherals, DMA ports and RoCC accelerators, then runs it in a Verilator simulation.",
+  "keys": {
+    "races": [
+      "engineering/hdl"
+    ],
+    "lanes": [
+      "engineering/hdl"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/firesim/firechip",
+    "sha": "acd465111b3ead6b84f0dd2334f9bd61462a15bf",
+    "file_url": "https://cdn.jsdelivr.net/gh/firesim/firechip@acd465111b3ead6b84f0dd2334f9bd61462a15bf/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 55,
+    "forks": 30,
+    "watchers": 28,
+    "size_mb": 1,
+    "created_at": "2017-09-11T17:17:22Z",
+    "last_commit_at": "2019-06-26T22:39:02Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "acd465111b3ead6b84f0dd2334f9bd61462a15bf",
+    "v": 5
+  },
+  "pinned_at": "2019-06-26T22:39:02Z"
+}

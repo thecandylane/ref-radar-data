@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:73ddded19b4ce8f0e91ca236f8267f9d495eb78a"
+  },
+  "id": "gh:jameswoolfenden/sato",
+  "kind": "repo",
+  "url": "https://github.com/JamesWoolfenden/sato",
+  "title": "sato",
+  "why": "Translates ARM templates and CloudFormation-style templates into Terraform, with an optional AI fallback for parts it cannot map.",
+  "keys": {
+    "races": [
+      "infra/iac",
+      "dev-tools/code-generation"
+    ],
+    "lanes": [
+      "infra/iac",
+      "dev-tools/code-generation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JamesWoolfenden/sato",
+    "sha": "73ddded19b4ce8f0e91ca236f8267f9d495eb78a",
+    "file_url": "https://cdn.jsdelivr.net/gh/JamesWoolfenden/sato@73ddded19b4ce8f0e91ca236f8267f9d495eb78a/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 108,
+    "forks": 8,
+    "watchers": 3,
+    "size_mb": 9,
+    "created_at": "2022-10-14T13:22:43Z",
+    "last_commit_at": "2026-12-15T08:44:21Z",
+    "releases": 60,
+    "tags": 69,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.52",
+      "at": "2026-11-11T15:53:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "73ddded19b4ce8f0e91ca236f8267f9d495eb78a",
+    "v": 5
+  }
+}

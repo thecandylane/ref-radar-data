@@ -1,0 +1,67 @@
+{
+  "id": "gh:mhfed/vn-law-check",
+  "kind": "repo",
+  "url": "https://github.com/mhfed/vn-law-check",
+  "title": "vn-law-check",
+  "why": "Scans a site for Vietnamese law checks and writes the evidence behind each one as JSON for an agent to read.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "legal/legal-ai"
+    ],
+    "lanes": [
+      "agents/skills",
+      "legal/legal-ai"
+    ],
+    "capabilities": [
+      "agents/skills/plugin-specs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mhfed/vn-law-check",
+    "sha": "eb28d477596013872a12f40c7c55b8ed4807ac84",
+    "file_url": "https://cdn.jsdelivr.net/gh/mhfed/vn-law-check@eb28d477596013872a12f40c7c55b8ed4807ac84/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 553,
+    "forks": 123,
+    "watchers": 1,
+    "size_mb": 2,
+    "created_at": "2026-11-02T09:22:02Z",
+    "last_commit_at": "2026-12-25T01:44:41Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.7.1",
+      "at": "2026-11-20T03:22:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "eb28d477596013872a12f40c7c55b8ed4807ac84",
+    "v": 5
+  }
+}

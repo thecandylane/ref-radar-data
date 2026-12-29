@@ -1,0 +1,65 @@
+{
+  "id": "gh:mattermost/mattermost",
+  "kind": "repo",
+  "url": "https://github.com/mattermost/mattermost",
+  "title": "mattermost",
+  "why": "Self-hosted team chat server in Go with React clients, running as a single Linux binary backed by PostgreSQL.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "business-apps/team-chat"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "business-apps/team-chat"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mattermost/mattermost",
+    "sha": "aa9fe42693ce33e86615c22ef7a81e0ff4cbd924",
+    "file_url": "https://raw.githubusercontent.com/mattermost/mattermost/aa9fe42693ce33e86615c22ef7a81e0ff4cbd924/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 39989,
+    "forks": 9209,
+    "watchers": 588,
+    "size_mb": 1482,
+    "created_at": "2015-06-15T06:50:02Z",
+    "last_commit_at": "2026-12-28T09:12:39Z",
+    "releases": 1072,
+    "tags": 1639,
+    "archived": false,
+    "release": {
+      "tag": "v11.7.18",
+      "at": "2026-12-24T15:32:59.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "aa9fe42693ce33e86615c22ef7a81e0ff4cbd924",
+    "v": 5
+  }
+}

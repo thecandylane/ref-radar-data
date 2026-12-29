@@ -1,0 +1,67 @@
+{
+  "id": "gh:oracle/oci-go-sdk",
+  "kind": "repo",
+  "url": "https://github.com/oracle/oci-go-sdk",
+  "title": "oci-go-sdk",
+  "why": "Go client library for a whole cloud provider, generating a package per service so applications can call its APIs with typed requests and retries.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks"
+    ],
+    "lanes": [
+      "infra/cloud-sdks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/oracle/oci-go-sdk",
+    "sha": "c6ee1d1cc305dc588ae90deb682544257a458fe5",
+    "file_url": "https://cdn.jsdelivr.net/gh/oracle/oci-go-sdk@c6ee1d1cc305dc588ae90deb682544257a458fe5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 219,
+    "forks": 105,
+    "watchers": 40,
+    "size_mb": 206,
+    "created_at": "2017-11-20T21:30:35Z",
+    "last_commit_at": "2026-12-21T20:39:11Z",
+    "releases": 387,
+    "tags": 390,
+    "archived": false,
+    "release": {
+      "tag": "v65.134.1",
+      "at": "2026-12-21T20:39:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c6ee1d1cc305dc588ae90deb682544257a458fe5",
+    "v": 5
+  }
+}

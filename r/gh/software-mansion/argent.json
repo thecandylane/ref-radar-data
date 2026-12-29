@@ -1,0 +1,75 @@
+{
+  "id": "gh:software-mansion/argent",
+  "kind": "repo",
+  "url": "https://github.com/software-mansion/argent",
+  "title": "argent",
+  "why": "Installs a CLI that writes MCP configs for each detected agent, and runs e2e flows from a suite config file.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "dev-tools/testing",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/tools",
+      "dev-tools/testing",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "dev-tools/testing/e2e-testing",
+      "agents/clients/terminal-clients"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/software-mansion/argent",
+    "sha": "7aa5f91980f0172eeef9a33fa5a27c2b2aee1db6",
+    "file_url": "https://cdn.jsdelivr.net/gh/software-mansion/argent@7aa5f91980f0172eeef9a33fa5a27c2b2aee1db6/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 3450,
+    "forks": 182,
+    "watchers": 3,
+    "size_mb": 150,
+    "created_at": "2026-02-23T15:38:39Z",
+    "last_commit_at": "2026-12-23T20:35:12Z",
+    "releases": 53,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v0.40.0",
+      "at": "2026-12-23T20:47:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7aa5f91980f0172eeef9a33fa5a27c2b2aee1db6",
+    "v": 5
+  }
+}

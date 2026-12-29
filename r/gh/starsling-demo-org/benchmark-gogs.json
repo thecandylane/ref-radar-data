@@ -1,0 +1,63 @@
+{
+  "id": "gh:starsling-demo-org/benchmark-gogs",
+  "kind": "repo",
+  "url": "https://github.com/starsling-demo-org/benchmark-gogs",
+  "title": "benchmark-gogs",
+  "why": "Replays gogs's own CI on GitHub-hosted runners and StarSling Runners, with medians over 5 rounds and an ARM cross-compile fix.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/starsling-demo-org/benchmark-gogs",
+    "sha": "ec6ce783b31a298ae79018d51311924415e5e313",
+    "file_url": "https://cdn.jsdelivr.net/gh/starsling-demo-org/benchmark-gogs@ec6ce783b31a298ae79018d51311924415e5e313/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 202,
+    "created_at": "2026-11-15T23:40:25Z",
+    "last_commit_at": "2026-11-17T08:34:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ec6ce783b31a298ae79018d51311924415e5e313",
+    "v": 5
+  },
+  "pinned_at": "2026-11-17T08:34:27Z"
+}

@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1f14af279c1ec8fda0cf04f77ec0ba838936d33f"
+  },
+  "id": "gh:coderofsalvation/imagegrep-bash",
+  "kind": "repo",
+  "url": "https://github.com/coderofsalvation/imagegrep-bash",
+  "title": "imagegrep-bash",
+  "why": "Greps the text of a PDF or image by running OCR first, so one known word and its length can settle whether a scan holds it.",
+  "keys": {
+    "races": [
+      "data/search",
+      "data/document-parsing"
+    ],
+    "lanes": [
+      "data/search",
+      "data/document-parsing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coderofsalvation/imagegrep-bash",
+    "sha": "1f14af279c1ec8fda0cf04f77ec0ba838936d33f",
+    "file_url": "https://cdn.jsdelivr.net/gh/coderofsalvation/imagegrep-bash@1f14af279c1ec8fda0cf04f77ec0ba838936d33f/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "AGPL-3.0",
+    "stars": 7,
+    "forks": 2,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2015-04-09T09:44:48Z",
+    "last_commit_at": "2020-05-28T19:08:05Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1f14af279c1ec8fda0cf04f77ec0ba838936d33f",
+    "v": 5
+  },
+  "pinned_at": "2020-05-28T19:08:05Z"
+}

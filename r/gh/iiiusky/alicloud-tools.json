@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:937f73f73b2320f8e748354ddda104f21c7510d7"
+  },
+  "id": "gh:iiiusky/alicloud-tools",
+  "kind": "repo",
+  "url": "https://github.com/iiiusky/alicloud-tools",
+  "title": "alicloud-tools",
+  "why": "Runs ECS queries, remote commands, security group rule changes and RAM user management from one CLI, with STS token mode.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/cloud-sdks"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/cloud-sdks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.MD",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iiiusky/alicloud-tools",
+    "sha": "937f73f73b2320f8e748354ddda104f21c7510d7",
+    "file_url": "https://cdn.jsdelivr.net/gh/iiiusky/alicloud-tools@937f73f73b2320f8e748354ddda104f21c7510d7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 874,
+    "forks": 126,
+    "watchers": 14,
+    "size_mb": 14,
+    "created_at": "2020-10-27T08:34:56Z",
+    "last_commit_at": "2023-03-02T07:00:17Z",
+    "releases": 5,
+    "tags": 6,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.5",
+      "at": "2023-03-02T07:05:02.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "937f73f73b2320f8e748354ddda104f21c7510d7",
+    "v": 5
+  },
+  "pinned_at": "2023-03-02T07:00:17Z"
+}

@@ -1,0 +1,90 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:50cecd2209094f2cd0df44c3c412e36a596d349d"
+  },
+  "id": "gh:junyanz/igan",
+  "kind": "repo",
+  "url": "https://github.com/junyanz/iGAN",
+  "title": "iGAN",
+  "why": "Brush strokes steer a DCGAN to photo-realistic samples in real time, with the model shown as an interactive debugging view.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "design/tools"
+    ],
+    "lanes": [
+      "ml/vision",
+      "design/tools"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/junyanz/iGAN",
+    "sha": "50cecd2209094f2cd0df44c3c412e36a596d349d",
+    "file_url": "https://cdn.jsdelivr.net/gh/junyanz/iGAN@50cecd2209094f2cd0df44c3c412e36a596d349d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 4008,
+    "forks": 578,
+    "watchers": 164,
+    "size_mb": 10,
+    "created_at": "2016-09-21T06:44:49Z",
+    "last_commit_at": "2020-08-05T01:05:38Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "50cecd2209094f2cd0df44c3c412e36a596d349d",
+    "v": 5
+  },
+  "pinned_at": "2020-08-05T01:05:38Z",
+  "papers": [
+    {
+      "id": "arxiv:1609.03552",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1511.06434",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1406.2661",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

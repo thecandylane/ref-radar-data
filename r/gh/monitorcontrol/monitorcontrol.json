@@ -1,0 +1,65 @@
+{
+  "id": "gh:monitorcontrol/monitorcontrol",
+  "kind": "repo",
+  "url": "https://github.com/MonitorControl/MonitorControl",
+  "title": "MonitorControl",
+  "why": "Sets external monitor brightness and volume from a menubar slider, using DDC, and shows the native macOS OSD.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/tweaks"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/tweaks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MonitorControl/MonitorControl",
+    "sha": "7cfe64500d19cbbcbf82121a91c826f658a403bd",
+    "file_url": "https://cdn.jsdelivr.net/gh/MonitorControl/MonitorControl@7cfe64500d19cbbcbf82121a91c826f658a403bd/{path}"
+  },
+  "facts": {
+    "lang": "Swift",
+    "license": "MIT",
+    "stars": 35113,
+    "forks": 1071,
+    "watchers": 170,
+    "size_mb": 29,
+    "created_at": "2017-09-16T21:13:40Z",
+    "last_commit_at": "2026-12-20T09:31:23Z",
+    "releases": 27,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v4.4.0",
+      "at": "2026-09-15T09:41:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7cfe64500d19cbbcbf82121a91c826f658a403bd",
+    "v": 5
+  }
+}

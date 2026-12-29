@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:294751426d32fa0daaeffae90552afd19a6d847e"
+  },
+  "id": "gh:iot-onboarding/mud-visualizer",
+  "kind": "repo",
+  "url": "https://github.com/iot-onboarding/mud-visualizer",
+  "title": "mud-visualizer",
+  "why": "Reads MUD files in JSON and shows their ACL rules visually, so you can check a device's traffic before deploying it.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "netsec/ids"
+    ],
+    "lanes": [
+      "infra/networking",
+      "netsec/ids"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/iot-onboarding/mud-visualizer",
+    "sha": "294751426d32fa0daaeffae90552afd19a6d847e",
+    "file_url": "https://cdn.jsdelivr.net/gh/iot-onboarding/mud-visualizer@294751426d32fa0daaeffae90552afd19a6d847e/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "BSD-3-Clause",
+    "stars": 10,
+    "forks": 8,
+    "watchers": 3,
+    "size_mb": 21,
+    "created_at": "2019-07-04T17:08:27Z",
+    "last_commit_at": "2022-01-23T19:40:50Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "294751426d32fa0daaeffae90552afd19a6d847e",
+    "v": 5
+  },
+  "pinned_at": "2022-01-23T19:40:50Z",
+  "papers": [
+    {
+      "id": "arxiv:2107.06372",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

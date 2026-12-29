@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:43994a365ffb067d58fc36cd363b2114a9037a48"
+  },
+  "id": "gh:getumbrel/llama-gpt",
+  "kind": "repo",
+  "url": "https://github.com/getumbrel/llama-gpt",
+  "title": "llama-gpt",
+  "why": "Chat UI and OpenAI-compatible API in one Docker stack, so Llama 2 and Code Llama models run on your own hardware.",
+  "keys": {
+    "races": [
+      "llm-infra/chat-apps",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/chat-apps",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/chat-apps/self-hosted-chat"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/getumbrel/llama-gpt",
+    "sha": "43994a365ffb067d58fc36cd363b2114a9037a48",
+    "file_url": "https://cdn.jsdelivr.net/gh/getumbrel/llama-gpt@43994a365ffb067d58fc36cd363b2114a9037a48/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 10916,
+    "forks": 697,
+    "watchers": 74,
+    "size_mb": 2,
+    "created_at": "2023-07-22T20:12:54Z",
+    "last_commit_at": "2023-10-09T09:50:17Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "43994a365ffb067d58fc36cd363b2114a9037a48",
+    "v": 5
+  },
+  "pinned_at": "2023-10-09T09:50:17Z"
+}

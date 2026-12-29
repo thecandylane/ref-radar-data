@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d866126817fcc10595a3e7cd4b40efe626f05a7c"
+  },
+  "id": "gh:aws/aws-sdk-java",
+  "kind": "repo",
+  "url": "https://github.com/aws/aws-sdk-java",
+  "title": "aws-sdk-java",
+  "why": "Maven modules for calling S3, DynamoDB and EC2 from Java, but past end-of-support, so migrate to the 2.x SDK.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks"
+    ],
+    "lanes": [
+      "infra/cloud-sdks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aws/aws-sdk-java",
+    "sha": "d866126817fcc10595a3e7cd4b40efe626f05a7c",
+    "file_url": "https://raw.githubusercontent.com/aws/aws-sdk-java/d866126817fcc10595a3e7cd4b40efe626f05a7c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4202,
+    "forks": 2762,
+    "watchers": 281,
+    "size_mb": 6715,
+    "created_at": "2010-03-22T23:34:58Z",
+    "last_commit_at": "2026-01-05T23:46:04Z",
+    "releases": 0,
+    "tags": 2023,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d866126817fcc10595a3e7cd4b40efe626f05a7c",
+    "v": 5
+  },
+  "pinned_at": "2026-01-05T23:46:04Z"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gh:pranshuparmar/witr",
+  "kind": "repo",
+  "url": "https://github.com/pranshuparmar/witr",
+  "title": "witr",
+  "why": "Shows what started a process or port by walking its ancestry, launchd service, and container, then renders the chain in the terminal.",
+  "keys": {
+    "races": [
+      "forensics/triage",
+      "infra/observability",
+      "desktop/terminal-ui"
+    ],
+    "lanes": [
+      "forensics/triage",
+      "infra/observability",
+      "desktop/terminal-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pranshuparmar/witr",
+    "sha": "0e2b9c1eb7eced2ce377a73bf7dd533dd1285e83",
+    "file_url": "https://cdn.jsdelivr.net/gh/pranshuparmar/witr@0e2b9c1eb7eced2ce377a73bf7dd533dd1285e83/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 23769,
+    "forks": 839,
+    "watchers": 51,
+    "size_mb": 13,
+    "created_at": "2025-12-20T17:26:59Z",
+    "last_commit_at": "2026-12-24T13:57:00Z",
+    "releases": 24,
+    "tags": 24,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-12-24T14:03:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0e2b9c1eb7eced2ce377a73bf7dd533dd1285e83",
+    "v": 5
+  }
+}

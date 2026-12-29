@@ -1,0 +1,70 @@
+{
+  "id": "gh:scream3r/java-simple-serial-connector",
+  "kind": "repo",
+  "url": "https://github.com/scream3r/java-simple-serial-connector",
+  "title": "java-simple-serial-connector",
+  "why": "Opens and reads serial ports from Java, with native libraries bundled in the jar so no separate native setup is needed.",
+  "keys": {
+    "races": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "lanes": [
+      "embedded/drivers",
+      "embedded/serial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.txt",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/scream3r/java-simple-serial-connector",
+    "sha": "f5564869f8a70503c29c0d24609245321ba39b2c",
+    "file_url": "https://cdn.jsdelivr.net/gh/scream3r/java-simple-serial-connector@f5564869f8a70503c29c0d24609245321ba39b2c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "none",
+    "stars": 617,
+    "forks": 293,
+    "watchers": 75,
+    "size_mb": 2,
+    "created_at": "2013-03-11T11:05:15Z",
+    "last_commit_at": "2014-01-24T14:34:02Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v2.8.0",
+      "at": "2014-01-24T14:00:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f5564869f8a70503c29c0d24609245321ba39b2c",
+    "v": 5
+  },
+  "pinned_at": "2014-01-24T14:34:02Z"
+}

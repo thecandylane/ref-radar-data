@@ -1,0 +1,69 @@
+{
+  "id": "gh:microsoft/oxidizer",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/oxidizer",
+  "title": "oxidizer",
+  "why": "Rust executor and spawner crates that run tasks on tokio or arty through one spawn call, plus allocator hints per thread.",
+  "keys": {
+    "races": [
+      "systems/concurrency",
+      "systems/memory"
+    ],
+    "lanes": [
+      "systems/concurrency",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/oxidizer",
+    "sha": "73a599a0dcc6b27a57ceecbd9151c0239a6f0cbf",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/oxidizer@73a599a0dcc6b27a57ceecbd9151c0239a6f0cbf/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 211,
+    "forks": 38,
+    "watchers": 3,
+    "size_mb": 46,
+    "created_at": "2025-04-16T15:21:33Z",
+    "last_commit_at": "2026-12-28T13:43:50Z",
+    "releases": 785,
+    "tags": 955,
+    "archived": false,
+    "release": {
+      "tag": "cachet-v0.21.0",
+      "at": "2026-12-19T06:21:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "73a599a0dcc6b27a57ceecbd9151c0239a6f0cbf",
+    "v": 5
+  }
+}

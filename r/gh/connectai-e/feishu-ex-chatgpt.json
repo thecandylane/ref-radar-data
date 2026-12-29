@@ -1,0 +1,80 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:167d493b141dccb46d819a48b4429763bf4e2433"
+  },
+  "id": "gh:connectai-e/feishu-ex-chatgpt",
+  "kind": "repo",
+  "url": "https://github.com/ConnectAI-E/Feishu-EX-ChatGPT",
+  "title": "Feishu-EX-ChatGPT",
+  "why": "Connects ChatGPT to Feishu bots, where messages starting with # run plugins such as Stable Diffusion and Google Search.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/frameworks/bot-frameworks"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ConnectAI-E/Feishu-EX-ChatGPT",
+    "sha": "167d493b141dccb46d819a48b4429763bf4e2433",
+    "file_url": "https://cdn.jsdelivr.net/gh/ConnectAI-E/Feishu-EX-ChatGPT@167d493b141dccb46d819a48b4429763bf4e2433/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 86,
+    "forks": 16,
+    "watchers": 4,
+    "size_mb": 3,
+    "created_at": "2023-04-10T15:57:49Z",
+    "last_commit_at": "2023-05-29T12:30:28Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "167d493b141dccb46d819a48b4429763bf4e2433",
+    "v": 5
+  },
+  "pinned_at": "2023-05-29T12:30:28Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gh:ggreer/the_silver_searcher",
+  "kind": "repo",
+  "url": "https://github.com/ggreer/the_silver_searcher",
+  "title": "the_silver_searcher",
+  "why": "Searches a code tree faster than ack by reading files in parallel with mmap and skipping paths listed in .gitignore.",
+  "keys": {
+    "races": [
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ggreer/the_silver_searcher",
+    "sha": "d6524ade8e66d26540511c33676111be65928af2",
+    "file_url": "https://cdn.jsdelivr.net/gh/ggreer/the_silver_searcher@d6524ade8e66d26540511c33676111be65928af2/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 27140,
+    "forks": 1433,
+    "watchers": 409,
+    "size_mb": 3,
+    "created_at": "2011-11-19T19:50:47Z",
+    "last_commit_at": "2026-12-25T08:28:15Z",
+    "releases": 0,
+    "tags": 49,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d6524ade8e66d26540511c33676111be65928af2",
+    "v": 5
+  },
+  "pins_before": [
+    "9894919f1c999c04b1eea3cdd162fb6bb7da61ef"
+  ],
+  "pinned_at": "2026-12-25T08:28:15Z"
+}

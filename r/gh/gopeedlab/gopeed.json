@@ -1,0 +1,87 @@
+{
+  "id": "gh:gopeedlab/gopeed",
+  "kind": "repo",
+  "url": "https://github.com/GopeedLab/gopeed",
+  "title": "gopeed",
+  "why": "Pulls files over HTTP, BitTorrent, FTP and HLS at once, with an MCP endpoint so an AI agent can start and check downloads.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform",
+      "agents/tools",
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "lanes": [
+      "mobile/cross-platform",
+      "agents/tools",
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GopeedLab/gopeed",
+    "sha": "ea1f301f3d577d46e8ee652cb151c4bcd1a216dd",
+    "file_url": "https://cdn.jsdelivr.net/gh/GopeedLab/gopeed@ea1f301f3d577d46e8ee652cb151c4bcd1a216dd/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 30632,
+    "forks": 2007,
+    "watchers": 183,
+    "size_mb": 36,
+    "created_at": "2019-04-21T07:23:32Z",
+    "last_commit_at": "2026-12-27T15:06:21Z",
+    "releases": 67,
+    "tags": 67,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-11-25T23:38:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ea1f301f3d577d46e8ee652cb151c4bcd1a216dd",
+    "v": 5
+  },
+  "pins_before": [
+    "6ed7780c372ad215226010a96fae74045df5cc5d"
+  ],
+  "pinned_at": "2026-12-27T15:06:21Z"
+}

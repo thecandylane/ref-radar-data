@@ -1,0 +1,78 @@
+{
+  "id": "gh:vshulcz/deja-vu",
+  "kind": "repo",
+  "url": "https://github.com/vshulcz/deja-vu",
+  "title": "deja-vu",
+  "why": "Searches past sessions from Claude, Codex and Aider so an agent can recall earlier work, with access checks for each client.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/skills",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/vshulcz/deja-vu",
+    "sha": "30393dece623b344a78023aff3ae0bc640f76555",
+    "file_url": "https://cdn.jsdelivr.net/gh/vshulcz/deja-vu@30393dece623b344a78023aff3ae0bc640f76555/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2050,
+    "forks": 323,
+    "watchers": 5,
+    "size_mb": 65,
+    "created_at": "2026-07-14T07:45:44Z",
+    "last_commit_at": "2026-12-29T08:48:48Z",
+    "releases": 90,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v0.26.3",
+      "at": "2026-12-24T09:49:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "30393dece623b344a78023aff3ae0bc640f76555",
+    "v": 5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh:meta/folly",
+  "kind": "repo",
+  "url": "https://github.com/meta/folly",
+  "title": "folly",
+  "why": "Fills gaps in the C++ standard library with F14 hash maps, hazard pointers and IOBuf buffers, tuned for performance at large scale.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries",
+      "systems/concurrency",
+      "systems/memory"
+    ],
+    "lanes": [
+      "languages/standard-libraries",
+      "systems/concurrency",
+      "systems/memory"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/meta/folly",
+    "sha": "d8fed0f8e4d1bd3cece5463c25773e70e0cbd43d",
+    "file_url": "https://cdn.jsdelivr.net/gh/meta/folly@d8fed0f8e4d1bd3cece5463c25773e70e0cbd43d/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 30594,
+    "forks": 5891,
+    "watchers": 986,
+    "size_mb": 68,
+    "created_at": "2012-06-01T20:49:04Z",
+    "last_commit_at": "2026-12-29T08:10:24Z",
+    "releases": 318,
+    "tags": 559,
+    "archived": false,
+    "release": {
+      "tag": "v2026.12.28.00",
+      "at": "2026-12-28T16:07:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d8fed0f8e4d1bd3cece5463c25773e70e0cbd43d",
+    "v": 5
+  },
+  "pins_before": [
+    "7c90a4a2c9c15e2788d7e7cc51b128bb6ce7fbce"
+  ],
+  "pinned_at": "2026-12-29T08:10:24Z"
+}

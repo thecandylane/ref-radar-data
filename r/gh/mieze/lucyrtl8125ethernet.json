@@ -1,0 +1,65 @@
+{
+  "id": "gh:mieze/lucyrtl8125ethernet",
+  "kind": "repo",
+  "url": "https://github.com/Mieze/LucyRTL8125Ethernet",
+  "title": "LucyRTL8125Ethernet",
+  "why": "Brings the RTL8125 ethernet chip to macOS as a kernel driver, with TSO preparation, EEPROM reads and DASH management.",
+  "keys": {
+    "races": [
+      "embedded/drivers",
+      "infra/networking"
+    ],
+    "lanes": [
+      "embedded/drivers",
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Mieze/LucyRTL8125Ethernet",
+    "sha": "1fb258b86684f988a9c0472f40902bca558ed12c",
+    "file_url": "https://cdn.jsdelivr.net/gh/Mieze/LucyRTL8125Ethernet@1fb258b86684f988a9c0472f40902bca558ed12c/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 297,
+    "forks": 37,
+    "watchers": 12,
+    "size_mb": 4,
+    "created_at": "2020-04-18T20:10:14Z",
+    "last_commit_at": "2026-12-25T16:39:35Z",
+    "releases": 7,
+    "tags": 9,
+    "archived": false,
+    "release": {
+      "tag": "v1.2.5",
+      "at": "2026-12-25T16:46:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1fb258b86684f988a9c0472f40902bca558ed12c",
+    "v": 5
+  }
+}

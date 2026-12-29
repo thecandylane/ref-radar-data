@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b007228163b94b20a0a11879806d089451c6c854"
+  },
+  "id": "gh:bazelment/trunk",
+  "kind": "repo",
+  "url": "https://github.com/bazelment/trunk",
+  "title": "trunk",
+  "why": "Ships BUILD files for a set of C++ and Java projects so bazel can build them, with dependencies kept as git submodules under third_party.",
+  "keys": {
+    "races": [
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bazelment/trunk",
+    "sha": "b007228163b94b20a0a11879806d089451c6c854",
+    "file_url": "https://cdn.jsdelivr.net/gh/bazelment/trunk@b007228163b94b20a0a11879806d089451c6c854/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 241,
+    "forks": 57,
+    "watchers": 28,
+    "size_mb": 3,
+    "created_at": "2015-03-25T22:37:52Z",
+    "last_commit_at": "2026-08-15T00:30:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b007228163b94b20a0a11879806d089451c6c854",
+    "v": 5
+  },
+  "pinned_at": "2026-08-15T00:30:29Z"
+}

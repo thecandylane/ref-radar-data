@@ -1,0 +1,64 @@
+{
+  "id": "gh:zlgopen/awtk",
+  "kind": "repo",
+  "url": "https://github.com/zlgopen/awtk",
+  "title": "awtk",
+  "why": "Ships its own copy of SDL and Wayland client bindings, so one C GUI codebase can target desktop windows and event loops.",
+  "keys": {
+    "races": [
+      "desktop/native-ui"
+    ],
+    "lanes": [
+      "desktop/native-ui"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zlgopen/awtk",
+    "sha": "a6be7b933f46c2d99a84e32bb0220c9b337b93bb",
+    "file_url": "https://raw.githubusercontent.com/zlgopen/awtk/a6be7b933f46c2d99a84e32bb0220c9b337b93bb/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 3338,
+    "forks": 789,
+    "watchers": 170,
+    "size_mb": 231,
+    "created_at": "2018-02-21T11:05:11Z",
+    "last_commit_at": "2026-12-25T09:51:47Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a6be7b933f46c2d99a84e32bb0220c9b337b93bb",
+    "v": 5
+  }
+}

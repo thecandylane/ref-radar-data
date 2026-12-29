@@ -1,0 +1,63 @@
+{
+  "id": "gh:mitchellh/go-ps",
+  "kind": "repo",
+  "url": "https://github.com/mitchellh/go-ps",
+  "title": "go-ps",
+  "why": "Lists and inspects running processes from Go on Linux, Mac OS X, Solaris and Windows, reading each OS's own process table.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mitchellh/go-ps",
+    "sha": "ddafa7589c607e0e81a7436520ccdbac913665a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/mitchellh/go-ps@ddafa7589c607e0e81a7436520ccdbac913665a2/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1487,
+    "forks": 254,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2014-04-06T23:40:00Z",
+    "last_commit_at": "2020-11-20T17:12:33Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ddafa7589c607e0e81a7436520ccdbac913665a2",
+    "v": 5
+  },
+  "pinned_at": "2020-11-20T17:12:33Z"
+}

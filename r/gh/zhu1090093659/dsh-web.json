@@ -1,0 +1,71 @@
+{
+  "id": "gh:zhu1090093659/dsh-web",
+  "kind": "repo",
+  "url": "https://github.com/zhu1090093659/dsh-web",
+  "title": "dsh-web",
+  "why": "Browser client for DeepSeek Harness that loads plugin packages into a shell and relays local services through a Cloudflare worker.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "agents/coding/plugin-architectures"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zhu1090093659/dsh-web",
+    "sha": "6cd4aa7798ce3dcdf3c2d36e1f42e94292574828",
+    "file_url": "https://cdn.jsdelivr.net/gh/zhu1090093659/dsh-web@6cd4aa7798ce3dcdf3c2d36e1f42e94292574828/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 10923,
+    "forks": 658,
+    "watchers": 12,
+    "size_mb": 1527,
+    "created_at": "2026-08-12T05:15:20Z",
+    "last_commit_at": "2026-12-29T09:20:13Z",
+    "releases": 91,
+    "tags": 94,
+    "archived": false,
+    "release": {
+      "tag": "v0.4.41",
+      "at": "2026-12-27T06:39:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6cd4aa7798ce3dcdf3c2d36e1f42e94292574828",
+    "v": 5
+  }
+}

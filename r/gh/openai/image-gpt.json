@@ -1,0 +1,67 @@
+{
+  "id": "gh:openai/image-gpt",
+  "kind": "repo",
+  "url": "https://github.com/openai/image-gpt",
+  "title": "image-gpt",
+  "why": "Sampling and evaluation scripts for pretrained iGPT checkpoints, forked from GPT-2, for testing pixel-level generative pretraining.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openai/image-gpt",
+    "sha": "c6af2ebf57e2460c71fefa53cd9054b060cf716d",
+    "file_url": "https://cdn.jsdelivr.net/gh/openai/image-gpt@c6af2ebf57e2460c71fefa53cd9054b060cf716d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 2091,
+    "forks": 382,
+    "watchers": 77,
+    "size_mb": 0,
+    "created_at": "2020-05-07T22:07:34Z",
+    "last_commit_at": "2020-12-04T03:14:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c6af2ebf57e2460c71fefa53cd9054b060cf716d",
+    "v": 5
+  },
+  "pinned_at": "2020-12-04T03:14:08Z"
+}

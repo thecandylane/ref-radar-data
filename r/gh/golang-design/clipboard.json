@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d95c7941706e35d9bf1d7a7560b0d8976c034712"
+  },
+  "id": "gh:golang-design/clipboard",
+  "kind": "repo",
+  "url": "https://github.com/golang-design/clipboard",
+  "title": "golang-design/clipboard",
+  "why": "Reads and writes clipboard text, images and files from Go on Linux, macOS, Windows and Android, and watches it for changes.",
+  "keys": {
+    "races": [
+      "desktop/clipboard",
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "desktop/clipboard",
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golang-design/clipboard",
+    "sha": "d95c7941706e35d9bf1d7a7560b0d8976c034712",
+    "file_url": "https://cdn.jsdelivr.net/gh/golang-design/clipboard@d95c7941706e35d9bf1d7a7560b0d8976c034712/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 868,
+    "forks": 82,
+    "watchers": 6,
+    "size_mb": 3,
+    "created_at": "2020-11-19T11:42:08Z",
+    "last_commit_at": "2026-09-26T10:43:04Z",
+    "releases": 26,
+    "tags": 26,
+    "archived": false,
+    "release": {
+      "tag": "v0.11.0",
+      "at": "2026-09-26T10:45:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d95c7941706e35d9bf1d7a7560b0d8976c034712",
+    "v": 5
+  },
+  "pinned_at": "2026-09-26T10:43:04Z"
+}

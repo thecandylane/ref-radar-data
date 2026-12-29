@@ -1,0 +1,63 @@
+{
+  "id": "gh:neoremind/llama2.java",
+  "kind": "repo",
+  "url": "https://github.com/neoremind/llama2.java",
+  "title": "neoremind/llama2.java",
+  "why": "Runs the Llama2 7B fp32 model in plain Java, with an int8 quantized variant, in the spirit of the C original.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neoremind/llama2.java",
+    "sha": "97a327ec745651b6de4778a2500493314fd8e347",
+    "file_url": "https://cdn.jsdelivr.net/gh/neoremind/llama2.java@97a327ec745651b6de4778a2500493314fd8e347/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 20,
+    "forks": 2,
+    "watchers": 2,
+    "size_mb": 1,
+    "created_at": "2023-11-03T15:58:39Z",
+    "last_commit_at": "2023-11-13T13:07:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "97a327ec745651b6de4778a2500493314fd8e347",
+    "v": 5
+  },
+  "pinned_at": "2023-11-13T13:07:25Z"
+}

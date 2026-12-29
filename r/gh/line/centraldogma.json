@@ -1,0 +1,65 @@
+{
+  "id": "gh:line/centraldogma",
+  "kind": "repo",
+  "url": "https://github.com/line/centraldogma",
+  "title": "centraldogma",
+  "why": "Keeps JSON, YAML and text files in projects with commits and pushes, and reads them back through path and merge queries.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/configuration",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/line/centraldogma",
+    "sha": "27ffbdf25c3ab45222c0d71a1b6fe4ee2551788e",
+    "file_url": "https://raw.githubusercontent.com/line/centraldogma/27ffbdf25c3ab45222c0d71a1b6fe4ee2551788e/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 675,
+    "forks": 142,
+    "watchers": 27,
+    "size_mb": 155,
+    "created_at": "2017-08-29T07:23:31Z",
+    "last_commit_at": "2026-12-17T05:46:33Z",
+    "releases": 154,
+    "tags": 154,
+    "archived": false,
+    "release": {
+      "tag": "centraldogma-0.90.0",
+      "at": "2026-12-17T06:14:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "27ffbdf25c3ab45222c0d71a1b6fe4ee2551788e",
+    "v": 5
+  }
+}

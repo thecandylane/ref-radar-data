@@ -1,0 +1,82 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:cbe355701546a181e77ff536371813161ad5b5ac"
+  },
+  "id": "gh:cointop-sh/cointop",
+  "kind": "repo",
+  "url": "https://github.com/cointop-sh/cointop",
+  "title": "cointop",
+  "why": "Follows coin prices and your holdings in one terminal screen, with vim-style shortcut keys and price alerts.",
+  "keys": {
+    "races": [
+      "finance/markets",
+      "desktop/terminal-ui",
+      "finance/personal"
+    ],
+    "lanes": [
+      "finance/markets",
+      "desktop/terminal-ui",
+      "finance/personal"
+    ],
+    "capabilities": [
+      "finance/markets/market-data",
+      "finance/personal/wealth-tracking"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cointop-sh/cointop",
+    "sha": "cbe355701546a181e77ff536371813161ad5b5ac",
+    "file_url": "https://cdn.jsdelivr.net/gh/cointop-sh/cointop@cbe355701546a181e77ff536371813161ad5b5ac/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 4382,
+    "forks": 346,
+    "watchers": 2,
+    "size_mb": 26,
+    "created_at": "2018-03-29T22:03:28Z",
+    "last_commit_at": "2024-04-07T22:45:52Z",
+    "releases": 52,
+    "tags": 52,
+    "archived": true,
+    "release": {
+      "tag": "v1.6.10",
+      "at": "2021-11-07T01:55:12.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cbe355701546a181e77ff536371813161ad5b5ac",
+    "v": 5
+  },
+  "pinned_at": "2024-04-07T22:45:52Z"
+}

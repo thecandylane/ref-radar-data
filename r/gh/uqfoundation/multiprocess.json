@@ -1,0 +1,74 @@
+{
+  "id": "gh:uqfoundation/multiprocess",
+  "kind": "repo",
+  "url": "https://github.com/uqfoundation/multiprocess",
+  "title": "multiprocess",
+  "why": "Runs Python work across processes with pools, queues, locks and shared memory, and keeps the same API across interpreter versions.",
+  "keys": {
+    "races": [
+      "systems/concurrency",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "systems/concurrency",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/uqfoundation/multiprocess",
+    "sha": "a515f125e4ce4b95d26fabb461ed6b9d719b5a54",
+    "file_url": "https://cdn.jsdelivr.net/gh/uqfoundation/multiprocess@a515f125e4ce4b95d26fabb461ed6b9d719b5a54/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 708,
+    "forks": 73,
+    "watchers": 19,
+    "size_mb": 2,
+    "created_at": "2015-06-20T15:45:09Z",
+    "last_commit_at": "2026-12-24T21:50:42Z",
+    "releases": 22,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "0.70.19",
+      "at": "2026-01-19T06:55:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a515f125e4ce4b95d26fabb461ed6b9d719b5a54",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:1202.1056",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

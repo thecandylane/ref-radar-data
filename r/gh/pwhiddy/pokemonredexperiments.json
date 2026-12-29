@@ -1,0 +1,73 @@
+{
+  "id": "gh:pwhiddy/pokemonredexperiments",
+  "kind": "repo",
+  "url": "https://github.com/PWhiddy/PokemonRedExperiments",
+  "title": "PokemonRedExperiments",
+  "why": "Trains a reinforcement learning agent on Pokemon Red, with a v2 script that rewards exploring coordinates and streams the run to a shared map.",
+  "keys": {
+    "races": [
+      "agents/optimization",
+      "ml/training"
+    ],
+    "lanes": [
+      "agents/optimization",
+      "ml/training"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PWhiddy/PokemonRedExperiments",
+    "sha": "7fbdef99dbb15b6cc22a0035ee997e1f264293ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/PWhiddy/PokemonRedExperiments@7fbdef99dbb15b6cc22a0035ee997e1f264293ce/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 7953,
+    "forks": 786,
+    "watchers": 78,
+    "size_mb": 85,
+    "created_at": "2019-12-25T07:52:16Z",
+    "last_commit_at": "2026-12-02T17:46:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7fbdef99dbb15b6cc22a0035ee997e1f264293ce",
+    "v": 5
+  },
+  "pinned_at": "2026-12-02T17:46:55Z",
+  "papers": [
+    {
+      "id": "arxiv:2502.19920",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

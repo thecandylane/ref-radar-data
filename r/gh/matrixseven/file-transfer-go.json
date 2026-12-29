@@ -1,0 +1,73 @@
+{
+  "id": "gh:matrixseven/file-transfer-go",
+  "kind": "repo",
+  "url": "https://github.com/MatrixSeven/file-transfer-go",
+  "title": "file-transfer-go",
+  "why": "Moves files, text and desktop screens directly between two browsers over WebRTC, so the server never stores the transferred files.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MatrixSeven/file-transfer-go",
+    "sha": "fc75a8638f34c6acbecf35f77c6b37fe6dec82c1",
+    "file_url": "https://cdn.jsdelivr.net/gh/MatrixSeven/file-transfer-go@fc75a8638f34c6acbecf35f77c6b37fe6dec82c1/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 5238,
+    "forks": 655,
+    "watchers": 29,
+    "size_mb": 5,
+    "created_at": "2025-07-28T10:11:01Z",
+    "last_commit_at": "2026-12-25T07:54:32Z",
+    "releases": 10,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0",
+      "at": "2026-12-21T02:38:56.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fc75a8638f34c6acbecf35f77c6b37fe6dec82c1",
+    "v": 5
+  }
+}

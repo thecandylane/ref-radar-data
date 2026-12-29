@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:760e05a671dd4b91102bbf6c4639a9a25bc7acf1"
+  },
+  "id": "gh:google/security-research",
+  "kind": "repo",
+  "url": "https://github.com/google/security-research",
+  "title": "security-research",
+  "why": "Verifies kernelctf Linux exploit submissions by building the matching kernel and running each exploit against it.",
+  "keys": {
+    "races": [
+      "exploit/development",
+      "learning/security-labs"
+    ],
+    "lanes": [
+      "exploit/development",
+      "learning/security-labs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/security-research",
+    "sha": "760e05a671dd4b91102bbf6c4639a9a25bc7acf1",
+    "file_url": "https://raw.githubusercontent.com/google/security-research/760e05a671dd4b91102bbf6c4639a9a25bc7acf1/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "Apache-2.0",
+    "stars": 4792,
+    "forks": 616,
+    "watchers": 217,
+    "size_mb": 338,
+    "created_at": "2020-06-15T09:19:51Z",
+    "last_commit_at": "2026-12-22T10:48:52Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "760e05a671dd4b91102bbf6c4639a9a25bc7acf1",
+    "v": 5
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "contains raw shellcode bytes"
+    ],
+    "scanned_at": "2026-12-24T23:35:15.186Z"
+  }
+}

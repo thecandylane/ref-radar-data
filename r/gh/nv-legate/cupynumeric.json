@@ -1,0 +1,70 @@
+{
+  "id": "gh:nv-legate/cupynumeric",
+  "kind": "repo",
+  "url": "https://github.com/nv-legate/cupynumeric",
+  "title": "cupynumeric",
+  "why": "Runs NumPy-style array code across GPUs through a Legate runtime, with a doctor checker that flags slow indexing patterns.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nv-legate/cupynumeric",
+    "sha": "4e0e53ef3aaffabd9b36be4c7992dc8ac7ef0eb3",
+    "file_url": "https://cdn.jsdelivr.net/gh/nv-legate/cupynumeric@4e0e53ef3aaffabd9b36be4c7992dc8ac7ef0eb3/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 980,
+    "forks": 89,
+    "watchers": 23,
+    "size_mb": 89,
+    "created_at": "2021-04-11T20:46:50Z",
+    "last_commit_at": "2026-09-21T21:20:56Z",
+    "releases": 28,
+    "tags": 106,
+    "archived": true,
+    "release": {
+      "tag": "v26.06.01",
+      "at": "2026-07-20T14:32:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4e0e53ef3aaffabd9b36be4c7992dc8ac7ef0eb3",
+    "v": 5
+  },
+  "pinned_at": "2026-09-21T21:20:56Z"
+}

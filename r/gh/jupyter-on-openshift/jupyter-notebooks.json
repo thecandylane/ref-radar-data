@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5564af22692984a8fb4f6e76e24cc0d1361788bf"
+  },
+  "id": "gh:jupyter-on-openshift/jupyter-notebooks",
+  "kind": "repo",
+  "url": "https://github.com/jupyter-on-openshift/jupyter-notebooks",
+  "title": "jupyter-notebooks",
+  "why": "Archived OpenShift builder that turns a repo's requirements.txt into a customised notebook image, last committed in 2019.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jupyter-on-openshift/jupyter-notebooks",
+    "sha": "5564af22692984a8fb4f6e76e24cc0d1361788bf",
+    "file_url": "https://cdn.jsdelivr.net/gh/jupyter-on-openshift/jupyter-notebooks@5564af22692984a8fb4f6e76e24cc0d1361788bf/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 55,
+    "forks": 108,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2017-11-25T10:32:04Z",
+    "last_commit_at": "2019-12-05T00:24:34Z",
+    "releases": 0,
+    "tags": 18,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5564af22692984a8fb4f6e76e24cc0d1361788bf",
+    "v": 5
+  },
+  "pinned_at": "2019-12-05T00:24:34Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
+  "kind": "model",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "title": "Ternary-Bonsai-2.5-27B-GGUF",
+  "why": "Runs a 27B ternary model at 5.93 GB under llama.cpp, aimed at agentic tool calling on CUDA or Metal GPUs.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "sha": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+    "file_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/raw/28a7093cc25bc151cc2b284c5570f12ce343fdcf/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 44118,
+    "created_at": "2026-11-24T16:32:20.000Z",
+    "last_commit_at": "2026-11-24T21:12:50.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 1800,
+    "downloads_30d": 1715200
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-24T21:12:50.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a7105d5b3db6b25d01c0ded79a25536ab284b34f"
+  },
+  "id": "gh:asmvik/skhd",
+  "kind": "repo",
+  "url": "https://github.com/asmvik/skhd",
+  "title": "skhd",
+  "why": "Binds global hotkeys to shell commands from one text file and reloads that file live, so shortcuts change without restarting the daemon.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "desktop/input-remapping"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "desktop/input-remapping"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/asmvik/skhd",
+    "sha": "a7105d5b3db6b25d01c0ded79a25536ab284b34f",
+    "file_url": "https://cdn.jsdelivr.net/gh/asmvik/skhd@a7105d5b3db6b25d01c0ded79a25536ab284b34f/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 8181,
+    "forks": 238,
+    "watchers": 39,
+    "size_mb": 16,
+    "created_at": "2017-08-07T18:22:48Z",
+    "last_commit_at": "2025-12-09T23:24:40Z",
+    "releases": 0,
+    "tags": 29,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a7105d5b3db6b25d01c0ded79a25536ab284b34f",
+    "v": 5
+  },
+  "pinned_at": "2025-12-09T23:24:40Z"
+}

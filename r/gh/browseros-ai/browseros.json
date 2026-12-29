@@ -1,0 +1,71 @@
+{
+  "id": "gh:browseros-ai/browseros",
+  "kind": "repo",
+  "url": "https://github.com/browseros-ai/BrowserOS",
+  "title": "BrowserOS",
+  "why": "Chromium fork where agents from Claude Code or Codex reach your logged-in tabs over MCP, each in its own tab group.",
+  "keys": {
+    "races": [
+      "web/browsers",
+      "agents/tools"
+    ],
+    "lanes": [
+      "web/browsers",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/browseros-ai/BrowserOS",
+    "sha": "d14b96e48c8eac40345ad6f3cf8aba9b171dc57d",
+    "file_url": "https://raw.githubusercontent.com/browseros-ai/BrowserOS/d14b96e48c8eac40345ad6f3cf8aba9b171dc57d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "AGPL-3.0",
+    "stars": 14864,
+    "forks": 1625,
+    "watchers": 62,
+    "size_mb": 257,
+    "created_at": "2025-05-18T16:23:54Z",
+    "last_commit_at": "2026-12-27T07:58:35Z",
+    "releases": 327,
+    "tags": 335,
+    "archived": false,
+    "release": {
+      "tag": "ext-bugreporter/v58.0.0.2",
+      "at": "2026-12-26T06:37:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d14b96e48c8eac40345ad6f3cf8aba9b171dc57d",
+    "v": 5
+  },
+  "pins_before": [
+    "87894d0ce01e8644c91b0397a1fb4bcd244e63b3"
+  ],
+  "pinned_at": "2026-12-27T07:58:35Z"
+}

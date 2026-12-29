@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6eed8ebd879c257249f1f4e07b8515edb1e9e395"
+  },
+  "id": "gh:cantino/mcfly",
+  "kind": "repo",
+  "url": "https://github.com/cantino/mcfly",
+  "title": "mcfly",
+  "why": "Swaps the ctrl-r history search for a full-screen view that ranks commands by working directory and exit status.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cantino/mcfly",
+    "sha": "6eed8ebd879c257249f1f4e07b8515edb1e9e395",
+    "file_url": "https://cdn.jsdelivr.net/gh/cantino/mcfly@6eed8ebd879c257249f1f4e07b8515edb1e9e395/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 7849,
+    "forks": 216,
+    "watchers": 30,
+    "size_mb": 11,
+    "created_at": "2018-07-15T21:37:37Z",
+    "last_commit_at": "2026-12-28T22:46:17Z",
+    "releases": 47,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v0.9.4",
+      "at": "2025-12-24T21:10:19.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6eed8ebd879c257249f1f4e07b8515edb1e9e395",
+    "v": 5
+  }
+}

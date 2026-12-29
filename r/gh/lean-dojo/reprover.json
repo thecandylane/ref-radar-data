@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:fd6d99c01e8bd8fd8f3fd1de4cd0bc4a7f158eaa"
+  },
+  "id": "gh:lean-dojo/reprover",
+  "kind": "repo",
+  "url": "https://github.com/lean-dojo/ReProver",
+  "title": "ReProver",
+  "why": "Pairs a premise retriever with a ByT5 tactic generator so Lean 4 proofs draw on retrieved theorems, with trained models on Hugging Face.",
+  "keys": {
+    "races": [
+      "math/formal-proofs",
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "lanes": [
+      "math/formal-proofs",
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lean-dojo/ReProver",
+    "sha": "fd6d99c01e8bd8fd8f3fd1de4cd0bc4a7f158eaa",
+    "file_url": "https://cdn.jsdelivr.net/gh/lean-dojo/ReProver@fd6d99c01e8bd8fd8f3fd1de4cd0bc4a7f158eaa/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 342,
+    "forks": 74,
+    "watchers": 9,
+    "size_mb": 2,
+    "created_at": "2023-03-16T19:23:13Z",
+    "last_commit_at": "2025-01-30T13:34:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fd6d99c01e8bd8fd8f3fd1de4cd0bc4a7f158eaa",
+    "v": 5
+  },
+  "pinned_at": "2025-01-30T13:34:20Z",
+  "papers": [
+    {
+      "id": "arxiv:2306.15626",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "gh:online-ml/river",
+  "kind": "repo",
+  "url": "https://github.com/online-ml/river",
+  "title": "online-ml/river",
+  "why": "Learns one sample at a time from a stream, with concept drift detection and running metrics, so no batch pass over past data is needed.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "ml/training",
+      "ml/classical"
+    ],
+    "lanes": [
+      "data/statistics",
+      "ml/training",
+      "ml/classical"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/online-ml/river",
+    "sha": "d70aa5775445920014366bb50c245b6fc1b2cf94",
+    "file_url": "https://cdn.jsdelivr.net/gh/online-ml/river@d70aa5775445920014366bb50c245b6fc1b2cf94/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 6163,
+    "forks": 834,
+    "watchers": 80,
+    "size_mb": 455,
+    "created_at": "2019-01-24T15:18:26Z",
+    "last_commit_at": "2026-12-28T11:21:04Z",
+    "releases": 25,
+    "tags": 44,
+    "archived": false,
+    "release": {
+      "tag": "0.27.0",
+      "at": "2026-11-13T19:58:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d70aa5775445920014366bb50c245b6fc1b2cf94",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2012.04740",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:1907.10597",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

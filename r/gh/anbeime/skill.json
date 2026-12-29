@@ -1,0 +1,67 @@
+{
+  "id": "gh:anbeime/skill",
+  "kind": "repo",
+  "url": "https://github.com/anbeime/skill",
+  "title": "skill",
+  "why": "Crawls skill repos into a store that a scheduler refreshes, with a companion assistant and agentteams runtime beside it.",
+  "keys": {
+    "races": [
+      "agents/skills",
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/skills",
+      "agents/assistants",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/assistants/personal-agents",
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/anbeime/skill",
+    "sha": "73de604999a6123bd2cb3c1598273e09b06b3203",
+    "file_url": "https://raw.githubusercontent.com/anbeime/skill/73de604999a6123bd2cb3c1598273e09b06b3203/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 10853,
+    "forks": 962,
+    "watchers": 48,
+    "size_mb": 462,
+    "created_at": "2026-02-02T09:12:57Z",
+    "last_commit_at": "2026-12-29T02:17:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "73de604999a6123bd2cb3c1598273e09b06b3203",
+    "v": 5
+  }
+}

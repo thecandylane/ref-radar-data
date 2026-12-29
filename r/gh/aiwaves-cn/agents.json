@@ -1,0 +1,88 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e8c4e3c2d19739d3dff59e577d1c97090cc15f59"
+  },
+  "id": "gh:aiwaves-cn/agents",
+  "kind": "repo",
+  "url": "https://github.com/aiwaves-cn/agents",
+  "title": "aiwaves-cn/agents",
+  "why": "Treats an agent pipeline like a neural net, updating each node's prompts and tools from a language loss over stored trajectories.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/prompt-optimization"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aiwaves-cn/agents",
+    "sha": "e8c4e3c2d19739d3dff59e577d1c97090cc15f59",
+    "file_url": "https://cdn.jsdelivr.net/gh/aiwaves-cn/agents@e8c4e3c2d19739d3dff59e577d1c97090cc15f59/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 5963,
+    "forks": 480,
+    "watchers": 59,
+    "size_mb": 57,
+    "created_at": "2023-07-18T02:01:03Z",
+    "last_commit_at": "2024-09-26T03:12:53Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e8c4e3c2d19739d3dff59e577d1c97090cc15f59",
+    "v": 5
+  },
+  "pinned_at": "2024-09-26T03:12:53Z",
+  "papers": [
+    {
+      "id": "arxiv:2406.18532",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2309.07870",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

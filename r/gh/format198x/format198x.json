@@ -1,0 +1,69 @@
+{
+  "id": "gh:format198x/format198x",
+  "kind": "repo",
+  "url": "https://github.com/format198x/format198x",
+  "title": "format198x",
+  "why": "Parses and writes Amiga, Acorn, Atari and Amstrad disk images in Rust, checking the layout of each file system.",
+  "keys": {
+    "races": [
+      "data/storage",
+      "forensics/disk-images"
+    ],
+    "lanes": [
+      "data/storage",
+      "forensics/disk-images"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/format198x/format198x",
+    "sha": "b814231159e7b2f6c7630cc8f6a295418963216a",
+    "file_url": "https://cdn.jsdelivr.net/gh/format198x/format198x@b814231159e7b2f6c7630cc8f6a295418963216a/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 3,
+    "created_at": "2026-07-10T11:08:57Z",
+    "last_commit_at": "2026-12-29T08:23:59Z",
+    "releases": 147,
+    "tags": 148,
+    "archived": false,
+    "release": {
+      "tag": "format198x-fat12-v0.2.0",
+      "at": "2026-12-28T10:25:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b814231159e7b2f6c7630cc8f6a295418963216a",
+    "v": 5
+  }
+}

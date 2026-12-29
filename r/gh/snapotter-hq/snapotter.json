@@ -1,0 +1,73 @@
+{
+  "id": "gh:snapotter-hq/snapotter",
+  "kind": "repo",
+  "url": "https://github.com/snapotter-hq/SnapOtter",
+  "title": "SnapOtter",
+  "why": "Self-hosted toolkit that runs batch media jobs through Redis queues, with Postgres storage and role-based tool permissions.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "media/image-processing"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "media/image-processing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/snapotter-hq/SnapOtter",
+    "sha": "5b5f8d1efb76a7741fdd22094faeb524b97e9f8a",
+    "file_url": "https://raw.githubusercontent.com/snapotter-hq/SnapOtter/5b5f8d1efb76a7741fdd22094faeb524b97e9f8a/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "stars": 3129,
+    "forks": 213,
+    "watchers": 6,
+    "size_mb": 675,
+    "created_at": "2026-03-29T15:33:21Z",
+    "last_commit_at": "2026-12-22T07:02:51Z",
+    "releases": 49,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2026-12-03T14:43:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5b5f8d1efb76a7741fdd22094faeb524b97e9f8a",
+    "v": 5
+  }
+}

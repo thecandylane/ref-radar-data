@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:aed5bab1ae4fee9d096108681f7e946f34a2b873"
+  },
+  "id": "gh:apache/commons-compress",
+  "kind": "repo",
+  "url": "https://github.com/apache/commons-compress",
+  "title": "commons-compress",
+  "why": "One factory call detects a tar, zip or bzip2 stream from its name and opens reading or writing streams, with memory limit checks.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/apache/commons-compress",
+    "sha": "aed5bab1ae4fee9d096108681f7e946f34a2b873",
+    "file_url": "https://cdn.jsdelivr.net/gh/apache/commons-compress@aed5bab1ae4fee9d096108681f7e946f34a2b873/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 416,
+    "forks": 354,
+    "watchers": 45,
+    "size_mb": 76,
+    "created_at": "2011-10-15T07:00:08Z",
+    "last_commit_at": "2026-12-21T22:55:45Z",
+    "releases": 0,
+    "tags": 92,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "aed5bab1ae4fee9d096108681f7e946f34a2b873",
+    "v": 5
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-22T16:54:40.620Z"
+  }
+}

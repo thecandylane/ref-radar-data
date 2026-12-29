@@ -1,0 +1,78 @@
+{
+  "id": "gh:openvinotoolkit/nncf",
+  "kind": "repo",
+  "url": "https://github.com/openvinotoolkit/nncf",
+  "title": "nncf",
+  "why": "Quantizes and prunes trained models for cheaper inference, weighing accuracy against compression and reporting the trade-off before you ship weights.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/openvinotoolkit/nncf",
+    "sha": "2458e5ad92c818d38b50b776a7aa50529519f99e",
+    "file_url": "https://cdn.jsdelivr.net/gh/openvinotoolkit/nncf@2458e5ad92c818d38b50b776a7aa50529519f99e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1228,
+    "forks": 335,
+    "watchers": 31,
+    "size_mb": 73,
+    "created_at": "2020-05-13T16:41:05Z",
+    "last_commit_at": "2026-12-21T08:57:44Z",
+    "releases": 38,
+    "tags": 38,
+    "archived": false,
+    "release": {
+      "tag": "v3.5.0",
+      "at": "2026-12-01T06:56:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2458e5ad92c818d38b50b776a7aa50529519f99e",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2002.08679",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

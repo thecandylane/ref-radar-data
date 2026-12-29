@@ -1,0 +1,67 @@
+{
+  "id": "gh:peterkeen/dokuen",
+  "kind": "repo",
+  "url": "https://github.com/peterkeen/dokuen",
+  "title": "dokuen",
+  "why": "Runs git-push deploys on your own Mac or Ubuntu box, building each push with buildpacks and generating nginx configs.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/peterkeen/dokuen",
+    "sha": "007b6324f4608e6d5d9e78466e7233e85efaa903",
+    "file_url": "https://cdn.jsdelivr.net/gh/peterkeen/dokuen@007b6324f4608e6d5d9e78466e7233e85efaa903/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "none",
+    "stars": 550,
+    "forks": 15,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2012-05-20T02:22:28Z",
+    "last_commit_at": "2013-06-19T01:04:21Z",
+    "releases": 0,
+    "tags": 12,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "007b6324f4608e6d5d9e78466e7233e85efaa903",
+    "v": 5
+  },
+  "pinned_at": "2013-06-19T01:04:21Z"
+}

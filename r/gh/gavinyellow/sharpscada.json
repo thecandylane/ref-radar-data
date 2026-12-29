@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ca7ac3a5f48883052dd857bb1190dc598db4684e"
+  },
+  "id": "gh:gavinyellow/sharpscada",
+  "kind": "repo",
+  "url": "https://github.com/GavinYellow/SharpSCADA",
+  "title": "SharpSCADA",
+  "why": "Connects Siemens, Modbus and OPC data sources through one gateway, then archives readings to SQL Server with alarm triggers.",
+  "keys": {
+    "races": [
+      "industrial/scada",
+      "industrial/protocols"
+    ],
+    "lanes": [
+      "industrial/scada",
+      "industrial/protocols"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/GavinYellow/SharpSCADA",
+    "sha": "ca7ac3a5f48883052dd857bb1190dc598db4684e",
+    "file_url": "https://cdn.jsdelivr.net/gh/GavinYellow/SharpSCADA@ca7ac3a5f48883052dd857bb1190dc598db4684e/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "LGPL-3.0",
+    "stars": 3068,
+    "forks": 1394,
+    "watchers": 374,
+    "size_mb": 28,
+    "created_at": "2017-10-01T08:43:38Z",
+    "last_commit_at": "2023-01-13T08:52:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ca7ac3a5f48883052dd857bb1190dc598db4684e",
+    "v": 5
+  },
+  "pinned_at": "2023-01-13T08:52:32Z"
+}

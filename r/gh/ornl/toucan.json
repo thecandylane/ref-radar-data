@@ -1,0 +1,67 @@
+{
+  "id": "gh:ornl/toucan",
+  "kind": "repo",
+  "url": "https://github.com/ORNL/Toucan",
+  "title": "Toucan",
+  "why": "Simulates grain orientations and solidification layers across an MPI-decomposed substrate, with output to XDMF and CSV.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "engineering/simulation"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "engineering/simulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ORNL/Toucan",
+    "sha": "b90712a45e455c3203e7814aaf550e20cf1008d1",
+    "file_url": "https://cdn.jsdelivr.net/gh/ORNL/Toucan@b90712a45e455c3203e7814aaf550e20cf1008d1/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "forks": 1,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2026-09-20T11:54:24Z",
+    "last_commit_at": "2026-09-25T17:38:24Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b90712a45e455c3203e7814aaf550e20cf1008d1",
+    "v": 5
+  },
+  "pinned_at": "2026-09-25T17:38:24Z"
+}

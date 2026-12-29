@@ -1,0 +1,62 @@
+{
+  "id": "hf:king159/simplep2g",
+  "kind": "model",
+  "url": "https://huggingface.co/king159/SimpleP2G",
+  "title": "king159/SimpleP2G",
+  "why": "Predicts gene expression from frozen image embeddings for each tissue, with separate checkpoints per dataset and gene panel.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "biology/bioinformatics"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "biology/bioinformatics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/king159/SimpleP2G",
+    "sha": "30e5a2403a420e793b0a8c9043901aeee01891f9",
+    "file_url": "https://huggingface.co/king159/SimpleP2G/raw/30e5a2403a420e793b0a8c9043901aeee01891f9/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "MIT",
+    "stars": 0,
+    "size_mb": 1839,
+    "created_at": "2026-10-17T07:04:25.000Z",
+    "last_commit_at": "2026-10-17T07:05:21.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 0,
+    "downloads_30d": 0
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-10-17T07:05:21.000Z"
+}

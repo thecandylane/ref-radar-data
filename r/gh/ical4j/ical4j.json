@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:dff80d466d574f6c2fb28a4d63da4301496715e8"
+  },
+  "id": "gh:ical4j/ical4j",
+  "kind": "repo",
+  "url": "https://github.com/ical4j/ical4j",
+  "title": "ical4j",
+  "why": "Reads and writes iCalendar data in Java, and drives meeting publish, request, reply and cancel flows, with Groovy helpers.",
+  "keys": {
+    "races": [
+      "data/serialization",
+      "business-apps/scheduling"
+    ],
+    "lanes": [
+      "data/serialization",
+      "business-apps/scheduling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ical4j/ical4j",
+    "sha": "dff80d466d574f6c2fb28a4d63da4301496715e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/ical4j/ical4j@dff80d466d574f6c2fb28a4d63da4301496715e8/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "BSD-3-Clause",
+    "stars": 846,
+    "forks": 238,
+    "watchers": 37,
+    "size_mb": 26,
+    "created_at": "2013-09-03T03:52:25Z",
+    "last_commit_at": "2026-12-27T21:21:03Z",
+    "releases": 23,
+    "tags": 203,
+    "archived": false,
+    "release": {
+      "tag": "ical4j-4.5.2",
+      "at": "2026-12-23T10:00:29.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "dff80d466d574f6c2fb28a4d63da4301496715e8",
+    "v": 5
+  }
+}

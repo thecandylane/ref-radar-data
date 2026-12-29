@@ -1,0 +1,66 @@
+{
+  "id": "gh:polardb/polardbx-sql",
+  "kind": "repo",
+  "url": "https://github.com/polardb/polardbx-sql",
+  "title": "polardbx-sql",
+  "why": "Runs SQL plans through a Calcite-based interpreter with aggregate, join and window nodes for the PolarDB-X database.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": [
+      "data/databases/distributed-sql"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/polardb/polardbx-sql",
+    "sha": "4b260597d931b98e8269bf1a2cae9d9dccc1591c",
+    "file_url": "https://raw.githubusercontent.com/polardb/polardbx-sql/4b260597d931b98e8269bf1a2cae9d9dccc1591c/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 1685,
+    "forks": 335,
+    "watchers": 40,
+    "size_mb": 118,
+    "created_at": "2021-10-16T05:49:09Z",
+    "last_commit_at": "2026-09-20T04:37:24Z",
+    "releases": 19,
+    "tags": 23,
+    "archived": false,
+    "release": {
+      "tag": "polardbx-sql-5.4.21-20260918_17897218",
+      "at": "2026-09-20T04:53:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4b260597d931b98e8269bf1a2cae9d9dccc1591c",
+    "v": 5
+  },
+  "pinned_at": "2026-09-20T04:37:24Z"
+}

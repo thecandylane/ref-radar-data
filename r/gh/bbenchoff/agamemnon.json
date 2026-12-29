@@ -1,0 +1,70 @@
+{
+  "id": "gh:bbenchoff/agamemnon",
+  "kind": "repo",
+  "url": "https://github.com/bbenchoff/AGaMEMnon",
+  "title": "AGaMEMnon",
+  "why": "Builds and flashes FPGA fabric and its RISC-V MCU from TOML project files, with hardware-in-the-loop campaigns that check routed bitstreams.",
+  "keys": {
+    "races": [
+      "engineering/hdl",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "engineering/hdl",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bbenchoff/AGaMEMnon",
+    "sha": "065f7fd716f54ba8e4b9099f45169df03f4e7be2",
+    "file_url": "https://cdn.jsdelivr.net/gh/bbenchoff/AGaMEMnon@065f7fd716f54ba8e4b9099f45169df03f4e7be2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 124,
+    "forks": 8,
+    "watchers": 1,
+    "size_mb": 59,
+    "created_at": "2026-07-03T02:25:42Z",
+    "last_commit_at": "2026-10-01T06:44:52Z",
+    "releases": 5,
+    "tags": 7,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.0",
+      "at": "2026-09-30T20:55:16.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "065f7fd716f54ba8e4b9099f45169df03f4e7be2",
+    "v": 5
+  },
+  "pinned_at": "2026-10-01T06:44:52Z"
+}

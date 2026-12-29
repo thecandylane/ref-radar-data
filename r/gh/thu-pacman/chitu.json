@@ -1,0 +1,63 @@
+{
+  "id": "gh:thu-pacman/chitu",
+  "kind": "repo",
+  "url": "https://github.com/thu-pacman/chitu",
+  "title": "chitu",
+  "why": "Runs large language models across GPU and NPU setups, loading quantized weights and routing requests between pipeline stages and data-parallel workers.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/thu-pacman/chitu",
+    "sha": "91bf48bc21c6717d65491594ff968bdc86248a1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/thu-pacman/chitu@91bf48bc21c6717d65491594ff968bdc86248a1a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 3034,
+    "forks": 259,
+    "watchers": 128,
+    "size_mb": 119,
+    "created_at": "2025-02-20T06:34:38Z",
+    "last_commit_at": "2026-12-28T05:22:10Z",
+    "releases": 30,
+    "tags": 30,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.0",
+      "at": "2026-07-02T09:24:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "91bf48bc21c6717d65491594ff968bdc86248a1a",
+    "v": 5
+  }
+}

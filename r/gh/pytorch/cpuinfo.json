@@ -1,0 +1,65 @@
+{
+  "id": "gh:pytorch/cpuinfo",
+  "kind": "repo",
+  "url": "https://github.com/pytorch/cpuinfo",
+  "title": "cpuinfo",
+  "why": "Reports the CPU topology, caches and instruction-set support of the machine it runs on, from one C library with a small CLI dump.",
+  "keys": {
+    "races": [
+      "systems/os"
+    ],
+    "lanes": [
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pytorch/cpuinfo",
+    "sha": "0d9e8c783663a96e299a6d9ee5ae5bb5ed96e07a",
+    "file_url": "https://cdn.jsdelivr.net/gh/pytorch/cpuinfo@0d9e8c783663a96e299a6d9ee5ae5bb5ed96e07a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-2-Clause",
+    "stars": 1202,
+    "forks": 436,
+    "watchers": 272,
+    "size_mb": 5,
+    "created_at": "2017-03-03T07:46:54Z",
+    "last_commit_at": "2026-12-04T13:55:56Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0d9e8c783663a96e299a6d9ee5ae5bb5ed96e07a",
+    "v": 5
+  },
+  "pinned_at": "2026-12-04T13:55:56Z"
+}

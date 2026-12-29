@@ -1,0 +1,81 @@
+{
+  "id": "gh:hazyresearch/thunderkittens",
+  "kind": "repo",
+  "url": "https://github.com/HazyResearch/ThunderKittens",
+  "title": "ThunderKittens",
+  "why": "Header-only CUDA library of tile primitives for writing GPU kernels on Hopper and Blackwell, with tensor core calls built in.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "practice/performance"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HazyResearch/ThunderKittens",
+    "sha": "c581269aed59c7c3ee1b54fa8b42f7bac563c343",
+    "file_url": "https://cdn.jsdelivr.net/gh/HazyResearch/ThunderKittens@c581269aed59c7c3ee1b54fa8b42f7bac563c343/{path}"
+  },
+  "facts": {
+    "lang": "Cuda",
+    "license": "MIT",
+    "stars": 3847,
+    "forks": 350,
+    "watchers": 53,
+    "size_mb": 47,
+    "created_at": "2024-03-04T13:27:35Z",
+    "last_commit_at": "2026-12-22T00:40:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c581269aed59c7c3ee1b54fa8b42f7bac563c343",
+    "v": 5
+  },
+  "pins_before": [
+    "67845f5fa48d05343dbbc1ba1403f11061f08d2d"
+  ],
+  "pinned_at": "2026-12-22T00:40:06Z",
+  "papers": [
+    {
+      "id": "arxiv:2410.20399",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2511.13940",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh:regrettable-username/llm.metal",
+  "kind": "repo",
+  "url": "https://github.com/regrettable-username/llm.metal",
+  "title": "llm.metal",
+  "why": "Runs the GPT-2 forward pass on Metal compute shaders, about 72ms per step on an M2 Max, with each layer checked against CPU.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/regrettable-username/llm.metal",
+    "sha": "419454c15920d101e1e633d5af5f45e51bceed34",
+    "file_url": "https://cdn.jsdelivr.net/gh/regrettable-username/llm.metal@419454c15920d101e1e633d5af5f45e51bceed34/{path}"
+  },
+  "facts": {
+    "lang": "Cuda",
+    "license": "MIT",
+    "stars": 67,
+    "forks": 5,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2024-04-21T07:12:10Z",
+    "last_commit_at": "2024-04-24T06:54:29Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "419454c15920d101e1e633d5af5f45e51bceed34",
+    "v": 5
+  },
+  "pinned_at": "2024-04-24T06:54:29Z"
+}

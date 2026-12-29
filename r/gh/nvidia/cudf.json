@@ -1,0 +1,71 @@
+{
+  "id": "gh:nvidia/cudf",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/cudf",
+  "title": "cudf",
+  "why": "Speeds up existing pandas scripts on a GPU through python -m cudf.pandas, a zero-code change accelerator.",
+  "keys": {
+    "races": [
+      "data/analytics",
+      "sci/hpc",
+      "data/dataframes"
+    ],
+    "lanes": [
+      "data/analytics",
+      "sci/hpc",
+      "data/dataframes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/cudf",
+    "sha": "e92028c8df0bbf4a56e70b0eff2ac42de1e9eeac",
+    "file_url": "https://cdn.jsdelivr.net/gh/NVIDIA/cudf@e92028c8df0bbf4a56e70b0eff2ac42de1e9eeac/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 9847,
+    "forks": 1193,
+    "watchers": 147,
+    "size_mb": 245,
+    "created_at": "2017-05-07T03:43:37Z",
+    "last_commit_at": "2026-12-29T02:45:18Z",
+    "releases": 77,
+    "tags": 149,
+    "archived": false,
+    "release": {
+      "tag": "v26.12.00",
+      "at": "2026-12-09T17:31:05.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e92028c8df0bbf4a56e70b0eff2ac42de1e9eeac",
+    "v": 5
+  },
+  "pins_before": [
+    "7e8297f3568f352348bc8ec1443a5b8b52771297"
+  ],
+  "pinned_at": "2026-12-29T02:45:18Z"
+}

@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:161ee1e23da6ab49af3e2b79fedd207ec9dd411b"
+  },
+  "id": "gh:ichthyop/ichthyop",
+  "kind": "repo",
+  "url": "https://github.com/ichthyop/ichthyop",
+  "title": "ichthyop",
+  "why": "Tracks individual particles to simulate Lagrangian transport of ichthyoplankton, set up by an XML configuration file.",
+  "keys": {
+    "races": [
+      "engineering/simulation",
+      "environment/oceans"
+    ],
+    "lanes": [
+      "engineering/simulation",
+      "environment/oceans"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ichthyop/ichthyop",
+    "sha": "161ee1e23da6ab49af3e2b79fedd207ec9dd411b",
+    "file_url": "https://cdn.jsdelivr.net/gh/ichthyop/ichthyop@161ee1e23da6ab49af3e2b79fedd207ec9dd411b/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "forks": 10,
+    "watchers": 1,
+    "size_mb": 153,
+    "created_at": "2020-08-11T07:54:40Z",
+    "last_commit_at": "2026-08-28T15:52:04Z",
+    "releases": 23,
+    "tags": 42,
+    "archived": false,
+    "release": {
+      "tag": "v3.4.2",
+      "at": "2026-02-04T09:27:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "161ee1e23da6ab49af3e2b79fedd207ec9dd411b",
+    "v": 5
+  },
+  "pinned_at": "2026-08-28T15:52:04Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh:cheftaco/magnus",
+  "kind": "repo",
+  "url": "https://github.com/HiveMagnus/Magnus",
+  "title": "magnus",
+  "why": "Runs agents on your own servers, with an SSH dashboard and a launcher that reverts to the last good version after a failed launch.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "infra/hosting"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "infra/hosting"
+    ],
+    "capabilities": [
+      "infra/hosting/control-panels"
+    ]
+  },
+  "read": [
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    },
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/HiveMagnus/Magnus",
+    "sha": "25d937ce57d0c146b46189b4841b0072ed4109fe",
+    "file_url": "https://cdn.jsdelivr.net/gh/HiveMagnus/Magnus@25d937ce57d0c146b46189b4841b0072ed4109fe/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 13,
+    "created_at": "2026-10-31T13:13:31Z",
+    "last_commit_at": "2026-12-27T14:05:31Z",
+    "releases": 41,
+    "tags": 109,
+    "archived": false,
+    "release": {
+      "tag": "v5.2.1",
+      "at": "2026-12-25T00:51:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "25d937ce57d0c146b46189b4841b0072ed4109fe",
+    "v": 5
+  }
+}

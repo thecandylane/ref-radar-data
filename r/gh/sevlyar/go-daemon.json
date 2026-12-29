@@ -1,0 +1,64 @@
+{
+  "id": "gh:sevlyar/go-daemon",
+  "kind": "repo",
+  "url": "https://github.com/sevlyar/go-daemon",
+  "title": "go-daemon",
+  "why": "Lets a Go program detach into the background by re-running itself with a marker variable, then manages its pid-file and signals.",
+  "keys": {
+    "races": [
+      "infra/process-managers"
+    ],
+    "lanes": [
+      "infra/process-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sevlyar/go-daemon",
+    "sha": "fcfa976900d58c841bb39d602296dc9479d343b0",
+    "file_url": "https://cdn.jsdelivr.net/gh/sevlyar/go-daemon@fcfa976900d58c841bb39d602296dc9479d343b0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 2310,
+    "forks": 255,
+    "watchers": 54,
+    "size_mb": 0,
+    "created_at": "2013-07-14T16:33:10Z",
+    "last_commit_at": "2026-07-19T10:47:50Z",
+    "releases": 7,
+    "tags": 8,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.7",
+      "at": "2026-07-19T10:44:11.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fcfa976900d58c841bb39d602296dc9479d343b0",
+    "v": 5
+  },
+  "pinned_at": "2026-07-19T10:47:50Z"
+}

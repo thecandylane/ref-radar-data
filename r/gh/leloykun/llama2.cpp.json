@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:ecd86553cb0192245d4cbee772a91be2b8d9df6d"
+  },
+  "id": "gh:leloykun/llama2.cpp",
+  "kind": "repo",
+  "url": "https://github.com/leloykun/llama2.cpp",
+  "title": "llama2.cpp",
+  "why": "Trains a small Llama 2 model in PyTorch, then runs it from raw binary weights in one C++ file with no dependencies.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/leloykun/llama2.cpp",
+    "sha": "ecd86553cb0192245d4cbee772a91be2b8d9df6d",
+    "file_url": "https://cdn.jsdelivr.net/gh/leloykun/llama2.cpp@ecd86553cb0192245d4cbee772a91be2b8d9df6d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 92,
+    "forks": 14,
+    "watchers": 4,
+    "size_mb": 1,
+    "created_at": "2023-07-24T06:12:57Z",
+    "last_commit_at": "2023-07-24T16:42:41Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ecd86553cb0192245d4cbee772a91be2b8d9df6d",
+    "v": 5
+  },
+  "pinned_at": "2023-07-24T16:42:41Z"
+}

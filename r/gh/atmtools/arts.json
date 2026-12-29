@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:85cf1237aacddaa811e1e2a47f96227386422fef"
+  },
+  "id": "gh:atmtools/arts",
+  "kind": "repo",
+  "url": "https://github.com/atmtools/arts",
+  "title": "arts",
+  "why": "Radiative transfer model with a Python API, bundling DISORT and spherical harmonics transforms.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/atmtools/arts",
+    "sha": "85cf1237aacddaa811e1e2a47f96227386422fef",
+    "file_url": "https://cdn.jsdelivr.net/gh/atmtools/arts@85cf1237aacddaa811e1e2a47f96227386422fef/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 96,
+    "forks": 37,
+    "watchers": 9,
+    "size_mb": 280,
+    "created_at": "2012-10-29T12:51:17Z",
+    "last_commit_at": "2026-12-22T04:42:13Z",
+    "releases": 22,
+    "tags": 22,
+    "archived": false,
+    "release": {
+      "tag": "v2.6.20",
+      "at": "2026-09-24T08:17:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "85cf1237aacddaa811e1e2a47f96227386422fef",
+    "v": 5
+  }
+}

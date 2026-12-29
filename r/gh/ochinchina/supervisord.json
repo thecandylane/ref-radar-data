@@ -1,0 +1,63 @@
+{
+  "id": "gh:ochinchina/supervisord",
+  "kind": "repo",
+  "url": "https://github.com/ochinchina/supervisord",
+  "title": "supervisord",
+  "why": "Keeps long-running programs alive and restarts them, with an XML-RPC control socket, a web UI and config reloads.",
+  "keys": {
+    "races": [
+      "infra/process-managers"
+    ],
+    "lanes": [
+      "infra/process-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ochinchina/supervisord",
+    "sha": "1628ded28be71f3ffd558d5712502387bc841c17",
+    "file_url": "https://cdn.jsdelivr.net/gh/ochinchina/supervisord@1628ded28be71f3ffd558d5712502387bc841c17/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 4300,
+    "forks": 632,
+    "watchers": 79,
+    "size_mb": 7,
+    "created_at": "2016-09-25T09:10:43Z",
+    "last_commit_at": "2026-12-24T09:22:05Z",
+    "releases": 20,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.7",
+      "at": "2026-12-16T08:40:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1628ded28be71f3ffd558d5712502387bc841c17",
+    "v": 5
+  }
+}

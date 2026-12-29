@@ -1,0 +1,71 @@
+{
+  "id": "gh:mitcad/mitcad",
+  "kind": "repo",
+  "url": "https://github.com/mitcad/Mitcad",
+  "title": "Mitcad",
+  "why": "A parametric CAD app whose main window exposes sketching, constraints and measurement commands to an agent over a local bridge.",
+  "keys": {
+    "races": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "lanes": [
+      "engineering/cad",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mitcad/Mitcad",
+    "sha": "9a7ebead04f4b5bb7450cc3db4dd55df49fada7c",
+    "file_url": "https://raw.githubusercontent.com/mitcad/Mitcad/9a7ebead04f4b5bb7450cc3db4dd55df49fada7c/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 1009,
+    "forks": 80,
+    "watchers": 10,
+    "size_mb": 539,
+    "created_at": "2026-10-04T17:37:26Z",
+    "last_commit_at": "2026-12-28T10:44:03Z",
+    "releases": 103,
+    "tags": 137,
+    "archived": false,
+    "release": {
+      "tag": "v0.98.0",
+      "at": "2026-12-28T10:51:45.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9a7ebead04f4b5bb7450cc3db4dd55df49fada7c",
+    "v": 5
+  }
+}

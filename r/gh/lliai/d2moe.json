@@ -1,0 +1,70 @@
+{
+  "id": "gh:lliai/d2moe",
+  "kind": "repo",
+  "url": "https://github.com/lliai/D2MoE",
+  "title": "D2MoE",
+  "why": "Compresses mixture-of-experts LLMs without extra training by splitting expert weights into one shared base and per-expert delta weights.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lliai/D2MoE",
+    "sha": "b3092f030babf277218593b23cb5f98c66464154",
+    "file_url": "https://cdn.jsdelivr.net/gh/lliai/D2MoE@b3092f030babf277218593b23cb5f98c66464154/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 88,
+    "forks": 9,
+    "watchers": 1,
+    "size_mb": 2,
+    "created_at": "2025-02-24T12:38:49Z",
+    "last_commit_at": "2025-03-25T12:05:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b3092f030babf277218593b23cb5f98c66464154",
+    "v": 5
+  },
+  "pinned_at": "2025-03-25T12:05:45Z",
+  "papers": [
+    {
+      "id": "arxiv:2502.17298",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "gh:matryer/xbar",
+  "kind": "repo",
+  "url": "https://github.com/matryer/xbar",
+  "title": "xbar",
+  "why": "Shows the output of a plain script as a line in the macOS menu bar, with plugins added from a folder on disk.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "desktop/status-bars"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "desktop/status-bars"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/matryer/xbar",
+    "sha": "d624239058997c80118eaebe2e7f8331b3c765e0",
+    "file_url": "https://cdn.jsdelivr.net/gh/matryer/xbar@d624239058997c80118eaebe2e7f8331b3c765e0/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 18089,
+    "forks": 649,
+    "watchers": 167,
+    "size_mb": 63,
+    "created_at": "2013-11-13T21:00:12Z",
+    "last_commit_at": "2024-09-10T10:18:23Z",
+    "releases": 69,
+    "tags": 82,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.7-beta",
+      "at": "2021-10-29T10:42:32.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d624239058997c80118eaebe2e7f8331b3c765e0",
+    "v": 5
+  },
+  "pinned_at": "2024-09-10T10:18:23Z"
+}

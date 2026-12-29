@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:18a72216d4307b962464ded77550e40a7f015ef4"
+  },
+  "id": "gh:dmarcos/llama2.c-web",
+  "kind": "repo",
+  "url": "https://github.com/dmarcos/llama2.c-web",
+  "title": "llama2.c-web",
+  "why": "Builds llama2.c to WebAssembly with a bash script and no Emscripten, so the model runs in a browser through a bundled WASI runtime.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dmarcos/llama2.c-web",
+    "sha": "18a72216d4307b962464ded77550e40a7f015ef4",
+    "file_url": "https://cdn.jsdelivr.net/gh/dmarcos/llama2.c-web@18a72216d4307b962464ded77550e40a7f015ef4/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 58,
+    "forks": 8,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2023-08-28T08:22:29Z",
+    "last_commit_at": "2023-11-19T06:05:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "18a72216d4307b962464ded77550e40a7f015ef4",
+    "v": 5
+  },
+  "pinned_at": "2023-11-19T06:05:06Z"
+}

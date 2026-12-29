@@ -1,0 +1,66 @@
+{
+  "id": "gh:trusteddomainproject/opendmarc",
+  "kind": "repo",
+  "url": "https://github.com/trusteddomainproject/OpenDMARC",
+  "title": "OpenDMARC",
+  "why": "Applies DMARC policy to SPF, DKIM and ARC results inside a sendmail or Postfix milter, and builds reports from the history.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/mail-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/trusteddomainproject/OpenDMARC",
+    "sha": "bf37d53dace41970cce50f339397fffed2885261",
+    "file_url": "https://cdn.jsdelivr.net/gh/trusteddomainproject/OpenDMARC@bf37d53dace41970cce50f339397fffed2885261/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 140,
+    "forks": 67,
+    "watchers": 17,
+    "size_mb": 3,
+    "created_at": "2017-09-14T06:10:12Z",
+    "last_commit_at": "2026-05-27T00:56:44Z",
+    "releases": 6,
+    "tags": 55,
+    "archived": false,
+    "release": {
+      "tag": "rel-opendmarc-1-4-2",
+      "at": "2021-12-20T06:45:04.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "bf37d53dace41970cce50f339397fffed2885261",
+    "v": 5
+  },
+  "pinned_at": "2026-05-27T00:56:44Z"
+}

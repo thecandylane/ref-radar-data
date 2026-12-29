@@ -1,0 +1,68 @@
+{
+  "id": "gh:rust-gpu/rust-cuda",
+  "kind": "repo",
+  "url": "https://github.com/Rust-GPU/rust-cuda",
+  "title": "rust-cuda",
+  "why": "Compiles Rust into CUDA GPU code through a set of crates, so kernels stay in one language.",
+  "keys": {
+    "races": [
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Rust-GPU/rust-cuda",
+    "sha": "3a82c35a7196731fb60eebdac2a40d2b1bf0ba95",
+    "file_url": "https://cdn.jsdelivr.net/gh/Rust-GPU/rust-cuda@3a82c35a7196731fb60eebdac2a40d2b1bf0ba95/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 5449,
+    "forks": 260,
+    "watchers": 55,
+    "size_mb": 7,
+    "created_at": "2021-10-17T23:37:05Z",
+    "last_commit_at": "2026-09-30T01:05:46Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "0.3",
+      "at": "2022-02-07T20:44:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "3a82c35a7196731fb60eebdac2a40d2b1bf0ba95",
+    "v": 5
+  },
+  "pinned_at": "2026-09-30T01:05:46Z"
+}

@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5111143e8da2e98b4ea6a8f32b9065ea1821c191"
+  },
+  "id": "gh:armon/circbuf",
+  "kind": "repo",
+  "url": "https://github.com/armon/circbuf",
+  "title": "circbuf",
+  "why": "Keeps only the last size bytes written to it, as a fixed-size ring buffer that still satisfies io.Writer.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/armon/circbuf",
+    "sha": "5111143e8da2e98b4ea6a8f32b9065ea1821c191",
+    "file_url": "https://cdn.jsdelivr.net/gh/armon/circbuf@5111143e8da2e98b4ea6a8f32b9065ea1821c191/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 175,
+    "forks": 24,
+    "watchers": 5,
+    "size_mb": 0,
+    "created_at": "2014-04-29T22:17:39Z",
+    "last_commit_at": "2019-02-14T19:05:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5111143e8da2e98b4ea6a8f32b9065ea1821c191",
+    "v": 5
+  },
+  "pinned_at": "2019-02-14T19:05:32Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:pyscada/pyscada-ems",
+  "kind": "repo",
+  "url": "https://github.com/pyscada/PyScada-EMS",
+  "title": "PyScada-EMS",
+  "why": "Tracks metering points and energy meters inside PyScada, and evaluates calculations for virtual metering points from their meter data.",
+  "keys": {
+    "races": [
+      "energy/home-energy",
+      "industrial/scada"
+    ],
+    "lanes": [
+      "energy/home-energy",
+      "industrial/scada"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pyscada/PyScada-EMS",
+    "sha": "a6a8f09204547de7ba80703c242a3379cc240fde",
+    "file_url": "https://cdn.jsdelivr.net/gh/pyscada/PyScada-EMS@a6a8f09204547de7ba80703c242a3379cc240fde/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "stars": 3,
+    "forks": 5,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2024-04-22T16:35:10Z",
+    "last_commit_at": "2026-06-23T14:21:33Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a6a8f09204547de7ba80703c242a3379cc240fde",
+    "v": 5
+  },
+  "pinned_at": "2026-06-23T14:21:33Z"
+}

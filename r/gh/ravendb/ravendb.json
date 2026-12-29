@@ -1,0 +1,73 @@
+{
+  "id": "gh:ravendb/ravendb",
+  "kind": "repo",
+  "url": "https://github.com/ravendb/ravendb",
+  "title": "ravendb",
+  "why": "Source for a document database, with benchmark suites for indexing, subscriptions and the Voron storage engine.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/search",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/search",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ravendb/ravendb",
+    "sha": "6305277a08b0dfef8dd12165e3e4aae20a01f6e3",
+    "file_url": "https://raw.githubusercontent.com/ravendb/ravendb/6305277a08b0dfef8dd12165e3e4aae20a01f6e3/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "NOASSERTION",
+    "stars": 4032,
+    "forks": 876,
+    "watchers": 153,
+    "size_mb": 968,
+    "created_at": "2010-03-02T11:05:30Z",
+    "last_commit_at": "2026-12-29T09:27:57Z",
+    "releases": 101,
+    "tags": 2006,
+    "archived": false,
+    "release": {
+      "tag": "7.2.11",
+      "at": "2026-12-08T15:11:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6305277a08b0dfef8dd12165e3e4aae20a01f6e3",
+    "v": 5
+  }
+}

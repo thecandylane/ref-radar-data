@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:da7d2403f06a0939bc2c51a88e67a6c4a85512ef"
+  },
+  "id": "gh:aldenml/libtorrent4j",
+  "kind": "repo",
+  "url": "https://github.com/aldenml/libtorrent4j",
+  "title": "libtorrent4j",
+  "why": "Java binding for libtorrent that exposes BitTorrent features like DHT, uTP and magnet links, shipped as native libraries per platform.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/file-sharing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/aldenml/libtorrent4j",
+    "sha": "da7d2403f06a0939bc2c51a88e67a6c4a85512ef",
+    "file_url": "https://cdn.jsdelivr.net/gh/aldenml/libtorrent4j@da7d2403f06a0939bc2c51a88e67a6c4a85512ef/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 295,
+    "forks": 49,
+    "watchers": 10,
+    "size_mb": 5,
+    "created_at": "2018-10-29T00:30:31Z",
+    "last_commit_at": "2026-02-07T22:35:02Z",
+    "releases": 43,
+    "tags": 43,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.0-39",
+      "at": "2026-02-07T23:15:10.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "da7d2403f06a0939bc2c51a88e67a6c4a85512ef",
+    "v": 5
+  },
+  "pinned_at": "2026-02-07T22:35:02Z"
+}

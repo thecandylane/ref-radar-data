@@ -1,0 +1,68 @@
+{
+  "id": "gh:mitnk/cicada",
+  "kind": "repo",
+  "url": "https://github.com/mitnk/cicada",
+  "title": "mitnk/cicada",
+  "why": "Bash-like shell that runs pipelines, redirections and command substitution, with job control, written in Rust.",
+  "keys": {
+    "races": [
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mitnk/cicada",
+    "sha": "6ad97c6f769c2ff46c08b8f1e26ff51da0270dae",
+    "file_url": "https://cdn.jsdelivr.net/gh/mitnk/cicada@6ad97c6f769c2ff46c08b8f1e26ff51da0270dae/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 1013,
+    "forks": 52,
+    "watchers": 11,
+    "size_mb": 1,
+    "created_at": "2017-03-09T13:59:51Z",
+    "last_commit_at": "2026-08-22T14:28:45Z",
+    "releases": 64,
+    "tags": 64,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.1",
+      "at": "2026-08-22T14:40:37.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6ad97c6f769c2ff46c08b8f1e26ff51da0270dae",
+    "v": 5
+  },
+  "pinned_at": "2026-08-22T14:28:45Z"
+}

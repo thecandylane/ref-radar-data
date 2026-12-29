@@ -1,0 +1,100 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:003136ef4c8beb24dd30a4b5626871b788be9acd"
+  },
+  "id": "gh:interpretml/interpret",
+  "kind": "repo",
+  "url": "https://github.com/interpretml/interpret",
+  "title": "interpret",
+  "why": "Trains glassbox models like the Explainable Boosting Machine and explains blackbox systems with SHAP, LIME and partial dependence.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "ml/explainability"
+    ],
+    "lanes": [
+      "ml/training",
+      "ml/explainability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/interpretml/interpret",
+    "sha": "003136ef4c8beb24dd30a4b5626871b788be9acd",
+    "file_url": "https://cdn.jsdelivr.net/gh/interpretml/interpret@003136ef4c8beb24dd30a4b5626871b788be9acd/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 7015,
+    "forks": 814,
+    "watchers": 141,
+    "size_mb": 16,
+    "created_at": "2019-05-03T05:47:52Z",
+    "last_commit_at": "2026-12-07T19:54:54Z",
+    "releases": 66,
+    "tags": 66,
+    "archived": false,
+    "release": {
+      "tag": "v0.7.8",
+      "at": "2026-03-17T23:06:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "003136ef4c8beb24dd30a4b5626871b788be9acd",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2311.07452",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2303.03451",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2206.15465",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2204.09123",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2106.09680",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

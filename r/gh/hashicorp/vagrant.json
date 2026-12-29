@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:747762783149cb6fe3bd6480970b5b1e660be5e5"
+  },
+  "id": "gh:hashicorp/vagrant",
+  "kind": "repo",
+  "url": "https://github.com/hashicorp/vagrant",
+  "title": "vagrant",
+  "why": "Builds portable development machines from one config across VirtualBox, VMware, AWS, OpenStack or Docker.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "dev-tools/dev-environments"
+    ],
+    "lanes": [
+      "infra/containers",
+      "dev-tools/dev-environments"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hashicorp/vagrant",
+    "sha": "747762783149cb6fe3bd6480970b5b1e660be5e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/hashicorp/vagrant@747762783149cb6fe3bd6480970b5b1e660be5e5/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 27248,
+    "forks": 4411,
+    "watchers": 700,
+    "size_mb": 82,
+    "created_at": "2010-01-21T08:34:27Z",
+    "last_commit_at": "2026-11-12T17:25:46Z",
+    "releases": 191,
+    "tags": 349,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.9",
+      "at": "2025-08-21T07:45:30.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "747762783149cb6fe3bd6480970b5b1e660be5e5",
+    "v": 5
+  },
+  "pinned_at": "2026-11-12T17:25:46Z"
+}

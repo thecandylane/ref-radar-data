@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8e60a75884e75503fb8be1a322406f21fb455f67"
+  },
+  "id": "gh:huangzworks/redis-3.0-annotated",
+  "kind": "repo",
+  "url": "https://github.com/huangzworks/redis-3.0-annotated",
+  "title": "redis-3.0-annotated",
+  "why": "Redis 3.0 C source with detailed comments added, plus a build README covering 32 bit and jemalloc options.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/huangzworks/redis-3.0-annotated",
+    "sha": "8e60a75884e75503fb8be1a322406f21fb455f67",
+    "file_url": "https://cdn.jsdelivr.net/gh/huangzworks/redis-3.0-annotated@8e60a75884e75503fb8be1a322406f21fb455f67/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "BSD-3-Clause",
+    "stars": 10111,
+    "forks": 4146,
+    "watchers": 566,
+    "size_mb": 6,
+    "created_at": "2014-06-28T02:40:10Z",
+    "last_commit_at": "2015-06-02T16:06:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8e60a75884e75503fb8be1a322406f21fb455f67",
+    "v": 5
+  },
+  "pinned_at": "2015-06-02T16:06:47Z"
+}

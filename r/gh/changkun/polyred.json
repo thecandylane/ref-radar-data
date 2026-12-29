@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:349a515ae6c299a0a3fb532432ae5216def5fc3e"
+  },
+  "id": "gh:changkun/polyred",
+  "kind": "repo",
+  "url": "https://github.com/changkun/polyred",
+  "title": "polyred",
+  "why": "Renders 3D scenes in pure Go with shaders written in Go, compiled to Metal, OpenGL ES and Vulkan without cgo.",
+  "keys": {
+    "races": [
+      "games/graphics"
+    ],
+    "lanes": [
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/changkun/polyred",
+    "sha": "349a515ae6c299a0a3fb532432ae5216def5fc3e",
+    "file_url": "https://cdn.jsdelivr.net/gh/changkun/polyred@349a515ae6c299a0a3fb532432ae5216def5fc3e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "stars": 45,
+    "forks": 6,
+    "watchers": 3,
+    "size_mb": 67,
+    "created_at": "2020-08-03T16:05:42Z",
+    "last_commit_at": "2026-08-21T14:02:15Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "349a515ae6c299a0a3fb532432ae5216def5fc3e",
+    "v": 5
+  },
+  "pinned_at": "2026-08-21T14:02:15Z"
+}

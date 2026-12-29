@@ -1,0 +1,71 @@
+{
+  "id": "gh:swoole/swoole-src",
+  "kind": "repo",
+  "url": "https://github.com/swoole/swoole-src",
+  "title": "swoole-src",
+  "why": "Runs PHP network services as long-lived workers, using coroutines to handle many HTTP, WebSocket and TCP connections without a process per request.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "systems/concurrency",
+      "web/websocket"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "systems/concurrency",
+      "web/websocket"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/swoole/swoole-src",
+    "sha": "5296d0cda22c6f8f755466815942d1dcae7a2a67",
+    "file_url": "https://cdn.jsdelivr.net/gh/swoole/swoole-src@5296d0cda22c6f8f755466815942d1dcae7a2a67/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 18929,
+    "forks": 3141,
+    "watchers": 786,
+    "size_mb": 61,
+    "created_at": "2012-07-21T13:49:59Z",
+    "last_commit_at": "2026-12-29T06:04:33Z",
+    "releases": 284,
+    "tags": 425,
+    "archived": false,
+    "release": {
+      "tag": "v6.3.3",
+      "at": "2026-12-25T13:02:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5296d0cda22c6f8f755466815942d1dcae7a2a67",
+    "v": 5
+  }
+}

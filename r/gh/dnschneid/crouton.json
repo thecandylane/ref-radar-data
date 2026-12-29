@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:59e36db17c5433a31867332b16f48e6b35d9d412"
+  },
+  "id": "gh:dnschneid/crouton",
+  "kind": "repo",
+  "url": "https://github.com/dnschneid/crouton",
+  "title": "crouton",
+  "why": "Builds Ubuntu, Debian or Kali chroots beside Chromium OS, though the project is now end-of-life and its repo is locked.",
+  "keys": {
+    "races": [
+      "infra/isolation"
+    ],
+    "lanes": [
+      "infra/isolation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dnschneid/crouton",
+    "sha": "59e36db17c5433a31867332b16f48e6b35d9d412",
+    "file_url": "https://cdn.jsdelivr.net/gh/dnschneid/crouton@59e36db17c5433a31867332b16f48e6b35d9d412/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "BSD-3-Clause",
+    "stars": 8561,
+    "forks": 1239,
+    "watchers": 5,
+    "size_mb": 26,
+    "created_at": "2012-12-18T19:31:14Z",
+    "last_commit_at": "2025-03-30T01:53:48Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "59e36db17c5433a31867332b16f48e6b35d9d412",
+    "v": 5
+  },
+  "pinned_at": "2025-03-30T01:53:48Z"
+}

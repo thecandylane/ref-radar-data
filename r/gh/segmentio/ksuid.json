@@ -1,0 +1,65 @@
+{
+  "id": "gh:segmentio/ksuid",
+  "kind": "repo",
+  "url": "https://github.com/segmentio/ksuid",
+  "title": "ksuid",
+  "why": "Generates globally unique IDs that sort by creation time as text, with no coordination and 128 bits of pseudorandom payload.",
+  "keys": {
+    "races": [
+      "data/identifiers"
+    ],
+    "lanes": [
+      "data/identifiers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/segmentio/ksuid",
+    "sha": "d33724947fcfba7949906c2b1821e96a1c8d06e7",
+    "file_url": "https://cdn.jsdelivr.net/gh/segmentio/ksuid@d33724947fcfba7949906c2b1821e96a1c8d06e7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 5270,
+    "forks": 205,
+    "watchers": 36,
+    "size_mb": 0,
+    "created_at": "2017-05-11T01:03:01Z",
+    "last_commit_at": "2023-10-04T17:07:15Z",
+    "releases": 0,
+    "tags": 7,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d33724947fcfba7949906c2b1821e96a1c8d06e7",
+    "v": 5
+  },
+  "pinned_at": "2023-10-04T17:07:15Z"
+}

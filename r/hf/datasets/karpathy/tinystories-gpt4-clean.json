@@ -1,0 +1,58 @@
+{
+  "id": "hf:datasets/karpathy/tinystories-gpt4-clean",
+  "kind": "dataset",
+  "url": "https://huggingface.co/datasets/karpathy/tinystories-gpt4-clean",
+  "title": "tinystories-gpt4-clean",
+  "why": "Pre-shuffled GPT-4 TinyStories text with fixed test, val and train row ranges, so small models train on identical splits.",
+  "keys": {
+    "races": [
+      "data/datasets",
+      "ml/training"
+    ],
+    "lanes": [
+      "data/datasets",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/datasets/karpathy/tinystories-gpt4-clean",
+    "sha": "0397e27157956705a0260709da3095bb9c43d6a7",
+    "file_url": "https://huggingface.co/datasets/karpathy/tinystories-gpt4-clean/raw/0397e27157956705a0260709da3095bb9c43d6a7/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 673,
+    "created_at": "2026-02-08T20:36:34.000Z",
+    "last_commit_at": "2026-02-08T21:07:28.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 96,
+    "downloads_30d": 925
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-02-08T21:07:28.000Z"
+}

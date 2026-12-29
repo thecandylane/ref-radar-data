@@ -1,0 +1,71 @@
+{
+  "id": "gh:ayeletstudioindia/unreal-analyzer-mcp",
+  "kind": "repo",
+  "url": "https://github.com/ayeletstudioindia/unreal-analyzer-mcp",
+  "title": "unreal-analyzer-mcp",
+  "why": "Parses C++ with tree-sitter to return an Unreal class's properties, methods and inheritance chain to an assistant.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers",
+      "agents/code-intel/code-graphs",
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ayeletstudioindia/unreal-analyzer-mcp",
+    "sha": "985fc06a11530b64c60a67de70447a003fd62461",
+    "file_url": "https://cdn.jsdelivr.net/gh/ayeletstudioindia/unreal-analyzer-mcp@985fc06a11530b64c60a67de70447a003fd62461/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 161,
+    "forks": 33,
+    "watchers": 4,
+    "size_mb": 0,
+    "created_at": "2025-01-03T20:19:05Z",
+    "last_commit_at": "2025-08-06T17:32:55Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "985fc06a11530b64c60a67de70447a003fd62461",
+    "v": 5
+  },
+  "pinned_at": "2025-08-06T17:32:55Z"
+}

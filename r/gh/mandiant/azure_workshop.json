@@ -1,0 +1,63 @@
+{
+  "id": "gh:mandiant/azure_workshop",
+  "kind": "repo",
+  "url": "https://github.com/mandiant/Azure_Workshop",
+  "title": "Azure_Workshop",
+  "why": "Terraform deploys two Azure kill chains with common misconfigurations, each with a solution file to check your attack path against.",
+  "keys": {
+    "races": [
+      "learning/security-labs",
+      "infra/iac"
+    ],
+    "lanes": [
+      "learning/security-labs",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mandiant/Azure_Workshop",
+    "sha": "8d66bb41192dd01f64d9b7a94cb4152705e970f5",
+    "file_url": "https://cdn.jsdelivr.net/gh/mandiant/Azure_Workshop@8d66bb41192dd01f64d9b7a94cb4152705e970f5/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "Apache-2.0",
+    "stars": 616,
+    "forks": 81,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2022-07-19T15:24:58Z",
+    "last_commit_at": "2023-06-01T13:35:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8d66bb41192dd01f64d9b7a94cb4152705e970f5",
+    "v": 5
+  },
+  "pinned_at": "2023-06-01T13:35:45Z"
+}

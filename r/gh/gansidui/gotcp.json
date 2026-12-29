@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7a5bfb32867e589216b0a96010cd12fc860c0d95"
+  },
+  "id": "gh:gansidui/gotcp",
+  "kind": "repo",
+  "url": "https://github.com/gansidui/gotcp",
+  "title": "gotcp",
+  "why": "Wraps TCP listening in Go so you can start from the echo or telnet example instead of writing the accept loop.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gansidui/gotcp",
+    "sha": "7a5bfb32867e589216b0a96010cd12fc860c0d95",
+    "file_url": "https://cdn.jsdelivr.net/gh/gansidui/gotcp@7a5bfb32867e589216b0a96010cd12fc860c0d95/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 508,
+    "forks": 152,
+    "watchers": 36,
+    "size_mb": 1,
+    "created_at": "2014-04-13T14:54:01Z",
+    "last_commit_at": "2017-04-18T07:26:13Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7a5bfb32867e589216b0a96010cd12fc860c0d95",
+    "v": 5
+  },
+  "pinned_at": "2017-04-18T07:26:13Z"
+}

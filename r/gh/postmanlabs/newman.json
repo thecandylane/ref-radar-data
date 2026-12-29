@@ -1,0 +1,69 @@
+{
+  "id": "gh:postmanlabs/newman",
+  "kind": "repo",
+  "url": "https://github.com/postmanlabs/newman",
+  "title": "newman",
+  "why": "Runs a Postman collection from the terminal and exits with a code that fails a CI build, with JSON and JUnit reports.",
+  "keys": {
+    "races": [
+      "websec/api",
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "websec/api",
+      "dev-tools/testing",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/postmanlabs/newman",
+    "sha": "8fbb2eb43860193344dcccec3f67ec62c77d80f9",
+    "file_url": "https://cdn.jsdelivr.net/gh/postmanlabs/newman@8fbb2eb43860193344dcccec3f67ec62c77d80f9/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "stars": 7292,
+    "forks": 1230,
+    "watchers": 159,
+    "size_mb": 7,
+    "created_at": "2014-03-05T17:52:17Z",
+    "last_commit_at": "2026-10-09T10:51:40Z",
+    "releases": 0,
+    "tags": 146,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8fbb2eb43860193344dcccec3f67ec62c77d80f9",
+    "v": 5
+  },
+  "pinned_at": "2026-10-09T10:51:40Z"
+}

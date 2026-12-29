@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:85d37bd48b41642762bb092edaaaeb969c574eba"
+  },
+  "id": "gh:electricbubble/gidevice",
+  "kind": "repo",
+  "url": "https://github.com/electricbubble/gidevice",
+  "title": "gidevice",
+  "why": "Go client that talks to iOS devices over usbmux: launch apps, take screenshots, simulate location, run XCTest and forward ports.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/electricbubble/gidevice",
+    "sha": "85d37bd48b41642762bb092edaaaeb969c574eba",
+    "file_url": "https://cdn.jsdelivr.net/gh/electricbubble/gidevice@85d37bd48b41642762bb092edaaaeb969c574eba/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 293,
+    "forks": 84,
+    "watchers": 7,
+    "size_mb": 0,
+    "created_at": "2021-04-14T02:01:54Z",
+    "last_commit_at": "2022-07-24T14:49:21Z",
+    "releases": 0,
+    "tags": 22,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "85d37bd48b41642762bb092edaaaeb969c574eba",
+    "v": 5
+  },
+  "pinned_at": "2022-07-24T14:49:21Z"
+}

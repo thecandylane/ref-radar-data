@@ -1,0 +1,67 @@
+{
+  "id": "gh:abovecolin/ha-jev",
+  "kind": "repo",
+  "url": "https://github.com/AboveColin/HA-Jev",
+  "title": "HA-Jev",
+  "why": "Turns natural-language questions about your Home Assistant entities into answers, with budget tracking and follow-up when confidence is low.",
+  "keys": {
+    "races": [
+      "embedded/home-automation",
+      "agents/tools"
+    ],
+    "lanes": [
+      "embedded/home-automation",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AboveColin/HA-Jev",
+    "sha": "cec93c7326d9a181a805948bc086bb57d647aefa",
+    "file_url": "https://cdn.jsdelivr.net/gh/AboveColin/HA-Jev@cec93c7326d9a181a805948bc086bb57d647aefa/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 92,
+    "forks": 14,
+    "watchers": 2,
+    "size_mb": 3,
+    "created_at": "2026-09-17T11:01:48Z",
+    "last_commit_at": "2026-12-28T12:11:38Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "1.24.0",
+      "at": "2026-12-24T10:31:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cec93c7326d9a181a805948bc086bb57d647aefa",
+    "v": 5
+  }
+}

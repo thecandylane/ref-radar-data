@@ -1,0 +1,79 @@
+{
+  "id": "gh:yunjey/mnist-svhn-transfer",
+  "kind": "repo",
+  "url": "https://github.com/yunjey/mnist-svhn-transfer",
+  "title": "mnist-svhn-transfer",
+  "why": "Switches between CycleGAN and a semi-supervised GAN with one main.py flag, translating MNIST and SVHN digits in PyTorch.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/yunjey/mnist-svhn-transfer",
+    "sha": "062a7152e38746d04e0df4f80a9fb01a2ae7c0f2",
+    "file_url": "https://cdn.jsdelivr.net/gh/yunjey/mnist-svhn-transfer@062a7152e38746d04e0df4f80a9fb01a2ae7c0f2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 437,
+    "forks": 107,
+    "watchers": 9,
+    "size_mb": 5,
+    "created_at": "2017-05-03T13:16:16Z",
+    "last_commit_at": "2017-05-27T11:55:23Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "062a7152e38746d04e0df4f80a9fb01a2ae7c0f2",
+    "v": 5
+  },
+  "pinned_at": "2017-05-27T11:55:23Z",
+  "papers": [
+    {
+      "id": "arxiv:1703.10593",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:1606.01583",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ]
+}

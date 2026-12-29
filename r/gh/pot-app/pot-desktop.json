@@ -1,0 +1,74 @@
+{
+  "id": "gh:pot-app/pot-desktop",
+  "kind": "repo",
+  "url": "https://github.com/pot-app/pot-desktop",
+  "title": "pot-desktop",
+  "why": "Translates text with many services, including offline Ollama, and runs OCR on screenshots through a plugin system.",
+  "keys": {
+    "races": [
+      "desktop/app-shells",
+      "media/speech",
+      "media/translation"
+    ],
+    "lanes": [
+      "desktop/app-shells",
+      "media/speech",
+      "media/translation"
+    ],
+    "capabilities": [
+      "media/speech/text-to-speech"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pot-app/pot-desktop",
+    "sha": "594d32ede96acd106b0256deaa8bb440ffcdff40",
+    "file_url": "https://cdn.jsdelivr.net/gh/pot-app/pot-desktop@594d32ede96acd106b0256deaa8bb440ffcdff40/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "GPL-3.0",
+    "stars": 19258,
+    "forks": 1138,
+    "watchers": 52,
+    "size_mb": 79,
+    "created_at": "2023-02-26T13:52:11Z",
+    "last_commit_at": "2026-07-04T11:01:21Z",
+    "releases": 129,
+    "tags": 129,
+    "archived": true,
+    "release": {
+      "tag": "3.0.7",
+      "at": "2025-05-10T01:14:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "594d32ede96acd106b0256deaa8bb440ffcdff40",
+    "v": 5
+  },
+  "pinned_at": "2026-07-04T11:01:21Z"
+}

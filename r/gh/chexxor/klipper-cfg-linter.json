@@ -1,0 +1,63 @@
+{
+  "id": "gh:chexxor/klipper-cfg-linter",
+  "kind": "repo",
+  "url": "https://github.com/chexxor/klipper-cfg-linter",
+  "title": "klipper-cfg-linter",
+  "why": "Catches syntax errors and common config issues in Klipper printer config files before they reach the printer, though few rules exist yet.",
+  "keys": {
+    "races": [
+      "industrial/3d-printing",
+      "dev-tools/linting"
+    ],
+    "lanes": [
+      "industrial/3d-printing",
+      "dev-tools/linting"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chexxor/klipper-cfg-linter",
+    "sha": "7683cd76f0c0f46fd6e95e39a2e605dcc4b2d499",
+    "file_url": "https://cdn.jsdelivr.net/gh/chexxor/klipper-cfg-linter@7683cd76f0c0f46fd6e95e39a2e605dcc4b2d499/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "forks": 1,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2025-03-14T01:59:13Z",
+    "last_commit_at": "2025-03-23T20:56:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7683cd76f0c0f46fd6e95e39a2e605dcc4b2d499",
+    "v": 5
+  },
+  "pinned_at": "2025-03-23T20:56:31Z"
+}

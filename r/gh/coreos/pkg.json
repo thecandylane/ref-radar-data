@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:bbd7aa9bf6fb51acc905bd45a5363ebecf065f30"
+  },
+  "id": "gh:coreos/pkg",
+  "kind": "repo",
+  "url": "https://github.com/coreos/pkg",
+  "title": "coreos/pkg",
+  "why": "Groups Go utility packages in one repo, with the last commit on 2024-01-22 and release v4 in 2018.",
+  "keys": {
+    "races": [
+      "languages/standard-libraries"
+    ],
+    "lanes": [
+      "languages/standard-libraries"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/coreos/pkg",
+    "sha": "bbd7aa9bf6fb51acc905bd45a5363ebecf065f30",
+    "file_url": "https://cdn.jsdelivr.net/gh/coreos/pkg@bbd7aa9bf6fb51acc905bd45a5363ebecf065f30/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 192,
+    "forks": 65,
+    "watchers": 21,
+    "size_mb": 0,
+    "created_at": "2015-01-31T01:41:07Z",
+    "last_commit_at": "2024-01-22T11:48:42Z",
+    "releases": 4,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v4",
+      "at": "2018-05-14T12:35:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "bbd7aa9bf6fb51acc905bd45a5363ebecf065f30",
+    "v": 5
+  },
+  "pinned_at": "2024-01-22T11:48:42Z"
+}

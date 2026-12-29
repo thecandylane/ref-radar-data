@@ -1,0 +1,70 @@
+{
+  "id": "gh:pgjones/hypercorn",
+  "kind": "repo",
+  "url": "https://github.com/pgjones/hypercorn",
+  "title": "hypercorn",
+  "why": "Runs ASGI and WSGI apps over HTTP/1, HTTP/2 and optional HTTP/3, on asyncio, uvloop or trio workers.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "infra/web-servers"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "infra/web-servers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pgjones/hypercorn",
+    "sha": "9914a196d8d4785c2ec8ccc60d656a7078eaba0f",
+    "file_url": "https://cdn.jsdelivr.net/gh/pgjones/hypercorn@9914a196d8d4785c2ec8ccc60d656a7078eaba0f/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 1627,
+    "forks": 202,
+    "watchers": 14,
+    "size_mb": 1,
+    "created_at": "2018-06-02T17:47:42Z",
+    "last_commit_at": "2026-12-28T22:04:39Z",
+    "releases": 0,
+    "tags": 58,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9914a196d8d4785c2ec8ccc60d656a7078eaba0f",
+    "v": 5
+  },
+  "pins_before": [
+    "0e2311f1ad2ae587aaa590f3824f59aa5dc0e770"
+  ],
+  "pinned_at": "2026-12-28T22:04:39Z"
+}

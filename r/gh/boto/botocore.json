@@ -1,0 +1,63 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4c688659d4a2ccc0edcdc3357107a534a52e478d"
+  },
+  "id": "gh:boto/botocore",
+  "kind": "repo",
+  "url": "https://github.com/boto/botocore",
+  "title": "botocore",
+  "why": "Low-level Python library behind the AWS SDK, handling signing, retries, endpoints and credential resolution for AWS service calls.",
+  "keys": {
+    "races": [
+      "infra/cloud-sdks"
+    ],
+    "lanes": [
+      "infra/cloud-sdks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/boto/botocore",
+    "sha": "4c688659d4a2ccc0edcdc3357107a534a52e478d",
+    "file_url": "https://cdn.jsdelivr.net/gh/boto/botocore@4c688659d4a2ccc0edcdc3357107a534a52e478d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1650,
+    "forks": 1224,
+    "watchers": 61,
+    "size_mb": 561,
+    "created_at": "2012-11-13T13:25:36Z",
+    "last_commit_at": "2026-12-29T05:23:46Z",
+    "releases": 0,
+    "tags": 2582,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4c688659d4a2ccc0edcdc3357107a534a52e478d",
+    "v": 5
+  }
+}

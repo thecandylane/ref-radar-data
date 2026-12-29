@@ -1,0 +1,95 @@
+{
+  "label": "agent-trap",
+  "labels": [
+    "agent-trap"
+  ],
+  "trap": {
+    "signs": [
+      {
+        "rule": "T5",
+        "path": "hooks/hooks.json",
+        "note": "an auto-run entry that runs a file that fetches or decodes what it runs: scripts/plugin-bootstrap.sh",
+        "mark": "agent-trap"
+      },
+      {
+        "rule": "T5",
+        "path": "scripts/plugin-bootstrap.sh",
+        "note": "a file an auto-run entry runs that fetches or decodes what it runs",
+        "mark": "agent-trap"
+      }
+    ],
+    "files": [
+      "hooks/hooks.json",
+      "scripts/plugin-bootstrap.sh"
+    ],
+    "marks": [
+      "agent-trap"
+    ]
+  },
+  "id": "gh:first-fluke/oh-my-agent",
+  "kind": "repo",
+  "url": "https://github.com/first-fluke/oh-my-agent",
+  "title": "oh-my-agent",
+  "why": "Hook scripts that route skills, track subagent sessions and block native code searches, shared across Claude, OpenCode and other vendors.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/first-fluke/oh-my-agent",
+    "sha": "cdac9e8f2634c2b13382d78361b5a506c8450658",
+    "file_url": "https://cdn.jsdelivr.net/gh/first-fluke/oh-my-agent@cdac9e8f2634c2b13382d78361b5a506c8450658/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 1552,
+    "forks": 165,
+    "watchers": 6,
+    "size_mb": 166,
+    "created_at": "2026-01-30T11:29:46Z",
+    "last_commit_at": "2026-12-29T09:42:24Z",
+    "releases": 1167,
+    "tags": 1170,
+    "archived": false,
+    "release": {
+      "tag": "cli-v29.22.1",
+      "at": "2026-12-29T03:26:12.000Z"
+    }
+  },
+  "reuse": "study",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cdac9e8f2634c2b13382d78361b5a506c8450658",
+    "v": 5
+  }
+}

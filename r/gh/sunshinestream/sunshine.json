@@ -1,0 +1,71 @@
+{
+  "id": "gh:sunshinestream/sunshine",
+  "kind": "repo",
+  "url": "https://github.com/SunshineStream/Sunshine",
+  "title": "Sunshine",
+  "why": "Runs a self-hosted stream host that Moonlight clients connect to, encoding the screen on your GPU for low-latency play.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "media/video",
+      "infra/remote-desktop"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "media/video",
+      "infra/remote-desktop"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SunshineStream/Sunshine",
+    "sha": "2bde892f13e6ebc2de3e9da9f0bff5eeba71ef8c",
+    "file_url": "https://cdn.jsdelivr.net/gh/SunshineStream/Sunshine@2bde892f13e6ebc2de3e9da9f0bff5eeba71ef8c/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 45624,
+    "forks": 2646,
+    "watchers": 164,
+    "size_mb": 1083,
+    "created_at": "2021-12-15T23:38:57Z",
+    "last_commit_at": "2026-12-27T17:15:59Z",
+    "releases": 48,
+    "tags": 49,
+    "archived": false,
+    "release": {
+      "tag": "v2026.914.233613",
+      "at": "2026-09-15T01:17:17.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2bde892f13e6ebc2de3e9da9f0bff5eeba71ef8c",
+    "v": 5
+  }
+}

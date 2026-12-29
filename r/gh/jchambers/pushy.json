@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:db0fc920beaca540dcdb87217644ae6c7b79a628"
+  },
+  "id": "gh:jchambers/pushy",
+  "kind": "repo",
+  "url": "https://github.com/jchambers/pushy",
+  "title": "pushy",
+  "why": "Sends push notifications to Apple devices over HTTP from Java, pooling connections and handling token signing.",
+  "keys": {
+    "races": [
+      "mobile/ios",
+      "web/http-clients"
+    ],
+    "lanes": [
+      "mobile/ios",
+      "web/http-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jchambers/pushy",
+    "sha": "db0fc920beaca540dcdb87217644ae6c7b79a628",
+    "file_url": "https://cdn.jsdelivr.net/gh/jchambers/pushy@db0fc920beaca540dcdb87217644ae6c7b79a628/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 1873,
+    "forks": 456,
+    "watchers": 152,
+    "size_mb": 9,
+    "created_at": "2013-08-02T19:38:31Z",
+    "last_commit_at": "2026-12-01T13:14:48Z",
+    "releases": 54,
+    "tags": 55,
+    "archived": false,
+    "release": {
+      "tag": "pushy-0.15.6",
+      "at": "2026-05-24T16:33:15.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "db0fc920beaca540dcdb87217644ae6c7b79a628",
+    "v": 5
+  },
+  "pinned_at": "2026-12-01T13:14:48Z"
+}

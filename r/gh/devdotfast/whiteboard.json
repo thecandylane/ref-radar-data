@@ -1,0 +1,84 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d64c715aec7f82c32c7b98aeb079edc1dcf3a1fa"
+  },
+  "id": "gh:devdotfast/whiteboard",
+  "kind": "repo",
+  "url": "https://github.com/devdotfast/whiteboard",
+  "title": "whiteboard",
+  "why": "Packages a Code-OSS editor as a review desktop app, using gulp and esbuild build steps plus a cycle check on module imports.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/devdotfast/whiteboard",
+    "sha": "d64c715aec7f82c32c7b98aeb079edc1dcf3a1fa",
+    "file_url": "https://raw.githubusercontent.com/devdotfast/whiteboard/d64c715aec7f82c32c7b98aeb079edc1dcf3a1fa/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 3724,
+    "forks": 196,
+    "watchers": 4,
+    "size_mb": 105,
+    "created_at": "2026-08-18T15:06:04Z",
+    "last_commit_at": "2026-12-09T01:23:16Z",
+    "releases": 40,
+    "tags": 134,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.2",
+      "at": "2026-11-09T22:36:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d64c715aec7f82c32c7b98aeb079edc1dcf3a1fa",
+    "v": 5
+  },
+  "pinned_at": "2026-12-09T01:23:16Z",
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2026-12-26T10:23:41.118Z"
+  }
+}

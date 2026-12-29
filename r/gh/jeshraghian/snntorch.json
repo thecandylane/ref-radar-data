@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8f13e3faaa3e6f808863068d1a26399b0b49fda2"
+  },
+  "id": "gh:jeshraghian/snntorch",
+  "kind": "repo",
+  "url": "https://github.com/jeshraghian/snntorch",
+  "title": "snntorch",
+  "why": "Builds spiking neural networks on top of PyTorch with surrogate gradients for training and a library of neuron and layer models.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "biology/neuroscience"
+    ],
+    "lanes": [
+      "ml/training",
+      "biology/neuroscience"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jeshraghian/snntorch",
+    "sha": "8f13e3faaa3e6f808863068d1a26399b0b49fda2",
+    "file_url": "https://cdn.jsdelivr.net/gh/jeshraghian/snntorch@8f13e3faaa3e6f808863068d1a26399b0b49fda2/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2121,
+    "forks": 333,
+    "watchers": 30,
+    "size_mb": 60,
+    "created_at": "2020-09-28T22:14:20Z",
+    "last_commit_at": "2026-12-09T14:07:26Z",
+    "releases": 8,
+    "tags": 46,
+    "archived": false,
+    "release": {
+      "tag": "v0.8.1",
+      "at": "2024-03-17T02:41:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8f13e3faaa3e6f808863068d1a26399b0b49fda2",
+    "v": 5
+  },
+  "pinned_at": "2026-12-09T14:07:26Z",
+  "papers": [
+    {
+      "id": "arxiv:2404.19668",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "arxiv:2109.12894",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

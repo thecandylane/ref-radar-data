@@ -1,0 +1,67 @@
+{
+  "id": "gh:rpcs3/rpcs3",
+  "kind": "repo",
+  "url": "https://github.com/RPCS3/rpcs3",
+  "title": "rpcs3",
+  "why": "Runs PlayStation 3 software on Windows, Linux, macOS and FreeBSD, with a debugger for stepping through the emulated code.",
+  "keys": {
+    "races": [
+      "games/graphics",
+      "dev-tools/debugging",
+      "games/emulators"
+    ],
+    "lanes": [
+      "games/graphics",
+      "dev-tools/debugging",
+      "games/emulators"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RPCS3/rpcs3",
+    "sha": "46be76f751026674bd5dd0b0842ab9d9656c5538",
+    "file_url": "https://cdn.jsdelivr.net/gh/RPCS3/rpcs3@46be76f751026674bd5dd0b0842ab9d9656c5538/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-2.0",
+    "stars": 20689,
+    "forks": 2654,
+    "watchers": 589,
+    "size_mb": 105,
+    "created_at": "2012-11-03T15:16:18Z",
+    "last_commit_at": "2026-12-29T10:20:18Z",
+    "releases": 46,
+    "tags": 79,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.44",
+      "at": "2026-11-30T21:59:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "46be76f751026674bd5dd0b0842ab9d9656c5538",
+    "v": 5
+  }
+}

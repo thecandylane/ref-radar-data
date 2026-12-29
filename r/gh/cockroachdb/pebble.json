@@ -1,0 +1,75 @@
+{
+  "id": "gh:cockroachdb/pebble",
+  "kind": "repo",
+  "url": "https://github.com/cockroachdb/pebble",
+  "title": "pebble",
+  "why": "Go key-value store that keeps the RocksDB file formats but drops most RocksDB features, built around what CockroachDB uses.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cockroachdb/pebble",
+    "sha": "cc74a0dc6fc2cc5f6009e608d2debcc4f0c1ae8d",
+    "file_url": "https://cdn.jsdelivr.net/gh/cockroachdb/pebble@cc74a0dc6fc2cc5f6009e608d2debcc4f0c1ae8d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 6213,
+    "forks": 645,
+    "watchers": 95,
+    "size_mb": 78,
+    "created_at": "2018-07-17T20:25:25Z",
+    "last_commit_at": "2026-12-21T21:21:57Z",
+    "releases": 24,
+    "tags": 25,
+    "archived": false,
+    "release": {
+      "tag": "v2.1.7",
+      "at": "2026-08-24T16:59:34.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cc74a0dc6fc2cc5f6009e608d2debcc4f0c1ae8d",
+    "v": 5
+  },
+  "pins_before": [
+    "e09f2be8290cca17cbc2edcf3ee6efc04935df06"
+  ],
+  "pinned_at": "2026-12-21T21:21:57Z"
+}

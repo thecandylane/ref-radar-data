@@ -1,0 +1,74 @@
+{
+  "id": "gh:livecraft-benchmark/livecraft",
+  "kind": "repo",
+  "url": "https://github.com/livecraft-benchmark/livecraft",
+  "title": "livecraft",
+  "why": "Wraps a Minecraft server as a gym environment that agents drive over MCP, recording episode video and scoring evaluations.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/optimization"
+    ],
+    "capabilities": [
+      "agents/optimization/rl-environments"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/livecraft-benchmark/livecraft",
+    "sha": "947673cdf75551889b9ff5fde6285a6a6e948a99",
+    "file_url": "https://cdn.jsdelivr.net/gh/livecraft-benchmark/livecraft@947673cdf75551889b9ff5fde6285a6a6e948a99/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "forks": 0,
+    "watchers": 1,
+    "size_mb": 13,
+    "created_at": "2026-11-24T16:43:39Z",
+    "last_commit_at": "2026-12-01T08:30:21Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "947673cdf75551889b9ff5fde6285a6a6e948a99",
+    "v": 5
+  },
+  "pinned_at": "2026-12-01T08:30:21Z",
+  "papers": [
+    {
+      "id": "arxiv:2611.40397",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8278c22f72ca5265d495839eebb0f0512978cd6e"
+  },
+  "id": "gh:golang/mobile",
+  "kind": "repo",
+  "url": "https://github.com/golang/mobile",
+  "title": "mobile",
+  "why": "Packages Go code for mobile devices and generates bindings so SDK apps can call Go libraries, though the project calls itself experimental.",
+  "keys": {
+    "races": [
+      "mobile/cross-platform"
+    ],
+    "lanes": [
+      "mobile/cross-platform"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golang/mobile",
+    "sha": "8278c22f72ca5265d495839eebb0f0512978cd6e",
+    "file_url": "https://cdn.jsdelivr.net/gh/golang/mobile@8278c22f72ca5265d495839eebb0f0512978cd6e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "BSD-3-Clause",
+    "stars": 6235,
+    "forks": 833,
+    "watchers": 301,
+    "size_mb": 6,
+    "created_at": "2014-12-04T04:03:35Z",
+    "last_commit_at": "2026-12-10T02:14:32Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8278c22f72ca5265d495839eebb0f0512978cd6e",
+    "v": 5
+  },
+  "pinned_at": "2026-12-10T02:14:32Z"
+}

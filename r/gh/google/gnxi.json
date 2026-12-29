@@ -1,0 +1,64 @@
+{
+  "id": "gh:google/gnxi",
+  "kind": "repo",
+  "url": "https://github.com/google/gnxi",
+  "title": "gnxi",
+  "why": "Reference gNMI and gNOI clients and targets for testing Network Management tools, with certificate generation included.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/gnxi",
+    "sha": "9e420f7c3ac484223e91163cc4dfcc5ea1d1268e",
+    "file_url": "https://cdn.jsdelivr.net/gh/google/gnxi@9e420f7c3ac484223e91163cc4dfcc5ea1d1268e/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 288,
+    "forks": 132,
+    "watchers": 21,
+    "size_mb": 34,
+    "created_at": "2017-09-26T08:19:41Z",
+    "last_commit_at": "2026-12-28T19:26:30Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9e420f7c3ac484223e91163cc4dfcc5ea1d1268e",
+    "v": 5
+  },
+  "pins_before": [
+    "4d4f71267f7c620606edf2e602f84faf3f82d65e"
+  ],
+  "pinned_at": "2026-12-28T19:26:30Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "hf:apexe3hq/ae3-tl",
+  "kind": "model",
+  "url": "https://huggingface.co/APEXE3HQ/ae3-tl",
+  "title": "ae3-tl",
+  "why": "Rebuilds every table on a digital PDF page cell by cell, merged cells and captions included, from an ONNX model that runs on one A10 GPU.",
+  "keys": {
+    "races": [
+      "business-apps/document-management",
+      "ml/vision"
+    ],
+    "lanes": [
+      "business-apps/document-management",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/APEXE3HQ/ae3-tl",
+    "sha": "d48bccd05164f70bdb6442476c6d4da93569ab08",
+    "file_url": "https://huggingface.co/APEXE3HQ/ae3-tl/raw/d48bccd05164f70bdb6442476c6d4da93569ab08/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 251,
+    "created_at": "2026-10-27T19:00:34.000Z",
+    "last_commit_at": "2026-11-16T21:28:39.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 7,
+    "downloads_30d": 243
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-11-16T21:28:39.000Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.22892",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

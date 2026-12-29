@@ -1,0 +1,67 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f60b32039441cd828005f82f3a54aafd00bc9882"
+  },
+  "id": "gh:juju/ratelimit",
+  "kind": "repo",
+  "url": "https://github.com/juju/ratelimit",
+  "title": "juju/ratelimit",
+  "why": "Limits a Reader or Writer by bytes with a token bucket filled at a set rate, and Take returns the wait instead of blocking.",
+  "keys": {
+    "races": [
+      "web/frameworks"
+    ],
+    "lanes": [
+      "web/frameworks"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/juju/ratelimit",
+    "sha": "f60b32039441cd828005f82f3a54aafd00bc9882",
+    "file_url": "https://cdn.jsdelivr.net/gh/juju/ratelimit@f60b32039441cd828005f82f3a54aafd00bc9882/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 2877,
+    "forks": 316,
+    "watchers": 74,
+    "size_mb": 0,
+    "created_at": "2014-03-06T10:38:58Z",
+    "last_commit_at": "2019-10-02T06:26:51Z",
+    "releases": 1,
+    "tags": 4,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.2",
+      "at": "2022-07-13T08:17:43.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f60b32039441cd828005f82f3a54aafd00bc9882",
+    "v": 5
+  },
+  "pinned_at": "2019-10-02T06:26:51Z"
+}

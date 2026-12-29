@@ -1,0 +1,67 @@
+{
+  "id": "gh:microsoft/garnet",
+  "kind": "repo",
+  "url": "https://github.com/microsoft/garnet",
+  "title": "garnet",
+  "why": "Redis-compatible key-value cache in C# that existing Redis clients can talk to, with cluster sharding and replication.",
+  "keys": {
+    "races": [
+      "data/databases"
+    ],
+    "lanes": [
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/microsoft/garnet",
+    "sha": "77cc386f3da61f2beb5bf868557ab9916596696d",
+    "file_url": "https://cdn.jsdelivr.net/gh/microsoft/garnet@77cc386f3da61f2beb5bf868557ab9916596696d/{path}"
+  },
+  "facts": {
+    "lang": "C#",
+    "license": "MIT",
+    "stars": 12144,
+    "forks": 749,
+    "watchers": 73,
+    "size_mb": 399,
+    "created_at": "2023-08-21T21:54:58Z",
+    "last_commit_at": "2026-12-29T00:53:25Z",
+    "releases": 149,
+    "tags": 156,
+    "archived": false,
+    "release": {
+      "tag": "v2.2.15",
+      "at": "2026-12-08T02:43:44.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "77cc386f3da61f2beb5bf868557ab9916596696d",
+    "v": 5
+  },
+  "pins_before": [
+    "c99632fbfcc08a9654856535a1fbd0ff0ea129af"
+  ],
+  "pinned_at": "2026-12-29T00:53:25Z"
+}

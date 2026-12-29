@@ -1,0 +1,69 @@
+{
+  "id": "gh:slot-cfw/slot",
+  "kind": "repo",
+  "url": "https://github.com/slot-cfw/slot",
+  "title": "slot",
+  "why": "Runs handheld console games on a Linux device, launching emulator cores and drawing scaled frames straight to the display.",
+  "keys": {
+    "races": [
+      "games/emulators",
+      "systems/os"
+    ],
+    "lanes": [
+      "games/emulators",
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/slot-cfw/slot",
+    "sha": "8cf1fe5b6417e65967031af1e29d7fee794db0ae",
+    "file_url": "https://cdn.jsdelivr.net/gh/slot-cfw/slot@8cf1fe5b6417e65967031af1e29d7fee794db0ae/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "GPL-3.0",
+    "stars": 406,
+    "forks": 129,
+    "watchers": 10,
+    "size_mb": 75,
+    "created_at": "2026-08-09T11:59:33Z",
+    "last_commit_at": "2026-12-27T02:20:41Z",
+    "releases": 24,
+    "tags": 27,
+    "archived": false,
+    "release": {
+      "tag": "v1.16.2",
+      "at": "2026-12-26T05:33:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8cf1fe5b6417e65967031af1e29d7fee794db0ae",
+    "v": 5
+  }
+}

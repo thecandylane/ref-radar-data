@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e6c93c5b2b5d523172ab1881b44db20b64352dd0"
+  },
+  "id": "cb:tenacityteam/tenacity",
+  "kind": "repo",
+  "url": "https://codeberg.org/tenacityteam/tenacity",
+  "title": "tenacityteam/tenacity",
+  "why": "Edits audio in an Audacity codebase, with device change handling, playback scheduling and AudioUnit effect plugin hosting.",
+  "keys": {
+    "races": [
+      "media/audio-production"
+    ],
+    "lanes": [
+      "media/audio-production"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://codeberg.org/tenacityteam/tenacity",
+    "sha": "e6c93c5b2b5d523172ab1881b44db20b64352dd0",
+    "file_url": "https://ref.lookit.space/api/file?ref=cb%3Atenacityteam%2Ftenacity&sha=e6c93c5b2b5d523172ab1881b44db20b64352dd0&path={path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 1125,
+    "size_mb": 309,
+    "created_at": "2022-11-26T15:23:53.000Z",
+    "last_commit_at": "2026-12-20T17:43:55.000Z",
+    "releases": 19,
+    "tags": 22,
+    "archived": false
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e6c93c5b2b5d523172ab1881b44db20b64352dd0",
+    "v": 5
+  }
+}

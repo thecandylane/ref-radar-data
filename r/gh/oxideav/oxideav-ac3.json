@@ -1,0 +1,69 @@
+{
+  "id": "gh:oxideav/oxideav-ac3",
+  "kind": "repo",
+  "url": "https://github.com/OxideAV/oxideav-ac3",
+  "title": "oxideav-ac3",
+  "why": "Rust AC-3 audio encoder and decoder that verifies CRC, with example tools for PSNR and per-frame comparisons.",
+  "keys": {
+    "races": [
+      "media/audio-production",
+      "media/audio-codecs"
+    ],
+    "lanes": [
+      "media/audio-production",
+      "media/audio-codecs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OxideAV/oxideav-ac3",
+    "sha": "e427c5c0e8d0da184826721065a4abff56efd3a2",
+    "file_url": "https://cdn.jsdelivr.net/gh/OxideAV/oxideav-ac3@e427c5c0e8d0da184826721065a4abff56efd3a2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 2,
+    "forks": 6,
+    "watchers": 0,
+    "size_mb": 4,
+    "created_at": "2026-04-23T21:04:27Z",
+    "last_commit_at": "2026-12-27T17:37:35Z",
+    "releases": 15,
+    "tags": 15,
+    "archived": false,
+    "release": {
+      "tag": "v0.0.15",
+      "at": "2026-12-27T17:38:25.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e427c5c0e8d0da184826721065a4abff56efd3a2",
+    "v": 5
+  }
+}

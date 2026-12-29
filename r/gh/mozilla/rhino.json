@@ -1,0 +1,63 @@
+{
+  "id": "gh:mozilla/rhino",
+  "kind": "repo",
+  "url": "https://github.com/mozilla/rhino",
+  "title": "rhino",
+  "why": "JavaScript engine for the JVM that runs scripts inside Java applications, with its own parser and bytecode compiler.",
+  "keys": {
+    "races": [
+      "languages/runtimes"
+    ],
+    "lanes": [
+      "languages/runtimes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mozilla/rhino",
+    "sha": "e0fd905ebffab4e52f6ff1330c65c498f4877f1f",
+    "file_url": "https://cdn.jsdelivr.net/gh/mozilla/rhino@e0fd905ebffab4e52f6ff1330c65c498f4877f1f/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "stars": 4658,
+    "forks": 980,
+    "watchers": 165,
+    "size_mb": 37,
+    "created_at": "2011-05-12T18:47:26Z",
+    "last_commit_at": "2026-12-29T06:08:36Z",
+    "releases": 39,
+    "tags": 54,
+    "archived": false,
+    "release": {
+      "tag": "Rhino1_9_3_Release",
+      "at": "2026-12-11T05:30:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e0fd905ebffab4e52f6ff1330c65c498f4877f1f",
+    "v": 5
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a1ecf3604a8f39edebf998a30491c959ec52a636"
+  },
+  "id": "gh:cullanhowlett/l-picola",
+  "kind": "repo",
+  "url": "https://github.com/cullanhowlett/l-picola",
+  "title": "l-picola",
+  "why": "Runs a particle-mesh N-body simulation with COLA and writes lightcone output, as a parallel code built on COLAcode and 2LPTic.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cullanhowlett/l-picola",
+    "sha": "a1ecf3604a8f39edebf998a30491c959ec52a636",
+    "file_url": "https://cdn.jsdelivr.net/gh/cullanhowlett/l-picola@a1ecf3604a8f39edebf998a30491c959ec52a636/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 19,
+    "forks": 11,
+    "watchers": 9,
+    "size_mb": 4,
+    "created_at": "2015-03-04T11:55:16Z",
+    "last_commit_at": "2024-03-26T04:50:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a1ecf3604a8f39edebf998a30491c959ec52a636",
+    "v": 5
+  },
+  "pinned_at": "2024-03-26T04:50:44Z",
+  "papers": [
+    {
+      "id": "arxiv:1301.0322",
+      "via": [
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:1108.5512",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

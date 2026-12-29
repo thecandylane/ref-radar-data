@@ -1,0 +1,65 @@
+{
+  "id": "gh:wahern/dns",
+  "kind": "repo",
+  "url": "https://github.com/wahern/dns",
+  "title": "wahern/dns",
+  "why": "Resolves DNS without threads or callbacks, so it drops into any event loop through pollfd, events and timeout.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wahern/dns",
+    "sha": "6cefd43f522f67680632309d4c221142c3798b71",
+    "file_url": "https://cdn.jsdelivr.net/gh/wahern/dns@6cefd43f522f67680632309d4c221142c3798b71/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 273,
+    "forks": 63,
+    "watchers": 23,
+    "size_mb": 1,
+    "created_at": "2013-12-11T02:49:39Z",
+    "last_commit_at": "2016-12-14T23:59:02Z",
+    "releases": 0,
+    "tags": 19,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6cefd43f522f67680632309d4c221142c3798b71",
+    "v": 5
+  },
+  "pinned_at": "2016-12-14T23:59:02Z"
+}

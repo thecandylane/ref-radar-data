@@ -1,0 +1,88 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1052ac1a5dd0fde4da8693d4712064f7876c269c"
+  },
+  "id": "gh:campfirein/byterover-cli",
+  "kind": "repo",
+  "url": "https://github.com/campfirein/byterover-cli",
+  "title": "byterover-cli",
+  "why": "Stores a context tree per project for coding agents, with git-like branches and cloud sync to share it across teammates.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/memory/project-memory",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/campfirein/byterover-cli",
+    "sha": "1052ac1a5dd0fde4da8693d4712064f7876c269c",
+    "file_url": "https://cdn.jsdelivr.net/gh/campfirein/byterover-cli@1052ac1a5dd0fde4da8693d4712064f7876c269c/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 4946,
+    "forks": 447,
+    "watchers": 25,
+    "size_mb": 26,
+    "created_at": "2025-06-19T22:40:22Z",
+    "last_commit_at": "2026-06-25T17:00:57Z",
+    "releases": 27,
+    "tags": 77,
+    "archived": true,
+    "release": {
+      "tag": "v3.16.1",
+      "at": "2026-05-27T09:12:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1052ac1a5dd0fde4da8693d4712064f7876c269c",
+    "v": 5
+  },
+  "pinned_at": "2026-06-25T17:00:57Z",
+  "papers": [
+    {
+      "id": "arxiv:2604.01599",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

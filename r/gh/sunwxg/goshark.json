@@ -1,0 +1,61 @@
+{
+  "id": "gh:sunwxg/goshark",
+  "kind": "repo",
+  "url": "https://github.com/sunwxg/goshark",
+  "title": "goshark",
+  "why": "Drives tshark from Go to decode packets one at a time, then reads a field such as igmp.maddr from each packet.",
+  "keys": {
+    "races": [
+      "netsec/capture"
+    ],
+    "lanes": [
+      "netsec/capture"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sunwxg/goshark",
+    "sha": "531381e87f3b11989e2f27de03a5c48f2f38c3ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/sunwxg/goshark@531381e87f3b11989e2f27de03a5c48f2f38c3ce/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 17,
+    "forks": 4,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2015-11-01T07:23:09Z",
+    "last_commit_at": "2017-10-24T11:36:12Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "531381e87f3b11989e2f27de03a5c48f2f38c3ce",
+    "v": 5
+  },
+  "pinned_at": "2017-10-24T11:36:12Z"
+}

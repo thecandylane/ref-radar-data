@@ -1,0 +1,67 @@
+{
+  "id": "gh:npm/node-which",
+  "kind": "repo",
+  "url": "https://github.com/npm/node-which",
+  "title": "node-which",
+  "why": "Finds the first executable on PATH for a given name, with no cache, so PATH changes show up right away in sync or async calls.",
+  "keys": {
+    "races": [
+      "systems/processes"
+    ],
+    "lanes": [
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/npm/node-which",
+    "sha": "2009c9dce0e9b0dae024192731987df752c6b4f0",
+    "file_url": "https://cdn.jsdelivr.net/gh/npm/node-which@2009c9dce0e9b0dae024192731987df752c6b4f0/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "ISC",
+    "stars": 360,
+    "forks": 59,
+    "watchers": 24,
+    "size_mb": 0,
+    "created_at": "2011-08-07T18:28:30Z",
+    "last_commit_at": "2026-12-18T17:40:12Z",
+    "releases": 7,
+    "tags": 40,
+    "archived": false,
+    "release": {
+      "tag": "v7.0.0",
+      "at": "2026-05-08T18:30:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2009c9dce0e9b0dae024192731987df752c6b4f0",
+    "v": 5
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "gh:ripmeapp/ripme",
+  "kind": "repo",
+  "url": "https://github.com/RipMeApp/ripme",
+  "title": "ripme",
+  "why": "Rips whole albums from many image and video sites in one run and skips files already on disk, so repeat runs only fetch new content.",
+  "keys": {
+    "races": [
+      "data/web-scraping"
+    ],
+    "lanes": [
+      "data/web-scraping"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/RipMeApp/ripme",
+    "sha": "3810204bb0fab85d7e09bec9465e4a5733d0485f",
+    "file_url": "https://cdn.jsdelivr.net/gh/RipMeApp/ripme@3810204bb0fab85d7e09bec9465e4a5733d0485f/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 4165,
+    "forks": 679,
+    "watchers": 139,
+    "size_mb": 5,
+    "created_at": "2017-01-06T17:12:09Z",
+    "last_commit_at": "2026-08-15T11:51:36Z",
+    "releases": 138,
+    "tags": 289,
+    "archived": false,
+    "release": {
+      "tag": "2.1.21-17-0d8fc72f",
+      "at": "2026-08-09T20:57:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "3810204bb0fab85d7e09bec9465e4a5733d0485f",
+    "v": 5
+  },
+  "pinned_at": "2026-08-15T11:51:36Z"
+}

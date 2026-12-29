@@ -1,0 +1,85 @@
+{
+  "label": "compromised",
+  "labels": [
+    "compromised"
+  ],
+  "trap": {
+    "signs": [
+      {
+        "rule": "T12",
+        "path": "npm-scripts.mjs",
+        "note": "a script an install hook runs that does a worm's work (publishes, harvests secrets or registers runners)",
+        "mark": "compromised"
+      }
+    ],
+    "files": [
+      "npm-scripts.mjs"
+    ],
+    "marks": [
+      "compromised"
+    ]
+  },
+  "id": "gh:versatica/mediasoup",
+  "kind": "repo",
+  "url": "https://github.com/versatica/mediasoup",
+  "title": "mediasoup",
+  "why": "Selective forwarding server for group video chat over WebRTC and plain RTP, with simulcast and bandwidth estimation, run from Node.js or Rust.",
+  "keys": {
+    "races": [
+      "media/video",
+      "media/video-calls"
+    ],
+    "lanes": [
+      "media/video",
+      "media/video-calls"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/versatica/mediasoup",
+    "sha": "bba8005efc7d6eb508b9923dba3335bea6e5fe23",
+    "file_url": "https://cdn.jsdelivr.net/gh/versatica/mediasoup@bba8005efc7d6eb508b9923dba3335bea6e5fe23/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "ISC",
+    "stars": 7444,
+    "forks": 1256,
+    "watchers": 216,
+    "size_mb": 175,
+    "created_at": "2014-12-12T12:00:36Z",
+    "last_commit_at": "2026-12-24T12:29:42Z",
+    "releases": 167,
+    "tags": 475,
+    "archived": false,
+    "release": {
+      "tag": "rust-1.0.0",
+      "at": "2026-12-23T17:35:53.000Z"
+    }
+  },
+  "reuse": "study",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "bba8005efc7d6eb508b9923dba3335bea6e5fe23",
+    "v": 5
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f73b627d72b73c007e69f356fe2dac1defd354ba"
+  },
+  "id": "gh:espruino/espruino",
+  "kind": "repo",
+  "url": "https://github.com/espruino/Espruino",
+  "title": "Espruino",
+  "why": "Runs JavaScript directly on microcontroller boards, with a pin map for each board and built-in Bluetooth and compression libraries.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/espruino/Espruino",
+    "sha": "f73b627d72b73c007e69f356fe2dac1defd354ba",
+    "file_url": "https://raw.githubusercontent.com/espruino/Espruino/f73b627d72b73c007e69f356fe2dac1defd354ba/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 2988,
+    "forks": 778,
+    "watchers": 122,
+    "size_mb": 235,
+    "created_at": "2013-09-26T13:29:36Z",
+    "last_commit_at": "2026-12-18T10:04:02Z",
+    "releases": 0,
+    "tags": 80,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f73b627d72b73c007e69f356fe2dac1defd354ba",
+    "v": 5
+  }
+}

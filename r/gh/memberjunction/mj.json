@@ -1,0 +1,77 @@
+{
+  "id": "gh:memberjunction/mj",
+  "kind": "repo",
+  "url": "https://github.com/MemberJunction/MJ",
+  "title": "MJ",
+  "why": "Gate scripts run in CI to check test shards, Turbo cache inputs and migration files across packages.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "dev-tools/build",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "dev-tools/build",
+      "dev-tools/testing"
+    ],
+    "capabilities": [
+      "dev-tools/build/monorepo-tools"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MemberJunction/MJ",
+    "sha": "823c464d8df7b3b53e4aee6d295c9b3377113f95",
+    "file_url": "https://raw.githubusercontent.com/MemberJunction/MJ/823c464d8df7b3b53e4aee6d295c9b3377113f95/{path}"
+  },
+  "facts": {
+    "lang": "TSQL",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "forks": 10,
+    "watchers": 1,
+    "size_mb": 1861,
+    "created_at": "2023-11-04T21:39:39Z",
+    "last_commit_at": "2026-12-29T08:38:24Z",
+    "releases": 63,
+    "tags": 352,
+    "archived": false,
+    "release": {
+      "tag": "v6.2.8",
+      "at": "2026-12-23T02:48:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "823c464d8df7b3b53e4aee6d295c9b3377113f95",
+    "v": 5
+  }
+}

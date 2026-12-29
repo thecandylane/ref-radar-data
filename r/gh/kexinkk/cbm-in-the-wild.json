@@ -1,0 +1,77 @@
+{
+  "id": "gh:kexinkk/cbm-in-the-wild",
+  "kind": "repo",
+  "url": "https://github.com/kexinkk/cbm-in-the-wild",
+  "title": "cbm-in-the-wild",
+  "why": "Runs cifar10 and cub baseline sweeps and corruption propagation jobs, aggregating per-severity shift rates from saved jsonl files.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kexinkk/cbm-in-the-wild",
+    "sha": "cd66da094fd70d212788e87e482ed3bdffe6db43",
+    "file_url": "https://cdn.jsdelivr.net/gh/kexinkk/cbm-in-the-wild@cd66da094fd70d212788e87e482ed3bdffe6db43/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 50,
+    "created_at": "2026-11-22T22:08:10Z",
+    "last_commit_at": "2026-12-02T17:46:06Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v1.2",
+      "at": "2026-12-02T10:55:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cd66da094fd70d212788e87e482ed3bdffe6db43",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2611.40767",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh:opengapps/opengapps",
+  "kind": "repo",
+  "url": "https://github.com/opengapps/opengapps",
+  "title": "opengapps",
+  "why": "A build script that fetches Google's APK sources and assembles Open GApps installable zips for each Android release.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "lanes": [
+      "mobile/android",
+      "dev-tools/build"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/opengapps/opengapps",
+    "sha": "500d909f4e3846dc0d9dca37ceef18b2168c2dbf",
+    "file_url": "https://cdn.jsdelivr.net/gh/opengapps/opengapps@500d909f4e3846dc0d9dca37ceef18b2168c2dbf/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "NOASSERTION",
+    "stars": 5976,
+    "forks": 962,
+    "watchers": 278,
+    "size_mb": 425,
+    "created_at": "2015-05-10T11:34:28Z",
+    "last_commit_at": "2026-08-12T14:11:03Z",
+    "releases": 0,
+    "tags": 41,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "500d909f4e3846dc0d9dca37ceef18b2168c2dbf",
+    "v": 5
+  },
+  "pinned_at": "2026-08-12T14:11:03Z"
+}

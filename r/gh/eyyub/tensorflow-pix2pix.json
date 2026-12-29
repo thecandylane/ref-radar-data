@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:b3c9ce8b70f110d4340bb3d5c49ab80fafca7c5d"
+  },
+  "id": "gh:eyyub/tensorflow-pix2pix",
+  "kind": "repo",
+  "url": "https://github.com/eyyub/tensorflow-pix2pix",
+  "title": "tensorflow-pix2pix",
+  "why": "Small pix2pix TensorFlow code that trains on the CMP Facade dataset, with a build step that prepares the images before training starts.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eyyub/tensorflow-pix2pix",
+    "sha": "b3c9ce8b70f110d4340bb3d5c49ab80fafca7c5d",
+    "file_url": "https://cdn.jsdelivr.net/gh/eyyub/tensorflow-pix2pix@b3c9ce8b70f110d4340bb3d5c49ab80fafca7c5d/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 144,
+    "forks": 30,
+    "watchers": 2,
+    "size_mb": 2,
+    "created_at": "2017-07-07T16:29:05Z",
+    "last_commit_at": "2017-07-07T18:13:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "b3c9ce8b70f110d4340bb3d5c49ab80fafca7c5d",
+    "v": 5
+  },
+  "pinned_at": "2017-07-07T18:13:20Z",
+  "papers": [
+    {
+      "id": "arxiv:1611.07004",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

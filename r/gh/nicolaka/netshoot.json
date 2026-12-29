@@ -1,0 +1,63 @@
+{
+  "id": "gh:nicolaka/netshoot",
+  "kind": "repo",
+  "url": "https://github.com/nicolaka/netshoot",
+  "title": "netshoot",
+  "why": "A container image bundling tcpdump, drill, mtr and iperf3 to debug a pod's network from inside its namespace or as a throwaway pod.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/networking",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nicolaka/netshoot",
+    "sha": "541bdad5cc37eed8131c3986ba2ea5742ffb23ca",
+    "file_url": "https://cdn.jsdelivr.net/gh/nicolaka/netshoot@541bdad5cc37eed8131c3986ba2ea5742ffb23ca/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "Apache-2.0",
+    "stars": 11156,
+    "forks": 1107,
+    "watchers": 119,
+    "size_mb": 0,
+    "created_at": "2016-08-24T03:32:53Z",
+    "last_commit_at": "2026-11-23T19:38:58Z",
+    "releases": 0,
+    "tags": 17,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "541bdad5cc37eed8131c3986ba2ea5742ffb23ca",
+    "v": 5
+  },
+  "pinned_at": "2026-11-23T19:38:58Z"
+}

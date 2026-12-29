@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:90f3d09696f7c08dcac94ca2bb2a279383bb20ce"
+  },
+  "id": "gh:abonander/mime_guess",
+  "kind": "repo",
+  "url": "https://github.com/abonander/mime_guess",
+  "title": "mime_guess",
+  "why": "Looks up a MIME type from a file extension in a static map, and its first methods return the most correct type when an extension has multiple.",
+  "keys": {
+    "races": [
+      "data/file-types"
+    ],
+    "lanes": [
+      "data/file-types"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/abonander/mime_guess",
+    "sha": "90f3d09696f7c08dcac94ca2bb2a279383bb20ce",
+    "file_url": "https://cdn.jsdelivr.net/gh/abonander/mime_guess@90f3d09696f7c08dcac94ca2bb2a279383bb20ce/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 226,
+    "forks": 74,
+    "watchers": 3,
+    "size_mb": 1,
+    "created_at": "2015-02-27T21:22:32Z",
+    "last_commit_at": "2025-09-09T20:13:01Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "90f3d09696f7c08dcac94ca2bb2a279383bb20ce",
+    "v": 5
+  },
+  "pinned_at": "2025-09-09T20:13:01Z"
+}

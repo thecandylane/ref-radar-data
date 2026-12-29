@@ -1,0 +1,61 @@
+{
+  "id": "gh:pubnative/mysqldriver-go",
+  "kind": "repo",
+  "url": "https://github.com/pubnative/mysqldriver-go",
+  "title": "mysqldriver-go",
+  "why": "Reads MySQL rows without the generic database/sql interface, so fewer objects land on the heap and GC pauses stay short.",
+  "keys": {
+    "races": [
+      "data/database-clients"
+    ],
+    "lanes": [
+      "data/database-clients"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pubnative/mysqldriver-go",
+    "sha": "31336c0885b9f9ef44eac56a3e6ce1acac2a4ad5",
+    "file_url": "https://cdn.jsdelivr.net/gh/pubnative/mysqldriver-go@31336c0885b9f9ef44eac56a3e6ce1acac2a4ad5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 267,
+    "forks": 18,
+    "watchers": 28,
+    "size_mb": 0,
+    "created_at": "2015-08-25T21:17:50Z",
+    "last_commit_at": "2020-08-18T08:06:06Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "31336c0885b9f9ef44eac56a3e6ce1acac2a4ad5",
+    "v": 5
+  },
+  "pinned_at": "2020-08-18T08:06:06Z"
+}

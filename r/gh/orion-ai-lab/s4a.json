@@ -1,0 +1,73 @@
+{
+  "id": "gh:orion-ai-lab/s4a",
+  "kind": "repo",
+  "url": "https://github.com/Orion-AI-Lab/S4A",
+  "title": "S4A",
+  "why": "PyTorch dataset class that reads netCDF Sentinel-2 patches and yields monthly median image timeseries with parcel and crop labels.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "ml/vision",
+      "data/datasets"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "ml/vision",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Orion-AI-Lab/S4A",
+    "sha": "7ac66dce57abb6dd05683891bc810c2ddc36a966",
+    "file_url": "https://cdn.jsdelivr.net/gh/Orion-AI-Lab/S4A@7ac66dce57abb6dd05683891bc810c2ddc36a966/{path}"
+  },
+  "facts": {
+    "lang": "Jupyter Notebook",
+    "license": "MIT",
+    "stars": 115,
+    "forks": 22,
+    "watchers": 6,
+    "size_mb": 7,
+    "created_at": "2021-12-14T17:28:41Z",
+    "last_commit_at": "2024-11-06T10:02:03Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7ac66dce57abb6dd05683891bc810c2ddc36a966",
+    "v": 5
+  },
+  "pinned_at": "2024-11-06T10:02:03Z",
+  "papers": [
+    {
+      "id": "arxiv:2204.00951",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d72c7fe3dda81d47ad9b851f9567393fb6b551b9"
+  },
+  "id": "gh:bigcode-project/starcoder",
+  "kind": "repo",
+  "url": "https://github.com/bigcode-project/starcoder",
+  "title": "starcoder",
+  "why": "Fine-tunes and runs a code language model, with step-by-step conda setup, PEFT adapter merging and 8-bit loading under 20GB of RAM.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bigcode-project/starcoder",
+    "sha": "d72c7fe3dda81d47ad9b851f9567393fb6b551b9",
+    "file_url": "https://cdn.jsdelivr.net/gh/bigcode-project/starcoder@d72c7fe3dda81d47ad9b851f9567393fb6b551b9/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 7490,
+    "forks": 518,
+    "watchers": 65,
+    "size_mb": 0,
+    "created_at": "2023-04-24T12:32:21Z",
+    "last_commit_at": "2023-06-29T08:07:07Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d72c7fe3dda81d47ad9b851f9567393fb6b551b9",
+    "v": 5
+  },
+  "pinned_at": "2023-06-29T08:07:07Z",
+  "papers": [
+    {
+      "id": "arxiv:2109.01652",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2301.03988",
+      "via": [
+        "pwc"
+      ]
+    }
+  ]
+}

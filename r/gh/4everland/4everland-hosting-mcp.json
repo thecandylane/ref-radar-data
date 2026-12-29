@@ -1,0 +1,67 @@
+{
+  "id": "gh:4everland/4everland-hosting-mcp",
+  "kind": "repo",
+  "url": "https://github.com/4everland/4everland-hosting-mcp",
+  "title": "4everland-hosting-mcp",
+  "why": "Lets an agent push generated code to Greenfield, IPFS or Arweave and get back a live domain from a single deploy call.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/4everland/4everland-hosting-mcp",
+    "sha": "57446db31b746776ba13b40f12377d4390ed7161",
+    "file_url": "https://cdn.jsdelivr.net/gh/4everland/4everland-hosting-mcp@57446db31b746776ba13b40f12377d4390ed7161/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 2,
+    "forks": 6,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2025-06-12T06:47:30Z",
+    "last_commit_at": "2025-06-19T06:39:46Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "57446db31b746776ba13b40f12377d4390ed7161",
+    "v": 5
+  },
+  "pinned_at": "2025-06-19T06:39:46Z"
+}

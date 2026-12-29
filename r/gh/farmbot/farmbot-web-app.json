@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:3aa40912adeb15ab59b53fb8b962380f7b4ca20d"
+  },
+  "id": "gh:farmbot/farmbot-web-app",
+  "kind": "repo",
+  "url": "https://github.com/FarmBot/Farmbot-Web-App",
+  "title": "Farmbot-Web-App",
+  "why": "Frontend for FarmBot devices that plans plants, weeds and sequences, and syncs controls to the device over MQTT.",
+  "keys": {
+    "races": [
+      "agriculture/precision-ag",
+      "agriculture/farm-management"
+    ],
+    "lanes": [
+      "agriculture/precision-ag",
+      "agriculture/farm-management"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/FarmBot/Farmbot-Web-App",
+    "sha": "3aa40912adeb15ab59b53fb8b962380f7b4ca20d",
+    "file_url": "https://cdn.jsdelivr.net/gh/FarmBot/Farmbot-Web-App@3aa40912adeb15ab59b53fb8b962380f7b4ca20d/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 983,
+    "forks": 358,
+    "watchers": 66,
+    "size_mb": 1349,
+    "created_at": "2014-03-12T02:38:25Z",
+    "last_commit_at": "2026-12-24T20:59:49Z",
+    "releases": 218,
+    "tags": 222,
+    "archived": false,
+    "release": {
+      "tag": "v15.32.0",
+      "at": "2026-12-24T20:24:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "3aa40912adeb15ab59b53fb8b962380f7b4ca20d",
+    "v": 5
+  }
+}

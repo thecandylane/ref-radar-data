@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:282ff19573f712943f797c2274802d7296cd5123"
+  },
+  "id": "gh:bluenviron/mediacommon",
+  "kind": "repo",
+  "url": "https://github.com/bluenviron/mediacommon",
+  "title": "mediacommon",
+  "why": "Go parsers for H264, H265, AV1 and MPEG-4 audio bitstreams, plus an MP4 writer, reading SPS fields such as width and height.",
+  "keys": {
+    "races": [
+      "media/video",
+      "media/audio-codecs"
+    ],
+    "lanes": [
+      "media/video",
+      "media/audio-codecs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bluenviron/mediacommon",
+    "sha": "282ff19573f712943f797c2274802d7296cd5123",
+    "file_url": "https://cdn.jsdelivr.net/gh/bluenviron/mediacommon@282ff19573f712943f797c2274802d7296cd5123/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 106,
+    "forks": 73,
+    "watchers": 2,
+    "size_mb": 1,
+    "created_at": "2023-04-01T08:30:37Z",
+    "last_commit_at": "2026-12-29T05:09:35Z",
+    "releases": 0,
+    "tags": 75,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "282ff19573f712943f797c2274802d7296cd5123",
+    "v": 5
+  }
+}

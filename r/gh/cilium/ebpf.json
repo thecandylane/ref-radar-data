@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:862b60f0fc9352a90d8ea58a2521aebce619cf88"
+  },
+  "id": "gh:cilium/ebpf",
+  "kind": "repo",
+  "url": "https://github.com/cilium/ebpf",
+  "title": "ebpf",
+  "why": "Pure Go library that loads eBPF programs and attaches them to Linux kernel hooks, aimed at long-running processes.",
+  "keys": {
+    "races": [
+      "systems/os"
+    ],
+    "lanes": [
+      "systems/os"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cilium/ebpf",
+    "sha": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
+    "file_url": "https://cdn.jsdelivr.net/gh/cilium/ebpf@862b60f0fc9352a90d8ea58a2521aebce619cf88/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 8077,
+    "forks": 916,
+    "watchers": 99,
+    "size_mb": 65,
+    "created_at": "2019-09-05T20:13:28Z",
+    "last_commit_at": "2026-12-27T12:58:12Z",
+    "releases": 36,
+    "tags": 36,
+    "archived": false,
+    "release": {
+      "tag": "v0.22.0",
+      "at": "2026-06-29T07:31:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
+    "v": 5
+  }
+}

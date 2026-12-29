@@ -1,0 +1,69 @@
+{
+  "id": "gh:adriantips/boltossource",
+  "kind": "repo",
+  "url": "https://github.com/adriantips/boltossource",
+  "title": "boltossource",
+  "why": "Builds a bootable disk image that boots straight into a from-scratch 3D voxel game and a Doom port, no operating system underneath.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "games/graphics"
+    ],
+    "lanes": [
+      "systems/os",
+      "games/graphics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/adriantips/boltossource",
+    "sha": "156a83dc3c6b28d88cc0e80abd5acf0d3d2f6982",
+    "file_url": "https://raw.githubusercontent.com/adriantips/boltossource/156a83dc3c6b28d88cc0e80abd5acf0d3d2f6982/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 122,
+    "forks": 12,
+    "watchers": 0,
+    "size_mb": 530,
+    "created_at": "2026-07-08T16:54:08Z",
+    "last_commit_at": "2026-12-26T02:28:27Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "Images/Downloads",
+      "at": "2026-10-18T00:16:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "156a83dc3c6b28d88cc0e80abd5acf0d3d2f6982",
+    "v": 5
+  }
+}

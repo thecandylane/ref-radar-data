@@ -1,0 +1,58 @@
+{
+  "id": "hf:linly-ai/chinese-llama-2-7b-hf",
+  "kind": "model",
+  "url": "https://huggingface.co/Linly-AI/Chinese-LLaMA-2-7B-hf",
+  "title": "Chinese-LLaMA-2-7B-hf",
+  "why": "LLaMA-2 7B checkpoint trained further on mixed Chinese and English text, loadable with transformers in float16.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/Linly-AI/Chinese-LLaMA-2-7B-hf",
+    "sha": "a2d55220b3d0693825fe69e1174653dc6cc4a920",
+    "file_url": "https://huggingface.co/Linly-AI/Chinese-LLaMA-2-7B-hf/raw/a2d55220b3d0693825fe69e1174653dc6cc4a920/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "size_mb": 54438,
+    "created_at": "2023-07-21T13:09:30.000Z",
+    "last_commit_at": "2023-09-01T09:04:51.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 32,
+    "downloads_30d": 390
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2023-09-01T09:04:51.000Z"
+}

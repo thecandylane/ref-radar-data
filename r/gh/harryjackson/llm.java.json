@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:53cf628494793c08c323047fd457821f9cddbc5a"
+  },
+  "id": "gh:harryjackson/llm.java",
+  "kind": "repo",
+  "url": "https://github.com/harryjackson/llm.java",
+  "title": "llm.java",
+  "why": "Runs GPT-2 training in Java, a port of llm.c, with matrix multiplies run in parallel and the JVM chosen affecting speed.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/harryjackson/llm.java",
+    "sha": "53cf628494793c08c323047fd457821f9cddbc5a",
+    "file_url": "https://cdn.jsdelivr.net/gh/harryjackson/llm.java@53cf628494793c08c323047fd457821f9cddbc5a/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "MIT",
+    "stars": 36,
+    "forks": 5,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2024-04-16T01:54:39Z",
+    "last_commit_at": "2024-05-05T07:35:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "53cf628494793c08c323047fd457821f9cddbc5a",
+    "v": 5
+  },
+  "pinned_at": "2024-05-05T07:35:27Z"
+}

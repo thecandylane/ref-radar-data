@@ -1,0 +1,69 @@
+{
+  "id": "gh:lh1314-china/dsh-cortex-memory",
+  "kind": "repo",
+  "url": "https://github.com/Lh1314-China/dsh-cortex-memory",
+  "title": "dsh-cortex-memory",
+  "why": "Keeps agent memories with decay and retrievability scores, and benchmarks recall on LoCoMo and LongMemEval retrieval.",
+  "keys": {
+    "races": [
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lh1314-China/dsh-cortex-memory",
+    "sha": "2f2471f9f289f44f7f4319713c24bfa1c9bb1fc3",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lh1314-China/dsh-cortex-memory@2f2471f9f289f44f7f4319713c24bfa1c9bb1fc3/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 2,
+    "created_at": "2026-11-11T05:40:20Z",
+    "last_commit_at": "2026-12-21T09:27:37Z",
+    "releases": 7,
+    "tags": 35,
+    "archived": false,
+    "release": {
+      "tag": "v0.5.13",
+      "at": "2026-12-21T09:29:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2f2471f9f289f44f7f4319713c24bfa1c9bb1fc3",
+    "v": 5
+  }
+}

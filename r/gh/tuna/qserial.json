@@ -1,0 +1,64 @@
+{
+  "id": "gh:tuna/qserial",
+  "kind": "repo",
+  "url": "https://github.com/tuna/QSerial",
+  "title": "QSerial",
+  "why": "Sends plain, hex, base64 or percent text over serial ports, with BREAK, and reads received data as UTF-8, Big5 or hex on CP210x chips.",
+  "keys": {
+    "races": [
+      "embedded/serial"
+    ],
+    "lanes": [
+      "embedded/serial"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tuna/QSerial",
+    "sha": "ff3c9b3517d262f786b4faf01c33af084f1193ea",
+    "file_url": "https://cdn.jsdelivr.net/gh/tuna/QSerial@ff3c9b3517d262f786b4faf01c33af084f1193ea/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 30,
+    "forks": 12,
+    "watchers": 10,
+    "size_mb": 1,
+    "created_at": "2018-10-10T11:59:29Z",
+    "last_commit_at": "2025-12-23T00:57:15Z",
+    "releases": 2,
+    "tags": 3,
+    "archived": false,
+    "release": {
+      "tag": "v1.2",
+      "at": "2023-04-10T10:32:53.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "ff3c9b3517d262f786b4faf01c33af084f1193ea",
+    "v": 5
+  },
+  "pinned_at": "2025-12-23T00:57:15Z"
+}

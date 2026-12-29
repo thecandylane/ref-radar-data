@@ -1,0 +1,73 @@
+{
+  "id": "gh:trymirai/uzu",
+  "kind": "repo",
+  "url": "https://github.com/trymirai/uzu",
+  "title": "uzu",
+  "why": "Runs local models behind a desktop chat interface, streaming tokens and shaping sampling on the device rather than through a hosted API.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "llm-infra/chat-apps"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/trymirai/uzu",
+    "sha": "beb1ddf8c38d4c8e1b4de265d64da515ee8b08f2",
+    "file_url": "https://cdn.jsdelivr.net/gh/trymirai/uzu@beb1ddf8c38d4c8e1b4de265d64da515ee8b08f2/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 3704,
+    "forks": 267,
+    "watchers": 21,
+    "size_mb": 30,
+    "created_at": "2025-06-23T21:55:11Z",
+    "last_commit_at": "2026-12-29T01:27:03Z",
+    "releases": 57,
+    "tags": 61,
+    "archived": false,
+    "release": {
+      "tag": "0.7.19",
+      "at": "2026-12-28T18:49:50.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "beb1ddf8c38d4c8e1b4de265d64da515ee8b08f2",
+    "v": 5
+  }
+}

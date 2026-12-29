@@ -1,0 +1,66 @@
+{
+  "id": "gh:pytorch/serve",
+  "kind": "repo",
+  "url": "https://github.com/pytorch/serve",
+  "title": "pytorch/serve",
+  "why": "Serves PyTorch models over REST and gRPC with multi-model management, Kubernetes autoscaling and metrics, with no planned updates now.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pytorch/serve",
+    "sha": "62c4d6a1fdc1d071dbcf758ebd756029af20bd5e",
+    "file_url": "https://cdn.jsdelivr.net/gh/pytorch/serve@62c4d6a1fdc1d071dbcf758ebd756029af20bd5e/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 4340,
+    "forks": 876,
+    "watchers": 11,
+    "size_mb": 123,
+    "created_at": "2019-10-03T03:17:43Z",
+    "last_commit_at": "2025-03-17T18:20:57Z",
+    "releases": 24,
+    "tags": 27,
+    "archived": true,
+    "release": {
+      "tag": "v0.12.0",
+      "at": "2024-09-30T22:46:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "62c4d6a1fdc1d071dbcf758ebd756029af20bd5e",
+    "v": 5
+  },
+  "pinned_at": "2025-03-17T18:20:57Z"
+}

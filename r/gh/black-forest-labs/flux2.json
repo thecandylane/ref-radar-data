@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:50fe5162777813d869182b139e83b10743caef15"
+  },
+  "id": "gh:black-forest-labs/flux2",
+  "kind": "repo",
+  "url": "https://github.com/black-forest-labs/flux2",
+  "title": "black-forest-labs/flux2",
+  "why": "Runs FLUX.2 text-to-image and editing models, from a 4B klein variant on consumer cards up to the 32B dev model, via a CLI.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/black-forest-labs/flux2",
+    "sha": "50fe5162777813d869182b139e83b10743caef15",
+    "file_url": "https://cdn.jsdelivr.net/gh/black-forest-labs/flux2@50fe5162777813d869182b139e83b10743caef15/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 2957,
+    "forks": 235,
+    "watchers": 13,
+    "size_mb": 45,
+    "created_at": "2025-11-24T23:28:49Z",
+    "last_commit_at": "2026-03-12T15:00:27Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "50fe5162777813d869182b139e83b10743caef15",
+    "v": 5
+  },
+  "pinned_at": "2026-03-12T15:00:27Z"
+}

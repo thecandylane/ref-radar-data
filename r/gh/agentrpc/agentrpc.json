@@ -1,0 +1,63 @@
+{
+  "id": "gh:agentrpc/agentrpc",
+  "kind": "repo",
+  "url": "https://github.com/agentrpc/agentrpc",
+  "title": "agentrpc",
+  "why": "Hosts functions from private VPCs and Kubernetes behind one MCP endpoint, so agents reach them without opening any ports.",
+  "keys": {
+    "races": [
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/agentrpc/agentrpc",
+    "sha": "52ad33083acdb633d1a3eb7c71ab759eed9633ab",
+    "file_url": "https://cdn.jsdelivr.net/gh/agentrpc/agentrpc@52ad33083acdb633d1a3eb7c71ab759eed9633ab/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 136,
+    "forks": 23,
+    "watchers": 1,
+    "size_mb": 7,
+    "created_at": "2025-03-17T03:27:52Z",
+    "last_commit_at": "2026-03-28T08:39:03Z",
+    "releases": 0,
+    "tags": 9,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "52ad33083acdb633d1a3eb7c71ab759eed9633ab",
+    "v": 5
+  },
+  "pinned_at": "2026-03-28T08:39:03Z"
+}

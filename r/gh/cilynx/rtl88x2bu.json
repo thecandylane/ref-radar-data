@@ -1,0 +1,64 @@
+{
+  "id": "gh:cilynx/rtl88x2bu",
+  "kind": "repo",
+  "url": "https://github.com/cilynx/rtl88x2bu",
+  "title": "rtl88x2bu",
+  "why": "Kernel module for Realtek rtl88x2bu USB Wi-Fi adapters, built with make or registered in DKMS to load at startup.",
+  "keys": {
+    "races": [
+      "embedded/drivers"
+    ],
+    "lanes": [
+      "embedded/drivers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cilynx/rtl88x2bu",
+    "sha": "9a9aa63f28713118722d2fe1200b25b86d923192",
+    "file_url": "https://cdn.jsdelivr.net/gh/cilynx/rtl88x2bu@9a9aa63f28713118722d2fe1200b25b86d923192/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "GPL-2.0",
+    "stars": 1756,
+    "forks": 323,
+    "watchers": 49,
+    "size_mb": 5,
+    "created_at": "2019-09-22T16:52:39Z",
+    "last_commit_at": "2026-12-27T23:01:44Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "9a9aa63f28713118722d2fe1200b25b86d923192",
+    "v": 5
+  },
+  "pins_before": [
+    "04ed7009bac4b235fe1880ba29e23159f49a6121"
+  ],
+  "pinned_at": "2026-12-27T23:01:44Z"
+}

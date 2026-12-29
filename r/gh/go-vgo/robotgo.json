@@ -1,0 +1,78 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:513810704bd4d5a624db272ecb8537d614f99a54"
+  },
+  "id": "gh:go-vgo/robotgo",
+  "kind": "repo",
+  "url": "https://github.com/go-vgo/robotgo",
+  "title": "robotgo",
+  "why": "Drives mouse, keyboard and screen from Go on Mac, Windows and Linux, so an agent can operate desktop apps.",
+  "keys": {
+    "races": [
+      "desktop/native-ui",
+      "agents/tools"
+    ],
+    "lanes": [
+      "desktop/native-ui",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/go-vgo/robotgo",
+    "sha": "513810704bd4d5a624db272ecb8537d614f99a54",
+    "file_url": "https://cdn.jsdelivr.net/gh/go-vgo/robotgo@513810704bd4d5a624db272ecb8537d614f99a54/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 10919,
+    "forks": 968,
+    "watchers": 232,
+    "size_mb": 7,
+    "created_at": "2016-09-26T16:26:56Z",
+    "last_commit_at": "2026-12-14T22:34:43Z",
+    "releases": 90,
+    "tags": 91,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.9",
+      "at": "2026-12-01T16:49:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "513810704bd4d5a624db272ecb8537d614f99a54",
+    "v": 5
+  }
+}

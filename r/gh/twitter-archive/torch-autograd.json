@@ -1,0 +1,65 @@
+{
+  "id": "gh:twitter-archive/torch-autograd",
+  "kind": "repo",
+  "url": "https://github.com/twitter-archive/torch-autograd",
+  "title": "torch-autograd",
+  "why": "Computes gradients of ordinary Torch Lua functions, so nn-style models train without hand-written backward passes.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/twitter-archive/torch-autograd",
+    "sha": "280110f7ac1770ca17083a6794bd32dc4f378882",
+    "file_url": "https://cdn.jsdelivr.net/gh/twitter-archive/torch-autograd@280110f7ac1770ca17083a6794bd32dc4f378882/{path}"
+  },
+  "facts": {
+    "lang": "Lua",
+    "license": "Apache-2.0",
+    "stars": 553,
+    "forks": 110,
+    "watchers": 0,
+    "size_mb": 2,
+    "created_at": "2015-10-06T14:51:56Z",
+    "last_commit_at": "2021-10-21T17:22:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "280110f7ac1770ca17083a6794bd32dc4f378882",
+    "v": 5
+  },
+  "pinned_at": "2021-10-21T17:22:58Z"
+}

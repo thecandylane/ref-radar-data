@@ -1,0 +1,70 @@
+{
+  "id": "gh:polarsource/polar-python",
+  "kind": "repo",
+  "url": "https://github.com/polarsource/polar-python",
+  "title": "polar-python",
+  "why": "Python client for the Polar API whose webhook validator skips unknown event types instead of crashing.",
+  "keys": {
+    "races": [
+      "finance/billing",
+      "finance/payments"
+    ],
+    "lanes": [
+      "finance/billing",
+      "finance/payments"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/polarsource/polar-python",
+    "sha": "06cf4b327f5c1b351ef7e28c50b176f05edcb0be",
+    "file_url": "https://cdn.jsdelivr.net/gh/polarsource/polar-python@06cf4b327f5c1b351ef7e28c50b176f05edcb0be/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 64,
+    "forks": 10,
+    "watchers": 3,
+    "size_mb": 5,
+    "created_at": "2024-08-28T08:51:45Z",
+    "last_commit_at": "2026-09-17T07:22:30Z",
+    "releases": 114,
+    "tags": 114,
+    "archived": true,
+    "release": {
+      "tag": "v0.32.0",
+      "at": "2026-07-20T08:12:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "06cf4b327f5c1b351ef7e28c50b176f05edcb0be",
+    "v": 5
+  },
+  "pinned_at": "2026-09-17T07:22:30Z"
+}

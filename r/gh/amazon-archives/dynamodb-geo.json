@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1d0881295142a9bb15415817c644b104657666e5"
+  },
+  "id": "gh:amazon-archives/dynamodb-geo",
+  "kind": "repo",
+  "url": "https://github.com/amazon-archives/dynamodb-geo",
+  "title": "dynamodb-geo",
+  "why": "Runs box and radius queries over DynamoDB geohash indexes from Java, loading all paginated Query results into memory.",
+  "keys": {
+    "races": [
+      "data/geospatial",
+      "data/databases"
+    ],
+    "lanes": [
+      "data/geospatial",
+      "data/databases"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/amazon-archives/dynamodb-geo",
+    "sha": "1d0881295142a9bb15415817c644b104657666e5",
+    "file_url": "https://cdn.jsdelivr.net/gh/amazon-archives/dynamodb-geo@1d0881295142a9bb15415817c644b104657666e5/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "stars": 274,
+    "forks": 93,
+    "watchers": 0,
+    "size_mb": 13,
+    "created_at": "2013-09-04T21:37:56Z",
+    "last_commit_at": "2017-05-29T14:44:00Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "1d0881295142a9bb15415817c644b104657666e5",
+    "v": 5
+  },
+  "pinned_at": "2017-05-29T14:44:00Z"
+}

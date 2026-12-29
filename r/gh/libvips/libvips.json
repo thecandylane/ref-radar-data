@@ -1,0 +1,67 @@
+{
+  "id": "gh:libvips/libvips",
+  "kind": "repo",
+  "url": "https://github.com/libvips/libvips",
+  "title": "libvips",
+  "why": "Processes large images with around 300 operations and little memory, through bindings for C, Ruby, Python and other languages.",
+  "keys": {
+    "races": [
+      "media/image-processing"
+    ],
+    "lanes": [
+      "media/image-processing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/libvips/libvips",
+    "sha": "e5f525ece33bbb5fc17f7d8f45ae2a032281e5e8",
+    "file_url": "https://cdn.jsdelivr.net/gh/libvips/libvips@e5f525ece33bbb5fc17f7d8f45ae2a032281e5e8/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "LGPL-2.1",
+    "stars": 11927,
+    "forks": 825,
+    "watchers": 129,
+    "size_mb": 174,
+    "created_at": "2011-01-25T13:15:00Z",
+    "last_commit_at": "2026-12-23T12:30:12Z",
+    "releases": 111,
+    "tags": 141,
+    "archived": false,
+    "release": {
+      "tag": "v8.19.0",
+      "at": "2026-11-30T11:41:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e5f525ece33bbb5fc17f7d8f45ae2a032281e5e8",
+    "v": 5
+  },
+  "pins_before": [
+    "e84de9e14e655128bbaa03f08fe3a40d328979cd"
+  ],
+  "pinned_at": "2026-12-23T12:30:12Z"
+}

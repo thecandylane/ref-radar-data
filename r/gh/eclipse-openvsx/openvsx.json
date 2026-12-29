@@ -1,0 +1,65 @@
+{
+  "id": "gh:eclipse-openvsx/openvsx",
+  "kind": "repo",
+  "url": "https://github.com/eclipse-openvsx/openvsx",
+  "title": "openvsx",
+  "why": "Runs an extension registry that serves VS Code-compatible editors, with a CLI to publish, search, verify and download extensions.",
+  "keys": {
+    "races": [
+      "dev-tools/editors",
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "dev-tools/editors",
+      "dev-tools/package-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eclipse-openvsx/openvsx",
+    "sha": "fb3ba4238e48e30ba6be688ed06db250e8f1afae",
+    "file_url": "https://cdn.jsdelivr.net/gh/eclipse-openvsx/openvsx@fb3ba4238e48e30ba6be688ed06db250e8f1afae/{path}"
+  },
+  "facts": {
+    "lang": "Java",
+    "license": "EPL-2.0",
+    "stars": 2102,
+    "forks": 382,
+    "watchers": 29,
+    "size_mb": 31,
+    "created_at": "2019-12-09T19:53:55Z",
+    "last_commit_at": "2026-12-28T18:43:25Z",
+    "releases": 125,
+    "tags": 126,
+    "archived": false,
+    "release": {
+      "tag": "v1.5.0",
+      "at": "2026-12-10T13:31:00.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "fb3ba4238e48e30ba6be688ed06db250e8f1afae",
+    "v": 5
+  }
+}

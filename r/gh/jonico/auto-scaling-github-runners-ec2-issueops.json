@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:0413a4903f49cd40b256b9fdfbb677c4fef1ba77"
+  },
+  "id": "gh:jonico/auto-scaling-github-runners-ec2-issueops",
+  "kind": "repo",
+  "url": "https://github.com/jonico/auto-scaling-github-runners-ec2-issueops",
+  "title": "auto-scaling-github-runners-ec2-issueops",
+  "why": "Spins up spot EC2 runners on demand from an issue, with Terraform applied through a pull request and scaled to zero when idle.",
+  "keys": {
+    "races": [
+      "infra/ci-cd",
+      "infra/iac"
+    ],
+    "lanes": [
+      "infra/ci-cd",
+      "infra/iac"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/jonico/auto-scaling-github-runners-ec2-issueops",
+    "sha": "0413a4903f49cd40b256b9fdfbb677c4fef1ba77",
+    "file_url": "https://cdn.jsdelivr.net/gh/jonico/auto-scaling-github-runners-ec2-issueops@0413a4903f49cd40b256b9fdfbb677c4fef1ba77/{path}"
+  },
+  "facts": {
+    "lang": "HCL",
+    "license": "none",
+    "stars": 17,
+    "forks": 5,
+    "watchers": 1,
+    "size_mb": 0,
+    "created_at": "2021-02-09T09:47:51Z",
+    "last_commit_at": "2021-03-09T11:48:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "0413a4903f49cd40b256b9fdfbb677c4fef1ba77",
+    "v": 5
+  },
+  "pinned_at": "2021-03-09T11:48:45Z"
+}

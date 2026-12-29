@@ -1,0 +1,70 @@
+{
+  "id": "gh:nuta/nsh",
+  "kind": "repo",
+  "url": "https://github.com/nuta/nsh",
+  "title": "nuta/nsh",
+  "why": "Interactive shell with Bash-style syntax, tab completion and syntax highlighting, which calls the genuine Bash for its completions.",
+  "keys": {
+    "races": [
+      "desktop/terminal-ui",
+      "dev-tools/shells"
+    ],
+    "lanes": [
+      "desktop/terminal-ui",
+      "dev-tools/shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nuta/nsh",
+    "sha": "15841a41ad858b37f8e6c23a7317149f5c569401",
+    "file_url": "https://cdn.jsdelivr.net/gh/nuta/nsh@15841a41ad858b37f8e6c23a7317149f5c569401/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "none",
+    "stars": 978,
+    "forks": 38,
+    "watchers": 10,
+    "size_mb": 2,
+    "created_at": "2018-10-05T11:11:19Z",
+    "last_commit_at": "2026-12-25T02:13:32Z",
+    "releases": 0,
+    "tags": 22,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "15841a41ad858b37f8e6c23a7317149f5c569401",
+    "v": 5
+  },
+  "pins_before": [
+    "bdd07024661dfa503b248ae46c363783d12fbad1"
+  ],
+  "pinned_at": "2026-12-25T02:13:32Z"
+}

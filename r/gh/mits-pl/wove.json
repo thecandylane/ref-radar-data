@@ -1,0 +1,79 @@
+{
+  "id": "gh:mits-pl/wove",
+  "kind": "repo",
+  "url": "https://github.com/mits-pl/wove",
+  "title": "wove",
+  "why": "Desktop coding agent that runs on your own API key, reading WAVE.md rules and checking its edits in a terminal and browser.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/clients",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/clients/desktop-apps",
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mits-pl/wove",
+    "sha": "8a3ba437a292b434ff64ec8b09ef876090385fc7",
+    "file_url": "https://cdn.jsdelivr.net/gh/mits-pl/wove@8a3ba437a292b434ff64ec8b09ef876090385fc7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "Apache-2.0",
+    "stars": 42,
+    "forks": 11,
+    "watchers": 1,
+    "size_mb": 97,
+    "created_at": "2026-03-22T20:29:56Z",
+    "last_commit_at": "2026-04-12T13:12:49Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.0",
+      "at": "2026-04-01T16:23:58.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8a3ba437a292b434ff64ec8b09ef876090385fc7",
+    "v": 5
+  },
+  "pinned_at": "2026-04-12T13:12:49Z"
+}

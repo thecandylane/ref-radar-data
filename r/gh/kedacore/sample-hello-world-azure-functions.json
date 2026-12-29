@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:a67b656f55713f7b3f6ccddd65cfe868e683f7ba"
+  },
+  "id": "gh:kedacore/sample-hello-world-azure-functions",
+  "kind": "repo",
+  "url": "https://github.com/kedacore/sample-hello-world-azure-functions",
+  "title": "sample-hello-world-azure-functions",
+  "why": "Walks through an Azure Functions queue trigger in Node, then deploys it to Kubernetes where KEDA scales it from zero on queue messages.",
+  "keys": {
+    "races": [
+      "infra/serverless",
+      "data/queues",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/serverless",
+      "data/queues",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kedacore/sample-hello-world-azure-functions",
+    "sha": "a67b656f55713f7b3f6ccddd65cfe868e683f7ba",
+    "file_url": "https://cdn.jsdelivr.net/gh/kedacore/sample-hello-world-azure-functions@a67b656f55713f7b3f6ccddd65cfe868e683f7ba/{path}"
+  },
+  "facts": {
+    "lang": "Dockerfile",
+    "license": "Apache-2.0",
+    "stars": 74,
+    "forks": 28,
+    "watchers": 4,
+    "size_mb": 0,
+    "created_at": "2019-05-01T06:17:02Z",
+    "last_commit_at": "2021-01-22T18:18:28Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a67b656f55713f7b3f6ccddd65cfe868e683f7ba",
+    "v": 5
+  },
+  "pinned_at": "2021-01-22T18:18:28Z"
+}

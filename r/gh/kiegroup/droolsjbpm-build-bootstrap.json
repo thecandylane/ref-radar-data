@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:46a80adc02f9ce52ff16b3f44fdb936dd3bdfbab"
+  },
+  "id": "gh:kiegroup/droolsjbpm-build-bootstrap",
+  "kind": "repo",
+  "url": "https://github.com/kiegroup/droolsjbpm-build-bootstrap",
+  "title": "droolsjbpm-build-bootstrap",
+  "why": "Maven parent pom and git scripts for building every Drools and jBPM repository at once, plus the contributor rules for pull requests.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/kiegroup/droolsjbpm-build-bootstrap",
+    "sha": "46a80adc02f9ce52ff16b3f44fdb936dd3bdfbab",
+    "file_url": "https://cdn.jsdelivr.net/gh/kiegroup/droolsjbpm-build-bootstrap@46a80adc02f9ce52ff16b3f44fdb936dd3bdfbab/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "none",
+    "stars": 213,
+    "forks": 415,
+    "watchers": 70,
+    "size_mb": 121,
+    "created_at": "2011-02-18T13:12:01Z",
+    "last_commit_at": "2026-06-24T14:05:02Z",
+    "releases": 0,
+    "tags": 216,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "46a80adc02f9ce52ff16b3f44fdb936dd3bdfbab",
+    "v": 5
+  },
+  "pinned_at": "2026-06-24T14:05:02Z"
+}

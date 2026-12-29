@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:e2365dfdc4a05e4b8299a783240d4a7d5a65d4e4"
+  },
+  "id": "gh:golang/freetype",
+  "kind": "repo",
+  "url": "https://github.com/golang/freetype",
+  "title": "freetype",
+  "why": "Pure Go TrueType rasterizer ported from C Freetype, with no Type 1 or bitmap font support and Unicode only.",
+  "keys": {
+    "races": [
+      "media/fonts"
+    ],
+    "lanes": [
+      "media/fonts"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/golang/freetype",
+    "sha": "e2365dfdc4a05e4b8299a783240d4a7d5a65d4e4",
+    "file_url": "https://cdn.jsdelivr.net/gh/golang/freetype@e2365dfdc4a05e4b8299a783240d4a7d5a65d4e4/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 819,
+    "forks": 187,
+    "watchers": 1,
+    "size_mb": 1,
+    "created_at": "2015-08-11T04:19:18Z",
+    "last_commit_at": "2017-06-09T00:35:04Z",
+    "releases": 0,
+    "tags": 1,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "e2365dfdc4a05e4b8299a783240d4a7d5a65d4e4",
+    "v": 5
+  },
+  "pinned_at": "2017-06-09T00:35:04Z"
+}

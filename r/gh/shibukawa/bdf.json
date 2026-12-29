@@ -1,0 +1,77 @@
+{
+  "id": "gh:shibukawa/bdf",
+  "kind": "repo",
+  "url": "https://github.com/shibukawa/bdf",
+  "title": "bdf",
+  "why": "Convert many input formats to PDF, markdown or tables in one Go binary, signing outputs and sending jobs to a print server.",
+  "keys": {
+    "races": [
+      "media/typesetting",
+      "business-apps/document-management"
+    ],
+    "lanes": [
+      "media/typesetting",
+      "business-apps/document-management"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/shibukawa/bdf",
+    "sha": "dcd93cedb2ed398eeb0c09674fdb6758d097e172",
+    "file_url": "https://cdn.jsdelivr.net/gh/shibukawa/bdf@dcd93cedb2ed398eeb0c09674fdb6758d097e172/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 56,
+    "forks": 3,
+    "watchers": 0,
+    "size_mb": 63,
+    "created_at": "2026-09-25T03:09:27Z",
+    "last_commit_at": "2026-12-19T22:52:10Z",
+    "releases": 4,
+    "tags": 14,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.4",
+      "at": "2026-12-19T22:53:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "dcd93cedb2ed398eeb0c09674fdb6758d097e172",
+    "v": 5
+  }
+}

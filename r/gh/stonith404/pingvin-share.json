@@ -1,0 +1,68 @@
+{
+  "id": "gh:stonith404/pingvin-share",
+  "kind": "repo",
+  "url": "https://github.com/stonith404/pingvin-share",
+  "title": "pingvin-share",
+  "why": "Self-hosted file sharing where each share gets an expiration date, visitor limits, a password and local or S3 storage.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "data/storage",
+      "infra/file-sharing"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "data/storage",
+      "infra/file-sharing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/stonith404/pingvin-share",
+    "sha": "d5906ad783d280cfae6cf557b2ff349fe60106bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/stonith404/pingvin-share@d5906ad783d280cfae6cf557b2ff349fe60106bb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "BSD-2-Clause",
+    "stars": 4637,
+    "forks": 426,
+    "watchers": 1,
+    "size_mb": 21,
+    "created_at": "2022-04-25T13:17:54Z",
+    "last_commit_at": "2026-05-18T20:18:51Z",
+    "releases": 104,
+    "tags": 106,
+    "archived": true,
+    "release": {
+      "tag": "v1.13.0",
+      "at": "2025-05-25T20:21:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d5906ad783d280cfae6cf557b2ff349fe60106bb",
+    "v": 5
+  },
+  "pinned_at": "2026-05-18T20:18:51Z"
+}

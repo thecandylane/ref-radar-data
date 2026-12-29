@@ -1,0 +1,65 @@
+{
+  "id": "gh:mtes-mct/monitorfish",
+  "kind": "repo",
+  "url": "https://github.com/MTES-MCT/monitorfish",
+  "title": "monitorfish",
+  "why": "Spring backend that reads Kafka feeds of AIS positions for a fisheries control app and guards its routes with OIDC login.",
+  "keys": {
+    "races": [
+      "logistics/fleet-freight",
+      "data/queues"
+    ],
+    "lanes": [
+      "logistics/fleet-freight",
+      "data/queues"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/MTES-MCT/monitorfish",
+    "sha": "76b6d1cd1cd0f01b47ef2a1e0ac1e5999ba58518",
+    "file_url": "https://cdn.jsdelivr.net/gh/MTES-MCT/monitorfish@76b6d1cd1cd0f01b47ef2a1e0ac1e5999ba58518/{path}"
+  },
+  "facts": {
+    "lang": "HTML",
+    "license": "AGPL-3.0",
+    "stars": 43,
+    "forks": 11,
+    "watchers": 5,
+    "size_mb": 168,
+    "created_at": "2020-09-25T07:46:57Z",
+    "last_commit_at": "2026-12-21T15:26:23Z",
+    "releases": 435,
+    "tags": 441,
+    "archived": false,
+    "release": {
+      "tag": "v1.135.0",
+      "at": "2026-12-21T15:26:54.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "76b6d1cd1cd0f01b47ef2a1e0ac1e5999ba58518",
+    "v": 5
+  }
+}

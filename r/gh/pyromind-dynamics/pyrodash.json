@@ -1,0 +1,75 @@
+{
+  "id": "gh:pyromind-dynamics/pyrodash",
+  "kind": "repo",
+  "url": "https://github.com/Pyromind-Dynamics/PyroDash",
+  "title": "PyroDash",
+  "why": "Lets a small model emit a control token during streaming decoding, handing its reasoning chain to a large model at a call-cost penalty.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Pyromind-Dynamics/PyroDash",
+    "sha": "4330d20561bec2c4c8aa9d2c46c1a9da77cfc397",
+    "file_url": "https://cdn.jsdelivr.net/gh/Pyromind-Dynamics/PyroDash@4330d20561bec2c4c8aa9d2c46c1a9da77cfc397/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 1054,
+    "forks": 174,
+    "watchers": 129,
+    "size_mb": 12,
+    "created_at": "2026-07-14T10:51:41Z",
+    "last_commit_at": "2026-09-07T11:18:48Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "4330d20561bec2c4c8aa9d2c46c1a9da77cfc397",
+    "v": 5
+  },
+  "pinned_at": "2026-09-07T11:18:48Z",
+  "papers": [
+    {
+      "id": "arxiv:2607.20327",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

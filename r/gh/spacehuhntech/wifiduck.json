@@ -1,0 +1,68 @@
+{
+  "id": "gh:spacehuhntech/wifiduck",
+  "kind": "repo",
+  "url": "https://github.com/SpacehuhnTech/WiFiDuck",
+  "title": "WiFiDuck",
+  "why": "Runs Duckyscript keystroke payloads against a target machine from an ESP8266 board over Wi-Fi, with a web IDE to write and replay scripts.",
+  "keys": {
+    "races": [
+      "hardware/radio",
+      "exploit/c2",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "hardware/radio",
+      "exploit/c2",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/SpacehuhnTech/WiFiDuck",
+    "sha": "6c5030e6f0ab8bdae85b33e82f94949964d96883",
+    "file_url": "https://cdn.jsdelivr.net/gh/SpacehuhnTech/WiFiDuck@6c5030e6f0ab8bdae85b33e82f94949964d96883/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "MIT",
+    "stars": 3372,
+    "forks": 485,
+    "watchers": 81,
+    "size_mb": 6,
+    "created_at": "2019-06-11T08:55:00Z",
+    "last_commit_at": "2026-11-24T02:05:17Z",
+    "releases": 3,
+    "tags": 10,
+    "archived": false,
+    "release": {
+      "tag": "1.1.0",
+      "at": "2021-10-22T12:52:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6c5030e6f0ab8bdae85b33e82f94949964d96883",
+    "v": 5
+  },
+  "pinned_at": "2026-11-24T02:05:17Z"
+}

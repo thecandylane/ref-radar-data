@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6795cb14a5c683a15dc0e9bc4eae05f5e0537eab"
+  },
+  "id": "gh:gordalina/cachetool",
+  "kind": "repo",
+  "url": "https://github.com/gordalina/cachetool",
+  "title": "cachetool",
+  "why": "Reaches into a running PHP process to read opcache status, reset it and touch APCu keys, over CLI, FastCGI or a web endpoint.",
+  "keys": {
+    "races": [
+      "data/caching"
+    ],
+    "lanes": [
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gordalina/cachetool",
+    "sha": "6795cb14a5c683a15dc0e9bc4eae05f5e0537eab",
+    "file_url": "https://cdn.jsdelivr.net/gh/gordalina/cachetool@6795cb14a5c683a15dc0e9bc4eae05f5e0537eab/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "MIT",
+    "stars": 1830,
+    "forks": 152,
+    "watchers": 33,
+    "size_mb": 18,
+    "created_at": "2014-09-22T17:09:20Z",
+    "last_commit_at": "2026-10-18T01:15:05Z",
+    "releases": 50,
+    "tags": 103,
+    "archived": false,
+    "release": {
+      "tag": "12.0.0",
+      "at": "2026-10-18T00:34:13.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6795cb14a5c683a15dc0e9bc4eae05f5e0537eab",
+    "v": 5
+  },
+  "pinned_at": "2026-10-18T01:15:05Z"
+}

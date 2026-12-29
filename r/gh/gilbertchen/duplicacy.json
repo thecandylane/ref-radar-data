@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5a5c9621bfb87fa323567f01afa4df608bcad61f"
+  },
+  "id": "gh:gilbertchen/duplicacy",
+  "kind": "repo",
+  "url": "https://github.com/gilbertchen/duplicacy",
+  "title": "duplicacy",
+  "why": "Lets several computers back up to one cloud storage with cross-computer deduplication and a lock-free design.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gilbertchen/duplicacy",
+    "sha": "5a5c9621bfb87fa323567f01afa4df608bcad61f",
+    "file_url": "https://cdn.jsdelivr.net/gh/gilbertchen/duplicacy@5a5c9621bfb87fa323567f01afa4df608bcad61f/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 5712,
+    "forks": 359,
+    "watchers": 88,
+    "size_mb": 12,
+    "created_at": "2016-02-23T01:28:10Z",
+    "last_commit_at": "2026-11-17T14:43:02Z",
+    "releases": 43,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v3.3.1",
+      "at": "2026-11-17T17:13:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5a5c9621bfb87fa323567f01afa4df608bcad61f",
+    "v": 5
+  },
+  "pinned_at": "2026-11-17T14:43:02Z"
+}

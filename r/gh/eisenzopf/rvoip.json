@@ -1,0 +1,73 @@
+{
+  "id": "gh:eisenzopf/rvoip",
+  "kind": "repo",
+  "url": "https://github.com/eisenzopf/rvoip",
+  "title": "rvoip",
+  "why": "Builds SIP call stacks with dialogs, registration and RTP media in Rust, so you can run voice sessions without an external PBX.",
+  "keys": {
+    "races": [
+      "infra/networking",
+      "media/speech"
+    ],
+    "lanes": [
+      "infra/networking",
+      "media/speech"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "sdk",
+      "kind": "path"
+    },
+    {
+      "locator": "crates",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/eisenzopf/rvoip",
+    "sha": "673b3e29af9e270309fb7d17c5fd767179086f49",
+    "file_url": "https://cdn.jsdelivr.net/gh/eisenzopf/rvoip@673b3e29af9e270309fb7d17c5fd767179086f49/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 662,
+    "forks": 64,
+    "watchers": 10,
+    "size_mb": 1117,
+    "created_at": "2025-04-01T01:11:09Z",
+    "last_commit_at": "2026-12-29T03:00:09Z",
+    "releases": 60,
+    "tags": 60,
+    "archived": false,
+    "release": {
+      "tag": "v0.6.2",
+      "at": "2026-12-29T02:21:35.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "673b3e29af9e270309fb7d17c5fd767179086f49",
+    "v": 5
+  }
+}

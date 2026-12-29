@@ -1,0 +1,74 @@
+{
+  "id": "gh:zip-rs/zip2",
+  "kind": "repo",
+  "url": "https://github.com/zip-rs/zip2",
+  "title": "zip2",
+  "why": "Reads and writes zip archives in Rust with AES, zstd and deflate64 support, plus parallel deflate benchmarks and extraction examples.",
+  "keys": {
+    "races": [
+      "data/file-compression"
+    ],
+    "lanes": [
+      "data/file-compression"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zip-rs/zip2",
+    "sha": "29e6259d704faf3a7ce13372e24ee496f641cc9d",
+    "file_url": "https://cdn.jsdelivr.net/gh/zip-rs/zip2@29e6259d704faf3a7ce13372e24ee496f641cc9d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "MIT",
+    "stars": 398,
+    "forks": 171,
+    "watchers": 4,
+    "size_mb": 183,
+    "created_at": "2023-04-23T19:26:38Z",
+    "last_commit_at": "2026-12-28T13:14:12Z",
+    "releases": 90,
+    "tags": 106,
+    "archived": false,
+    "release": {
+      "tag": "v9.10.1",
+      "at": "2026-12-22T16:50:20.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "29e6259d704faf3a7ce13372e24ee496f641cc9d",
+    "v": 5
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "ships a password-protected archive"
+    ],
+    "scanned_at": "2026-12-25T18:55:07.664Z"
+  }
+}

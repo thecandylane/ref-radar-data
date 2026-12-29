@@ -1,0 +1,63 @@
+{
+  "id": "gh:moovweb/gvm",
+  "kind": "repo",
+  "url": "https://github.com/moovweb/gvm",
+  "title": "gvm",
+  "why": "Installs several Go versions side by side and switches with gvm use, while pkgset keeps a separate GOPATH for each project.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "dev-tools/package-managers"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "dev-tools/package-managers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/moovweb/gvm",
+    "sha": "dd652539fa4b771840846f8319fad303c7d0a8d2",
+    "file_url": "https://cdn.jsdelivr.net/gh/moovweb/gvm@dd652539fa4b771840846f8319fad303c7d0a8d2/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 11709,
+    "forks": 584,
+    "watchers": 137,
+    "size_mb": 1,
+    "created_at": "2011-12-03T02:34:04Z",
+    "last_commit_at": "2023-08-14T08:11:28Z",
+    "releases": 0,
+    "tags": 18,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "dd652539fa4b771840846f8319fad303c7d0a8d2",
+    "v": 5
+  },
+  "pinned_at": "2023-08-14T08:11:28Z"
+}

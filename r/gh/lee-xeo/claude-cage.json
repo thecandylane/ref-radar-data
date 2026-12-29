@@ -1,0 +1,76 @@
+{
+  "id": "gh:lee-xeo/claude-cage",
+  "kind": "repo",
+  "url": "https://github.com/Lee-xeo/Claude-Cage",
+  "title": "Claude-Cage",
+  "why": "Runs a Claude agent in a guest VM with its own browser, phone display and desktop app, driven by a host CLI.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "agents/clients"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/sandboxes/secure-runtimes",
+      "agents/clients/desktop-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Lee-xeo/Claude-Cage",
+    "sha": "493bcb952edeeadf23cc428ff5ec1f9ab30b0648",
+    "file_url": "https://cdn.jsdelivr.net/gh/Lee-xeo/Claude-Cage@493bcb952edeeadf23cc428ff5ec1f9ab30b0648/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 12909,
+    "forks": 1485,
+    "watchers": 19,
+    "size_mb": 84,
+    "created_at": "2026-10-31T15:07:08Z",
+    "last_commit_at": "2026-12-29T08:32:10Z",
+    "releases": 28,
+    "tags": 28,
+    "archived": false,
+    "release": {
+      "tag": "v0.2.9",
+      "at": "2026-12-25T12:17:55.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "493bcb952edeeadf23cc428ff5ec1f9ab30b0648",
+    "v": 5
+  }
+}

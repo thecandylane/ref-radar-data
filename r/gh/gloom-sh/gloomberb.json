@@ -1,0 +1,98 @@
+{
+  "label": "agent-trap",
+  "labels": [
+    "agent-trap"
+  ],
+  "trap": {
+    "signs": [
+      {
+        "rule": "T5",
+        "path": "package.json",
+        "note": "an auto-run entry that runs a file that fetches or decodes what it runs: bin/without-bun.cjs",
+        "mark": "agent-trap"
+      },
+      {
+        "rule": "T5",
+        "path": "bin/without-bun.cjs",
+        "note": "a file an auto-run entry runs that fetches or decodes what it runs",
+        "mark": "agent-trap"
+      }
+    ],
+    "files": [
+      "bin/without-bun.cjs",
+      "package.json"
+    ],
+    "marks": [
+      "agent-trap"
+    ]
+  },
+  "id": "gh:gloom-sh/gloomberb",
+  "kind": "repo",
+  "url": "https://github.com/gloom-sh/gloomberb",
+  "title": "gloomberb",
+  "why": "Ships one market data app as a terminal UI, a desktop build and a web build, with tmux harnesses that time its startup and navigation.",
+  "keys": {
+    "races": [
+      "finance/markets",
+      "desktop/terminal-ui",
+      "desktop/app-shells"
+    ],
+    "lanes": [
+      "finance/markets",
+      "desktop/terminal-ui",
+      "desktop/app-shells"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/gloom-sh/gloomberb",
+    "sha": "c7b7ee484ba85ca0c218b4a8a5fe31c2758eb380",
+    "file_url": "https://cdn.jsdelivr.net/gh/gloom-sh/gloomberb@c7b7ee484ba85ca0c218b4a8a5fe31c2758eb380/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 2967,
+    "forks": 230,
+    "watchers": 9,
+    "size_mb": 162,
+    "created_at": "2026-03-25T02:22:53Z",
+    "last_commit_at": "2026-12-29T08:56:23Z",
+    "releases": 151,
+    "tags": 156,
+    "archived": false,
+    "release": {
+      "tag": "v0.21.10",
+      "at": "2026-12-29T05:06:43.000Z"
+    }
+  },
+  "reuse": "study",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c7b7ee484ba85ca0c218b4a8a5fe31c2758eb380",
+    "v": 5
+  }
+}

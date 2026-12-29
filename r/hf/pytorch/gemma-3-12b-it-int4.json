@@ -1,0 +1,60 @@
+{
+  "id": "hf:pytorch/gemma-3-12b-it-int4",
+  "kind": "model",
+  "url": "https://huggingface.co/pytorch/gemma-3-12b-it-INT4",
+  "title": "gemma-3-12b-it-INT4",
+  "why": "Gemma 3 12B quantized to INT4 with torchao, cutting peak memory from 24.50 GB to 8.68 GB for vLLM serving.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/open-models"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/pytorch/gemma-3-12b-it-INT4",
+    "sha": "f55137ff3ef4ca01d1cb97b924dd7c505cd38cc9",
+    "file_url": "https://huggingface.co/pytorch/gemma-3-12b-it-INT4/raw/f55137ff3ef4ca01d1cb97b924dd7c505cd38cc9/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 50915,
+    "created_at": "2025-08-27T22:07:16.000Z",
+    "last_commit_at": "2026-03-11T16:21:05.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 2,
+    "downloads_30d": 48
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pinned_at": "2026-03-11T16:21:05.000Z"
+}

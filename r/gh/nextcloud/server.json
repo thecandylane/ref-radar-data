@@ -1,0 +1,77 @@
+{
+  "id": "gh:nextcloud/server",
+  "kind": "repo",
+  "url": "https://github.com/nextcloud/server",
+  "title": "nextcloud/server",
+  "why": "Self-hosted server that syncs and shares your files, contacts and calendars across devices, with apps added from its store.",
+  "keys": {
+    "races": [
+      "infra/hosting",
+      "data/storage"
+    ],
+    "lanes": [
+      "infra/hosting",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nextcloud/server",
+    "sha": "cddcda2c766cedfc1dae4865fe3abb15b69a2660",
+    "file_url": "https://raw.githubusercontent.com/nextcloud/server/cddcda2c766cedfc1dae4865fe3abb15b69a2660/{path}"
+  },
+  "facts": {
+    "lang": "PHP",
+    "license": "AGPL-3.0",
+    "stars": 38107,
+    "forks": 5560,
+    "watchers": 595,
+    "size_mb": 7755,
+    "created_at": "2016-06-02T07:44:14Z",
+    "last_commit_at": "2026-12-29T00:16:30Z",
+    "releases": 503,
+    "tags": 1288,
+    "archived": false,
+    "release": {
+      "tag": "v35.0.4",
+      "at": "2026-12-10T14:07:22.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "cddcda2c766cedfc1dae4865fe3abb15b69a2660",
+    "v": 5
+  },
+  "pins_before": [
+    "61ad1e88e30248db9f46918def8e7c381176be96"
+  ],
+  "pinned_at": "2026-12-29T00:16:30Z"
+}

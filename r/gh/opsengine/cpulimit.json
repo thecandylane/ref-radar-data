@@ -1,0 +1,67 @@
+{
+  "id": "gh:opsengine/cpulimit",
+  "kind": "repo",
+  "url": "https://github.com/opsengine/cpulimit",
+  "title": "cpulimit",
+  "why": "Caps the CPU share of a running process by sending SIGSTOP and SIGCONT, leaving its nice value alone for batch jobs.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "lanes": [
+      "systems/os",
+      "systems/processes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/opsengine/cpulimit",
+    "sha": "f4d2682804931e7aea02a869137344bb5452a3cd",
+    "file_url": "https://cdn.jsdelivr.net/gh/opsengine/cpulimit@f4d2682804931e7aea02a869137344bb5452a3cd/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "NOASSERTION",
+    "stars": 1774,
+    "forks": 276,
+    "watchers": 62,
+    "size_mb": 3,
+    "created_at": "2012-05-30T00:06:42Z",
+    "last_commit_at": "2015-06-17T06:46:59Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f4d2682804931e7aea02a869137344bb5452a3cd",
+    "v": 5
+  },
+  "pinned_at": "2015-06-17T06:46:59Z"
+}

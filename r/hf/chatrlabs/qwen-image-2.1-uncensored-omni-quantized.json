@@ -1,0 +1,59 @@
+{
+  "id": "hf:chatrlabs/qwen-image-2.1-uncensored-omni-quantized",
+  "kind": "model",
+  "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+  "title": "Qwen-Image-2.1-Uncensored-Omni-Quantized",
+  "why": "Omni adapter merged into Qwen-Image-2.1 and quantized to GGUF, FP8, NVFP4 and NF4 builds for ComfyUI and Diffusers.",
+  "keys": {
+    "races": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "media/image-generation"
+    ],
+    "lanes": [
+      "ml/open-models",
+      "llm-infra/inference",
+      "media/image-generation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "sha": "79d823a994650dd1d9ba3222f2950a4cc088570a",
+    "file_url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/raw/79d823a994650dd1d9ba3222f2950a4cc088570a/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 0,
+    "size_mb": 187042,
+    "created_at": "2026-11-03T16:13:25.000Z",
+    "last_commit_at": "2026-12-21T05:56:42.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 2527,
+    "downloads_30d": 1978516
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true
+}

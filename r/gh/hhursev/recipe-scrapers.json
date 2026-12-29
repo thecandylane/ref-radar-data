@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:d559c5e7effc765efeb5e87f12298ca2ac692741"
+  },
+  "id": "gh:hhursev/recipe-scrapers",
+  "kind": "repo",
+  "url": "https://github.com/hhursev/recipe-scrapers",
+  "title": "recipe-scrapers",
+  "why": "Pulls a recipe's title, times, ingredients and steps out of a page, reading the schema and OpenGraph markup many sites already publish.",
+  "keys": {
+    "races": [
+      "data/web-scraping",
+      "seo/structured-data"
+    ],
+    "lanes": [
+      "data/web-scraping",
+      "seo/structured-data"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/hhursev/recipe-scrapers",
+    "sha": "d559c5e7effc765efeb5e87f12298ca2ac692741",
+    "file_url": "https://raw.githubusercontent.com/hhursev/recipe-scrapers/d559c5e7effc765efeb5e87f12298ca2ac692741/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2291,
+    "forks": 695,
+    "watchers": 34,
+    "size_mb": 95,
+    "created_at": "2015-09-14T12:05:00Z",
+    "last_commit_at": "2026-12-28T00:04:01Z",
+    "releases": 170,
+    "tags": 237,
+    "archived": false,
+    "release": {
+      "tag": "15.15.1",
+      "at": "2026-12-28T00:05:51.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "d559c5e7effc765efeb5e87f12298ca2ac692741",
+    "v": 5
+  }
+}

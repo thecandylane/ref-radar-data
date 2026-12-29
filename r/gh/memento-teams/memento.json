@@ -1,0 +1,81 @@
+{
+  "id": "gh:memento-teams/memento",
+  "kind": "repo",
+  "url": "https://github.com/Memento-Teams/Memento",
+  "title": "Memento-Teams/Memento",
+  "why": "Keeps a case bank of successful and failed trajectories that the planner retrieves by value, so the agent learns without gradient updates.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/assistants",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Memento-Teams/Memento",
+    "sha": "42fbbcac63dd58ed6856c0761357345a58e4f032",
+    "file_url": "https://cdn.jsdelivr.net/gh/Memento-Teams/Memento@42fbbcac63dd58ed6856c0761357345a58e4f032/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 2723,
+    "forks": 323,
+    "watchers": 33,
+    "size_mb": 3,
+    "created_at": "2025-06-20T12:15:15Z",
+    "last_commit_at": "2025-10-05T14:34:17Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "42fbbcac63dd58ed6856c0761357345a58e4f032",
+    "v": 5
+  },
+  "pinned_at": "2025-10-05T14:34:17Z",
+  "papers": [
+    {
+      "id": "arxiv:2508.16153",
+      "via": [
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2506.18096",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

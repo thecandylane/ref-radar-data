@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c47022f0c3ffdf193e8c57ed6090606402004ac6"
+  },
+  "id": "gh:librevault/librevault",
+  "kind": "repo",
+  "url": "https://github.com/librevault/librevault",
+  "title": "librevault",
+  "why": "Syncs folders between peers with no central server, and the client is being rewritten in Rust.",
+  "keys": {
+    "races": [
+      "data/storage"
+    ],
+    "lanes": [
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/librevault/librevault",
+    "sha": "c47022f0c3ffdf193e8c57ed6090606402004ac6",
+    "file_url": "https://cdn.jsdelivr.net/gh/librevault/librevault@c47022f0c3ffdf193e8c57ed6090606402004ac6/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 1203,
+    "forks": 71,
+    "watchers": 45,
+    "size_mb": 7,
+    "created_at": "2015-02-18T21:21:01Z",
+    "last_commit_at": "2022-01-24T21:05:40Z",
+    "releases": 2,
+    "tags": 31,
+    "archived": true,
+    "release": {
+      "tag": "v0.1.17",
+      "at": "2020-05-29T13:36:28.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c47022f0c3ffdf193e8c57ed6090606402004ac6",
+    "v": 5
+  },
+  "pinned_at": "2022-01-24T21:05:40Z"
+}

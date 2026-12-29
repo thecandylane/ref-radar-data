@@ -1,0 +1,81 @@
+{
+  "id": "gh:pytorch/executorch",
+  "kind": "repo",
+  "url": "https://github.com/pytorch/executorch",
+  "title": "executorch",
+  "why": "Exports a PyTorch model to a .pte file that runs on phones and microcontrollers, with a backend chosen per target hardware.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "embedded/firmware"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "embedded/firmware"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pytorch/executorch",
+    "sha": "6eae66991f72a2d69e14551ed3e02bcbf8e1299a",
+    "file_url": "https://raw.githubusercontent.com/pytorch/executorch/6eae66991f72a2d69e14551ed3e02bcbf8e1299a/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 5269,
+    "forks": 1365,
+    "watchers": 76,
+    "size_mb": 446,
+    "created_at": "2022-02-25T17:58:31Z",
+    "last_commit_at": "2026-12-29T10:04:36Z",
+    "releases": 23,
+    "tags": 844,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2026-11-12T17:01:41.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6eae66991f72a2d69e14551ed3e02bcbf8e1299a",
+    "v": 5
+  },
+  "pins_before": [
+    "6a1c69110b48badf5537c1840b20be99dac9623d"
+  ],
+  "pinned_at": "2026-12-29T10:04:36Z",
+  "papers": [
+    {
+      "id": "arxiv:2605.08195",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

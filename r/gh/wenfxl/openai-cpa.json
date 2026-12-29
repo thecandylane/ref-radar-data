@@ -1,0 +1,66 @@
+{
+  "id": "gh:wenfxl/openai-cpa",
+  "kind": "repo",
+  "url": "https://github.com/wenfxl/openai-cpa",
+  "title": "openai-cpa",
+  "why": "Runs massive concurrent workloads across an elastic cluster and tracks each run with real-time ops telemetry from one control plane.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "infra/job-scheduling"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "infra/job-scheduling"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "LICENSE",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/wenfxl/openai-cpa",
+    "sha": "741506b2a642004bb8456096877e195b9c16f990",
+    "file_url": "https://cdn.jsdelivr.net/gh/wenfxl/openai-cpa@741506b2a642004bb8456096877e195b9c16f990/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "NOASSERTION",
+    "stars": 1397,
+    "forks": 431,
+    "watchers": 4,
+    "size_mb": 200,
+    "created_at": "2026-03-23T05:59:01Z",
+    "last_commit_at": "2026-04-05T08:20:40Z",
+    "releases": 131,
+    "tags": 131,
+    "archived": false,
+    "release": {
+      "tag": "v19.0.3",
+      "at": "2026-11-17T12:09:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "741506b2a642004bb8456096877e195b9c16f990",
+    "v": 5
+  },
+  "pinned_at": "2026-04-05T08:20:40Z"
+}

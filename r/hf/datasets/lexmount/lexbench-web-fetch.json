@@ -1,0 +1,67 @@
+{
+  "id": "hf:datasets/lexmount/lexbench-web-fetch",
+  "kind": "dataset",
+  "url": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch",
+  "title": "LexBench-Web-Fetch",
+  "why": "Supplies 532 web fetch tasks across static, dynamic, popular and access-restricted sites to score how well a tool pulls content.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/tools"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/web-access"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch",
+    "sha": "d11b06c8577e79ebc42ce673b6d221e56de4659d",
+    "file_url": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch/raw/d11b06c8577e79ebc42ce673b6d221e56de4659d/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "Apache-2.0",
+    "stars": 0,
+    "size_mb": 1611,
+    "created_at": "2026-10-28T13:23:11.000Z",
+    "last_commit_at": "2026-12-28T07:35:35.000Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "likes": 2,
+    "downloads_30d": 6530
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "papers": [
+    {
+      "id": "arxiv:2612.28703",
+      "via": [
+        "abstract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh:superplanehq/superplane",
+  "kind": "repo",
+  "url": "https://github.com/superplanehq/superplane",
+  "title": "superplane",
+  "why": "Runs coding agents through your own stages, sends CI failures back for another attempt, and pauses for approvals.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/coding",
+      "infra/ci-cd"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/coding",
+      "infra/ci-cd"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "pkg",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/superplanehq/superplane",
+    "sha": "7f1a570378ace103c8ac861b0331fa99aeb8021e",
+    "file_url": "https://cdn.jsdelivr.net/gh/superplanehq/superplane@7f1a570378ace103c8ac861b0331fa99aeb8021e/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 10859,
+    "forks": 784,
+    "watchers": 12,
+    "size_mb": 575,
+    "created_at": "2025-05-07T17:48:39Z",
+    "last_commit_at": "2026-12-28T22:52:08Z",
+    "releases": 111,
+    "tags": 140,
+    "archived": false,
+    "release": {
+      "tag": "runner/v0.10.0",
+      "at": "2026-12-25T16:11:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "7f1a570378ace103c8ac861b0331fa99aeb8021e",
+    "v": 5
+  }
+}

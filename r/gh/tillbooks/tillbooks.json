@@ -1,0 +1,73 @@
+{
+  "id": "gh:tillbooks/tillbooks",
+  "kind": "repo",
+  "url": "https://github.com/tillbooks/tillbooks",
+  "title": "tillbooks",
+  "why": "Receipt and card bookkeeping in a React app, with the MCP SDK so agents can reach the same records.",
+  "keys": {
+    "races": [
+      "finance/accounting",
+      "agents/tools"
+    ],
+    "lanes": [
+      "finance/accounting",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "finance/accounting/bookkeeping",
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tillbooks/tillbooks",
+    "sha": "f9eebb72796ce09176e211ffe72d4262915f4cfa",
+    "file_url": "https://cdn.jsdelivr.net/gh/tillbooks/tillbooks@f9eebb72796ce09176e211ffe72d4262915f4cfa/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 5,
+    "forks": 2,
+    "watchers": 1,
+    "size_mb": 41,
+    "created_at": "2026-08-29T13:43:27Z",
+    "last_commit_at": "2026-12-28T16:36:28Z",
+    "releases": 9,
+    "tags": 9,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "f9eebb72796ce09176e211ffe72d4262915f4cfa",
+    "v": 5
+  }
+}

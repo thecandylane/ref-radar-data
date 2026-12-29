@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:5742217f733f9f0191c0be6f3cdc80bec57ae0de"
+  },
+  "id": "gh:jmperez/spotify-dedup",
+  "kind": "repo",
+  "url": "https://github.com/JMPerez/spotify-dedup",
+  "title": "spotify-dedup",
+  "why": "Finds tracks repeated within a playlist by Spotify URI and removes the extra copies in place, without creating a new playlist.",
+  "keys": {
+    "races": [
+      "media/music-players"
+    ],
+    "lanes": [
+      "media/music-players"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/JMPerez/spotify-dedup",
+    "sha": "5742217f733f9f0191c0be6f3cdc80bec57ae0de",
+    "file_url": "https://cdn.jsdelivr.net/gh/JMPerez/spotify-dedup@5742217f733f9f0191c0be6f3cdc80bec57ae0de/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 1168,
+    "forks": 98,
+    "watchers": 13,
+    "size_mb": 3,
+    "created_at": "2014-08-14T12:20:05Z",
+    "last_commit_at": "2026-05-22T21:45:37Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "5742217f733f9f0191c0be6f3cdc80bec57ae0de",
+    "v": 5
+  },
+  "pinned_at": "2026-05-22T21:45:37Z"
+}

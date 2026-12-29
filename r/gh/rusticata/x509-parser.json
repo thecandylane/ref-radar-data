@@ -1,0 +1,64 @@
+{
+  "id": "gh:rusticata/x509-parser",
+  "kind": "repo",
+  "url": "https://github.com/rusticata/x509-parser",
+  "title": "x509-parser",
+  "why": "Decodes DER and PEM certificates, revocation lists and signing requests in pure Rust, with zero-copy parsing and optional signature checks.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "data/serialization"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "data/serialization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/rusticata/x509-parser",
+    "sha": "68c5c55e62986e4d82303352db3acd918dce8e6d",
+    "file_url": "https://cdn.jsdelivr.net/gh/rusticata/x509-parser@68c5c55e62986e4d82303352db3acd918dce8e6d/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "NOASSERTION",
+    "stars": 279,
+    "size_mb": 1,
+    "created_at": "2017-03-06T20:03:54Z",
+    "last_commit_at": "2026-08-06T12:54:47Z",
+    "releases": 0,
+    "tags": 38,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "68c5c55e62986e4d82303352db3acd918dce8e6d",
+    "v": 5
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gh:pypa/virtualenv",
+  "kind": "repo",
+  "url": "https://github.com/pypa/virtualenv",
+  "title": "virtualenv",
+  "why": "Builds isolated virtual Python environments so each project keeps its own packages apart from the others.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "dev-tools/dev-environments"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "dev-tools/dev-environments"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/pypa/virtualenv",
+    "sha": "65f2274de9105c084e72e4ef4d2adc7e6e3ecaad",
+    "file_url": "https://cdn.jsdelivr.net/gh/pypa/virtualenv@65f2274de9105c084e72e4ef4d2adc7e6e3ecaad/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 5074,
+    "forks": 1177,
+    "watchers": 161,
+    "size_mb": 188,
+    "created_at": "2011-03-06T14:33:27Z",
+    "last_commit_at": "2026-12-19T15:05:10Z",
+    "releases": 319,
+    "tags": 343,
+    "archived": false,
+    "release": {
+      "tag": "21.19.0",
+      "at": "2026-12-18T00:03:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "65f2274de9105c084e72e4ef4d2adc7e6e3ecaad",
+    "v": 5
+  }
+}

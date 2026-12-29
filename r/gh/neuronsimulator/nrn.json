@@ -1,0 +1,69 @@
+{
+  "id": "gh:neuronsimulator/nrn",
+  "kind": "repo",
+  "url": "https://github.com/neuronsimulator/nrn",
+  "title": "nrn",
+  "why": "Simulates detailed compartmental neurons and networks, with parallel builds and Python bindings for running the models.",
+  "keys": {
+    "races": [
+      "biology/neuroscience",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "biology/neuroscience",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/neuronsimulator/nrn",
+    "sha": "967cdfa31acb49e1bbc03c653bc09ccdd6467f33",
+    "file_url": "https://cdn.jsdelivr.net/gh/neuronsimulator/nrn@967cdfa31acb49e1bbc03c653bc09ccdd6467f33/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "stars": 573,
+    "forks": 165,
+    "watchers": 21,
+    "size_mb": 172,
+    "created_at": "2016-10-22T08:47:37Z",
+    "last_commit_at": "2026-12-28T21:40:10Z",
+    "releases": 30,
+    "tags": 48,
+    "archived": false,
+    "release": {
+      "tag": "9.0.2",
+      "at": "2026-08-10T16:35:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "967cdfa31acb49e1bbc03c653bc09ccdd6467f33",
+    "v": 5
+  }
+}

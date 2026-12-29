@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:6dbb3c14b3426dce23ccdf8e8507252b98e2f0ac"
+  },
+  "id": "gh:auk9527/are-u-ok",
+  "kind": "repo",
+  "url": "https://github.com/AUK9527/Are-u-ok",
+  "title": "Are-u-ok",
+  "why": "Prebuilt iStore plugin packages for router CPUs, split into aarch64_cortex-a53 and x86_64 builds, with releases for iStoreOS 24.10 and 25.12.",
+  "keys": {
+    "races": [
+      "infra/networking"
+    ],
+    "lanes": [
+      "infra/networking"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/AUK9527/Are-u-ok",
+    "sha": "6dbb3c14b3426dce23ccdf8e8507252b98e2f0ac",
+    "file_url": "https://raw.githubusercontent.com/AUK9527/Are-u-ok/6dbb3c14b3426dce23ccdf8e8507252b98e2f0ac/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 14495,
+    "forks": 3225,
+    "watchers": 135,
+    "size_mb": 4492,
+    "created_at": "2021-12-10T07:57:34Z",
+    "last_commit_at": "2026-09-16T10:05:16Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "ARS2-20220307",
+      "at": "2022-03-06T16:40:27.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "6dbb3c14b3426dce23ccdf8e8507252b98e2f0ac",
+    "v": 5
+  },
+  "pinned_at": "2026-09-16T10:05:16Z"
+}

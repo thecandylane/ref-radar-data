@@ -1,0 +1,77 @@
+{
+  "id": "gh:nano-muse/nanomuse",
+  "kind": "repo",
+  "url": "https://github.com/nano-muse/nanoMuse",
+  "title": "nanoMuse",
+  "why": "Mobile agent client that bundles an Alpine rootfs, with ffmpeg and rclone built into the app from source.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "mobile/ios",
+      "agents/clients"
+    ],
+    "lanes": [
+      "mobile/android",
+      "mobile/ios",
+      "agents/clients"
+    ],
+    "capabilities": [
+      "agents/clients/mobile-apps"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nano-muse/nanoMuse",
+    "sha": "2fa0c8a67e5fc6c3b66fd5794c2f4076bcdd90f9",
+    "file_url": "https://cdn.jsdelivr.net/gh/nano-muse/nanoMuse@2fa0c8a67e5fc6c3b66fd5794c2f4076bcdd90f9/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 5096,
+    "forks": 659,
+    "watchers": 26,
+    "size_mb": 119,
+    "created_at": "2026-09-23T06:13:06Z",
+    "last_commit_at": "2026-12-29T04:43:21Z",
+    "releases": 53,
+    "tags": 59,
+    "archived": false,
+    "release": {
+      "tag": "v1.0.12",
+      "at": "2026-12-23T09:54:01.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "2fa0c8a67e5fc6c3b66fd5794c2f4076bcdd90f9",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.08699",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
+}

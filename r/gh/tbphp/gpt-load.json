@@ -1,0 +1,71 @@
+{
+  "id": "gh:tbphp/gpt-load",
+  "kind": "repo",
+  "url": "https://github.com/tbphp/gpt-load",
+  "title": "gpt-load",
+  "why": "Keeps one base URL and one AccessKey in front of many credentials, then reroutes around failing ones with cooldown and session affinity.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "llm-infra/gateways/llm-gateway",
+      "llm-infra/gateways/multi-account",
+      "llm-infra/gateways/model-routing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "internal",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/tbphp/gpt-load",
+    "sha": "48ada0ab4e2be78311f3680b699441985907ba43",
+    "file_url": "https://cdn.jsdelivr.net/gh/tbphp/gpt-load@48ada0ab4e2be78311f3680b699441985907ba43/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 7275,
+    "forks": 810,
+    "watchers": 18,
+    "size_mb": 34,
+    "created_at": "2025-06-06T16:04:32Z",
+    "last_commit_at": "2026-12-29T07:59:50Z",
+    "releases": 141,
+    "tags": 161,
+    "archived": false,
+    "release": {
+      "tag": "v2.0.0-rc.72",
+      "at": "2026-12-21T05:01:08.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "48ada0ab4e2be78311f3680b699441985907ba43",
+    "v": 5
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:c3e2313aa9ecbb5f0cece9596b5046df2ed47bec"
+  },
+  "id": "gh:envek/after_commit_everywhere",
+  "kind": "repo",
+  "url": "https://github.com/Envek/after_commit_everywhere",
+  "title": "after_commit_everywhere",
+  "why": "Runs a block once the surrounding database transaction commits, even from plain Ruby code outside ActiveRecord models.",
+  "keys": {
+    "races": [
+      "data/databases",
+      "data/orms"
+    ],
+    "lanes": [
+      "data/databases",
+      "data/orms"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Envek/after_commit_everywhere",
+    "sha": "c3e2313aa9ecbb5f0cece9596b5046df2ed47bec",
+    "file_url": "https://cdn.jsdelivr.net/gh/Envek/after_commit_everywhere@c3e2313aa9ecbb5f0cece9596b5046df2ed47bec/{path}"
+  },
+  "facts": {
+    "lang": "Ruby",
+    "license": "MIT",
+    "stars": 789,
+    "forks": 23,
+    "watchers": 8,
+    "size_mb": 0,
+    "created_at": "2018-03-18T18:50:51Z",
+    "last_commit_at": "2026-07-24T10:50:42Z",
+    "releases": 13,
+    "tags": 16,
+    "archived": false,
+    "release": {
+      "tag": "v1.6.0",
+      "at": "2025-02-07T06:00:31.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "c3e2313aa9ecbb5f0cece9596b5046df2ed47bec",
+    "v": 5
+  },
+  "pinned_at": "2026-07-24T10:50:42Z"
+}

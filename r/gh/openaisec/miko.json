@@ -1,0 +1,70 @@
+{
+  "id": "gh:openaisec/miko",
+  "kind": "repo",
+  "url": "https://github.com/OpenAisec/Miko",
+  "title": "Miko",
+  "why": "Lets you drive a coding agent from Telegram, Feishu, DingTalk or WeChat, with permission prompts answered in the chat.",
+  "keys": {
+    "races": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/clients",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/OpenAisec/Miko",
+    "sha": "85f6ab54577064f42b64095213a5b236d458ba82",
+    "file_url": "https://raw.githubusercontent.com/OpenAisec/Miko/85f6ab54577064f42b64095213a5b236d458ba82/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "stars": 957,
+    "forks": 51,
+    "watchers": 0,
+    "size_mb": 91,
+    "created_at": "2026-07-08T13:31:20Z",
+    "last_commit_at": "2026-08-06T03:59:01Z",
+    "releases": 9,
+    "tags": 11,
+    "archived": false,
+    "release": {
+      "tag": "v1.3.4",
+      "at": "2026-08-06T04:11:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "85f6ab54577064f42b64095213a5b236d458ba82",
+    "v": 5
+  },
+  "pinned_at": "2026-08-06T03:59:01Z"
+}

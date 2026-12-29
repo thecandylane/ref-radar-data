@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:14bd22fc2b7739c7c6a63a81db46585f75a2b52f"
+  },
+  "id": "gh:e3sm-project/e3sm",
+  "kind": "repo",
+  "url": "https://github.com/E3SM-Project/E3SM",
+  "title": "E3SM",
+  "why": "Ships the fully coupled Earth system model source for running biogeochemistry and cryosphere simulations on supported HPC clusters.",
+  "keys": {
+    "races": [
+      "environment/climate",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "environment/climate",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "AGENTS.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/E3SM-Project/E3SM",
+    "sha": "14bd22fc2b7739c7c6a63a81db46585f75a2b52f",
+    "file_url": "https://cdn.jsdelivr.net/gh/E3SM-Project/E3SM@14bd22fc2b7739c7c6a63a81db46585f75a2b52f/{path}"
+  },
+  "facts": {
+    "lang": "Fortran",
+    "license": "NOASSERTION",
+    "stars": 455,
+    "forks": 494,
+    "watchers": 135,
+    "size_mb": 583,
+    "created_at": "2014-07-03T19:04:08Z",
+    "last_commit_at": "2026-12-28T16:03:55Z",
+    "releases": 14,
+    "tags": 150,
+    "archived": false,
+    "release": {
+      "tag": "v3.2.0",
+      "at": "2026-11-18T04:45:38.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "14bd22fc2b7739c7c6a63a81db46585f75a2b52f",
+    "v": 5
+  }
+}

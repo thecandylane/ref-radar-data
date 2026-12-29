@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:99f306ed109417ab2951e07c6e9c37515b0338f8"
+  },
+  "id": "gh:holman/dotfiles",
+  "kind": "repo",
+  "url": "https://github.com/holman/dotfiles",
+  "title": "dotfiles",
+  "why": "Organizes shell setup into topic folders, where zsh files load at startup and symlink files link into HOME on bootstrap.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration"
+    ],
+    "lanes": [
+      "dev-tools/configuration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/holman/dotfiles",
+    "sha": "99f306ed109417ab2951e07c6e9c37515b0338f8",
+    "file_url": "https://cdn.jsdelivr.net/gh/holman/dotfiles@99f306ed109417ab2951e07c6e9c37515b0338f8/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 7803,
+    "forks": 3168,
+    "watchers": 138,
+    "size_mb": 1,
+    "created_at": "2010-04-15T09:09:54Z",
+    "last_commit_at": "2026-12-11T19:13:20Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "99f306ed109417ab2951e07c6e9c37515b0338f8",
+    "v": 5
+  },
+  "pinned_at": "2026-12-11T19:13:20Z"
+}

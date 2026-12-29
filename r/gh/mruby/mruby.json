@@ -1,0 +1,77 @@
+{
+  "id": "gh:mruby/mruby",
+  "kind": "repo",
+  "url": "https://github.com/mruby/mruby",
+  "title": "mruby",
+  "why": "Ruby interpreter in C you can link or embed in your application, with a compiler to byte code and a single-file amalgamation build.",
+  "keys": {
+    "races": [
+      "languages/runtimes",
+      "languages/compilers"
+    ],
+    "lanes": [
+      "languages/runtimes",
+      "languages/compilers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    },
+    {
+      "locator": "lib",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mruby/mruby",
+    "sha": "27a2314a6a453feb744a87c437137b449587f79a",
+    "file_url": "https://cdn.jsdelivr.net/gh/mruby/mruby@27a2314a6a453feb744a87c437137b449587f79a/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "MIT",
+    "stars": 5631,
+    "forks": 894,
+    "watchers": 217,
+    "size_mb": 43,
+    "created_at": "2012-04-19T09:11:15Z",
+    "last_commit_at": "2026-12-29T08:56:36Z",
+    "releases": 2,
+    "tags": 42,
+    "archived": false,
+    "release": {
+      "tag": "4.1.1",
+      "at": "2026-12-09T23:31:23.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "27a2314a6a453feb744a87c437137b449587f79a",
+    "v": 5
+  },
+  "pins_before": [
+    "644c7c87b19b23b636d6f01e8b6ecc90270637ac"
+  ],
+  "pinned_at": "2026-12-29T08:56:36Z"
+}

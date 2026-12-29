@@ -1,0 +1,79 @@
+{
+  "id": "gh:midday-ai/ai-sdk-tools",
+  "kind": "repo",
+  "url": "https://github.com/midday-ai/ai-sdk-tools",
+  "title": "ai-sdk-tools",
+  "why": "A bundle of Vercel AI SDK helpers for chat state, agent handoffs, cached tool calls and memory, with a devtools panel for inspecting calls.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/memory",
+      "dev-tools/debugging"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "agents/memory",
+      "dev-tools/debugging"
+    ],
+    "capabilities": [
+      "agents/frameworks/llm-sdks",
+      "agents/orchestration/agent-teams",
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    },
+    {
+      "locator": "apps",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/midday-ai/ai-sdk-tools",
+    "sha": "a1cc55585c5f6f70dbf1986eb46a993eced76757",
+    "file_url": "https://cdn.jsdelivr.net/gh/midday-ai/ai-sdk-tools@a1cc55585c5f6f70dbf1986eb46a993eced76757/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "none",
+    "stars": 2098,
+    "forks": 203,
+    "watchers": 16,
+    "size_mb": 2,
+    "created_at": "2025-09-10T12:22:20Z",
+    "last_commit_at": "2025-11-21T14:36:45Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "a1cc55585c5f6f70dbf1986eb46a993eced76757",
+    "v": 5
+  },
+  "pinned_at": "2025-11-21T14:36:45Z"
+}

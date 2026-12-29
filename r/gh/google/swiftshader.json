@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:8c473a111d30c193683b93600b6f571940800d08"
+  },
+  "id": "gh:google/swiftshader",
+  "kind": "repo",
+  "url": "https://github.com/google/swiftshader",
+  "title": "swiftshader",
+  "why": "Software renderer that implements the Vulkan graphics API on the processor, so machines without a dedicated card can still run 3D code.",
+  "keys": {
+    "races": [
+      "games/graphics",
+      "games/engines"
+    ],
+    "lanes": [
+      "games/graphics",
+      "games/engines"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/google/swiftshader",
+    "sha": "8c473a111d30c193683b93600b6f571940800d08",
+    "file_url": "https://raw.githubusercontent.com/google/swiftshader/8c473a111d30c193683b93600b6f571940800d08/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 2600,
+    "forks": 350,
+    "watchers": 96,
+    "size_mb": 922,
+    "created_at": "2016-06-30T09:25:24Z",
+    "last_commit_at": "2026-12-17T21:02:47Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "curated",
+  "drafted": true,
+  "pack": {
+    "sha": "8c473a111d30c193683b93600b6f571940800d08",
+    "v": 5
+  },
+  "pinned_at": "2026-12-17T21:02:47Z"
+}
