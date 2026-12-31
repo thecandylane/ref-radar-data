@@ -1,0 +1,69 @@
+{
+  "id": "gh:open-atmos/pypartmc",
+  "kind": "repo",
+  "url": "https://github.com/open-atmos/PyPartMC",
+  "title": "PyPartMC",
+  "why": "Runs particle-resolved aerosol simulations from Python, with the C++ core exposed through nanobind bindings and numpy arrays.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "environment/climate"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "environment/climate"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/open-atmos/PyPartMC",
+    "sha": "43bf25c7f5c5d8d17c98e726468e724895ae4526",
+    "file_url": "https://cdn.jsdelivr.net/gh/open-atmos/PyPartMC@43bf25c7f5c5d8d17c98e726468e724895ae4526/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "forks": 16,
+    "watchers": 5,
+    "size_mb": 5,
+    "created_at": "2021-10-26T16:44:30Z",
+    "last_commit_at": "2026-12-20T11:17:33Z",
+    "releases": 122,
+    "tags": 124,
+    "archived": false,
+    "release": {
+      "tag": "v2.4.0",
+      "at": "2026-12-09T19:35:52.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "43bf25c7f5c5d8d17c98e726468e724895ae4526",
+    "v": 5
+  }
+}
