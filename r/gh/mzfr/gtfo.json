@@ -1,0 +1,63 @@
+{
+  "id": "gh:mzfr/gtfo",
+  "kind": "repo",
+  "url": "https://github.com/mzfr/gtfo",
+  "title": "gtfo",
+  "why": "Searches GTFOBins and LOLBAS entries from the shell, so a SUID binary like vim can be checked without opening a browser.",
+  "keys": {
+    "races": [
+      "exploit/privilege-escalation",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "exploit/privilege-escalation",
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Readme.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/mzfr/gtfo",
+    "sha": "873d86286b0adddbea9eff262e266b28b2e3e9bb",
+    "file_url": "https://cdn.jsdelivr.net/gh/mzfr/gtfo@873d86286b0adddbea9eff262e266b28b2e3e9bb/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "stars": 461,
+    "forks": 77,
+    "watchers": 13,
+    "size_mb": 0,
+    "created_at": "2019-08-23T17:32:17Z",
+    "last_commit_at": "2022-07-13T03:19:18Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "873d86286b0adddbea9eff262e266b28b2e3e9bb",
+    "v": 5
+  },
+  "pinned_at": "2022-07-13T03:19:18Z"
+}

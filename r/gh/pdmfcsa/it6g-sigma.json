@@ -1,0 +1,61 @@
+{
+  "id": "gh:pdmfcsa/it6g-sigma",
+  "kind": "repo",
+  "url": "https://github.com/PDMFCSA/it6g-sigma",
+  "title": "it6g-sigma",
+  "why": "Sigma rules for the iTrust6G project, with a single detection file aimed at exploit sh activity.",
+  "keys": {
+    "races": [
+      "cyber/detection"
+    ],
+    "lanes": [
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "exploit_sh_detection.yml",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/PDMFCSA/it6g-sigma",
+    "sha": "efdb08958cdfab84a69ab93b3443d427b47d2992",
+    "file_url": "https://cdn.jsdelivr.net/gh/PDMFCSA/it6g-sigma@efdb08958cdfab84a69ab93b3443d427b47d2992/{path}"
+  },
+  "facts": {
+    "lang": null,
+    "license": "none",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2026-05-28T09:45:06Z",
+    "last_commit_at": "2026-05-28T09:55:41Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "efdb08958cdfab84a69ab93b3443d427b47d2992",
+    "v": 5
+  },
+  "pinned_at": "2026-05-28T09:55:41Z"
+}

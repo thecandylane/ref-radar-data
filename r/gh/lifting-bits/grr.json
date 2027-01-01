@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:76f6ee96cedbd6b7c4f0c0b9481a5e1601e6a710"
+  },
+  "id": "gh:lifting-bits/grr",
+  "kind": "repo",
+  "url": "https://github.com/lifting-bits/grr",
+  "title": "lifting-bits/grr",
+  "why": "Translates x86 binaries to amd64 so DECREE challenge programs can be snapshotted and replayed under a built-in Radamsa fuzzer.",
+  "keys": {
+    "races": [
+      "exploit/fuzzing",
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "exploit/fuzzing",
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lifting-bits/grr",
+    "sha": "76f6ee96cedbd6b7c4f0c0b9481a5e1601e6a710",
+    "file_url": "https://cdn.jsdelivr.net/gh/lifting-bits/grr@76f6ee96cedbd6b7c4f0c0b9481a5e1601e6a710/{path}"
+  },
+  "facts": {
+    "lang": "C++",
+    "license": "Apache-2.0",
+    "stars": 242,
+    "forks": 27,
+    "watchers": 2,
+    "size_mb": 2,
+    "created_at": "2016-10-03T20:42:29Z",
+    "last_commit_at": "2019-09-04T16:41:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": true,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "76f6ee96cedbd6b7c4f0c0b9481a5e1601e6a710",
+    "v": 5
+  },
+  "pinned_at": "2019-09-04T16:41:09Z"
+}

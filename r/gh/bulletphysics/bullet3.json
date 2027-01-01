@@ -1,10 +1,7 @@
 {
-  "archive": {
-    "swh": "swh:1:rev:d3afe76132fc76b0f9b2359cbaef47a3766e7fbb"
-  },
   "id": "gh:bulletphysics/bullet3",
   "kind": "repo",
-  "url": "https://github.com/bulletphysics/bullet3",
+  "url": "https://github.com/bulletphysics/bullet4",
   "title": "bullet3",
   "why": "Physics engine for collision detection and rigid-body simulation, with PyBullet bindings used in robotics and reinforcement learning.",
   "keys": {
@@ -30,25 +27,25 @@
   ],
   "fetch": {
     "type": "git-sparse",
-    "repo": "https://github.com/bulletphysics/bullet3",
-    "sha": "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb",
-    "file_url": "https://raw.githubusercontent.com/bulletphysics/bullet3/d3afe76132fc76b0f9b2359cbaef47a3766e7fbb/{path}"
+    "repo": "https://github.com/bulletphysics/bullet4",
+    "sha": "e66062c1ecd7cd40fcad5486410754d571f0336b",
+    "file_url": "https://cdn.jsdelivr.net/gh/bulletphysics/bullet4@e66062c1ecd7cd40fcad5486410754d571f0336b/{path}"
   },
   "facts": {
     "lang": "C++",
-    "license": "NOASSERTION",
-    "stars": 15037,
-    "forks": 3140,
+    "license": "Apache-2.0",
+    "stars": 15042,
+    "forks": 3138,
     "watchers": 401,
-    "size_mb": 290,
+    "size_mb": 7,
     "created_at": "2011-04-12T18:45:08Z",
-    "last_commit_at": "2026-10-09T21:51:41Z",
-    "releases": 11,
-    "tags": 27,
+    "last_commit_at": "2026-12-31T23:44:38Z",
+    "releases": 1,
+    "tags": 1,
     "archived": false,
     "release": {
-      "tag": "3.25",
-      "at": "2022-04-24T23:54:27.000Z"
+      "tag": "v4.0.0-alpha",
+      "at": "2026-12-31T22:56:05.000Z"
     }
   },
   "reuse": "copy",
@@ -66,8 +63,25 @@
   "tier": "curated",
   "drafted": true,
   "pack": {
-    "sha": "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb",
+    "sha": "e66062c1ecd7cd40fcad5486410754d571f0336b",
     "v": 5
   },
-  "pinned_at": "2026-10-09T21:51:41Z"
+  "pins_before": [
+    "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb"
+  ],
+  "pinned_at": "2026-12-31T23:44:38Z",
+  "papers": [
+    {
+      "id": "arxiv:2612.29337",
+      "via": [
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2604.15513",
+      "via": [
+        "repo"
+      ]
+    }
+  ]
 }

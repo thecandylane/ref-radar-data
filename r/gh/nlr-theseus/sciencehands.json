@@ -1,0 +1,73 @@
+{
+  "id": "gh:nlr-theseus/sciencehands",
+  "kind": "repo",
+  "url": "https://github.com/NLR-Theseus/sciencehands",
+  "title": "sciencehands",
+  "why": "Runs a team of coding agents that triage GitHub issues and launch experiments on an HPC cluster from one control daemon.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/frameworks",
+      "agents/orchestration",
+      "engineering/labs",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/frameworks",
+      "agents/orchestration",
+      "engineering/labs",
+      "sci/hpc"
+    ],
+    "capabilities": [
+      "agents/orchestration/agent-teams"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NLR-Theseus/sciencehands",
+    "sha": "73118d7b7bca5706c8930a550a279c268a375d33",
+    "file_url": "https://cdn.jsdelivr.net/gh/NLR-Theseus/sciencehands@73118d7b7bca5706c8930a550a279c268a375d33/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 8,
+    "created_at": "2026-11-30T17:50:50Z",
+    "last_commit_at": "2026-12-31T16:18:31Z",
+    "releases": 2,
+    "tags": 2,
+    "archived": false,
+    "release": {
+      "tag": "v0.1.0",
+      "at": "2026-12-16T17:56:07.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "73118d7b7bca5706c8930a550a279c268a375d33",
+    "v": 5
+  }
+}

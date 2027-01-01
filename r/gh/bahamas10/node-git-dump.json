@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:4c9a2a96a66c14a966eb152738268fdf55a4835c"
+  },
+  "id": "gh:bahamas10/node-git-dump",
+  "kind": "repo",
+  "url": "https://github.com/bahamas10/node-git-dump",
+  "title": "node-git-dump",
+  "why": "Dumps a remote .git folder that lacks directory listing, so local git log works on the recovered repository.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "dev-tools/vcs"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "dev-tools/vcs"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bahamas10/node-git-dump",
+    "sha": "4c9a2a96a66c14a966eb152738268fdf55a4835c",
+    "file_url": "https://cdn.jsdelivr.net/gh/bahamas10/node-git-dump@4c9a2a96a66c14a966eb152738268fdf55a4835c/{path}"
+  },
+  "facts": {
+    "lang": "JavaScript",
+    "license": "MIT",
+    "stars": 7,
+    "forks": 2,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2016-10-20T17:50:57Z",
+    "last_commit_at": "2019-01-23T16:44:38Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4c9a2a96a66c14a966eb152738268fdf55a4835c",
+    "v": 5
+  },
+  "pinned_at": "2019-01-23T16:44:38Z"
+}

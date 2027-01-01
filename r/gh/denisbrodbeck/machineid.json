@@ -1,0 +1,70 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:f07179bb15a0bec252453468aa607c670f5c12b5"
+  },
+  "id": "gh:denisbrodbeck/machineid",
+  "kind": "repo",
+  "url": "https://github.com/denisbrodbeck/machineid",
+  "title": "machineid",
+  "why": "Reads the OS machine GUID or machine-id without admin rights, and can return an app-specific HMAC so the raw ID never leaks.",
+  "keys": {
+    "races": [
+      "systems/os",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "systems/os",
+      "cyber/identity"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/denisbrodbeck/machineid",
+    "sha": "f07179bb15a0bec252453468aa607c670f5c12b5",
+    "file_url": "https://cdn.jsdelivr.net/gh/denisbrodbeck/machineid@f07179bb15a0bec252453468aa607c670f5c12b5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MIT",
+    "stars": 1183,
+    "forks": 161,
+    "watchers": 14,
+    "size_mb": 0,
+    "created_at": "2017-10-18T09:21:17Z",
+    "last_commit_at": "2019-02-27T19:22:10Z",
+    "releases": 0,
+    "tags": 3,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "f07179bb15a0bec252453468aa607c670f5c12b5",
+    "v": 5
+  },
+  "pinned_at": "2019-02-27T19:22:10Z"
+}
