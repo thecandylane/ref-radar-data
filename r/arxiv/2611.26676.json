@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2611.26676",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.26676",
+  "title": "One Behavior, Out of Order: Deterministic Execution and Parallel Simulation of ROS 2 Applications",
+  "why": "Simulates unchanged ROS 2 applications in parallel, starting each activation once the ones it depends on finish.",
+  "keys": {
+    "races": [
+      "embedded/robotics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "embedded/robotics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.26676"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:chengzihuang/let_ros",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0
+}

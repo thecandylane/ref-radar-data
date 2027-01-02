@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2612.04228",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.04228",
+  "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+  "why": "Generates one multi-view video chunk at a time from shared memory of observations, holding consistency over 60-second rollouts with a 1.3B backbone.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/memory"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.04228"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2209.03003",
+    "arxiv:2512.02556"
+  ]
+}

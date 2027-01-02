@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2610.20585",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2610.20585",
+  "title": "Learnable Hodge-Laplacian Driven Mixture of Experts for Steady-PDE Surrogates on Coarse Unstructured Meshes",
+  "why": "Routes each mesh point to transformer experts through learnable Laplacian matrices, scoring lowest error on the AirFRANS dataset.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "ml/training"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2610.20585"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:snousias/hodge-moe-pde",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2010.08895"
+  ]
+}

@@ -40,7 +40,7 @@
     "tags": 0,
     "archived": false,
     "likes": 2,
-    "downloads_30d": 45
+    "downloads_30d": 43
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -53,6 +53,66 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:36:06.237Z",
+    "sha": "f55137ff3ef4ca01d1cb97b924dd7c505cd38cc9",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks pytorch_model-00001-of-00002.bin, pytorch_model-00002-of-00002.bin as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "pytorch_model-00001-of-00002.bin, pytorch_model-00002-of-00002.bin: loads classes that plain weights do not use: torchao.quantization.Int4TilePackedTo4dTensor."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from google/gemma-3-12b-it. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "google/gemma-3-12b-it: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

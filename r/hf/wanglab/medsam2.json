@@ -40,7 +40,7 @@
     "tags": 0,
     "archived": false,
     "likes": 53,
-    "downloads_30d": 235
+    "downloads_30d": 245
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -53,6 +53,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:48:03.771Z",
+    "sha": "e4a6f35edd7e091619cbc0750f462f1574e23955",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 10 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "8 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "MedSAM2_latest.pt: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

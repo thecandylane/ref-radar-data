@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2510.12231",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2510.12231",
+  "title": "BIGFix: Bidirectional Image Generation with Token Fixing",
+  "why": "Revises already sampled image tokens in the same pass that predicts new ones, so parallel token generation stays coherent without a critic network.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "media/video"
+    ],
+    "lanes": [
+      "ml/vision",
+      "media/video"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2510.12231"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:valeoai/bigfix",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0
+}

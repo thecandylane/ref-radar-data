@@ -1,0 +1,57 @@
+{
+  "id": "arxiv:2308.02828",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2308.02828",
+  "title": "An Empirical Study of the Non-determinism of ChatGPT in Code Generation",
+  "why": "Repeats code generation problems across three benchmarks to show the same prompt returns different programs, and that temperature 0 does not fix it.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/coding"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2308.02828"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 863,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2108.07732"
+  ],
+  "cited_by": [
+    "arxiv:2308.10620",
+    "arxiv:2610.00425",
+    "arxiv:2610.29143",
+    "arxiv:2611.02440",
+    "arxiv:2611.03197",
+    "arxiv:2611.13709",
+    "arxiv:2611.29916",
+    "arxiv:2612.18011"
+  ]
+}

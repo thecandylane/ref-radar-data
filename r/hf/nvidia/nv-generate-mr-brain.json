@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 39,
-    "downloads_30d": 202
+    "downloads_30d": 196
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -51,6 +51,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:32:22.356Z",
+    "sha": "ef9759bf221265b2704569cdeeac20bbf03b62ee",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks models/diff_unet_3d_rflow-mr-brain_v0.pt as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "models/diff_unet_3d_rflow-mr-brain_v0.pt, models/diff_unet_3d_rflow-mr-brain_v1.pt: loads classes that plain weights do not use: monai.data.meta_tensor.MetaTensor, monai.utils.enums.MetaKeys, monai.utils.enums.SpaceKeys, monai.utils.enums.TraceKeys."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": [
+          "models/diff_unet_3d_rflow-mr-brain_v1.pt: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

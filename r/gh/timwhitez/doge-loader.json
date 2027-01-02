@@ -1,0 +1,65 @@
+{
+  "id": "gh:timwhitez/doge-loader",
+  "kind": "repo",
+  "url": "https://github.com/timwhitez/Doge-Loader",
+  "title": "Doge-Loader",
+  "why": "Fetches a Cobalt Strike shellcode file by URL and loads it, with an xor decoder and a sandbox check before it runs.",
+  "keys": {
+    "races": [
+      "exploit/c2",
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "exploit/c2",
+      "cyber/offensive"
+    ],
+    "capabilities": [
+      "cyber/offensive/sandbox-evasion"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/timwhitez/Doge-Loader",
+    "sha": "9db3a77bff819255d8c3fe19fe6b37e6cedd0512",
+    "file_url": "https://cdn.jsdelivr.net/gh/timwhitez/Doge-Loader@9db3a77bff819255d8c3fe19fe6b37e6cedd0512/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 277,
+    "forks": 53,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2020-10-09T04:47:54Z",
+    "last_commit_at": "2021-04-22T08:24:59Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "9db3a77bff819255d8c3fe19fe6b37e6cedd0512",
+    "v": 5
+  },
+  "pinned_at": "2021-04-22T08:24:59Z"
+}

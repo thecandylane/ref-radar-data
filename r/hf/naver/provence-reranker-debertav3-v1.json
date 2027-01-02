@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 75,
-    "downloads_30d": 1095
+    "downloads_30d": 1078
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,61 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:31:23.334Z",
+    "sha": "ef49e233e3c6e50efc476c68f1390f8a63add4d4",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (modeling_provence.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 10 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from naver/trecdl22-crossencoder-debertav3. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "naver/trecdl22-crossencoder-debertav3: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

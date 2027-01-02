@@ -1,0 +1,48 @@
+{
+  "id": "arxiv:2612.28115",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.28115",
+  "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+  "why": "Shows retrieved memories go stale when a later turn supersedes them, and asks for supersession markers plus a stage-by-stage audit before generation.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "agents/memory",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.28115"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1,
+  "cites": [
+    "arxiv:2404.13501"
+  ]
+}

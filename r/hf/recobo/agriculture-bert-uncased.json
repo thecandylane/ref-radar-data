@@ -36,7 +36,7 @@
     "tags": 0,
     "archived": false,
     "likes": 28,
-    "downloads_30d": 1522
+    "downloads_30d": 1230
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -49,6 +49,61 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:38:14.036Z",
+    "sha": "641de86d01ed5f0e22f2301e85a3da518173dcad",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks training_args.bin as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "training_args.bin: loads classes that plain weights do not use: transformers.trainer_utils.IntervalStrategy, transformers.trainer_utils.SchedulerType, transformers.training_args.TrainingArguments."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 other pickle file read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

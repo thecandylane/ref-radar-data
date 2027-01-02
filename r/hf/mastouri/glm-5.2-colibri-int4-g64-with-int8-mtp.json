@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 151,
-    "downloads_30d": 26699
+    "downloads_30d": 26411
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:28:23.049Z",
+    "sha": "6bbb01ed3e515a8730b694dfae73aadfd6774581",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "142 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from zai-org/GLM-5.2. Its weight files differ from the ones there, so they were changed or converted."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 128 files they finished."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "out-00005.safetensors, out-00007.safetensors, out-00015.safetensors and 18 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "zai-org/GLM-5.2: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

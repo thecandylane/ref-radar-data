@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2611.38050",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.38050",
+  "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+  "why": "Grades agent-built libraries feature by feature with the tests that call each feature, so a delivery counts only when all its features pass.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/coding",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.38050"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:tokenwave-ai/nl2repo-pro",
+      "via": [
+        "abstract",
+        "hf",
+        "repo"
+      ]
+    },
+    {
+      "id": "hf:datasets/tokenwave-ai/nl2repo-pro",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 2,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2108.07732",
+    "arxiv:2310.06770",
+    "arxiv:2503.14499",
+    "arxiv:2509.16941"
+  ]
+}

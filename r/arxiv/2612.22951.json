@@ -1,0 +1,56 @@
+{
+  "id": "arxiv:2612.22951",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.22951",
+  "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+  "why": "Coding agents lay out 2D boxes and NPC programs while a streaming video model draws each clip, retrieving past clips by camera pose.",
+  "keys": {
+    "races": [
+      "media/video",
+      "agents/coding"
+    ],
+    "lanes": [
+      "media/video",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.22951"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:tencentarc/jit-world",
+      "via": [
+        "abstract",
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 1,
+  "cites": [
+    "arxiv:2304.03442"
+  ]
+}

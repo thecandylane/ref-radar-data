@@ -1,0 +1,145 @@
+{
+  "id": "arxiv:2106.09685",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2106.09685",
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "why": "Shows how freezing the base weights and training small rank matrices cuts fine-tuning memory, with PyTorch code to attach the adapters.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:tloen/alpaca-lora",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:lightning-ai/lit-llama",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:h2oai/h2o-llmstudio",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:tatsu-lab/stanford_alpaca",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:qwenlm/qwen",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:phoebussi/alpaca-cot",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:microsoft/lora",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:facico/chinese-vicuna",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:dessimozlab/esm3di",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 45130,
+  "cites": [
+    "arxiv:1810.04805",
+    "arxiv:1907.11692"
+  ],
+  "cited_by": [
+    "arxiv:2305.10250",
+    "arxiv:2305.11175",
+    "arxiv:2305.14788",
+    "arxiv:2307.13269",
+    "arxiv:2308.10620",
+    "arxiv:2308.14132",
+    "arxiv:2310.06770",
+    "arxiv:2311.03099",
+    "arxiv:2404.02948",
+    "arxiv:2404.13501",
+    "arxiv:2412.21139",
+    "arxiv:2504.21798",
+    "arxiv:2601.18734",
+    "arxiv:2605.07562",
+    "arxiv:2606.03979",
+    "arxiv:2606.11583",
+    "arxiv:2606.32012",
+    "arxiv:2607.24365",
+    "arxiv:2608.01556",
+    "arxiv:2608.25735",
+    "arxiv:2609.23703",
+    "arxiv:2610.02199",
+    "arxiv:2610.39122",
+    "arxiv:2610.41072",
+    "arxiv:2611.12164",
+    "arxiv:2611.30145",
+    "arxiv:2611.35735",
+    "arxiv:2611.37846",
+    "arxiv:2612.03700",
+    "arxiv:2612.03822",
+    "arxiv:2612.04657",
+    "arxiv:2612.04849",
+    "arxiv:2612.10888",
+    "arxiv:2612.11922",
+    "arxiv:2612.16368",
+    "arxiv:2612.17336",
+    "arxiv:2612.20174",
+    "arxiv:2612.24571",
+    "arxiv:2612.26709"
+  ]
+}

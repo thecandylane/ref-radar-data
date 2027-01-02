@@ -1,0 +1,81 @@
+{
+  "id": "gh:nvidia/nvflare",
+  "kind": "repo",
+  "url": "https://github.com/NVIDIA/NVFlare",
+  "title": "NVFlare",
+  "why": "Runs federated learning jobs across sites, with a job CLI and dashboards for provisioning, tracking and administering clients.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "infra/observability"
+    ],
+    "lanes": [
+      "ml/training",
+      "infra/observability"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/NVIDIA/NVFlare",
+    "sha": "8a7befc46b4566cd4011223bd8321271aa444707",
+    "file_url": "https://raw.githubusercontent.com/NVIDIA/NVFlare/8a7befc46b4566cd4011223bd8321271aa444707/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "stars": 1160,
+    "forks": 354,
+    "watchers": 16,
+    "size_mb": 184,
+    "created_at": "2021-07-23T17:26:12Z",
+    "last_commit_at": "2027-01-01T04:57:44Z",
+    "releases": 144,
+    "tags": 175,
+    "archived": false,
+    "release": {
+      "tag": "2.9.2",
+      "at": "2026-12-22T08:04:18.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8a7befc46b4566cd4011223bd8321271aa444707",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2210.13291",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "arxiv:2308.04070",
+      "via": [
+        "pwc"
+      ]
+    }
+  ],
+  "scan_partial": true
+}

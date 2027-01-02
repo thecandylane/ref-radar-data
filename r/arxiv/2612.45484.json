@@ -1,0 +1,46 @@
+{
+  "id": "arxiv:2612.45484",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.45484",
+  "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+  "why": "Routes across a large pool of sub-agents with semantic search, a reranker and a small model pick, and reports the capacity and cost limits it hit in production.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "agents/code-intel",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.45484"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

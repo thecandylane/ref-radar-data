@@ -1,0 +1,62 @@
+{
+  "id": "gh:void-linux/void-packages",
+  "kind": "repo",
+  "url": "https://github.com/void-linux/void-packages",
+  "title": "void-packages",
+  "why": "Build recipes for Void Linux packages, with build-style helpers for cmake, cargo, meson and Python modules shared across recipes.",
+  "keys": {
+    "races": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "lanes": [
+      "dev-tools/build",
+      "desktop/packaging"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/void-linux/void-packages",
+    "sha": "ef536fccd3f7d9d4c008fe76a7e01b0284621f1a",
+    "file_url": "https://cdn.jsdelivr.net/gh/void-linux/void-packages@ef536fccd3f7d9d4c008fe76a7e01b0284621f1a/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "NOASSERTION",
+    "stars": 3550,
+    "forks": 2889,
+    "watchers": 56,
+    "size_mb": 274,
+    "created_at": "2018-06-15T15:25:34Z",
+    "last_commit_at": "2027-01-01T20:25:26Z",
+    "releases": 0,
+    "tags": 2,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "ef536fccd3f7d9d4c008fe76a7e01b0284621f1a",
+    "v": 5
+  }
+}

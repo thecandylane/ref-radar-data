@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2612.08340",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.08340",
+  "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+  "why": "Checks whether agents exploit a software vulnerability to finish a business task, with a TLA+ verifier scoring 157 tasks.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.08340"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:actava-ai/verticalexploit",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2309.15817",
+    "arxiv:2403.07718",
+    "arxiv:2406.12045",
+    "arxiv:2406.13352",
+    "arxiv:2503.14499"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2612.09494",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.09494",
+  "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+  "why": "Simulator for a DDR5 processing-near-memory accelerator that decodes BitNet models, built on Ramulator 2.0 with RTL engines.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "engineering/hdl"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "engineering/hdl"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.09494"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:jihochau/bitacc_release",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2305.13245"
+  ]
+}

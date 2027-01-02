@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2609.34818",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2609.34818",
+  "title": "Using the Whole Slice: AlphaFold2 Inference on an Eight-Chip TPU v5e",
+  "why": "Measures how AlphaFold2 inference spreads across an eight-chip TPU v5e slice when run with JAX pmap and vmap.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "biology/bioinformatics"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "biology/bioinformatics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2609.34818"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:lorenzopazienza/af3-cross-platform",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 1,
+  "cited_by": [
+    "arxiv:2611.34462"
+  ]
+}

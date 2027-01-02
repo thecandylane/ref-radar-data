@@ -37,8 +37,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 11921,
-    "downloads_30d": 295987
+    "likes": 11920,
+    "downloads_30d": 271787
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -51,6 +51,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:30:25.235Z",
+    "sha": "0352df43ab9ad7b90c37b473adbcdda2d4a7a66b",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (configuration_kimi_k3.py, kimi_k3_processor.py, kimi_k3_vision_processing.py, modeling_kimi_k3.py, modeling_kimi_linear.py, tokenization_kimi.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 112 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "96 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00039-of-000096.safetensors, model-00043-of-000096.safetensors, model-00048-of-000096.safetensors and 4 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

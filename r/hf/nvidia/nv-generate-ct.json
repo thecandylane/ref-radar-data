@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 32,
-    "downloads_30d": 1163
+    "downloads_30d": 1117
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -51,6 +51,65 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:31:58.199Z",
+    "sha": "430f2c82a96dce44b455de5876d43a5a9f753cb2",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks models/controlnet_3d_ddpm-ct.pt, models/controlnet_3d_rflow-ct.pt and 2 more as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "models/controlnet_3d_ddpm-ct.pt, models/controlnet_3d_rflow-ct.pt and 2 more: loads classes that plain weights do not use: monai.data.meta_tensor.MetaTensor, monai.utils.enums.MetaKeys, monai.utils.enums.SpaceKeys, monai.utils.enums.TraceKeys."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "4 other pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": [
+          "datasets/all_masks_flexible_size_and_spacing_4000.zip: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": [
+          "datasets/all_masks_flexible_size_and_spacing_4000.zip, models/mask_generation_autoencoder.pt, models/mask_generation_diffusion_unet_v1.pt: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

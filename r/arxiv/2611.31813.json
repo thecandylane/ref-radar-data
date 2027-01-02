@@ -1,0 +1,48 @@
+{
+  "id": "arxiv:2611.31813",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.31813",
+  "title": "Agentic Discovery of Soundness Bugs in Safe Rust Bindings",
+  "why": "Has LLM agents audit safe Rust crate interfaces for undefined behavior, and they found 225 such bugs across 16 crates.",
+  "keys": {
+    "races": [
+      "cyber/appsec",
+      "agents/coding"
+    ],
+    "lanes": [
+      "cyber/appsec",
+      "agents/coding"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.31813"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2210.03629"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.05675",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.05675",
+  "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+  "why": "Scores coding agents on predicting protein structures for CASP16 targets, with and without sequence and structure database access.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "biology/bioinformatics"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "biology/bioinformatics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.05675"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:google-research/dream-folding-bench",
+      "via": [
+        "hf"
+      ]
+    }
+  ],
+  "citations": 5
+}

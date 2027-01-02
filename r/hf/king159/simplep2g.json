@@ -56,6 +56,58 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:27:50.600Z",
+    "sha": "30e5a2403a420e793b0a8c9043901aeee01891f9",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "4 Python files in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 31 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "10 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "models/single-patch/brain/hmhvg/model.safetensors, models/single-patch/brain/hvg/model.safetensors, models/single-patch/ccrcc/hmhvg/model.safetensors and 6 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2026-10-17T07:05:21.000Z"

@@ -1,0 +1,46 @@
+{
+  "id": "arxiv:2612.40629",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.40629",
+  "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+  "why": "Benchmarks how far poisoned or stale agent memories can steer tool arguments, then mediates sensitive calls with argument-level authorization receipts.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "llm-infra/evals",
+      "agents/memory"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "llm-infra/evals",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.40629"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

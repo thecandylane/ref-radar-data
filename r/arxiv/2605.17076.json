@@ -1,0 +1,48 @@
+{
+  "id": "arxiv:2605.17076",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2605.17076",
+  "title": "S-Bus: Automatic Read-Set Reconstruction for Multi-Agent LLM State Coordination",
+  "why": "Middleware that reconstructs what each LLM agent read over HTTP so concurrent edits to shared state stay consistent, checked with formal proofs and TLC runs.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "systems/concurrency"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "systems/concurrency"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2605.17076"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 11,
+  "cites": [
+    "arxiv:2304.03442",
+    "arxiv:2310.08560",
+    "arxiv:2503.13657"
+  ]
+}

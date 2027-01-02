@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2605.05488",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2605.05488",
+  "title": "An In-Context Model for Conservation Laws: Injecting Context into Flux Neural Operators via Recurrent Vision Transformers",
+  "why": "Predicts rollouts of hyperbolic conservation laws from a short trajectory, and the solver keeps the state conserved in every case.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2605.05488"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:xx257xx/context_flux_no",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 1,
+  "cites": [
+    "arxiv:2010.08895"
+  ]
+}

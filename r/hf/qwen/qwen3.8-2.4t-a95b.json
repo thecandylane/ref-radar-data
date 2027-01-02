@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 1406,
-    "downloads_30d": 24444
+    "downloads_30d": 23756
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:37:39.083Z",
+    "sha": "4f885e51d6bbfee5866446d56d3f96f336c39723",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "213 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 154 files they finished."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00031-of-00213.safetensors, model-00045-of-00213.safetensors, model-00054-of-00213.safetensors and 67 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

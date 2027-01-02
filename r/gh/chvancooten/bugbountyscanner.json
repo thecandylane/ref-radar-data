@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:29969bcb6650d68101728baaac2d2cb3112fce5d"
+  },
+  "id": "gh:chvancooten/bugbountyscanner",
+  "kind": "repo",
+  "url": "https://github.com/chvancooten/BugBountyScanner",
+  "title": "BugBountyScanner",
+  "why": "Runs recon on several domains headless, sending a Telegram status after each command and a quick mode that drops port scans.",
+  "keys": {
+    "races": [
+      "recon/domains",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "recon/domains",
+      "netsec/scanning",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/chvancooten/BugBountyScanner",
+    "sha": "29969bcb6650d68101728baaac2d2cb3112fce5d",
+    "file_url": "https://cdn.jsdelivr.net/gh/chvancooten/BugBountyScanner@29969bcb6650d68101728baaac2d2cb3112fce5d/{path}"
+  },
+  "facts": {
+    "lang": "Shell",
+    "license": "MIT",
+    "stars": 923,
+    "forks": 124,
+    "watchers": 18,
+    "size_mb": 0,
+    "created_at": "2020-09-05T19:20:56Z",
+    "last_commit_at": "2025-11-19T12:44:43Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "29969bcb6650d68101728baaac2d2cb3112fce5d",
+    "v": 5
+  },
+  "pinned_at": "2025-11-19T12:44:43Z"
+}

@@ -56,6 +56,63 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:48:20.044Z",
+    "sha": "976c513c81ea5825567945b89539ca07bddd2d1a",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 14 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "4 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "2 chat templates read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen2.5-VL-3B-Instruct. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00001-of-00004.safetensors, model-00002-of-00004.safetensors, model-00003-of-00004.safetensors: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen2.5-VL-3B-Instruct: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2025-04-05T10:08:15.000Z"

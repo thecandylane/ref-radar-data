@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2310.11511",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.11511",
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "why": "Trains a model to decide on its own when to retrieve passages and to reflect on them with special tokens, improving factuality and citations.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2310.11511"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 4282,
+  "cites": [
+    "arxiv:1803.05355",
+    "arxiv:2005.11401",
+    "arxiv:2302.04761",
+    "arxiv:2303.17651",
+    "arxiv:2309.11495"
+  ],
+  "cited_by": [
+    "arxiv:2311.05232",
+    "arxiv:2312.10997",
+    "arxiv:2610.30193",
+    "arxiv:2611.03534",
+    "arxiv:2611.31063"
+  ]
+}

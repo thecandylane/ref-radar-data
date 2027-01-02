@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2612.04849",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.04849",
+  "title": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
+  "why": "Continual fine-tuning on a 100-task ImageNet-R stream, where sequential adapters forget less than LoRA and EWC adds accuracy.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.04849"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:atlas-luiss/ewc-ia3",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:1612.00796",
+    "arxiv:2106.09685"
+  ]
+}

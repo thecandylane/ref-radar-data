@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 3222,
-    "downloads_30d": 234728,
+    "downloads_30d": 216878,
     "gated": "manual"
   },
   "reuse": "copy",
@@ -52,6 +52,69 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:29:24.714Z",
+    "sha": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "30 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 52 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from meta-llama/Llama-3.1-70B. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "original/consolidated.02.pth, original/consolidated.00.pth, original/consolidated.04.pth and 11 more: its owner asks for a login"
+        ]
+      },
+      "code": {
+        "state": "unknown",
+        "unread": [
+          "config.json, generation_config.json, tokenizer_config.json: its owner asks for a login"
+        ]
+      },
+      "template": {
+        "state": "unknown",
+        "unread": [
+          "tokenizer_config.json: its owner asks for a login"
+        ]
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00001-of-00030.safetensors: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "meta-llama/Llama-3.1-70B: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

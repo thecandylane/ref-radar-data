@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2610.02199",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2610.02199",
+  "title": "TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning",
+  "why": "Cuts optimizer state memory for full-parameter LLM fine-tuning by keeping one sign per column of each weight matrix.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2610.02199"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:jichao2357/taco_optimizer",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2106.09685",
+    "arxiv:2407.21783",
+    "arxiv:2505.09388"
+  ]
+}

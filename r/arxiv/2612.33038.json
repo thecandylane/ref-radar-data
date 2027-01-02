@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.33038",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.33038",
+  "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+  "why": "Benchmark that isolates deletion granularity in agent memory, measuring collateral loss beside target removal across live stores and synthetic worlds.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/memory",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.33038"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

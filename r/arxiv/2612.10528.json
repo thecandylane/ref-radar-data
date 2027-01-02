@@ -1,0 +1,53 @@
+{
+  "id": "arxiv:2612.10528",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.10528",
+  "title": "Eigensolvers for sample-based quantum diagonalization: a controlled benchmark",
+  "why": "Times eight backends for diagonalizing projected electronic Hamiltonians, and adds torch-sci, a PyTorch GPU solver with matrix-free Slater-Condon matvecs.",
+  "keys": {
+    "races": [
+      "sci/quantum",
+      "engineering/chemistry",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/quantum",
+      "engineering/chemistry",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.10528"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:ibm/sci-solvers",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 2
+}

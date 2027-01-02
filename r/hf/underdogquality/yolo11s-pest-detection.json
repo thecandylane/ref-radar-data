@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 12,
-    "downloads_30d": 293
+    "downloads_30d": 296
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:46:16.601Z",
+    "sha": "b64a9302e50ae089e52b770fe0d054ac77c1c3d8",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks best.pt as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "best.pt: loads classes that plain weights do not use: ultralytics.nn.modules.block.Attention, ultralytics.nn.modules.block.Bottleneck, ultralytics.nn.modules.block.C2PSA, ultralytics.nn.modules.block.C3k, ultralytics.nn.modules.block.C3k2, ultralytics.nn.modules.block.DFL and 12 more."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

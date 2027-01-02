@@ -50,6 +50,53 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:21:49.651Z",
+    "sha": "9ffd54a1e1ee413ddf265af9913beaf518d1639b",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 4 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "ggml-silero-v5.1.2.bin, ggml-silero-v6.2.0.bin: not a pickle, whatever its name says"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2025-11-17T07:49:01.000Z"

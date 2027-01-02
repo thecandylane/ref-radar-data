@@ -7,7 +7,7 @@ body:
       value: |
         The nightly job reads a fixed list of places. Suggest one more. A daily job adds your suggestion to the review queue and comments here. Nothing is fetched until it is accepted, and an accepted feed still only fills the review queue.
 
-        Only the URL is required. An RSS or Atom feed, or a web page that lists links, is read as it stands: only the GitHub repository links and arXiv paper links in it are kept, up to the daily cap. A JSON API is recorded and does not run until a typed fetcher is written for it. Leave "What it returns" empty and a URL that looks like a feed is read as one, and any other as a page. A source carries no public credit.
+        Only the URL is required. An RSS or Atom feed, or a web page that lists links, is read as it stands: only its links to repositories on GitHub, GitLab.com, Codeberg or sourcehut, to Hugging Face models, datasets and Spaces, and to arXiv papers are kept, up to the daily cap. A JSON API is recorded and does not run until a typed fetcher is written for it. Leave "What it returns" empty and a URL that looks like a feed is read as one, and any other as a page. A source carries no public credit.
   - type: input
     id: url
     attributes:
@@ -30,8 +30,8 @@ body:
     id: cap
     attributes:
       label: Suggested daily cap
-      description: How many new links to take from it in one night, from 1 to 10. Empty means 5.
-      placeholder: "5"
+      description: How many new links to take from it in one night, from 1 to 25. Empty means 10.
+      placeholder: "10"
     validations:
       required: false
   - type: textarea

@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2612.11591",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.11591",
+  "title": "TriBIT: Triangle Counting Using Binary Tensor Core Operations",
+  "why": "Counts triangles in sparse graphs on GPUs by compressing adjacency into bitmaps and running bitwise operations on Tensor Core Units.",
+  "keys": {
+    "races": [
+      "sci/hpc"
+    ],
+    "lanes": [
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.11591"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:sixt99/tribit",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0
+}

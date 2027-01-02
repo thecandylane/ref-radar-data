@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2611.32057",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.32057",
+  "title": "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+  "why": "Splits each linear layer's weights and activations so all-gathers run per matrix multiply, cutting memory for trillion-parameter LLM training.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "ml/training"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.32057"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:nvidia/megatron-lm",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2407.21783"
+  ]
+}

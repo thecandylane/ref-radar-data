@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2602.20102",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2602.20102",
+  "title": "BarrierSteer: LLM Safety via Learning Barrier Steering",
+  "why": "Steers hidden states away from unsafe generations at inference, using safety checks as control barrier functions, with weights untouched.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2602.20102"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:thanhquangtran/barriersteer",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 3,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2308.03825"
+  ]
+}

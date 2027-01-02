@@ -1,0 +1,65 @@
+{
+  "id": "gh:cloudquery/cloudquery",
+  "kind": "repo",
+  "url": "https://github.com/cloudquery/cloudquery",
+  "title": "cloudquery",
+  "why": "Syncs cloud config metadata into your data warehouse from 70+ sources, so inventory is queryable with SQL.",
+  "keys": {
+    "races": [
+      "data/pipelines",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "data/pipelines",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cloudquery/cloudquery",
+    "sha": "933e32c0ad607d080a40f4771ba596021b0d07e7",
+    "file_url": "https://cdn.jsdelivr.net/gh/cloudquery/cloudquery@933e32c0ad607d080a40f4771ba596021b0d07e7/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "MPL-2.0",
+    "stars": 6604,
+    "forks": 567,
+    "watchers": 59,
+    "size_mb": 198,
+    "created_at": "2020-11-18T07:16:21Z",
+    "last_commit_at": "2027-01-02T02:17:27Z",
+    "releases": 6343,
+    "tags": 8000,
+    "archived": false,
+    "release": {
+      "tag": "plugins-transformer-test-v1.1.41",
+      "at": "2026-12-31T18:01:09.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "933e32c0ad607d080a40f4771ba596021b0d07e7",
+    "v": 5
+  }
+}

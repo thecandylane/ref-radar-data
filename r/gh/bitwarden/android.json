@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:1862658f0766728c3ff9fae66ab022beb80b764d"
+  },
+  "id": "gh:bitwarden/android",
+  "kind": "repo",
+  "url": "https://github.com/bitwarden/android",
+  "title": "bitwarden/android",
+  "why": "Password manager and authenticator app for Android, and its setup can load a local SDK build while you develop new SDK capabilities.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "cyber/identity"
+    ],
+    "lanes": [
+      "mobile/android",
+      "cyber/identity"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "app",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/bitwarden/android",
+    "sha": "1862658f0766728c3ff9fae66ab022beb80b764d",
+    "file_url": "https://cdn.jsdelivr.net/gh/bitwarden/android@1862658f0766728c3ff9fae66ab022beb80b764d/{path}"
+  },
+  "facts": {
+    "lang": "Kotlin",
+    "license": "GPL-3.0",
+    "stars": 9885,
+    "forks": 1157,
+    "watchers": 137,
+    "size_mb": 275,
+    "created_at": "2016-04-30T16:43:17Z",
+    "last_commit_at": "2026-12-30T19:51:26Z",
+    "releases": 230,
+    "tags": 246,
+    "archived": false,
+    "release": {
+      "tag": "v2026.12.0-bwpm",
+      "at": "2026-12-11T13:41:33.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "1862658f0766728c3ff9fae66ab022beb80b764d",
+    "v": 5
+  }
+}

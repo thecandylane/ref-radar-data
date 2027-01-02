@@ -1,0 +1,48 @@
+{
+  "id": "arxiv:2602.14209",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2602.14209",
+  "title": "MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM",
+  "why": "Sparse KV lookups in block diffusion LLMs are computed once at the first denoising step, with no retraining needed.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "data/caching"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2602.14209"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 7,
+  "cites": [
+    "arxiv:2004.05150",
+    "arxiv:2404.14469",
+    "arxiv:2406.10774"
+  ]
+}

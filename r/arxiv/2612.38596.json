@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.38596",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.38596",
+  "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+  "why": "Adds small routing heads onto a frozen long-context model so quantized single-GPU decoding reads far less KV cache with little accuracy lost.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.38596"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

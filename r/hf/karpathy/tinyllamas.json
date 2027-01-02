@@ -50,6 +50,60 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:26:22.664Z",
+    "sha": "0bd21da7698eaf29a0d7de3992de8a46ef624add",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 8 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "4 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "stories15M.bin, stories110M.bin, stories260K/stories260K.bin and 2 more: not a pickle, whatever its name says"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "stories110M.bin, stories260K/stories260K.bin, stories260K/tok512.bin and 2 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2023-08-15T02:52:42.000Z"

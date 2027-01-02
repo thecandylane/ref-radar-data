@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2611.34462",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.34462",
+  "title": "Same Seed, Different Top Prediction: Cross-Platform Reproducibility of AlphaFold 3 Inference on TPUs, GPUs, and CPUs",
+  "why": "Measures how the device running AlphaFold 3 changes the top-ranked structure for the same seed, across TPUs, GPUs and a CPU.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.34462"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:lorenzopazienza/af3-cross-platform",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 1,
+  "cites": [
+    "arxiv:2609.34818"
+  ]
+}

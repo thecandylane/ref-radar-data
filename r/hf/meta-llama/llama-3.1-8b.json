@@ -35,8 +35,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 3106,
-    "downloads_30d": 339268,
+    "likes": 3113,
+    "downloads_30d": 332522,
     "gated": "manual"
   },
   "reuse": "copy",
@@ -50,6 +50,62 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:29:20.574Z",
+    "sha": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 17 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "4 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "original/consolidated.00.pth, model-00001-of-00004.safetensors, model-00002-of-00004.safetensors and 2 more: its owner asks for a login"
+        ]
+      },
+      "code": {
+        "state": "unknown",
+        "unread": [
+          "config.json, generation_config.json, tokenizer_config.json: its owner asks for a login"
+        ]
+      },
+      "template": {
+        "state": "unknown",
+        "unread": [
+          "tokenizer_config.json: its owner asks for a login"
+        ]
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

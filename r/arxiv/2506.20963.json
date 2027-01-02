@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2506.20963",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2506.20963",
+  "title": "EraRAG: Efficient and Incremental Retrieval Augmented Generation for Growing Corpora",
+  "why": "Handles growing corpora in Graph-RAG by hashing new data with hyperplane LSH, so localized insertions avoid full-graph reconstruction.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "data/hashing"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "data/hashing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2506.20963"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:everm0re/erarag-official",
+      "via": [
+        "abstract",
+        "pwc"
+      ]
+    }
+  ],
+  "citations": 30,
+  "cites": [
+    "arxiv:2005.11401",
+    "arxiv:2302.04761",
+    "arxiv:2311.05232",
+    "arxiv:2312.10997"
+  ]
+}

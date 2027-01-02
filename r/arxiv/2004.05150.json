@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2004.05150",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2004.05150",
+  "title": "Longformer: The Long-Document Transformer",
+  "why": "Replaces full self-attention with a local window and global tokens so a transformer reads thousands of tokens and still beats RoBERTa on long documents.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2004.05150"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:huggingface/transformers",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:facebookresearch/xformers",
+      "via": [
+        "pwc"
+      ]
+    }
+  ],
+  "citations": 8408,
+  "cites": [
+    "arxiv:1810.04805",
+    "arxiv:1907.11692"
+  ],
+  "cited_by": [
+    "arxiv:2004.10964",
+    "arxiv:2308.12950",
+    "arxiv:2310.08560",
+    "arxiv:2311.05232",
+    "arxiv:2602.01219",
+    "arxiv:2602.14209",
+    "arxiv:2609.23703",
+    "arxiv:2611.31258",
+    "arxiv:2612.03329"
+  ]
+}

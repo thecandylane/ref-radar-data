@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2608.02300",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2608.02300",
+  "title": "A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology",
+  "why": "Distills a general VLM's soft predictions into Zoobot, cutting how many human labels galaxy morphology classification needs.",
+  "keys": {
+    "races": [
+      "space/astronomy",
+      "ml/vision"
+    ],
+    "lanes": [
+      "space/astronomy",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2608.02300"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:fw-ic/vlm-morphology-teacher",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2407.21783"
+  ]
+}

@@ -52,6 +52,58 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:44:13.155Z",
+    "sha": "3a69cbf8dbc93d269dc92b3f007d18e8cfbf1b1a",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks LipiMix_orginal_dataset_trained_mT5.pt as caution (its pickle check)."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "3 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": [
+          "LipiMix_orginal_dataset_trained_byT5.pt: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2026-09-26T15:28:33.000Z"

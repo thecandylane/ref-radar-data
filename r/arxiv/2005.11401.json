@@ -1,0 +1,94 @@
+{
+  "id": "arxiv:2005.11401",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2005.11401",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "why": "Pairs a seq2seq generator with a dense index of Wikipedia so answers come from retrieved passages, comparing two ways to condition on them.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "ml/training"
+    ],
+    "capabilities": [
+      "llm-infra/rag/vector-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2005.11401"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:yacy/yacy_expert",
+      "via": [
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:huggingface/transformers",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:assafelovic/gpt-researcher",
+      "via": [
+        "pwc"
+      ]
+    }
+  ],
+  "citations": 35858,
+  "cites": [
+    "arxiv:1803.05355",
+    "arxiv:1810.04805"
+  ],
+  "cited_by": [
+    "arxiv:2210.03629",
+    "arxiv:2305.11738",
+    "arxiv:2309.02427",
+    "arxiv:2310.08560",
+    "arxiv:2310.11511",
+    "arxiv:2311.05232",
+    "arxiv:2311.11944",
+    "arxiv:2312.10997",
+    "arxiv:2401.05856",
+    "arxiv:2407.12784",
+    "arxiv:2408.08435",
+    "arxiv:2410.02644",
+    "arxiv:2506.20963",
+    "arxiv:2603.28052",
+    "arxiv:2605.09304",
+    "arxiv:2608.25735",
+    "arxiv:2610.28810",
+    "arxiv:2610.30193",
+    "arxiv:2610.39417",
+    "arxiv:2611.03534",
+    "arxiv:2611.12164",
+    "arxiv:2611.31063",
+    "arxiv:2612.16400"
+  ]
+}

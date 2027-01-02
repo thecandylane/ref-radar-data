@@ -39,8 +39,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 172,
-    "downloads_30d": 3064437
+    "likes": 174,
+    "downloads_30d": 3046914
   },
   "reuse": "copy",
   "maturity": "new",
@@ -53,6 +53,53 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:46:46.943Z",
+    "sha": "bd53e520a64472adaff780da0b2f2d7eb1605e30",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 17 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen-Image-2.1-Turbo. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "qwen-image-2.1-turbo-Q2_K.gguf: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen-Image-2.1-Turbo: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

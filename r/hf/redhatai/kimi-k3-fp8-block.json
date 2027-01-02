@@ -40,7 +40,7 @@
     "tags": 0,
     "archived": false,
     "likes": 13,
-    "downloads_30d": 333
+    "downloads_30d": 309
   },
   "reuse": "copy",
   "maturity": "new",
@@ -53,6 +53,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:39:36.033Z",
+    "sha": "7381d588c1a580478ccf4eb04535c447a533fd0f",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (configuration_kimi_k3.py, kimi_k3_processor.py, kimi_k3_vision_processing.py, modeling_kimi_k3.py, modeling_kimi_linear.py, tokenization_kimi.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 33 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "96 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from moonshotai/Kimi-K3. 3 of 96 weight files are byte for byte the same as there, but not model-00001-of-000096.safetensors, model-00002-of-000096.safetensors, model-00003-of-000096.safetensors and 90 more."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00001-of-000096.safetensors, model-00002-of-000096.safetensors, model-00003-of-000096.safetensors and 82 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "moonshotai/Kimi-K3: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

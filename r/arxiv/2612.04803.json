@@ -1,0 +1,43 @@
+{
+  "id": "arxiv:2612.04803",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.04803",
+  "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+  "why": "A controlled OpenSandbox Docker test that measures how long containers survive after a cancelled create, and how expiry reclaims them.",
+  "keys": {
+    "races": [
+      "agents/sandboxes",
+      "infra/containers"
+    ],
+    "lanes": [
+      "agents/sandboxes",
+      "infra/containers"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.04803"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1
+}

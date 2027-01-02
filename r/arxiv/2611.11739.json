@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2611.11739",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.11739",
+  "title": "When a Lazy-Pulling Cache Fills: Two Measured Failures of Operator-Side Remediation and a Bounded, Read-Preserving Cache for Kubernetes Model Serving",
+  "why": "Bounds the node cache for lazily pulled model images so a full partition no longer breaks reads on Kubernetes model serving.",
+  "keys": {
+    "races": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "lanes": [
+      "infra/containers",
+      "infra/kubernetes"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.11739"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:kliukovkin/lazy-model-delivery-study",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0
+}

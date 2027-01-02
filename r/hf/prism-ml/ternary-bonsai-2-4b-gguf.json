@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 67,
-    "downloads_30d": 903610
+    "downloads_30d": 885395
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:34:30.964Z",
+    "sha": "50ebba61be85e5be07e8083db468ace0fc1bac43",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 13 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "5 GGUF files read: one chat template, the same in all."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen3.5-4B. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen3.5-4B: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

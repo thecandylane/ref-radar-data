@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2611.40368",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.40368",
+  "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+  "why": "Stores every turn, workspace snapshot and subagent branch as Git objects, so rewinding files also rewinds the conversation history.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "dev-tools/vcs",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/coding",
+      "dev-tools/vcs",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/context/context-compaction"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.40368"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:hjsang/git-harness",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2407.16741",
+    "arxiv:2601.11868",
+    "arxiv:2603.28052",
+    "arxiv:2609.00006"
+  ]
+}

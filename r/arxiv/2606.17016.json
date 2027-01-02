@@ -1,0 +1,50 @@
+{
+  "id": "arxiv:2606.17016",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2606.17016",
+  "title": "TokenPilot: Cache-Efficient Context Management for LLM Agents",
+  "why": "Trims an agent's context at two levels, keeping the prompt prefix stable for cache hits and dropping older segments only once their usefulness lapses.",
+  "keys": {
+    "races": [
+      "agents/context",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "agents/context",
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "agents/context/context-compaction"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2606.17016"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 24,
+  "cites": [
+    "arxiv:2305.10250",
+    "arxiv:2310.08560",
+    "arxiv:2601.11868"
+  ]
+}

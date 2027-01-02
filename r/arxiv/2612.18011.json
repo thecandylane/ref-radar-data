@@ -1,0 +1,50 @@
+{
+  "id": "arxiv:2612.18011",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.18011",
+  "title": "Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents",
+  "why": "Checks whether an agent's file writes survive power loss by mapping each system call to the tool call that issued it.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "data/storage"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "data/storage"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.18011"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 2,
+  "cites": [
+    "arxiv:2308.02828",
+    "arxiv:2310.08560",
+    "arxiv:2407.21783",
+    "arxiv:2503.13657",
+    "arxiv:2601.11868"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2612.26660",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.26660",
+  "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+  "why": "Generates malicious issue reports that make coding agents add exploitable bugs while passing static analysis, and tests whether reviewers catch them.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "cyber/appsec",
+      "dev-tools/code-review"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "cyber/appsec",
+      "dev-tools/code-review"
+    ],
+    "capabilities": [
+      "cyber/appsec/vuln-discovery",
+      "dev-tools/code-review/ai-code-review"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.26660"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2302.12173",
+    "arxiv:2403.17134",
+    "arxiv:2404.05427",
+    "arxiv:2407.01489"
+  ]
+}

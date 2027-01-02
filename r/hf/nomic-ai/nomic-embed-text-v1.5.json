@@ -37,8 +37,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 962,
-    "downloads_30d": 8387485
+    "likes": 964,
+    "downloads_30d": 8403866
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,60 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:31:25.481Z",
+    "sha": "e9b6763023c676ca8431644204f50c2b100d9aab",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Loads Python from another repo (nomic-ai/nomic-bert-2048) if you load it with trust_remote_code=True. That code can change after this check."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 17 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "onnx/model.onnx, onnx/model_bnb4.onnx, onnx/model_fp16.onnx and 5 more: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "modules.json, onnx/model.onnx, onnx/model_q4.onnx: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

@@ -54,6 +54,56 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:22:45.857Z",
+    "sha": "aa39bc46babb7db71682cca00920c3701f2aa8cc",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 13 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "2 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "2 Python files in the repo, none that loading the model runs."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2026-10-15T09:09:19.000Z",

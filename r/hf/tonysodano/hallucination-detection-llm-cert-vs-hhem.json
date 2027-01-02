@@ -54,6 +54,51 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:45:32.096Z",
+    "sha": "e5d2482eef1653a99c5d6ee3ea2ce586685abc2d",
+    "findings": [
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 4 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "1 Python file in the repo, none that loading the model runs."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "HuggingFaceBio/Carbon-3B, vectara/hallucination_evaluation_model, Shahradmz/llama8b_normal_1B-helm_2 and 2 more: there are no weight files to compare"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2026-06-21T23:42:33.000Z"

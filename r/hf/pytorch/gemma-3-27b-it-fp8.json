@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 4,
-    "downloads_30d": 362
+    "downloads_30d": 348
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,61 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:36:12.359Z",
+    "sha": "eeae0c843ad5ee3f1c9533d28aa4ae7fe1724fc9",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks pytorch_model-00001-of-00006.bin, pytorch_model-00002-of-00006.bin and 4 more as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "pytorch_model-00001-of-00006.bin, pytorch_model-00002-of-00006.bin and 4 more: loads classes that plain weights do not use: torchao.float8.inference.Float8MMConfig, torchao.quantization.Float8Tensor, torchao.quantization.granularity.PerRow, torchao.quantization.quantize_.common.kernel_preference.KernelPreference, torchao.quantization.quantize_.workflows.float8.float8_tensor.QuantizeTensorToFloat8K…"
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from google/gemma-3-27b-it. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "google/gemma-3-27b-it: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

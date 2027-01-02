@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:7b9b1260a8b3e9dd57b6cbf302bdfba71cec4014"
+  },
+  "id": "gh:cyrus-and/gdb-dashboard",
+  "kind": "repo",
+  "url": "https://github.com/cyrus-and/gdb-dashboard",
+  "title": "gdb-dashboard",
+  "why": "Shows registers, stack, breakpoints and source in panes while you step through a program in GDB, with optional syntax highlighting.",
+  "keys": {
+    "races": [
+      "dev-tools/debugging",
+      "cyber/reversing",
+      "desktop/terminal-ui",
+      "dev-tools/syntax-highlighting"
+    ],
+    "lanes": [
+      "dev-tools/debugging",
+      "cyber/reversing",
+      "desktop/terminal-ui",
+      "dev-tools/syntax-highlighting"
+    ],
+    "capabilities": [
+      "cyber/reversing/debuggers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/cyrus-and/gdb-dashboard",
+    "sha": "7b9b1260a8b3e9dd57b6cbf302bdfba71cec4014",
+    "file_url": "https://cdn.jsdelivr.net/gh/cyrus-and/gdb-dashboard@7b9b1260a8b3e9dd57b6cbf302bdfba71cec4014/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 12304,
+    "forks": 824,
+    "watchers": 219,
+    "size_mb": 0,
+    "created_at": "2015-09-09T16:53:23Z",
+    "last_commit_at": "2026-07-17T09:52:53Z",
+    "releases": 0,
+    "tags": 39,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "content": "readme",
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "7b9b1260a8b3e9dd57b6cbf302bdfba71cec4014",
+    "v": 5
+  },
+  "pinned_at": "2026-07-17T09:52:53Z"
+}

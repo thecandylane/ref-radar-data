@@ -1,0 +1,63 @@
+{
+  "id": "gh:lijiejie/iis_shortname_scanner",
+  "kind": "repo",
+  "url": "https://github.com/lijiejie/IIS_shortname_Scanner",
+  "title": "IIS_shortname_Scanner",
+  "why": "Sends two crafted URLs to an IIS site and checks the 404 pattern, to see if 8.3 short names can be enumerated.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "netsec/scanning"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lijiejie/IIS_shortname_Scanner",
+    "sha": "4a921768f10fb4dc6b2999ef2cfe5dad0e39056c",
+    "file_url": "https://cdn.jsdelivr.net/gh/lijiejie/IIS_shortname_Scanner@4a921768f10fb4dc6b2999ef2cfe5dad0e39056c/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "none",
+    "stars": 600,
+    "forks": 227,
+    "watchers": 16,
+    "size_mb": 0,
+    "created_at": "2014-10-13T13:21:11Z",
+    "last_commit_at": "2022-12-08T10:54:13Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4a921768f10fb4dc6b2999ef2cfe5dad0e39056c",
+    "v": 5
+  },
+  "pinned_at": "2022-12-08T10:54:13Z"
+}

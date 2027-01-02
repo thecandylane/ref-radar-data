@@ -1,0 +1,43 @@
+{
+  "id": "arxiv:2612.28227",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.28227",
+  "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+  "why": "Lays out per-module context parallelism contracts so attention, vision towers and lookup tables shard correctly across ranks at million-token training.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.28227"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 2
+}

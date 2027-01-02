@@ -1,0 +1,50 @@
+{
+  "id": "arxiv:2612.03037",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.03037",
+  "title": "Fast and accurate numerical evaluation of Meijer G-functions at near and exact confluence via log-ratio jets",
+  "why": "Evaluates Meijer G-functions in Julia where pole families coincide, using log-ratio jets and double-double arithmetic to keep near-machine precision.",
+  "keys": {
+    "races": [
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.03037"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:tsgut/meijerg.jl",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0
+}

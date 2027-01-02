@@ -42,7 +42,7 @@
     "tags": 0,
     "archived": false,
     "likes": 286,
-    "downloads_30d": 2371
+    "downloads_30d": 2240
   },
   "reuse": "copy",
   "maturity": "new",
@@ -55,6 +55,68 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:47:33.446Z",
+    "sha": "62f07e54c6c3a5ff5f695107377edc43e1a86ea8",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (modeling_d3.py, pipeline_d3.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "d3_runtime.py, line 442: opens network connections: urlopen("
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 37 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "12 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen3.8-27B. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00002-of-00011.safetensors, model-00005-of-00011.safetensors, model-00008-of-00011.safetensors and 1 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen3.8-27B: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

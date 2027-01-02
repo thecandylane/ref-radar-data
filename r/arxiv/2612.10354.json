@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2612.10354",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.10354",
+  "title": "Nanolize Code with Agents",
+  "why": "Rewrites a whole repository from scratch against frozen tests, so agents spend fewer tokens to understand code that behaves the same.",
+  "keys": {
+    "races": [
+      "agents/context",
+      "agents/coding"
+    ],
+    "lanes": [
+      "agents/context",
+      "agents/coding"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.10354"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:nvlabs/nanolize",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2310.06770",
+    "arxiv:2407.01489",
+    "arxiv:2407.16741",
+    "arxiv:2408.08435",
+    "arxiv:2603.28052"
+  ]
+}

@@ -37,8 +37,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 1320,
-    "downloads_30d": 616270
+    "likes": 1321,
+    "downloads_30d": 607885
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -51,6 +51,53 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:31:54.073Z",
+    "sha": "ea30d66debe3740a08b573244286791d423d6b3e",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 22 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "nemotron-3.5-asr-streaming-0.6b.nemo: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

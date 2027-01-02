@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 0,
-    "downloads_30d": 12
+    "downloads_30d": 13
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:43:37.517Z",
+    "sha": "3041ec916f08e2b5bd3266903d33a2010175ae0e",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 3 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "5 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Riasok/vlanext-libero-spatial-frozenvlm-sft. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "value_head_step100.pt, value_head_step60.pt, vlanext_libero_spatial_frozenvlm_ppo_sft1000_step50.pt and 2 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Riasok/vlanext-libero-spatial-frozenvlm-sft: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

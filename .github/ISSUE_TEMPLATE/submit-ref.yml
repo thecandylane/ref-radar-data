@@ -1,5 +1,5 @@
 name: Submit a ref
-description: Suggest a GitHub repository or an arXiv paper for the ref-radar catalog.
+description: Suggest a repository, a model, a dataset, a paper or a web page for the ref-radar catalog.
 title: "Submit a ref"
 body:
   - type: markdown
@@ -11,8 +11,8 @@ body:
   - type: input
     id: url
     attributes:
-      label: Repository or paper URL
-      description: A GitHub repository (https://github.com/owner/repo) or an arXiv paper (https://arxiv.org/abs/2501.01234).
+      label: Public link
+      description: A repository on GitHub, GitLab.com, Codeberg or sourcehut, a Hugging Face model, dataset or Space, an arXiv paper, a Hacker News thread, or any other public web page. One link per form. No videos.
       placeholder: https://github.com/owner/repo
     validations:
       required: true

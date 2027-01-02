@@ -1,0 +1,72 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:dceb92fcf7d5c347da5ae82589f67e65347e9cc7"
+  },
+  "id": "gh:alipay/aop-based-runtime-security-analysis-toolkit",
+  "kind": "repo",
+  "url": "https://github.com/alipay/AOP-Based-Runtime-Security-Analysis-Toolkit",
+  "title": "AOP-Based-Runtime-Security-Analysis-Toolkit",
+  "why": "Hooks sensitive Android API calls through Frida and writes what an app touched to a sqlite database for review.",
+  "keys": {
+    "races": [
+      "mobile/android",
+      "mobile/ios",
+      "cyber/appsec"
+    ],
+    "lanes": [
+      "mobile/android",
+      "mobile/ios",
+      "cyber/appsec"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/alipay/AOP-Based-Runtime-Security-Analysis-Toolkit",
+    "sha": "dceb92fcf7d5c347da5ae82589f67e65347e9cc7",
+    "file_url": "https://cdn.jsdelivr.net/gh/alipay/AOP-Based-Runtime-Security-Analysis-Toolkit@dceb92fcf7d5c347da5ae82589f67e65347e9cc7/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 8,
+    "forks": 2,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2021-05-26T08:48:08Z",
+    "last_commit_at": "2021-05-27T09:46:04Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "dceb92fcf7d5c347da5ae82589f67e65347e9cc7",
+    "v": 5
+  },
+  "pinned_at": "2021-05-27T09:46:04Z"
+}

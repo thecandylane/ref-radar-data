@@ -1,0 +1,63 @@
+{
+  "id": "gh:flowtriq/zeek-flowtriq",
+  "kind": "repo",
+  "url": "https://github.com/Flowtriq/zeek-flowtriq",
+  "title": "zeek-flowtriq",
+  "why": "Watches Zeek connection events for SYN, UDP and ICMP floods per source, then posts a JSON alert to a webhook.",
+  "keys": {
+    "races": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "lanes": [
+      "netsec/ids",
+      "cyber/detection"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/Flowtriq/zeek-flowtriq",
+    "sha": "8aba7453234a44f35d8e22589b97a6c51e130b12",
+    "file_url": "https://cdn.jsdelivr.net/gh/Flowtriq/zeek-flowtriq@8aba7453234a44f35d8e22589b97a6c51e130b12/{path}"
+  },
+  "facts": {
+    "lang": "Zeek",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "size_mb": 0,
+    "created_at": "2026-06-26T15:25:43Z",
+    "last_commit_at": "2026-07-22T20:15:31Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "unreleased",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "8aba7453234a44f35d8e22589b97a6c51e130b12",
+    "v": 5
+  },
+  "pinned_at": "2026-07-22T20:15:31Z"
+}

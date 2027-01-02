@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2612.24571",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.24571",
+  "title": "RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer",
+  "why": "Generates audio and video in real time with a 33B diffusion transformer across eight GPUs, using four-step distillation and sparse PCIe transfers.",
+  "keys": {
+    "races": [
+      "media/video",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "media/video",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.24571"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:rh-runninghub/rh-h3-infinite",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2106.09685"
+  ]
+}

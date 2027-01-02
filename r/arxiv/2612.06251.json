@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.06251",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.06251",
+  "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+  "why": "Trains a visual policy that learns where to look, then runs on a hard crop so it never sees full frames, cutting compute on RoboMimic.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.06251"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:ijay-narang/glimpsebc",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0
+}

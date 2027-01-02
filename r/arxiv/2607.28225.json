@@ -1,0 +1,57 @@
+{
+  "id": "arxiv:2607.28225",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2607.28225",
+  "title": "FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification",
+  "why": "Lets a VLM judge each process image, then scales tool reward down for crops that miss the target.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "ml/vision",
+      "agents/orchestration"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2607.28225"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:mosi-ai/faitheyes",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 1,
+  "cites": [
+    "arxiv:2304.03442",
+    "arxiv:2402.03300",
+    "arxiv:2410.21276"
+  ]
+}

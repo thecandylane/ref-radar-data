@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.16320",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.16320",
+  "title": "What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions",
+  "why": "Measures what a query-aware summary drops before it is handed to the next agent, showing held-out questions suffer as the immediate one improves.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/context",
+      "agents/orchestration"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/context",
+      "agents/orchestration"
+    ],
+    "capabilities": [
+      "agents/memory/session-handoff"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.16320"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1,
+  "cites": [
+    "arxiv:2412.08905",
+    "arxiv:2505.09388"
+  ]
+}

@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 138,
-    "downloads_30d": 3561
+    "downloads_30d": 3542
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,55 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:45:48.295Z",
+    "sha": "b3591eb9c5b5626058cfcb40aebaf39a29bf92fb",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 11 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "2 safetensors files: a format that cannot hold code."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "unknown",
+        "unread": [
+          "ggml-vocab-llama.gguf: its header could not be read to the end"
+        ]
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "ggml-vocab-llama.gguf, model-00002-of-00002.safetensors: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

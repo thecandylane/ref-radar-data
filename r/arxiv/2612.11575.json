@@ -1,0 +1,47 @@
+{
+  "id": "arxiv:2612.11575",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.11575",
+  "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+  "why": "Makes BF16 model serving bit-identical from kernels up to the scheduler, so one request gives the same tokens however it is batched.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.11575"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 10,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2505.09388"
+  ]
+}

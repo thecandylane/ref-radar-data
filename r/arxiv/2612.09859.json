@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.09859",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.09859",
+  "title": "EPOC: Exact Parallel Online Clustering",
+  "why": "Assigns clustering labels in parallel against a snapshot and repairs mismatches, so the result matches the sequential order exactly.",
+  "keys": {
+    "races": [
+      "data/statistics",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "data/statistics",
+      "sci/hpc"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.09859"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:samirmoustafa/epoc",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0
+}

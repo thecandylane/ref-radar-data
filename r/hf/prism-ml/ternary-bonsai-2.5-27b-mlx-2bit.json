@@ -41,7 +41,7 @@
     "tags": 0,
     "archived": false,
     "likes": 76,
-    "downloads_30d": 12216
+    "downloads_30d": 11278
   },
   "reuse": "copy",
   "maturity": "new",
@@ -54,6 +54,61 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:35:40.044Z",
+    "sha": "aa432fd0e17612f6684e728d4d3c42b6656bcabb",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 24 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "2 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "6 Python files in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen3.8-27B. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen3.8-27B: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

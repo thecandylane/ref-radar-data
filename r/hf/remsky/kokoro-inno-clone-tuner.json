@@ -39,7 +39,7 @@
     "tags": 0,
     "archived": false,
     "likes": 37,
-    "downloads_30d": 1827898
+    "downloads_30d": 1835826
   },
   "reuse": "copy",
   "maturity": "new",
@@ -52,6 +52,70 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:43:27.263Z",
+    "sha": "af949e191a0c714653fbc5ded51045aa4d83bf7a",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 20 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "2 Python files in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "6 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from hexgrad/Kokoro-82M. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "model.onnx: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "voices/af_ameliaearhart.pt, voices/af_libritts5338.pt, voices/am_libritts1272.pt and 3 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "hexgrad/Kokoro-82M: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

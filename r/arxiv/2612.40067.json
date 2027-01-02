@@ -1,0 +1,40 @@
+{
+  "id": "arxiv:2612.40067",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.40067",
+  "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+  "why": "Predicts which KV cache keys the next layer will need so they can be prefetched from host memory before the query arrives.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.40067"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

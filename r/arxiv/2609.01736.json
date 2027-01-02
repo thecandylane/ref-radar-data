@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2609.01736",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2609.01736",
+  "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+  "why": "Wraps each tool behind a language interface and pulls only the needed functions from a hosted catalogue into the agent's context.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/frameworks"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/frameworks"
+    ],
+    "capabilities": [
+      "agents/tools/api-directories",
+      "agents/frameworks/agent-workflows"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2609.01736"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 3,
+  "cites": [
+    "arxiv:2210.03629",
+    "arxiv:2406.12045",
+    "arxiv:2407.21783",
+    "arxiv:2408.04682",
+    "arxiv:2410.21276",
+    "arxiv:2505.09388",
+    "arxiv:2506.07982"
+  ]
+}

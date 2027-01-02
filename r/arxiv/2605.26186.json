@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2605.26186",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2605.26186",
+  "title": "SetupX: Can LLM Agents Learn from Past Failures in Functionality-Correct Code Repository Setup?",
+  "why": "Reuses distilled notes from earlier repository setups to fix dependencies and build scripts, with snapshot rollback and a separate verifier for the result.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "agents/skills"
+    ],
+    "lanes": [
+      "agents/memory",
+      "agents/skills"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/skills/agent-configs"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2605.26186"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 3,
+  "cites": [
+    "arxiv:2303.11366",
+    "arxiv:2404.05427",
+    "arxiv:2407.16741"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "arxiv:2612.30793",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.30793",
+  "title": "Obligo: Serving Hybrid LLM Agents via Recovery Obligations",
+  "why": "Serves hybrid-model agent sessions by tracking what each retained prefix owes in KV pages, so tool waits and context edits stop fooling admission.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/memory",
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/context/context-compaction"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.30793"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

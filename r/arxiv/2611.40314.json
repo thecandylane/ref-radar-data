@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2611.40314",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.40314",
+  "title": "Clock-Variable Discrete Simulated Bifurcation: A GPU Algorithm for Large-Scale Discrete-Phase Optimization",
+  "why": "Runs discrete-phase optimization on GPUs with one tensor-core matrix product per step, reaching higher objectives than binary dSB on dense instances.",
+  "keys": {
+    "races": [
+      "sci/hpc",
+      "sci/optimization"
+    ],
+    "lanes": [
+      "sci/hpc",
+      "sci/optimization"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.40314"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:yaochengchen/clock-dsb",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 2
+}

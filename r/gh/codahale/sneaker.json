@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:76cfcf0b7e3fa50d925d79b5448b6b7ef20bc39d"
+  },
+  "id": "gh:codahale/sneaker",
+  "kind": "repo",
+  "url": "https://github.com/codahale/sneaker",
+  "title": "sneaker",
+  "why": "Keeps secrets in S3 under AES-256-GCM with single-use KMS data keys, and packs them into a tarball for installing on machines.",
+  "keys": {
+    "races": [
+      "cyber/identity",
+      "data/storage"
+    ],
+    "lanes": [
+      "cyber/identity",
+      "data/storage"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management",
+      "data/storage/object-storage"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "cmd",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/codahale/sneaker",
+    "sha": "76cfcf0b7e3fa50d925d79b5448b6b7ef20bc39d",
+    "file_url": "https://cdn.jsdelivr.net/gh/codahale/sneaker@76cfcf0b7e3fa50d925d79b5448b6b7ef20bc39d/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "stars": 795,
+    "forks": 29,
+    "watchers": 25,
+    "size_mb": 1,
+    "created_at": "2015-01-30T23:25:26Z",
+    "last_commit_at": "2017-01-14T17:47:08Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "76cfcf0b7e3fa50d925d79b5448b6b7ef20bc39d",
+    "v": 5
+  },
+  "pinned_at": "2017-01-14T17:47:08Z"
+}

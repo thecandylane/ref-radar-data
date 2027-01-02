@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.47444",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.47444",
+  "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+  "why": "Sits in front of an agent as a drop-in URL, using small CPU classifiers and a policy file to catch injected tool calls and mask sensitive output.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "llm-infra/gateways"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "llm-infra/gateways"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.47444"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

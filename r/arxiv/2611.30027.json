@@ -1,0 +1,56 @@
+{
+  "id": "arxiv:2611.30027",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.30027",
+  "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
+  "why": "Decodes a 4-bit KV cache on Hopper GPUs by staying within the issue budget and overlapping loads with decoding, beating FP8 kernels.",
+  "keys": {
+    "races": [
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/inference"
+    ],
+    "capabilities": [
+      "llm-infra/inference/low-bit"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.30027"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:thomaszhang2661/kv4-hopper",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 4,
+  "cites": [
+    "arxiv:2305.20050",
+    "arxiv:2404.06654"
+  ]
+}

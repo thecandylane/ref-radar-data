@@ -40,7 +40,7 @@
     "tags": 0,
     "archived": false,
     "likes": 11,
-    "downloads_30d": 62
+    "downloads_30d": 63
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -53,6 +53,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:20:47.650Z",
+    "sha": "f0a65acc70c028510e0fd87ce9295ccfee1c97b3",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 5 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "2 Python files in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 pickle file read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "scold.pth: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

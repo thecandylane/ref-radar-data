@@ -1,0 +1,45 @@
+{
+  "id": "arxiv:2612.42665",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.42665",
+  "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+  "why": "Stores observations of personal files at several levels of detail, re-reading the source only when a claim needs finer evidence.",
+  "keys": {
+    "races": [
+      "agents/memory",
+      "llm-infra/rag"
+    ],
+    "lanes": [
+      "agents/memory",
+      "llm-infra/rag"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory",
+      "agents/memory/context-databases"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.42665"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

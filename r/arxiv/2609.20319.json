@@ -1,0 +1,62 @@
+{
+  "id": "arxiv:2609.20319",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2609.20319",
+  "title": "QEncodeBench: Can Large Language Models Encode Classical Problems into Verified Quantum Oracles?",
+  "why": "Scores LLM-written quantum phase oracles with a verifier that checks full solution-set equivalence, not sampled basis-state tests.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "sci/quantum"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "sci/quantum"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2609.20319"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:chexujun/qencodebench",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 2,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2108.07732",
+    "arxiv:2303.11366",
+    "arxiv:2303.17651",
+    "arxiv:2304.05128",
+    "arxiv:2305.20050",
+    "arxiv:2310.06770",
+    "arxiv:2403.07974"
+  ]
+}

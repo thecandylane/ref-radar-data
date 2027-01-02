@@ -52,6 +52,58 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:28:18.914Z",
+    "sha": "f193580cd4799d43dfa4d7b266b054c7c7bc7955",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 8 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "1 Python file in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "7 pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "weights/msn_vits16_gw_pretrain_300ep_seed0_woodmicrograph.pth.tar, weights/msn_vits16_gw_pretrain_300ep_seed1_woodmicrograph.pth.tar, weights/msn_vits16_gw_pretrain_800ep_seed0_woodmicrograph.pth.tar and 3 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2026-12-08T07:04:15.000Z",

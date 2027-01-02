@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2611.38629",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.38629",
+  "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+  "why": "Schedules agent LLM calls by remaining steps and switches speculative decoding per iteration, with vLLM and SGLang builds.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "practice/performance"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "practice/performance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.38629"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2108.07732",
+    "arxiv:2210.03629",
+    "arxiv:2407.21783",
+    "arxiv:2505.09388"
+  ]
+}

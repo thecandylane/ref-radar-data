@@ -1,0 +1,78 @@
+{
+  "id": "arxiv:2403.07718",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2403.07718",
+  "title": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+  "why": "Scores browser agents on enterprise knowledge work tasks and hands them a gym of actions and multimodal observations to act through.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/tools",
+      "llm-infra/evals"
+    ],
+    "capabilities": [
+      "agents/tools/browser-automation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2403.07718"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:servicenow/workarena",
+      "via": [
+        "pwc"
+      ]
+    },
+    {
+      "id": "gh:servicenow/browsergym",
+      "via": [
+        "pwc"
+      ]
+    }
+  ],
+  "citations": 671,
+  "cites": [
+    "arxiv:2210.03629",
+    "arxiv:2306.06070",
+    "arxiv:2307.13854",
+    "arxiv:2308.03688",
+    "arxiv:2401.13919",
+    "arxiv:2404.07972"
+  ],
+  "cited_by": [
+    "arxiv:2404.07972",
+    "arxiv:2407.16741",
+    "arxiv:2610.32531",
+    "arxiv:2611.01930",
+    "arxiv:2611.03634",
+    "arxiv:2611.04673",
+    "arxiv:2612.01881",
+    "arxiv:2612.08340",
+    "arxiv:2612.08593"
+  ]
+}

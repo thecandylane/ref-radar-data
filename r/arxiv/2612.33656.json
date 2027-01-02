@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.33656",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "why": "Audits code retrieval benchmarks where valid alternative implementations are labelled negative, then trains embedding models on a re-annotated corpus.",
+  "keys": {
+    "races": [
+      "ml/embeddings",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "ml/embeddings",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.33656"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2606.27457",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2606.27457",
+  "title": "Cluster, Route, Escalate: Latency-Aware LLM Routing and Cascading on Self-Hosted Hardware",
+  "why": "Picks a model per cluster under TPOT or E2EL budgets measured on your own A100s, then escalates weak answers the estimator rejects.",
+  "keys": {
+    "races": [
+      "llm-infra/gateways",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "llm-infra/gateways",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2606.27457"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:ymoslem/cre-router",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 5,
+  "cites": [
+    "arxiv:2505.09388"
+  ]
+}

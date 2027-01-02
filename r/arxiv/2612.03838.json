@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2612.03838",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.03838",
+  "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+  "why": "Splits a 27B or 35B model across seven M4 Mac minis over Thunderbolt 4, using a ring layout that avoids the slow macOS forwarding path.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "sci/hpc"
+    ],
+    "capabilities": [
+      "llm-infra/inference/apple-silicon"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.03838"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:yinchingz/minimesh",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2312.00752",
+    "arxiv:2505.09388"
+  ]
+}

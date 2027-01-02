@@ -40,7 +40,7 @@
     "tags": 0,
     "archived": false,
     "likes": 1,
-    "downloads_30d": 246
+    "downloads_30d": 179
   },
   "reuse": "copy",
   "maturity": "new",
@@ -53,6 +53,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:41:21.862Z",
+    "sha": "1cf78dff68fc5094603c19bdbd696fb6a9deeb9d",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 25 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "71 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen3.8-2.4T-A95B. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00002-of-00070.safetensors, model-00003-of-00070.safetensors, model-00004-of-00070.safetensors and 54 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen3.8-2.4T-A95B: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

@@ -1,0 +1,56 @@
+{
+  "id": "arxiv:2612.24169",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.24169",
+  "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+  "why": "Benchmark of 100 tasks asking agents for Rocq and Lean 4 proofs of type-system metatheory, with the evaluation code released on GitHub.",
+  "keys": {
+    "races": [
+      "math/formal-proofs",
+      "llm-infra/evals",
+      "languages/type-systems"
+    ],
+    "lanes": [
+      "math/formal-proofs",
+      "llm-infra/evals",
+      "languages/type-systems"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.24169"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:zzhisthebest/pl-benchmark",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:1910.09336"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.37607",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.37607",
+  "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+  "why": "Hands a sender's KV cache to the receiving agent and keeps only the entries worth retaining, cutting time to first token and handoff memory.",
+  "keys": {
+    "races": [
+      "agents/orchestration",
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "lanes": [
+      "agents/orchestration",
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.37607"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

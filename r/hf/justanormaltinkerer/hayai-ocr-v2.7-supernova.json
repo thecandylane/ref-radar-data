@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 21,
-    "downloads_30d": 18711
+    "downloads_30d": 19369
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:25:52.324Z",
+    "sha": "d57661b3e03e3b60f2814a1c039b31e06091f8b0",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (configuration_hayai.py, modeling_hayai.py, processing_hayai.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 11 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

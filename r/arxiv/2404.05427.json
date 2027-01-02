@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2404.05427",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2404.05427",
+  "title": "AutoCodeRover: Autonomous Program Improvement",
+  "why": "Fixes GitHub issues by searching an abstract syntax tree for relevant classes and methods, then patching, at low cost.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "agents/code-intel"
+    ],
+    "lanes": [
+      "agents/coding",
+      "agents/code-intel"
+    ],
+    "capabilities": [
+      "agents/code-intel/code-search"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2404.05427"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:autocoderoversg/auto-code-rover",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 1082,
+  "cites": [
+    "arxiv:2107.03374"
+  ],
+  "cited_by": [
+    "arxiv:2403.17134",
+    "arxiv:2407.01489",
+    "arxiv:2412.21139",
+    "arxiv:2504.21798",
+    "arxiv:2509.16941",
+    "arxiv:2605.12925",
+    "arxiv:2605.26186",
+    "arxiv:2609.00006",
+    "arxiv:2610.21514",
+    "arxiv:2610.32131",
+    "arxiv:2610.32313",
+    "arxiv:2610.32648",
+    "arxiv:2610.38799",
+    "arxiv:2610.41433",
+    "arxiv:2611.05797",
+    "arxiv:2611.06294",
+    "arxiv:2611.14356",
+    "arxiv:2611.16114",
+    "arxiv:2611.16289",
+    "arxiv:2612.07307",
+    "arxiv:2612.15434",
+    "arxiv:2612.26660"
+  ]
+}

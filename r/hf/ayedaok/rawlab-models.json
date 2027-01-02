@@ -54,6 +54,55 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:17:04.813Z",
+    "sha": "e9c16d2d518c43f66bf6ca39ae25ec3df1460f14",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 41 files they finished."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "models/mask-depth-anything-v2-small/1.0/model.onnx, models/mask-object-sam21-large/1.0/decoder.onnx, models/mask-object-sam21-large/1.0/encoder.onnx and 11 more: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "models/mask-object-sam21-large/1.0/decoder.onnx, models/mask-object-sam21-large/1.0/encoder.onnx, models/rawdenoise-okeinla/1.0/model_bayer.onnx and 5 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pins_before": [

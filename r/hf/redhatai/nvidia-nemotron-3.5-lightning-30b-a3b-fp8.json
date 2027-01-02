@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 3,
-    "downloads_30d": 1079
+    "downloads_30d": 1016
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:40:51.475Z",
+    "sha": "3674747eb46ad359bebbc496a6ea16af5e517fea",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 12 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "3 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16. 1 of 3 weight files are byte for byte the same as there, but not model-00001-of-00002.safetensors, model-00002-of-00002.safetensors."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model-00001-of-00002.safetensors: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2611.30745",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.30745",
+  "title": "Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking Trusted-but-Unauthorized Arguments",
+  "why": "Blocks trusted tool arguments the user never requested, so a planner cannot send a call to a recipient or file nobody asked for.",
+  "keys": {
+    "races": [
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.30745"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1,
+  "cites": [
+    "arxiv:2302.12173",
+    "arxiv:2310.12815",
+    "arxiv:2403.14720",
+    "arxiv:2504.11703"
+  ]
+}

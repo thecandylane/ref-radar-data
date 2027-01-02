@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.40121",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.40121",
+  "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+  "why": "Tests whether triplets pulled from text can live in a second index beside the one you already run, gaining recall without a graph store.",
+  "keys": {
+    "races": [
+      "llm-infra/rag",
+      "data/search"
+    ],
+    "lanes": [
+      "llm-infra/rag",
+      "data/search"
+    ],
+    "capabilities": [
+      "llm-infra/rag/knowledge-platforms"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.40121"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 26,
-    "downloads_30d": 6340
+    "downloads_30d": 6349
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,58 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:23:44.671Z",
+    "sha": "d5dd991c55b98edda3eda58fedd14eb34244c752",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (configuration_internlm2.py, modeling_internlm2.py, tokenization_internlm2.py, tokenization_internlm2_fast.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 13 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 pickle file read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "pytorch_model.bin: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

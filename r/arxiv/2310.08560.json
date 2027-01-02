@@ -1,0 +1,88 @@
+{
+  "id": "arxiv:2310.08560",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.08560",
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "why": "Moves data between memory tiers under interrupts so an agent can read large documents and remember users across chats.",
+  "keys": {
+    "races": [
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2310.08560"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:letta-ai/letta",
+      "via": [
+        "pwc",
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:letta-ai/letta-code",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 4143,
+  "cites": [
+    "arxiv:1810.04805",
+    "arxiv:2004.05150",
+    "arxiv:2005.11401",
+    "arxiv:2210.03629",
+    "arxiv:2302.04761",
+    "arxiv:2304.03442",
+    "arxiv:2308.03688"
+  ],
+  "cited_by": [
+    "arxiv:2312.10997",
+    "arxiv:2404.13501",
+    "arxiv:2503.13657",
+    "arxiv:2603.28052",
+    "arxiv:2605.17076",
+    "arxiv:2606.03979",
+    "arxiv:2606.17016",
+    "arxiv:2609.00006",
+    "arxiv:2609.26891",
+    "arxiv:2610.32578",
+    "arxiv:2611.02605",
+    "arxiv:2611.03534",
+    "arxiv:2611.17316",
+    "arxiv:2611.31258",
+    "arxiv:2611.31800",
+    "arxiv:2612.01503",
+    "arxiv:2612.09760",
+    "arxiv:2612.15525",
+    "arxiv:2612.18011"
+  ]
+}

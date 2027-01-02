@@ -1,0 +1,50 @@
+{
+  "id": "arxiv:2611.41845",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.41845",
+  "title": "GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming",
+  "why": "Runs several solver variants as one GPU batch for LPs and QPs and stops at the first to converge, which suits many similar problems.",
+  "keys": {
+    "races": [
+      "sci/optimization",
+      "sci/numerics",
+      "finance/trading"
+    ],
+    "lanes": [
+      "sci/optimization",
+      "sci/numerics",
+      "finance/trading"
+    ],
+    "capabilities": [
+      "finance/trading/backtesting"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.41845"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1,
+  "cites": [
+    "arxiv:2507.14051"
+  ]
+}

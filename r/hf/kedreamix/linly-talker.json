@@ -42,7 +42,7 @@
     "likes": 30,
     "downloads_30d": 0
   },
-  "reuse": "copy",
+  "reuse": "study",
   "maturity": "quiet",
   "status": null,
   "stats": {
@@ -53,6 +53,95 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:26:52.906Z",
+    "sha": "de2ee105d8fbe279e973b79db24009e803845b2f",
+    "findings": [
+      {
+        "level": "high",
+        "part": "hub",
+        "text": "Hugging Face marks checkpoints/weights/yolov8n-face/yolov8n-face.pt as unsafe (its pickle check, Protect AI)."
+      },
+      {
+        "level": "high",
+        "part": "files",
+        "text": "checkpoints/weights/yolov8n-face/yolov8n-face.pt calls __builtin__.getattr when it is loaded. Weights never need that."
+      },
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Qwen/Qwen-1_8B-Chat/cpp_kernels.py, line 7: starts other programs: subprocess.check_output("
+      },
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks GPT_SoVITS/pretrained_models/s2G488k.pth, MuseTalk/dwpose/dw-ll_ucoco_384.pth and 2 more as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "GPT_SoVITS/pretrained_models/s2G488k.pth: loads classes that plain weights do not use: utils.HParams."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "MuseTalk/dwpose/dw-ll_ucoco_384.pth: loads classes that plain weights do not use: mmengine.logging.history_buffer.HistoryBuffer."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "checkpoints/weights/yolov8n-face/yolov8n-face.pt: loads classes that plain weights do not use: ultralytics.nn.modules.Bottleneck, ultralytics.nn.modules.C2f, ultralytics.nn.modules.Concat, ultralytics.nn.modules.Conv, ultralytics.nn.modules.DFL, ultralytics.nn.modules.Detect and 4 more."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "5 Python files in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "27 other pickle files read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "3 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "found",
+        "unread": [
+          "checkpoints/ref.npy, checkpoints/ref_eo.npy: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "found",
+        "unread": [
+          "GPT_SoVITS/pretrained_models/chinese-hubert-base/pytorch_model.bin, MuseTalk/face-parse-bisent/resnet18-5c106cde.pth, Qwen/Qwen-1_8B-Chat/cache_autogptq_cuda_256.cpp and 11 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

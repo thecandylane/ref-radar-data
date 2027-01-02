@@ -52,6 +52,56 @@
     "votes": {},
     "ranks": {}
   },
+  "model_check": {
+    "at": "2027-01-02T08:21:43.441Z",
+    "sha": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 39 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "ggml-base-q8_0.bin, ggml-base.bin, ggml-base.en-q5_1.bin and 30 more: not a pickle, whatever its name says",
+          "ggml-base-encoder.mlmodelc.zip, ggml-base.en-encoder.mlmodelc.zip, ggml-large-v1-encoder.mlmodelc.zip and 9 more: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "ggml-base.en.bin, ggml-large-v2-q5_0.bin, ggml-large-v3-turbo-q5_0.bin and 5 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
+  },
   "tier": "curated",
   "drafted": true,
   "pinned_at": "2024-10-29T18:25:17.000Z"

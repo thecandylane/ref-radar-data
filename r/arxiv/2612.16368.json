@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.16368",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.16368",
+  "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+  "why": "Distills a decoder on its own compressed-token outputs, using a full-view teacher whose disagreement with the reduced view sets the guidance weight.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "agents/context"
+    ],
+    "lanes": [
+      "ml/training",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/context/output-compression"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.16368"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2106.09685",
+    "arxiv:2306.13649",
+    "arxiv:2402.03300",
+    "arxiv:2601.18734"
+  ]
+}

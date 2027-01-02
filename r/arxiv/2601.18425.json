@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2601.18425",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2601.18425",
+  "title": "Stochstic Sampling for Generative Diffusion Models: From Euler-Maruyama to Higher-Order Schemes",
+  "why": "Proves convergence for higher-order SDE samplers beyond Euler-Maruyama, and shows a Runge-Kutta solver needing fewer score evaluations on ImageNet.",
+  "keys": {
+    "races": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "lanes": [
+      "sci/sciml",
+      "sci/numerics"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2601.18425"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:emanuelpfarr/ssgdm",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 6,
+  "cites": [
+    "arxiv:2206.00364"
+  ]
+}

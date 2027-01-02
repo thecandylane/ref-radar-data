@@ -1,0 +1,77 @@
+{
+  "archive": {
+    "swh": "swh:1:rev:078c46a054b4d93d7baf295a48963112e9fe8e47"
+  },
+  "id": "gh:dmno-dev/varlock",
+  "kind": "repo",
+  "url": "https://github.com/dmno-dev/varlock",
+  "title": "varlock",
+  "why": "Keeps secret values out of view for coding agents: they read the .env.schema for variable names, types and rules, while leak scanning covers the rest.",
+  "keys": {
+    "races": [
+      "dev-tools/configuration",
+      "cyber/identity",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "dev-tools/configuration",
+      "cyber/identity",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "cyber/identity/secrets-management",
+      "cyber/agent-security/secret-isolation"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "packages",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/dmno-dev/varlock",
+    "sha": "078c46a054b4d93d7baf295a48963112e9fe8e47",
+    "file_url": "https://cdn.jsdelivr.net/gh/dmno-dev/varlock@078c46a054b4d93d7baf295a48963112e9fe8e47/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "MIT",
+    "stars": 5716,
+    "forks": 187,
+    "watchers": 12,
+    "size_mb": 30,
+    "created_at": "2025-04-11T05:00:36Z",
+    "last_commit_at": "2026-12-22T05:03:47Z",
+    "releases": 508,
+    "tags": 510,
+    "archived": false,
+    "release": {
+      "tag": "@varlock/hashicorp-vault-plugin@2.2.0",
+      "at": "2026-12-09T04:34:47.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "078c46a054b4d93d7baf295a48963112e9fe8e47",
+    "v": 5
+  }
+}

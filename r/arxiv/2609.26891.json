@@ -1,0 +1,53 @@
+{
+  "id": "arxiv:2609.26891",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2609.26891",
+  "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+  "why": "A single invoke primitive where the model writes executable code, including recursive calls, and reaches recall beyond the context window.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2609.26891"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 6,
+  "cites": [
+    "arxiv:2210.03629",
+    "arxiv:2310.08560",
+    "arxiv:2402.01030",
+    "arxiv:2407.18901",
+    "arxiv:2408.08435",
+    "arxiv:2603.28052"
+  ]
+}

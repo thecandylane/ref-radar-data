@@ -1,0 +1,47 @@
+{
+  "id": "arxiv:2612.15525",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.15525",
+  "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+  "why": "Keeps agent memories as plain text files behind three memory tools, probing before retrieval to cut token use by up to 1/2.",
+  "keys": {
+    "races": [
+      "agents/memory"
+    ],
+    "lanes": [
+      "agents/memory"
+    ],
+    "capabilities": [
+      "agents/memory/long-term-memory"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.15525"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 0,
+  "cites": [
+    "arxiv:2305.10250",
+    "arxiv:2310.08560"
+  ]
+}

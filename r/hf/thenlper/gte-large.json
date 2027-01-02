@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 309,
-    "downloads_30d": 257293
+    "downloads_30d": 256089
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,66 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:44:59.695Z",
+    "sha": "4bef63f39fcc5e2d6b0aae83089f307af4970164",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 23 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 pickle file read: only the calls that rebuild tensors."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "openvino/openvino_model_qint8_quantized.bin, openvino/openvino_model.bin: not a pickle, whatever its name says",
+          "onnx/model.onnx, onnx/model_O4.onnx, onnx/model_qint8_avx512_vnni.onnx: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "config.json: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

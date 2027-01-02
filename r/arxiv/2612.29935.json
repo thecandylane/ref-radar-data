@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.29935",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.29935",
+  "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+  "why": "Routes CVE triage through a regex first and calls the model only when the class is unnamed, with run agreement as the escalation signal.",
+  "keys": {
+    "races": [
+      "cyber/threat-intel",
+      "languages/regex-engines",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "cyber/threat-intel",
+      "languages/regex-engines",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.29935"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

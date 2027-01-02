@@ -1,0 +1,51 @@
+{
+  "id": "arxiv:2612.04972",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.04972",
+  "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
+  "why": "Scores LLM index forecasts made prospectively each trading day, showing they extrapolate the latest return rather than beating a no-change forecast.",
+  "keys": {
+    "races": [
+      "finance/trading",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "finance/trading",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.04972"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:yujingliu923/llm-trend-extrapolation",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 0
+}

@@ -1,0 +1,60 @@
+{
+  "id": "arxiv:2612.02506",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.02506",
+  "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+  "why": "Grades coding agent pull requests on whether a maintainer would merge them, not only on passing tests, with a plugin that revises agent setup.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "llm-infra/evals",
+      "dev-tools/code-review"
+    ],
+    "lanes": [
+      "agents/coding",
+      "llm-infra/evals",
+      "dev-tools/code-review"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.02506"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:relai-ai/agent-eval-loop",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 3,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2310.06770",
+    "arxiv:2403.07974",
+    "arxiv:2406.12045",
+    "arxiv:2408.08435"
+  ]
+}

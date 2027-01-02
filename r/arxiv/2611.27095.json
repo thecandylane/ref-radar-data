@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2611.27095",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.27095",
+  "title": "Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents",
+  "why": "An out-of-process MCP proxy that signs tool receipts and keeps unverified model prose out of agent memory, running on CPU with no GPU.",
+  "keys": {
+    "races": [
+      "agents/tools",
+      "agents/memory",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/tools",
+      "agents/memory",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.27095"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:alienatedaliens/epistemic-guard",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 2,
+  "cites": [
+    "arxiv:2302.12173"
+  ]
+}

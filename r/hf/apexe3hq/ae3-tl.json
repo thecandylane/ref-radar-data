@@ -42,7 +42,7 @@
     "tags": 0,
     "archived": false,
     "likes": 7,
-    "downloads_30d": 182
+    "downloads_30d": 165
   },
   "reuse": "copy",
   "maturity": "new",
@@ -55,6 +55,60 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:17:00.605Z",
+    "sha": "d48bccd05164f70bdb6442476c6d4da93569ab08",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "src/ae3_tl/ocr.py, line 37: starts other programs: subprocess.run("
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 63 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "42 Python files in the repo, none that loading the model runs."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "coreml/ae3tl_pages_v3_ep1_ema_fp32.mlpackage/Data/com.apple.CoreML/model.mlmodel, weights/ae3tl_pages_v3_ep1_fp32_opset17.onnx, weights/ae3tl_relhead_v3_ep1_fp32_opset17.onnx: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "coreml/ae3tl_pages_v3_ep1_ema_fp32.mlpackage/Data/com.apple.CoreML/model.mlmodel, coreml/ae3tl_pages_v3_ep1_ema_fp32.mlpackage/Data/com.apple.CoreML/weights/weight.bin, weights/ae3tl_pages_v3_ep1_fp32_opset17.onnx and 1 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

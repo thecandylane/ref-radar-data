@@ -1,0 +1,63 @@
+{
+  "id": "arxiv:2612.11767",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.11767",
+  "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+  "why": "Runs 130 offline checks over agent traces and AgentCard files, and reports n/a rather than a pass when evidence is missing.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "llm-infra/evals",
+      "infra/observability",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "llm-infra/evals",
+      "infra/observability",
+      "cyber/agent-security"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.11767"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:srpadmanabhuni/agentest",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2302.12173",
+    "arxiv:2309.15817",
+    "arxiv:2403.02691",
+    "arxiv:2406.12045",
+    "arxiv:2406.13352",
+    "arxiv:2410.02644"
+  ]
+}

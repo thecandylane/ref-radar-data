@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 20,
-    "downloads_30d": 40
+    "downloads_30d": 37
   },
   "reuse": "copy",
   "maturity": "quiet",
@@ -51,6 +51,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:43:57.013Z",
+    "sha": "b25e26424fda8ddb8d3113546626c2c1f3b9ea04",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "hub",
+        "text": "Hugging Face marks Suncast_v1.pkl as caution (its pickle check)."
+      },
+      {
+        "level": "warn",
+        "part": "files",
+        "text": "Suncast_v1.pkl: loads classes that plain weights do not use: joblib.numpy_pickle.NumpyArrayWrapper, pycaret.internal.pipeline.Pipeline, pycaret.internal.preprocess.transformers.TransformerWrapper, sklearn.impute._base.SimpleImputer."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "look",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "look",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

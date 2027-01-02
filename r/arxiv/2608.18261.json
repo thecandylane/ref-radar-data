@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2608.18261",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2608.18261",
+  "title": "Cacheable by Design? Training Mixture-of-Experts Routers for Locality Against the Edge Memory-Bandwidth Wall: A Pre-Registered Negative Result with a Systems Measurement Study",
+  "why": "Tests whether MoE routers can be trained for expert cache locality, reporting that perplexity costs stay above the pre-registered gate.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2608.18261"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:shriniwas410/cacheable-by-design",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    },
+    {
+      "id": "gh:shriniwas410/capacity-law-serving",
+      "via": [
+        "repo"
+      ]
+    }
+  ],
+  "citations": 9,
+  "cites": [
+    "arxiv:2505.09388"
+  ]
+}

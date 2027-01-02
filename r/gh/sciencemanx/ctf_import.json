@@ -1,0 +1,61 @@
+{
+  "id": "gh:sciencemanx/ctf_import",
+  "kind": "repo",
+  "url": "https://github.com/sciencemanx/ctf_import",
+  "title": "ctf_import",
+  "why": "Calls a function from a stripped binary at a given file offset by casting the address, using only its file name, offset and signature.",
+  "keys": {
+    "races": [
+      "cyber/reversing"
+    ],
+    "lanes": [
+      "cyber/reversing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/sciencemanx/ctf_import",
+    "sha": "127e2aa7cab80039ab7ed7212cfadafe27dc4497",
+    "file_url": "https://cdn.jsdelivr.net/gh/sciencemanx/ctf_import@127e2aa7cab80039ab7ed7212cfadafe27dc4497/{path}"
+  },
+  "facts": {
+    "lang": "C",
+    "license": "none",
+    "stars": 114,
+    "forks": 5,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2016-12-12T21:24:48Z",
+    "last_commit_at": "2016-12-13T14:15:09Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "127e2aa7cab80039ab7ed7212cfadafe27dc4497",
+    "v": 5
+  },
+  "pinned_at": "2016-12-13T14:15:09Z"
+}

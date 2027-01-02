@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 2,
-    "downloads_30d": 1624
+    "downloads_30d": 1614
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:30:54.153Z",
+    "sha": "20208154a8d34dc6e5fc13ba81bc35f0a2f1a26e",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "1 Python file in the repo, none that loading the model runs."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 9 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

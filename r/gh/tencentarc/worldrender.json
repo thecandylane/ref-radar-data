@@ -1,0 +1,74 @@
+{
+  "id": "gh:tencentarc/worldrender",
+  "kind": "repo",
+  "url": "https://github.com/TencentARC/WorldRender",
+  "title": "WorldRender",
+  "why": "Renders video from geometry and depth, then scores revisits with DINO and SigLIP features in a benchmark.",
+  "keys": {
+    "races": [
+      "media/video",
+      "ml/vision"
+    ],
+    "lanes": [
+      "media/video",
+      "ml/vision"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/TencentARC/WorldRender",
+    "sha": "07f12ce8fdfe5fcdc5637f6de60fb299cc7e5d34",
+    "file_url": "https://cdn.jsdelivr.net/gh/TencentARC/WorldRender@07f12ce8fdfe5fcdc5637f6de60fb299cc7e5d34/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "NOASSERTION",
+    "stars": 162,
+    "forks": 7,
+    "watchers": 3,
+    "size_mb": 0,
+    "created_at": "2026-11-16T02:54:46Z",
+    "last_commit_at": "2026-12-27T07:27:15Z",
+    "releases": 1,
+    "tags": 1,
+    "archived": false,
+    "release": {
+      "tag": "demos-v0.1",
+      "at": "2026-12-03T03:46:49.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "new",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "07f12ce8fdfe5fcdc5637f6de60fb299cc7e5d34",
+    "v": 5
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.11702",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "arxiv:2606.11583",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2606.11583",
+  "title": "LLM-GNN Co-Teaching for Few-Shot Graph Learning",
+  "why": "Lets a GNN and an LLM swap confident pseudo-labels in both directions with no fixed teacher, then trains the LLM on DPO pairs.",
+  "keys": {
+    "races": [
+      "ml/training"
+    ],
+    "lanes": [
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2606.11583"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:realjeremybot/llm-gnn-coteaching",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 2,
+  "cites": [
+    "arxiv:1907.11692",
+    "arxiv:2106.09685",
+    "arxiv:2407.21783"
+  ]
+}

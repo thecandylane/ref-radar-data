@@ -1,0 +1,61 @@
+{
+  "id": "gh:uknowsec/keylogger",
+  "kind": "repo",
+  "url": "https://github.com/uknowsec/keylogger",
+  "title": "keylogger",
+  "why": "Shows how a Windows keylogger buffers keys and uploads them to Aliyun OSS on a timer, useful for defenders studying exfiltration.",
+  "keys": {
+    "races": [
+      "cyber/offensive"
+    ],
+    "lanes": [
+      "cyber/offensive"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/uknowsec/keylogger",
+    "sha": "e3dc58017be7fb24ec1f565dce714bd28888cbe5",
+    "file_url": "https://cdn.jsdelivr.net/gh/uknowsec/keylogger@e3dc58017be7fb24ec1f565dce714bd28888cbe5/{path}"
+  },
+  "facts": {
+    "lang": "Go",
+    "license": "none",
+    "stars": 148,
+    "forks": 34,
+    "watchers": 3,
+    "size_mb": 4,
+    "created_at": "2020-11-10T07:15:50Z",
+    "last_commit_at": "2021-05-19T08:33:58Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "e3dc58017be7fb24ec1f565dce714bd28888cbe5",
+    "v": 5
+  },
+  "pinned_at": "2021-05-19T08:33:58Z"
+}

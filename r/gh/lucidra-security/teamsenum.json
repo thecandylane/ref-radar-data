@@ -1,0 +1,63 @@
+{
+  "id": "gh:lucidra-security/teamsenum",
+  "kind": "repo",
+  "url": "https://github.com/lucidra-security/TeamsEnum",
+  "title": "TeamsEnum",
+  "why": "Finds which Microsoft Teams accounts exist from an email list, and still works when the tenant blocks external domains.",
+  "keys": {
+    "races": [
+      "cyber/offensive",
+      "exploit/adversary-emulation"
+    ],
+    "lanes": [
+      "cyber/offensive",
+      "exploit/adversary-emulation"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.MD",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/lucidra-security/TeamsEnum",
+    "sha": "4a7707bae47d1653c27be98656fb2acc644d2448",
+    "file_url": "https://cdn.jsdelivr.net/gh/lucidra-security/TeamsEnum@4a7707bae47d1653c27be98656fb2acc644d2448/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "MIT",
+    "stars": 204,
+    "forks": 26,
+    "watchers": 2,
+    "size_mb": 0,
+    "created_at": "2023-04-03T18:35:15Z",
+    "last_commit_at": "2026-03-16T15:44:25Z",
+    "releases": 0,
+    "tags": 0,
+    "archived": false,
+    "release": null
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "4a7707bae47d1653c27be98656fb2acc644d2448",
+    "v": 5
+  },
+  "pinned_at": "2026-03-16T15:44:25Z"
+}

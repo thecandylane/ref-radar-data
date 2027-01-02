@@ -39,8 +39,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 2732,
-    "downloads_30d": 2116146
+    "likes": 2785,
+    "downloads_30d": 2139767
   },
   "reuse": "copy",
   "maturity": "new",
@@ -53,6 +53,56 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:19:41.752Z",
+    "sha": "417053aeedbba6826ba379ecceaed776e3b851f6",
+    "findings": [
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 59 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "17 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from Qwen/Qwen-Image-2.1. Its weight files differ from the ones there, so they were changed or converted."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "nothing",
+        "unread": []
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "Qwen/Qwen-Image-2.1: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

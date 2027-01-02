@@ -1,0 +1,56 @@
+{
+  "id": "arxiv:2611.32973",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.32973",
+  "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers",
+  "why": "Tests whether coding agents find unknown defects in 78 Python repositories when no entry point or file is named for them.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "dev-tools/testing"
+    ],
+    "lanes": [
+      "agents/coding",
+      "dev-tools/testing"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.32973"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:tokenwave-ai/specengineeringbench",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0,
+  "cites": [
+    "arxiv:2407.16741",
+    "arxiv:2504.21798"
+  ]
+}

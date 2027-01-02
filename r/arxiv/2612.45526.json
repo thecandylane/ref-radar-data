@@ -1,0 +1,46 @@
+{
+  "id": "arxiv:2612.45526",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.45526",
+  "title": "MIST: A Trace-Driven Tool for Multi-Service REST API Testing with Trace Shape Oracles",
+  "why": "Turns an OpenAPI document and captured OpenTelemetry traces into request tests, then reports a failed downstream call that hid behind a 2xx reply.",
+  "keys": {
+    "races": [
+      "dev-tools/testing",
+      "websec/api",
+      "infra/observability"
+    ],
+    "lanes": [
+      "dev-tools/testing",
+      "websec/api",
+      "infra/observability"
+    ],
+    "capabilities": [
+      "dev-tools/testing/integration-testing"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.45526"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true
+}

@@ -1,0 +1,62 @@
+{
+  "id": "arxiv:2611.30207",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.30207",
+  "title": "What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym",
+  "why": "Audits the hidden tests in SWE-Gym by executing them, repairing or removing mislabelled tasks before reinforcement learning on coding agents.",
+  "keys": {
+    "races": [
+      "agents/coding",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "lanes": [
+      "agents/coding",
+      "ml/training",
+      "llm-infra/evals"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.30207"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:arist12/swe-gym-verified",
+      "via": [
+        "abstract",
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 3,
+  "cites": [
+    "arxiv:2310.06770",
+    "arxiv:2402.03300",
+    "arxiv:2412.21139",
+    "arxiv:2504.21798",
+    "arxiv:2509.16941"
+  ]
+}

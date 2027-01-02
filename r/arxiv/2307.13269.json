@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2307.13269",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.13269",
+  "title": "LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition",
+  "why": "Combines LoRA modules trained on different tasks into one adapter for a new task from a few examples, without gradients.",
+  "keys": {
+    "races": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "lanes": [
+      "ml/training",
+      "llm-infra/inference"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2307.13269"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 588,
+  "cites": [
+    "arxiv:2106.09685",
+    "arxiv:2212.04089",
+    "arxiv:2303.17564",
+    "arxiv:2305.14788"
+  ],
+  "cited_by": [
+    "arxiv:2606.03979"
+  ]
+}

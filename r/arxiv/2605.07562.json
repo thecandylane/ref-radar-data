@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2605.07562",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2605.07562",
+  "title": "One Adapter, Every Resolution: GSD-Conditioned Hierarchical Low-Rank Adaptation for Remote Sensing VLMs",
+  "why": "Single LoRA adapter whose rank gates follow the ground sampling distance, so remote sensing VLMs adapt per scale without extra adapters.",
+  "keys": {
+    "races": [
+      "ml/vision",
+      "ml/training",
+      "data/datasets"
+    ],
+    "lanes": [
+      "ml/vision",
+      "ml/training",
+      "data/datasets"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2605.07562"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:deep-efficiency-ntu/scaleearth",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 3,
+  "cites": [
+    "arxiv:2106.09685",
+    "arxiv:2410.21276"
+  ]
+}

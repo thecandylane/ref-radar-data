@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2606.23833",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2606.23833",
+  "title": "Reconstructing GRACE Terrestrial Water Storage with Spatio-Temporal Graph Neural Networks: An Application to South America",
+  "why": "Extends the GRACE satellite water record back to 1940 from daily ERA5 forcing, using a graph network over basins linked by distance and lagged correlation.",
+  "keys": {
+    "races": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "lanes": [
+      "environment/earth-data",
+      "ml/training"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2606.23833"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:hcu-cml/mtgnn-tws-reconstruction-grace",
+      "via": [
+        "abstract",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 0
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gh:nccgroup/scout2",
+  "kind": "repo",
+  "url": "https://github.com/nccgroup/Scout2",
+  "title": "Scout2",
+  "why": "Reads AWS settings through read-only API calls and writes an HTML report of high-risk areas; the project has migrated to ScoutSuite.",
+  "keys": {
+    "races": [
+      "cyber/compliance"
+    ],
+    "lanes": [
+      "cyber/compliance"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.rst",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/nccgroup/Scout2",
+    "sha": "5d86d46d7ed91a92000496189e9cfa6b98243937",
+    "file_url": "https://cdn.jsdelivr.net/gh/nccgroup/Scout2@5d86d46d7ed91a92000496189e9cfa6b98243937/{path}"
+  },
+  "facts": {
+    "lang": "Python",
+    "license": "GPL-2.0",
+    "stars": 1710,
+    "forks": 283,
+    "watchers": 1,
+    "size_mb": 3,
+    "created_at": "2013-12-06T19:11:19Z",
+    "last_commit_at": "2018-11-22T12:12:51Z",
+    "releases": 5,
+    "tags": 18,
+    "archived": true,
+    "release": {
+      "tag": "v3.2.1",
+      "at": "2018-07-17T15:47:39.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "quiet",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "5d86d46d7ed91a92000496189e9cfa6b98243937",
+    "v": 5
+  },
+  "pinned_at": "2018-11-22T12:12:51Z"
+}

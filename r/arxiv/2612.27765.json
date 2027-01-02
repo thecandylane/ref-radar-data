@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2612.27765",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.27765",
+  "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+  "why": "Chooses which KV cache blocks to quantize by their effect on later next-token predictions, not only current attention output.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "agents/context"
+    ],
+    "capabilities": [
+      "agents/context/output-compression"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.27765"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:openkedge/pdds",
+      "via": [
+        "abstract"
+      ]
+    }
+  ],
+  "citations": 3,
+  "cites": [
+    "arxiv:2404.06654",
+    "arxiv:2404.14469",
+    "arxiv:2406.10774",
+    "arxiv:2407.21783"
+  ]
+}

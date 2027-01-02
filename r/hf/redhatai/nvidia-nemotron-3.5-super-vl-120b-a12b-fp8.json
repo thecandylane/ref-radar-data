@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 7,
-    "downloads_30d": 758
+    "downloads_30d": 741
   },
   "reuse": "copy",
   "maturity": "new",
@@ -51,6 +51,63 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:41:11.654Z",
+    "sha": "e6ae8cae39a6cfcad42e79cd684fb12938408cfb",
+    "findings": [
+      {
+        "level": "warn",
+        "part": "code",
+        "text": "Ships its own Python (configuration_nemotron_h_omni.py, image_processing_nemotron_h_omni.py, modeling_nemotron_h_omni.py, processing_nemotron_h_omni.py). It runs on your machine if you load the model with trust_remote_code=True. Read it first."
+      },
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 57 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "65 safetensors files: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "1 chat template read."
+      },
+      {
+        "level": "info",
+        "part": "original",
+        "text": "Says it was made from nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16. 1 of 65 weight files are byte for byte the same as there, but not model-00001-of-00063.safetensors, model-00002-of-00063.safetensors, model-00003-of-00063.safetensors and 61 more."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "nothing",
+        "unread": []
+      },
+      "code": {
+        "state": "look",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "__pycache__/ultra_v3_reasoning_parser.cpython-312.pyc, model-00004-of-00063.safetensors, model-00024-of-00063.safetensors and 24 more: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16: what changed in the weights takes a comparison of the two models, which this check does not do"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

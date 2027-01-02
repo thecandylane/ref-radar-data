@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2612.28569",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.28569",
+  "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+  "why": "Checks each tool call against a signed authority chain and a ledger so an agent cannot replay or launder permissions into side effects.",
+  "keys": {
+    "races": [
+      "cyber/agent-security",
+      "agents/optimization",
+      "agents/tools"
+    ],
+    "lanes": [
+      "cyber/agent-security",
+      "agents/optimization",
+      "agents/tools"
+    ],
+    "capabilities": [
+      "agents/tools/mcp-servers"
+    ]
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.28569"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 1,
+  "cites": [
+    "arxiv:2302.12173",
+    "arxiv:2309.15817",
+    "arxiv:2310.12815",
+    "arxiv:2402.06363",
+    "arxiv:2403.02691",
+    "arxiv:2403.14720",
+    "arxiv:2404.13208",
+    "arxiv:2407.12784",
+    "arxiv:2410.02644",
+    "arxiv:2504.11703"
+  ]
+}

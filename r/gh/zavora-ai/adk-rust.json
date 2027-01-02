@@ -1,0 +1,78 @@
+{
+  "id": "gh:zavora-ai/adk-rust",
+  "kind": "repo",
+  "url": "https://github.com/zavora-ai/adk-rust",
+  "title": "adk-rust",
+  "why": "Crates for building agents in Rust from custom builders and sub-agents, with guardrails and an ACP connection to coding agents.",
+  "keys": {
+    "races": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "cyber/agent-security"
+    ],
+    "lanes": [
+      "agents/frameworks",
+      "agents/orchestration",
+      "cyber/agent-security"
+    ],
+    "capabilities": [
+      "agents/frameworks/agent-workflows",
+      "agents/orchestration/harness-adapters",
+      "cyber/agent-security/runtime-guardrails"
+    ]
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/zavora-ai/adk-rust",
+    "sha": "fa30cd6e3ff788f26bfee27dc318189d9487b2df",
+    "file_url": "https://raw.githubusercontent.com/zavora-ai/adk-rust/fa30cd6e3ff788f26bfee27dc318189d9487b2df/{path}"
+  },
+  "facts": {
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "stars": 827,
+    "forks": 131,
+    "watchers": 6,
+    "size_mb": 251,
+    "created_at": "2025-11-23T09:24:22Z",
+    "last_commit_at": "2026-12-29T07:18:01Z",
+    "releases": 28,
+    "tags": 29,
+    "archived": false,
+    "release": {
+      "tag": "v3.1.0",
+      "at": "2026-12-23T07:49:46.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "fa30cd6e3ff788f26bfee27dc318189d9487b2df",
+    "v": 5
+  },
+  "risk": {
+    "level": "caution",
+    "signals": [
+      "a YARA rule for offensive tools matched"
+    ],
+    "scanned_at": "2027-01-01T16:14:10.100Z"
+  }
+}

@@ -37,8 +37,8 @@
     "releases": 0,
     "tags": 0,
     "archived": false,
-    "likes": 9957,
-    "downloads_30d": 812211,
+    "likes": 10019,
+    "downloads_30d": 790368,
     "gated": "manual"
   },
   "reuse": "copy",
@@ -52,6 +52,64 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:21:13.844Z",
+    "sha": "3c879f39826c281e95690f02c7821c4de09afae7",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 11 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "No Python of its own."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "sam3.pt, model.safetensors: its owner asks for a login"
+        ]
+      },
+      "code": {
+        "state": "unknown",
+        "unread": [
+          "config.json, tokenizer_config.json, processor_config.json: its owner asks for a login"
+        ]
+      },
+      "template": {
+        "state": "unknown",
+        "unread": [
+          "processor_config.json, tokenizer_config.json: its owner asks for a login"
+        ]
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "sam3.pt: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

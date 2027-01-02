@@ -38,7 +38,7 @@
     "tags": 0,
     "archived": false,
     "likes": 21,
-    "downloads_30d": 1384
+    "downloads_30d": 1367
   },
   "reuse": "copy",
   "maturity": "stable",
@@ -51,6 +51,60 @@
     "star_delta_7d": 0,
     "votes": {},
     "ranks": {}
+  },
+  "model_check": {
+    "at": "2027-01-02T08:21:18.040Z",
+    "sha": "b9868433dbda3ed9ba1357d008599ff4ada873d5",
+    "findings": [
+      {
+        "level": "info",
+        "part": "hub",
+        "text": "Hugging Face's own scanners flagged none of the 28 files they finished."
+      },
+      {
+        "level": "info",
+        "part": "files",
+        "text": "1 safetensors file: a format that cannot hold code."
+      },
+      {
+        "level": "info",
+        "part": "template",
+        "text": "No chat template."
+      },
+      {
+        "level": "info",
+        "part": "code",
+        "text": "13 Python files in the repo, none that loading the model runs."
+      }
+    ],
+    "parts": {
+      "files": {
+        "state": "unknown",
+        "unread": [
+          "onnx/decoder_prefill_int8.onnx, onnx/decoder_step_int8.onnx, onnx/vision_fp16.onnx and 1 more: a kind of file this check does not read"
+        ]
+      },
+      "code": {
+        "state": "nothing",
+        "unread": []
+      },
+      "template": {
+        "state": "nothing",
+        "unread": []
+      },
+      "hub": {
+        "state": "unknown",
+        "unread": [
+          "model.safetensors, onnx/decoder_step_int8.onnx, onnx/vision_fp16.onnx: not scanned by Hugging Face yet"
+        ]
+      },
+      "original": {
+        "state": "unknown",
+        "unread": [
+          "its weights: it names no original to compare with"
+        ]
+      }
+    }
   },
   "tier": "curated",
   "drafted": true,

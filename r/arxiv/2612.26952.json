@@ -1,0 +1,48 @@
+{
+  "id": "arxiv:2612.26952",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2612.26952",
+  "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
+  "why": "Runs bit-accurate MMA emulation inside vLLM so low-precision inference results match across Hopper and Blackwell GPUs.",
+  "keys": {
+    "races": [
+      "llm-infra/inference",
+      "engineering/hdl"
+    ],
+    "lanes": [
+      "llm-infra/inference",
+      "engineering/hdl"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2612.26952"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "citations": 5,
+  "cites": [
+    "arxiv:2107.03374",
+    "arxiv:2407.21783",
+    "arxiv:2505.09388"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "arxiv:2611.41659",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.41659",
+  "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+  "why": "Measures GUI grounding accuracy and latency against human expert completion times, showing how far agents trail people.",
+  "keys": {
+    "races": [
+      "llm-infra/evals",
+      "agents/assistants"
+    ],
+    "lanes": [
+      "llm-infra/evals",
+      "agents/assistants"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "Abstract",
+      "kind": "section"
+    }
+  ],
+  "fetch": {
+    "type": "http",
+    "url": "https://arxiv.org/abs/2611.41659"
+  },
+  "reuse": null,
+  "maturity": null,
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "code": [
+    {
+      "id": "gh:dang-ai/screenspot-efficiency-code",
+      "via": [
+        "hf",
+        "repo"
+      ]
+    }
+  ],
+  "citations": 2,
+  "cites": [
+    "arxiv:2210.03629",
+    "arxiv:2303.11366",
+    "arxiv:2304.03442",
+    "arxiv:2404.07972",
+    "arxiv:2503.14499"
+  ]
+}

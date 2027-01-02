@@ -1,0 +1,69 @@
+{
+  "id": "gh:ggaidelevicius/weather-please",
+  "kind": "repo",
+  "url": "https://github.com/ggaidelevicius/weather-please",
+  "title": "weather-please",
+  "why": "Shows the weather and upcoming calendar events in a browser extension, with Google and Microsoft calendar auth.",
+  "keys": {
+    "races": [
+      "web/frameworks",
+      "web/browser-extensions"
+    ],
+    "lanes": [
+      "web/frameworks",
+      "web/browser-extensions"
+    ],
+    "capabilities": []
+  },
+  "read": [
+    {
+      "locator": "README.md",
+      "kind": "path"
+    },
+    {
+      "locator": "src",
+      "kind": "path"
+    }
+  ],
+  "fetch": {
+    "type": "git-sparse",
+    "repo": "https://github.com/ggaidelevicius/weather-please",
+    "sha": "686da37e12d43cbc60bc6b009161f9dfa819ceeb",
+    "file_url": "https://cdn.jsdelivr.net/gh/ggaidelevicius/weather-please@686da37e12d43cbc60bc6b009161f9dfa819ceeb/{path}"
+  },
+  "facts": {
+    "lang": "TypeScript",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "forks": 3,
+    "watchers": 2,
+    "size_mb": 166,
+    "created_at": "2023-08-12T12:09:59Z",
+    "last_commit_at": "2027-01-02T08:13:16Z",
+    "releases": 168,
+    "tags": 168,
+    "archived": false,
+    "release": {
+      "tag": "v2.13.28",
+      "at": "2027-01-02T08:15:57.000Z"
+    }
+  },
+  "reuse": "copy",
+  "maturity": "stable",
+  "status": null,
+  "stats": {
+    "picks": {},
+    "pickers": 0,
+    "packs": 0,
+    "used_30d": 0,
+    "star_delta_7d": 0,
+    "votes": {},
+    "ranks": {}
+  },
+  "tier": "discovered",
+  "drafted": true,
+  "pack": {
+    "sha": "686da37e12d43cbc60bc6b009161f9dfa819ceeb",
+    "v": 5
+  }
+}
